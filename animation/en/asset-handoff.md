@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.blockout, animation.deep.deep-2d-layer-depth, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S59
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>A handoff must open on someone else&#x27;s machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use "final final" as a version.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Name assets project_asset_version." and "Deliver to a shared drive with a dependency"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-asset-handoff-deep-check">
+  <img src="/images/diagrams/en/animation-asset-handoff-check-en.svg" width="1280" height="720" alt="Asset Handoff: Names, Versions, Cache three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Name assets project_asset_version; Deliver to a shared drive with a dependency…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Worked example: 3 layers exported as 6 files at 24 fps for 5 shots; check 2 vers
 <a href="../../assets/templates/asset-handoff-record.en.md" download>Download the Asset Handoff: Names, Versions, Cache work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A handoff is not zipping the entire project.", with "Name assets project_asset_version." as the first action and "Asset names include project, asset, and version and sort cleanly." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Name assets project_asset_version.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

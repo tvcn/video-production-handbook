@@ -77,6 +77,16 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../article-edit-rhythm-beat/">剪辑节奏：按 3 秒与 6 秒呼吸点排镜头</a> · <a href="../case-doc-roughcut/">案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 4K 原素材、1080p 代理、单人剪辑（确认方式：5 项检查表） |
+| 设备与环境 | 确认原素材已经做 2 份备份后 |
+| 观测结果 | 原素材已有 2 份备份后才生成代理 |
+| 失效条件 | 症状：代理有卡顿；原因：码率设得太低；修复：把代理码率提高到原素材 1/4 再试。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

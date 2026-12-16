@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.stop-motion.stop-motion, animation.stop-motion.stop-motion-motion-blur, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S59
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>跑步循环的关键不是腿抬多高，而是脚什么时候落地、身体什么时候最低。先标接触帧和腾空帧，再做中间；接触帧错了，整段会滑。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“先画 4 个关键姿势：接触、下压、通过、腾空”和“脚掌从脚跟滚到脚尖”两处，核对本页“跑步循环先定重心和脚掌着地顺序，再修手臂”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-run-cycle-deep-check">
+  <img src="/images/diagrams/zh/animation-run-cycle-check-zh.svg" width="1280" height="720" alt="跑步循环：脚与重心 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先画 4 个关键姿势；脚掌从脚跟滚到脚尖。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -98,8 +105,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“跑步不是走路加速。走路总有一只脚着地，跑步有腾空”，优先动作是“先画 4 个关键姿势：接触、下压、通过、腾空。”，验证时看“四个关键姿势齐全，接触、下压、通过、腾空都能认出来。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先画 4 个关键姿势：接触、下压、通过、腾空。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 四个关键姿势齐全，接触、下压、通过、腾空都能认出来。</li><li><strong>2.</strong> 支撑脚从脚跟滚到脚尖，没有整只脚平移。</li><li><strong>3.</strong> 重心上下不超过一个头，循环播放不飘。</li></ul>
 
 <ul><li>四个关键姿势齐全，接触、下压、通过、腾空都能认出来。</li><li>支撑脚从脚跟滚到脚尖，没有整只脚平移。</li><li>重心上下不超过一个头，循环播放不飘。</li></ul>

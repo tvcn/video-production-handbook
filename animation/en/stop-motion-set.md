@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.principles.weight, animation.2d.2d-animation, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S12
 - S50
 ---
+<!-- DEEP_DIVE_START -->
 <p>It is not a miniature landscape. Every adjustable position needs two fingers of access; walls, furniture and floor must come apart separately or one touch collapses the set.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Measure the puppet height." and "Calculate set size from the shot perspective."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-stop-motion-set-deep-check">
+  <img src="/images/diagrams/en/animation-stop-motion-set-check-en.svg" width="1280" height="720" alt="Stop-Motion Set: Scale and Perspective three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Shoot a ten-frame test; Clamp every light and mark its position. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Recompute: measure the puppet height into 1 file, derive set size from perspecti
 <a href="../../assets/templates/stop-motion-set-record.en.md" download>Download the Stop-Motion Set: Scale and Perspective work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "More set is not better.", with "Shoot a ten-frame test: does the hand block light or hit the set" as the first action and "Puppet height and set size have a conversion record." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Shoot a ten-frame test: does the hand block light or hit the set?". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

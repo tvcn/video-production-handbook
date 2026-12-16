@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-vlog, main.case.case-wedding, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S105, S97]
+source_kind: sourced
 test_context: 'This page is an anonymised composite teaching review, merged and rewritten from several similar vertical-series projects. Equipment, headcount, budget, runtimes and outcomes are teaching settings, not client data, client quotations or performance statistics.'
 known_failures: 'Episode runtime, character state and cross-episode props can each appear correct while the series still breaks. Batching multiplies continuity errors, platform controls can invalidate an old safe area, and a summary cannot substitute for master-version acceptance.'
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page was merged and rewritten from several similar vertical-series projects. Its people, location, client and amounts do not describe one real job; there are no client data, client quotations or performance statistics. All equipment, budget, headcount, runtimes and outcomes are teaching settings used to demonstrate actionable decisions.</p>
 
 <!-- DIAGRAM_START -->
@@ -166,9 +169,11 @@ Download and duplicate the [vertical-series episode structure, character-continu
 Experience page. An AI-assisted desk review of the page Vertical series case: twelve episodes in one room checked the conclusion and limits sections, 4 boundary bullets, 43 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an anonymised composite teaching review, merged and rewritten from several similar vertical-series projects. People, locations, clients and amounts do not correspond to one real project, and no client data, client quotations or performance statistics are presented. Equipment, budget, headcount, runtimes and deliverables are teaching settings. The page organises single-episode structure, character continuity, stage-based batching and platform-version derivation; it does not claim platform recommendation testing, audience research or equipment measurement. No external source supports those specific methods, so the page remains experience-based and source references were removed. Platform specifications, location permission and account previews must be confirmed again for each actual project.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

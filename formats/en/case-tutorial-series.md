@@ -78,6 +78,16 @@ Conditions: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recal
 ## Same-site next reads
 <a href="../case-sports-highlight/">Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</a> · <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Two-person team, 5 episodes of 3 minutes (confirm by: Shared open and subtitle style across 5 episodes) |
+| Equipment and setting | Split one complete workflow into five actions |
+| Observed result | Five episodes near 180 seconds each, 900 total |
+| Failure condition | Symptom: On-screen text is too small; Cause: Captured at only 720p; Fix: Record at 1080p and zoom to 125%. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

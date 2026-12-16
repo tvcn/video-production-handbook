@@ -28,9 +28,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.insurance-equipment, context.law.invoice-tax-cross-border, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>看一条可疑视频，先找三处剪切：画面跳变、声音断点、口型不连续。每个剪切点前后各看两秒，问“中间缺了什么”。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-edit-manipulation-deep-check">
+  <img src="/images/diagrams/zh/context-edit-manipulation-check-zh.svg" width="1280" height="720" alt="剪辑操控：删掉哪一句改变了意思 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：找未剪辑原片或完整采访；标出被删的前提、反对意见和时间跨。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -111,8 +118,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“有剪切不等于造假。正常剪辑也会删时间”，优先动作是“找未剪辑原片或完整采访，前后各看十秒。”，验证时看“[ ] 找到未剪辑原片或完整采访，前后各看十秒”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“找到未剪辑原片或完整采访，前后各看十秒”作为第一项，配合“找未剪辑原片或完整采访，前后各看十秒。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 找到未剪辑原片或完整采访，前后各看十秒
 - [ ] 标出被删的前提、反对意见和时间跨度
 - [ ] 能说出删掉那句后结论变了没有

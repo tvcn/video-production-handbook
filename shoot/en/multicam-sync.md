@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.nd-filter, shoot.lighting.night-interior, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S23
 - S53
 ---
+<!-- DEEP_DIVE_START -->
 <p>With timecode, jam sync; without it, use a shared clap or flash. Every camera must see the same event and align by audio waveform; do not guess from picture.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Draw a top-down map and label what size" and "Sync by timecode or clap and confirm all"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-multicam-sync-deep-check">
+  <img src="/images/diagrams/en/shoot-multicam-sync-check-en.svg" width="1280" height="720" alt="Multicam Sync: Timecode and a Camera Map three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Draw a top-down map and label what size A; Sync by timecode or clap and confirm all…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: 3 cameras at 25 fps for a 45 minute take is 67500 frames each; a
 <a href="../../assets/templates/multicam-sync-record.en.md" download>Download the Multicam Sync: Timecode and a Camera Map work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Sync is not one-time.", with "Draw a top-down map and label what size A, B, and C shoot" as the first action and "The map shows what A, B, and C each cover with no duplicate size" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Draw a top-down map and label what size A, B, and C shoot.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

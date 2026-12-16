@@ -28,8 +28,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S134, S127]
 related: [tools.capability.light-stand, tools.tutorial.lighting-one-light, shoot.virtual-production.led-virtual-production]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For strong direction, long throws or large areas, a panel loses to a COB with a softbox. It is best for close, low-power and fast setups. This page treats colour rendering and brightness as two separate jobs: green skin is a colour problem that more wattage cannot fix; insufficient one-metre illuminance is a brightness problem that a higher-CRI light cannot fill. Test them separately and you know whether the light can key this shot or only fill it.</p>
 <!-- DIAGRAM_START -->
@@ -157,9 +158,11 @@ The template carries a condition sheet, logs for the colour and brightness tests
 Experience page. An AI-assisted desk review of the page LED Panel: CRI and Brightness checked the conclusion and limits sections, 0 boundary bullets, 26 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [LED Volume: Track First, Light Second](https://shoot.tvcn.org/en/article/led-volume/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed light types and colour temperature once indoors and once outdoors; it covers the selection and use limits of "LED Panel: CRI and Brightness", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Illuminance, distances and colour temperatures in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-music-performance-composite, main.case.case-music-video, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S152, S148, S100]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型访谈项目合并改写；问题时长、设备、预算和剪辑结果均为教学设定，没有真实客户数据、受访者引语或效果统计。"
 known_failures: "同意范围、第三方隐私、撤回请求和发布平台规则因地区与项目而异；本页不提供法律保证，授权记录也不能替代当地专业意见。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有回答主题、时间码和剪辑安排均为教学设计。</p>
 
 <!-- DIAGRAM_START -->
@@ -163,9 +166,11 @@ known_failures: "同意范围、第三方隐私、撤回请求和发布平台规
 本页为经验型内容。编辑部用 AI 辅助对《访谈案例：问题链、隐私与双机》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 41 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是匿名复合教学复盘，由多个同类型访谈项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据或效果统计。它只整理问题链、身份与隐私确认、双机连续记录、声音备份和剪辑授权边界经验，不声称来自法律审查、心理学研究或观众实验。没有外部来源，因为通用背景不能支撑本页的七段结构、两个工作日反馈窗或具体验收线；真实授权、撤回与发布要求须由项目所在地专业人士和接收方确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.2d.loop-cycle, animation.3d.materials, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>3D lighting is not filling a scene with light. Set one key direction so shadows explain space; use ambient and fill to control contrast. Even a realistic material looks like a texture map when the key is wrong.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Turn off HDRI and shape with the key" and "Add fill and rim."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-lighting-3d-deep-check">
+  <img src="/images/diagrams/en/animation-lighting-3d-check-en.svg" width="1280" height="720" alt="3D Lighting: Three Points and HDRI three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn off HDRI and shape with the key only; Add fill and rim. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -113,6 +120,14 @@ Conditions: Use key
 <a href="../../assets/templates/lighting-3d-record.en.md" download>Download the 3D Lighting: Three Points and HDRI work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "HDRI is not universal.", with "Turn off HDRI and shape with the key only." as the first action and "With HDRI off, the key already defines form." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Turn off HDRI and shape with the key only.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

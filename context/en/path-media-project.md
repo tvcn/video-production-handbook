@@ -78,6 +78,16 @@ Conditions: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 
 ## Same-site next reads
 <a href="../path-archive-doc/">10-day archive documentary learning path</a> · <a href="../tool-release-check/">Pre-release copyright and rights self-check: 12 items to clear</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Campus media team, 7 days, 3-minute video (confirm by: Four-gate file checklist) |
+| Equipment and setting | Days 1-2: choose the story and verify 2 key fact |
+| Observed result | Seven days follow 2/2/2/1 with daily notes |
+| Failure condition | Symptom: Release lacks a date; Cause: Date field left blank; Fix: Fill the date and re-sign. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

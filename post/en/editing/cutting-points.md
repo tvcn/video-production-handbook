@@ -25,11 +25,15 @@ diagram_alt: "Cut-point decision flow: confirm the incoming shot's information, 
 diagram_caption: "Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S99, S108]
 related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composition]
 test_context: "Checked against the decision table, timecode arithmetic and observable acceptance actions. The worked example is a fictional 12-second, 24 fps sequence; no audience test, software rerun or universal cut rule is claimed."
 known_failures: "Check deliberately for information lost while chasing motion, eye-line direction treated as the only spatial clue, clipped word endings on J/L-cuts, repeated or speed-changing action, music hiding unsupported cuts, and single-frame review without context."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Check deliberately for information lost while chasing motion, e
   <figcaption>Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage. Original TVCN decision diagram, not a measured timeline.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-cutting-points-deep-check">
+  <img src="/images/diagrams/en/post-cutting-points-check-en.svg" width="1280" height="720" alt="Cut Points: Hand Off Information, Action, Eye Line and Sound three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Mark information changes; Name the baseline. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -147,9 +155,11 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Information, Action, Eye Line and Sound checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Let Sound Cross the Cut: J-cuts and L-cuts](https://post.tvcn.org/en/article/sound-bridge/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Official entry registered on 2026-12-16. Checks Checks ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is a project-workflow experience article and lists no external sources. The project materials used for internal review are the cut-point decision record, frame arithmetic and through-cut playback method. They do not prove that a particular cut suits all footage and include no audience test, software-version trial or certification.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

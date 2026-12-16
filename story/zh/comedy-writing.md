@@ -24,6 +24,8 @@ authors:
 - TVCN 故事组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.conflict, story.deep.deep-coverage-board, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S42
 - S41
 ---
+<!-- DEEP_DIVE_START -->
 <p>别解释笑点；角色一笑，观众就不笑了。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“先写观众预期的三个步骤”和“把第二步换成一个合理但错的东西”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-comedy-writing-deep-check">
+  <img src="/images/diagrams/zh/story-comedy-writing-check-zh.svg" width="1280" height="720" alt="喜剧：先搭预期，再拆 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先写观众预期的三个步骤；把第二步换成一个合理但错的东西。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -105,8 +112,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「喜剧：先搭预期，再拆」这一个问题”，优先动作是“先写观众预期的三个步骤。”，验证时看“前两步建立了明确预期，观众能猜到第三步。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先写观众预期的三个步骤。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>预期</td><td>setup 和 payoff 能指认</td><td>逐段标记</td></tr><tr><td>认真</td><td>人物不知道自己好笑</td><td>演员回看</td></tr><tr><td>节奏</td><td>第一次变化在三拍内</td><td>计时</td></tr><tr><td>反应</td><td>笑点后有反应镜头</td><td>回放</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 前两步建立了明确预期，观众能猜到第三步。</li><li><strong>2.</strong> 只拆掉一个条件，其他逻辑仍然成立。</li><li><strong>3.</strong> 角色没有解释或笑场，仍在认真处理错误。</li></ul>

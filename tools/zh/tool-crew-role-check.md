@@ -77,6 +77,16 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../article-gear-rental-math/">器材租赁算账：3 天拍摄租还是买的 3 个临界点</a> · <a href="../tool-budget-trim/">预算削减工具：砍 10% 时先动哪 3 项</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 4 人、1 天、6 场、12 件事（确认方式：分工表 12 行逐项签名） |
+| 设备与环境 | 把 1 天要做的 12 件事列出来 |
+| 观测结果 | 12 件事全部列出并覆盖 6 场拍摄关键环节 |
+| 失效条件 | 症状：签名格有空白；原因：开拍前有人没到；修复：开工前补齐签名，缺签的职责临时改派。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

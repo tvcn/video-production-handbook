@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.lav-system, tools.capability.led-panel, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S23
 - S27
 ---
+<!-- DEEP_DIVE_START -->
 <p>领夹麦最怕衣服摩擦和布料遮住。把麦头固定在衣领内侧，线与皮肤之间留一层胶带，外套和纽扣远离麦头；不要直接把麦塞进头发或围巾。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“先藏衣领，再藏头发”和“用医用胶带做减震”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-lav-hidden-deep-check">
+  <img src="/images/diagrams/zh/tools-lav-hidden-check-zh.svg" width="1280" height="720" alt="领夹藏麦：衣领、头发、胶带 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先藏衣领；用医用胶带做减震。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -103,8 +110,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“看不见不等于听得好。藏得太深会闷、会远”，优先动作是“先藏衣领，再藏头发。”，验证时看“领夹先试衣领，再试头发，位置有记录。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先藏衣领，再藏头发。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 领夹先试衣领，再试头发，位置有记录。</li><li><strong>2.</strong> 固定用医用胶带，没有普通胶带。</li><li><strong>3.</strong> 换装后重新藏麦，摩擦声测试通过。</li></ul>
 
 <ul><li>领夹先试衣领，再试头发，位置有记录。</li><li>固定用医用胶带，没有普通胶带。</li><li>换装后重新藏麦，摩擦声测试通过。</li></ul>

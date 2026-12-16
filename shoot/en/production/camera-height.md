@@ -26,12 +26,15 @@ diagram_caption: "Compare the optical axis with eye level, not the top of the ca
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.camera-move, shoot.camera.composition, post.color.color]
 sources:
 - S31
 - S52
 - S53
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -40,6 +43,10 @@ sources:
   <figcaption>The diagram compares the optical axis with the eye line. The sign of the offset identifies viewpoint direction only; it does not guarantee that a person becomes larger, smaller or carries a particular emotion. Framing, distance, lens and context decide the result. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-camera-height-deep-check">
+  <img src="/images/diagrams/en/shoot-camera-height-check-en.svg" width="1280" height="720" alt="The Camera-Height Record: Measure Eye Level Before Offsettin three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Hold the subject in the working posture and…; Mark the optical axis and place the camera on…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

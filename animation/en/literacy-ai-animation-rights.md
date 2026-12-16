@@ -78,6 +78,16 @@ Conditions: 15 seconds, 24fps, 3 evidence layers, 1 reverse search. Recalc: 15 s
 ## Same-site next reads
 <a href="../article-animation-sound-sync/">Animation lip-sync and sound sync: keeping 24fps drift within 1 frame</a> · <a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 15-second commercial short with 1 AI tool (confirm by: Layer-by-layer evidence sheet) |
+| Equipment and setting | List every input asset with source |
+| Observed result | Input list is complete with source and rights scope per item |
+| Failure condition | Symptom: Terms screenshot has no date; Cause: Date was not marked when saved; Fix: Retake with system date and name the reviewer. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

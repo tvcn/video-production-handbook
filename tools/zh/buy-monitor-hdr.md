@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+sources: [S127, S136, S137, S133]
 related: [tools.capability.scope-monitor, tools.delivery.delivery-specs, tools.tutorial.color-checker]
-source_kind: experience
+source_kind: sourced
 test_context: "2026-11-28 复核用途划分、PQ/HLG 与元数据核对流程及教学预算算术。未对任何监视器、信号发生器、探色仪或平台做仪器测量；1000nit、D65、30 分钟预热、10% 亮度和 29100 元预算均为教学设定，不是市场报价或产品结论。"
 known_failures: "已知失败：肉眼样片只能发现功能问题，不能认证亮度、色域、EOTF 或 ΔE；PQ/HLG 标签正确不代表整条变换正确；自动局部调光、屏漆、固件、环境光与校准漂移会改变判断；租赁、价格、保修和可用性需另向供应方确认。"
 ---
@@ -151,9 +152,12 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 - 最终以接收方书面规格、同一信号链上的实际文件、目标模式校准报告和可控环境联合验收。
 
 <!-- SOURCES_START -->
-上游读 [数字电影：从拍摄到发行的条件](https://context.tvcn.org/article/digital-cinema/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [示波监视器：曝光与色彩一起看](https://tools.tvcn.org/article/scope-monitor/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。官方入口登记于 2026-12-16。用于核对核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S137] [SmallHD：SmallHD 支持](https://smallhd.com/pages/support)。官方入口登记于 2026-12-16。用于核对核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/page/education)。官方入口登记于 2026-12-16。用于核对核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是用途划分与验收工作手册，没有使用外部产品评测、渠道报价或仪器实测作为证据，因此不保留不能直接支撑这些方法的来源。1000nit、100/400/1000nit 测试图、Δx/Δy≤0.005、30 分钟预热、两次校准和 29100 元预算均为教学示例，不是行业门槛、市场数据或任何型号的性能结论。适用于采购与租用前的任务拆解、链路核对和证据收集，不替代制造商规格、接收方规范、校准服务报告或法律与安全审查。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

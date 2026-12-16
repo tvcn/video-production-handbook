@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.corporate.corporate-video-breakdown, formats.corporate.corporate-video-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S42
 
 ---
+<!-- DEEP_DIVE_START -->
 <p>A brand-film template uses claim, evidence, landing; the claim must be opposable and the evidence specific.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>Watch "Write a claim someone could oppose." and "Prove it with one specific person."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-brand-film-template-deep-check">
+  <img src="/images/diagrams/en/formats-brand-film-template-check-en.svg" width="1280" height="720" alt="Brand Film Template: Stance, Evidence, Landing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write a claim someone could oppose; Prove it with one specific person. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -94,6 +101,14 @@ Recompute: a brand film of 30 seconds states 1 arguable position and proves it w
 <p>Do not use dream or craftsmanship as the claim; without evidence they are only words.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The claim can be opposed and a counterexample exists"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Evidence is specific to one person and one action"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use dream or craftsmanship as the claim; without evidence they are only words.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Brand Film Template: Stance, Evidence, Landing"; use the matching page when the problem belongs elsewhere.", with "Write a claim someone could oppose." as the first action and "The claim can be opposed and a counterexample exists." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Write a claim someone could oppose.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

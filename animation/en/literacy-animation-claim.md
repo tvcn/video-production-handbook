@@ -78,6 +78,16 @@ Conditions: a 30-second demo claims 3-second generation and first-pass success. 
 ## Same-site next reads
 <a href="../literacy-ai-animation-rights/">AI animation style and rights boundaries: 3 evidence layers before delivery</a> · <a href="../article-animation-sound-sync/">Animation lip-sync and sound sync: keeping 24fps drift within 1 frame</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | General viewers seeing 15-60 second animation demos (confirm by: Three-question list and 1 check sheet) |
+| Equipment and setting | Ask image source: is this raw output |
+| Observed result | All 3 questions have an answer and evidence |
+| Failure condition | Symptom: Swept along by editing rhythm; Cause: Cut video treated as real-time generation; Fix: Recalculate 720 frames for 30 seconds before judging. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

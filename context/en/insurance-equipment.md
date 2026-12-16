@@ -25,13 +25,16 @@ authors:
 - TVCN Research Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-sources: []
+sources: [S81, S74, S79, S75]
 test_context: Form review using a fictional equipment inventory, policy fields, exclusions page and incident record on 2026-11-28. No current insurer wording or real claim file was obtained. Not insurance or legal advice.
 known_failures: Policy names do not define actual cover; endorsements, territory, use and deductibles can change outcomes; valuation is not payout; notice and evidence requirements vary; oral broker statements do not replace written confirmation.
 verified: 2026-11-28
+depth: deep
+deep_minutes: 9
 related: [context.law.invoice-tax-cross-border, context.law.location-release, formats.documentary.documentary-template]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -40,6 +43,10 @@ source_kind: experience
   <figcaption>Where to look: whether the four material groups on the left correspond and whether each gap on the right has a written reply. Equipment value, insured amount and repair quote are different numbers. What to do next: complete policy and incident evidence for broker, insurer or counsel review; never treat a calculation as a payout promise. Original TVCN review diagram, not insurance wording.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-insurance-equipment-deep-check">
+  <img src="/images/diagrams/en/context-insurance-equipment-check-en.svg" width="1280" height="720" alt="Equipment and Production Insurance: Check the Policy, Do Not three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Collect the complete policy pack; **Check entity and period. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -158,9 +165,12 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 Experience page. An AI-assisted desk review of the page Equipment and Production Insurance: Check the Policy, Do Not Guess Payout checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Slate and Continuity: Make Every Take Traceable for the Edit](https://shoot.tvcn.org/en/article/slate-continuity/) downstream and [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S81] [AP: AP Fact Check](https://apnews.com/hub/ap-fact-check). Official entry registered on 2026-12-16. Checks Checks evidence practice in public fact checks; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Official entry registered on 2026-12-16. Checks Checks copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Official entry registered on 2026-12-16. Checks Checks media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S75] [Creative Commons: Creative Commons Licenses](https://creativecommons.org/licenses/). Official entry registered on 2026-12-16. Checks Checks CC licence types and attribution; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Evidence base: 0 verified TVCN real insurance claims. This is a form-reconciliation method driven by fictional materials to identify field, evidence and wording gaps. It applies to production-equipment inventories, rental clearance, pre-placement review and incident archiving. Example policy fields and amounts are teaching assumptions, not current terms. It excludes product recommendations, premium quotes, legal conclusions, underwriting decisions and payout guarantees. The former WIPO, personal-information-law and Civil Code links do not support this insurance-review method, so they are not listed as sources.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

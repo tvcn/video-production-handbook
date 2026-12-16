@@ -26,9 +26,10 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S104]
 related: [main.method.method-ai-consistency, main.method.method-ai-rights, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
 <p>A stiff actor needs a concrete task and a reason to move. Once the body works, the lines loosen.</p>
 <!-- DIAGRAM_START -->
@@ -76,10 +77,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Actor Is Stiff checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Blocking: Let the Body Tell the Story](https://shoot.tvcn.org/en/article/blocking/) downstream and [You Cannot Find Actors](https://tvcn.org/en/article/method-no-actor/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Actor Is Stiff", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

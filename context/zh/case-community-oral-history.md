@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../path-media-project/">7 天校园媒体项目合规路径</a> · <a href="../path-archive-doc/">10 天档案纪录片学习路径</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 3 位受访者、2 天、5 分钟成片（确认方式：4 份授权与 OH 编号表） |
+| 设备与环境 | 拍前逐位读出授权要点 |
+| 观测结果 | 4 份授权各 1 份复印与原件，签字日期完整 |
+| 失效条件 | 症状：现场录音有风噪；原因：麦克风未加防风罩；修复：加防风罩并把机位移到背风处重录。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

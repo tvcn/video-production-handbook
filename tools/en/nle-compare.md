@@ -136,6 +136,16 @@ The template carries a four-item comparison, the one-minute test log, the projec
 
 Experience page. An AI-assisted desk review of the page Choosing an NLE: Start With the Project checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Take a clip that represents the real project — y |
+| Observed result | One minute cut in each candidate from the same footage |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) sideways.
 

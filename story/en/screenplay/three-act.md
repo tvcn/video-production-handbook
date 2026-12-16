@@ -27,10 +27,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.composition]
 test_context: "Editorial review: checked act functions, turn triggers, method change, causal chain and final cost item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or frame-by-frame film analysis was performed."
 known_failures: "Known limits: three acts are not the only structure and set no minute ratio; genre and nonlinear form change functional order; the course does not validate the fictional case; runtime, resources and platform limits require separate checks."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Known limits: three acts are not the only structure and set no 
   <figcaption>Look at why the act-one trigger forces departure, why the method must change in act two, and why the act-three choice follows from earlier scenes. Use that chain to remove scenes placed only to hit minutes and repair missing causality at each turn. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-three-act-deep-check">
+  <img src="/images/diagrams/en/story-three-act-check-en.svg" width="1280" height="720" alt="Three Acts: Put the Character Against a Wall three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the core causal sentence; Establish the act-one starting state. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

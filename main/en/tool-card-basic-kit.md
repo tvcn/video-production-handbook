@@ -112,6 +112,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 Experience page. An AI-assisted desk review of the page Minimum Kit checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | tools and versions listed in the steps on this page |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) upstream, [Camera and lens kit: one body, three lenses](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.
 

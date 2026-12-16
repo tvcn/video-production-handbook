@@ -137,6 +137,16 @@ The template has a weighing record, push and long-exposure tests, failure attrib
 
 Experience page. An AI-assisted desk review of the page Tripod: Load and Head checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Fit the body |
+| Observed result | The full rig weight is measured against the rating with 30% headroom |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) upstream, [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 

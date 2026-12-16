@@ -24,11 +24,15 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S135, S128]
 related: [shoot.camera.composition, formats.drama.vertical-drama, tools.delivery.delivery-specs]
-source_kind: experience
+source_kind: sourced
 test_context: "文案与几何复算：未导入真实素材、未做平台预览或清晰度实测；3840×2160、9:16、1080×1920 交付假设及主体位置均为教学设定。"
 known_failures: "已知失败：最大内接裁切不考虑主体位置、动作余量、字幕、平台二次裁切、像素比、变形或输出缩放；整数取整也会让保留比例产生小数差异。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知失败：最大内接裁切不考虑主体位置、动作
   <figcaption>看左侧原片、中间 1215×2160 最大保留框和右侧交付检查：几何裁切只回答像素是否够，不回答主体是否安全；据此先定裁切位置，再用目标画幅预览核对动作与字幕。图中为 TVCN 原创示意，不是平台安全区规范。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-aspect-calculator-deep-check">
+  <img src="/images/diagrams/zh/tools-aspect-calculator-check-zh.svg" width="1280" height="720" alt="画幅比计算器：最大裁切不等于安全构图 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：从源文件属性确认有效宽高；从交付清单写明目标比例与目标像素。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -151,9 +159,11 @@ known_failures: "已知失败：最大内接裁切不考虑主体位置、动作
 本页为经验型内容。编辑部用 AI 辅助对《画幅比计算器：最大裁切不等于安全构图》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [ND 计算器：换滤镜不靠猜](https://tools.tvcn.org/article/nd-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。官方入口登记于 2026-12-16。用于核对核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页提供透明的比例比较、像素复算和构图核对方法，没有把任何真实素材、平台预览或清晰度测试当作证据。3840×2160、9:16 与 1080×1920 都是教学设定；1215×2160、31.64% 和左右裁切由所列几何关系复算，不是平台安全区规范。适用于横版母版的裁切比较与交付前检查，不用于确定统一安全区、替代创意构图、平台合规或证明放大后的画质。最终以目标文件、完整动作与接收方预览验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

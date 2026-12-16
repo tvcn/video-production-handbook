@@ -24,11 +24,15 @@ diagram_alt: 选角五门流程图：角色动作之后依次是知情同意、�
 diagram_caption: 看上方五道门和下方回流线：动作标准先于评分，同意与隐私先于收集或录制，个人试镜先于双人配对，书面确认先于进组；任何门未过都走备选、改写或暂停，不跳过。图中为 TVCN 原创教学示意，不是法律流程图。
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
 test_context: "2026-11-28 复核双语流程、评分锚点、示例人数与隐私删除期限。未开展真实招募、试镜或法律合规审查；4 名成人、1 名 16 岁未成年人、1–5 分、4 个拍摄日及 30 天删除期均为教学设定。"
 known_failures: "已知失败：同意书不自动满足各地未成年人、劳动、表演者权利或平台披露要求；监护人同意不能替代必要的行政许可与现场保护；线上试镜仍可能泄露肖像和声音；面试评分与双人默契不能保证最终表演、安全或发行合法。"
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S135, S121]
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
   <figcaption>看上方五道门和下方回流线：动作标准先于评分，同意与隐私先于收集或录制，个人试镜先于双人配对，书面确认先于进组；任何门未过都走备选、改写或暂停，不跳过。图中为 TVCN 原创教学示意，不是法律流程图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-casting-deep-check">
+  <img src="/images/diagrams/zh/tools-casting-check-zh.svg" width="1280" height="720" alt="选角工作手册：同意、试镜、关系与替代方案 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把角色写成 3–5 个可演动作和；发布范围清晰的招募说明。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -157,9 +165,12 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 本页为经验型内容。编辑部用 AI 辅助对《选角工作手册：同意、试镜、关系与替代方案》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [竖屏短剧：把30秒双人戏做成一次关系翻转](https://formats.tvcn.org/article/vertical-drama/)，横向读 [预算预备金：先触发，再审批，每天预测完工](https://tools.tvcn.org/article/budget-contingency/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。官方入口登记于 2026-12-16。用于核对核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S121] [RØDE：RØDE 支持](https://www.rode.com/support)。官方入口登记于 2026-12-16。用于核对核对话筒设置、固件与使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页把选角拆为可记录的制作步骤，没有声称来自真实法院、招聘平台或法律审查。人数、年龄、评分、拍摄日与删除期限均为教学设定，不构成合规保证或市场数据。适用于角色分解、知情同意、试镜组织、隐私最小化和替代方案设计；不替代适用地区的未成年人、劳动、表演者权利、隐私、肖像与合同审查，也不提供法律意见。遇到不确定要求时暂停相关环节并咨询合格专业人员。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

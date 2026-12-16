@@ -26,9 +26,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.lighting-window, tools.producing.location-scout, shoot.lighting.lighting-style]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>With one lamp, decide where it comes from: side-back for a rim, side-front for the face, top for pressure. Wrong direction cannot be saved by ten more lamps. Fill with a white wall, foam board or reflector, not a second lamp from the same side.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -101,6 +104,14 @@ Conditions: Set direction first: 45 degrees
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "One light is not flat.", with "Place the light at 45 degrees, one meter from the face" as the first action and "The light sits at 45 degrees, one meter away, with position logged" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place the light at 45 degrees, one meter from the face.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The light sits at 45 degrees, one meter away, with position logged.</li><li><strong>2.</strong> The nose shadow clearly shows light direction.</li><li><strong>3.</strong> Softbox size is chosen after direction is confirmed.</li></ul>
@@ -123,6 +134,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page One-Light Portrait: Direction First checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Place the light at 45 degrees |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Interview Lighting: Window, Single Lamp, Mixed Light](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [H.264 Export: Bitrate and Compatibility](https://tools.tvcn.org/en/article/export-h264/) sideways.

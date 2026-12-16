@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.corporate.corporate-video-breakdown, formats.corporate.corporate-video-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S42
 
 ---
+<!-- DEEP_DIVE_START -->
 <p>别用梦想、匠心当主张；没有证据，它们只是词。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“写一句能被反对的立场”和“用一个具体的人证明它”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-brand-film-template-deep-check">
+  <img src="/images/diagrams/zh/formats-brand-film-template-check-zh.svg" width="1280" height="720" alt="品牌片模板：主张、证据、落点 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写一句能被反对的立场；用一个具体的人证明它。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -92,8 +99,15 @@ sources:
 
 <p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“立场能被反对，能举出一个反例”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“证据具体到一个人和一个动作”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 第 3 条验收“结尾落在一个动作，没有用口号收尾”没人复核，交片时才发现。</li></ul>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「品牌片模板：主张、证据、落点」这一个问题”，优先动作是“写一句能被反对的立场。”，验证时看“立场能被反对，能举出一个反例。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“写一句能被反对的立场。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 立场能被反对，能举出一个反例。</li><li><strong>2.</strong> 证据具体到一个人和一个动作。</li><li><strong>3.</strong> 结尾落在一个动作，没有用口号收尾。</li></ul>
 
 <ul><li>立场能被反对，能举出一个反例。</li><li>证据具体到一个人和一个动作。</li><li>结尾落在一个动作，没有用口号收尾。</li></ul>

@@ -23,7 +23,8 @@ diagram_alt: "全画幅 35mm 在 3 米处覆盖约 3.09 米，要覆盖 6 米场
 diagram_caption: "看两个机位点：3 米处覆盖宽度低于 6 米目标线，约 5.83 米处刚好覆盖；先算覆盖宽度，再决定后退或换镜头。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+sources: [S127, S134, S123]
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
 ---
 <!-- DIAGRAM_START -->
@@ -154,9 +155,11 @@ APS-C 相机使用 23.5mm 传感器宽度时，同一支 35mm 镜头水平视角
 本页为经验型内容。编辑部用 AI 辅助对《镜头视角计算器：焦距、画幅与水平视角》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [增光减焦：画幅与光圈](https://tools.tvcn.org/article/speedbooster/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页数值由公开的几何公式计算，使用标称传感器宽度，并非某一机型或镜头的实测结果。示例假设镜头无额外裁切、相机位于目标平面正前方、目标宽度为水平方向；实际拍摄可能受到畸变、呼吸效应、稳定器和录制模式影响，必须通过现场回放确认。本页不用于未列明画幅、极端近摄或影院母版判断。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

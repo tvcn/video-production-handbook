@@ -27,9 +27,12 @@ sources:
 - S13
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Digital cinema turned distribution from film prints and shipping into encrypted files and server keys. Projectors, color standards and sound channels converged on a repeatable spec, and film gradually left daily exhibition.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-digital-cinema-deep-check">
+  <img src="/images/diagrams/en/context-digital-cinema-check-en.svg" width="1280" height="720" alt="Digital Cinema: Film Left the Projector three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check whether the projector is DCI 2K or 4K; Confirm P3 gamut and the server key&#x27;s…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -117,6 +124,14 @@ Recompute: confirm 1 projector among 2 types (DCI 2K or 4K), log 1 line each for
 <a href="../../../assets/templates/digital-cinema-record.en.md" download>Download the Digital Cinema: Film Left the Projector work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not hide a digital master's color-management error under a film-grain preset", with "Check whether the projector is DCI 2K or 4K." as the first action and "[ ] Projection resolution is identified as DCI 2K or 4K" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Projection resolution is identified as DCI 2K or 4K" and note the date, conditions and observed result while running "Check whether the projector is DCI 2K or 4K.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

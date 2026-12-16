@@ -26,6 +26,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.lav-system, tools.capability.led-panel, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S23
 - S27
 ---
+<!-- DEEP_DIVE_START -->
 <p>The enemy is cloth friction and muffling. Anchor the capsule inside a collar, tape the cable away from skin, keep jacket and buttons off the capsule. Do not bury it in hair or a scarf.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "Try the collar, then the hair." and "Use medical tape for shock isolation."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-lav-hidden-deep-check">
+  <img src="/images/diagrams/en/tools-lav-hidden-check-en.svg" width="1280" height="720" alt="Lav Hiding: Collar, Hair, Tape three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Try the collar; Use medical tape for shock isolation. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +111,14 @@ Conditions: Try collar
 <a href="../../assets/templates/lav-hidden-record.en.md" download>Download the Lav Hiding: Collar, Hair, Tape work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Invisible is not audible.", with "Try the collar, then the hair." as the first action and "The lav tries collar then hair with positions logged." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Try the collar, then the hair.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

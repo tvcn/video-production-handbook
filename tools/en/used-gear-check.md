@@ -120,6 +120,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 Experience page. An AI-assisted desk review of the page Used Gear Check: Shutter, Mount, Sensor checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Check shutter count or hours and ask for repair  |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Buying Used Gear: Shutter, Sensor, and Service](https://tools.tvcn.org/en/article/buy-used-gear/) sideways.
 

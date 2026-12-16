@@ -78,6 +78,16 @@ Conditions: 3 minutes or 180 seconds, 3 tracks, 3 devices. Recalc: 180 seconds x
 ## Same-site next reads
 <a href="../tool-proxy-workflow-check/">Proxy workflow check tool: 5 items to keep media linked</a> · <a href="../article-edit-rhythm-beat/">Editing rhythm: placing cuts on 3-second and 6-second breathing points</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Finished film under 3 minutes with 3 tracks (confirm by: Ten-minute check before export) |
+| Equipment and setting | Confirm dialogue |
+| Observed result | Dialogue, effects and music exist as 3 separate tracks |
+| Failure condition | Symptom: Dialogue sibilance harsh; Cause: Highs too bright; Fix: Add light de-essing and relisten. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

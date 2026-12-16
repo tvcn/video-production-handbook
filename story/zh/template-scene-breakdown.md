@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../template-dialogue-pass/">对白精修记录表：3 轮删改把 400 字压到 280 字</a> · <a href="../article-subtext-action/">把潜台词落成动作：3 个改写步骤</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 1 场 2 页戏、6 个节拍（确认方式：节拍表 6 行逐行填写） |
+| 设备与环境 | 在表头写场次、人物、地点和这场戏要发生的 1 个变化 |
+| 观测结果 | 表头含场次、人物、地点和 1 个变化 |
+| 失效条件 | 症状：节拍顺序跳跃；原因：第 3 拍直接到结果；修复：补 1 个过渡动作并重排编号。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

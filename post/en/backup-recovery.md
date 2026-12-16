@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.vfx.cg-integration, post.vfx.cleanup, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S29
 - S61
 ---
+<!-- DEEP_DIVE_START -->
 <p>A backup is not done until a random file restores. Test recovery, not just copying.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Follow 3-2-1: three copies, two media types, one" and "Restore one random file to another machine."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-backup-recovery-deep-check">
+  <img src="/images/diagrams/en/post-backup-recovery-check-en.svg" width="1280" height="720" alt="Backup Recovery: Rehearse One Restore three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Follow 3-2-1; Restore one random file to another machine. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Conditions: Backup is not finished when the copy ends;
 <a href="../../assets/templates/backup-recovery-record.en.md" download>Download the Backup Recovery: Rehearse One Restore work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Backup Recovery: Rehearse One Restore"; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look", with "Follow 3-2-1: three copies, two media types, one off-site." as the first action and "Three copies, two media types and one offsite copy are identifiable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Follow 3-2-1: three copies, two media types, one off-site.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

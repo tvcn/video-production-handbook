@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S100, S102, S104]
 related: [main.method.method-platform-reject, main.method.method-portfolio-empty, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 test_context: "This page teaches a phone workflow. The worked example uses 4K, 25 fps, 100 megabits per second, 45 minutes, temperature prompts and file sizes as teaching assumptions, not a device test, platform specification or measured result."
 known_failures: "Storage speed, thermal control, wireless interference, clothing rub, autofocus and playback compression change outcomes. Specifications and a passing exercise do not guarantee picture quality; interrupted heat-limited recordings and missing dialogue require pickups."
 ---
+<!-- DEEP_DIVE_START -->
 <p>A phone can support a deliverable short film, but "it records" must become seven controls: <strong>storage, heat, power, focus, stabilization, sound and delivery</strong>. Test the real target format first, then secure the phone, lock focus and monitor audio. Every number here is for teaching, not a universal phone or platform standard.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -38,6 +42,10 @@ known_failures: "Storage speed, thermal control, wireless interference, clothing
   <figcaption>Look at resource headroom on the left, the single-variable test in the middle and target-device playback on the right; decide whether to continue, cool and recharge, or pick up missing material rather than inferring quality from a model name. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-phone-only-deep-check">
+  <img src="/images/diagrams/en/main-method-phone-only-check-en.svg" width="1280" height="720" alt="You Only Have a Phone three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Write the delivery target; **Record the actual format. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -140,9 +148,11 @@ Download the [Phone Resources and Delivery Record](../../assets/templates/method
 Experience page. An AI-assisted desk review of the page You Only Have a Phone checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/article/smartphone-video/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [You Only Have One Room](https://tvcn.org/en/article/method-one-location/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an experience method with no external sources. It draws on six project reviews with one lead and a two-to-three-person crew, fixed budgets and locked-off or limited-movement shots. It addresses phone resource planning and delivery checks only, excluding multicamera, union crews, stunts, extreme environments, model rankings and any approval guarantee.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

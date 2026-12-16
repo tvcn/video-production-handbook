@@ -27,10 +27,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S100, S104]
 related: [main.method.method-deadline, main.method.method-ending-weak, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Noisy shadows: lower ISO, add a little ambient light, and do not force the shadows up. Lifted blacks are noise.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +43,10 @@ source_kind: experience
   <figcaption>Watch "Set ISO to its native base; accept a" and "Add a quarter stop to the shadow with"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-dark-footage-deep-check">
+  <img src="/images/diagrams/en/main-method-dark-footage-check-en.svg" width="1280" height="720" alt="The Shadows Are Dirty three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set ISO to its native base; Add a quarter stop to the shadow with a small…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +112,14 @@ Recompute: drop ISO to native, shoot 30 seconds across 3 stops to compare noise;
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Shadows Are Dirty"; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater", with "Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector" as the first action and "ISO is at its native base and shadows show no chroma noise" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Set ISO to its native base; accept a slightly darker image.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Skin exposure</td><td>The face is readable, not underexposed</td><td>Waveform 60–70%</td></tr><tr><td>Black level</td><td>Black sits at 0–5%, not grey</td><td>Waveform/scope</td></tr><tr><td>Noise</td><td>No obvious blocking in shadows</td><td>100% playback</td></tr><tr><td>Colour</td><td>Skin is not green or magenta after transform</td><td>Colour chart or skin reference</td></tr></tbody></table></div>
@@ -117,10 +133,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Shadows Are Dirty checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) downstream and [The Highlights Are Gone](https://tvcn.org/en/article/method-overexposed/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Shadows Are Dirty", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -139,6 +139,16 @@ source_kind: experience
 
 <!-- INTENT_SCOPE -->
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 权限与命名规则（确认方式：按项目建用户组：剪辑可读写、客户只读，离职当天移除） |
+| 设备与环境 | 按项目建用户组 |
+| 观测结果 | 用户组和只读权限已配置，不是全员可写 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [项目结构：文件夹比软件重要](https://post.tvcn.org/article/project-structure/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
 

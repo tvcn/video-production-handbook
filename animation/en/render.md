@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.rigging, animation.2d.run-cycle, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>Confirm frame rate, resolution, color space and audio sample rate; render settings must match the delivery sheet. Do not edit while rendering; the file will not match.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Render at 50 percent resolution and low samples" and "Adjust light samples and material samples separately."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-render-deep-check">
+  <img src="/images/diagrams/en/animation-render-check-en.svg" width="1280" height="720" alt="Render: Samples and Noise three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Render at 50 percent resolution and low…; Adjust light samples and material samples…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -113,6 +120,14 @@ Conditions: Samples and noise come before resolution;
 <a href="../../assets/templates/render-record.en.md" download>Download the Render: Samples and Noise work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Rendering is not delivery.", with "Render at 50 percent resolution and low samples to see noise distribution" as the first action and "A 50 percent low-sample pass shows whether noise comes from light or material" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Render at 50 percent resolution and low samples to see noise distribution.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

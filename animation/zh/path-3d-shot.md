@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../template-animatic-sheet/">动画样片表：6 镜节奏检查模板</a> · <a href="../template-rig-checklist/">绑定交付检查表：3 条骨骼链测试模板</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 个人、5 天、5 秒、1 镜头（确认方式：日历每天 1 个阶段） |
+| 设备与环境 | 第 1 天用白模摆好 3 个主要物体和 1 台相机 |
+| 观测结果 | 5 天每天 1 个阶段，5 份阶段文件齐全 |
+| 失效条件 | 症状：白模比例头重脚轻；原因：物体缩放未按真实单位；修复：按米制重新缩放并核对相机高度。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

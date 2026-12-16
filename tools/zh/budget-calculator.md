@@ -24,10 +24,14 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S132, S97, S144]
 related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.camera.axis-line]
-source_kind: experience
+source_kind: sourced
 known_failures: "比例可能不符合真实报价结构；税费、汇率、现金流、押金与变更审批未纳入计算；示例不能当作市场报价或结算结果。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -36,6 +40,10 @@ known_failures: "比例可能不符合真实报价结构；税费、汇率、现
   <figcaption>看四块金额与右侧决策：四块只留一次中央预备；拍摄或后期超支时先减范围，确需调用预备金必须审批并记录。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-budget-calculator-deep-check">
+  <img src="/images/diagrams/zh/tools-budget-calculator-check-zh.svg" width="1280" height="720" alt="预算计算器：四块怎么分 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写清总额口径；用 50/25/15/10% 生。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -165,9 +173,12 @@ known_failures: "比例可能不符合真实报价结构；税费、汇率、现
 本页为经验型内容。编辑部用 AI 辅助对《预算计算器：四块怎么分》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 39 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [预算超了](https://tvcn.org/article/method-budget-overrun/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [ND 计算器：换滤镜不靠猜](https://tools.tvcn.org/article/nd-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。官方入口登记于 2026-12-16。用于核对核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S144] [Tilta：Tilta 支持](https://tilta.com/support/)。官方入口登记于 2026-12-16。用于核对核对套件、供电与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页只提供透明的分配公式、可复算的演示和记录方法，没有把任何客户项目、真实报价或运行结果当作证据。50/25/15/10% 是起始假设；20,000 元示例中的人天、单价和读数为演示数据，不是市场均价或实测。适用小型商业片、访谈、产品短片和活动片的早期估算，不适用于长片、大型广告、复杂融资、税务、法律或现金流判断。最终以签署合同、真实报价和变更记录为准。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

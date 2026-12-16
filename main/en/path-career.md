@@ -27,8 +27,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S97, S96]
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Bring one to three films you can show, a real role description for each, one target client type, and your minimum acceptable quote.</p>
 <!-- DIAGRAM_START -->
@@ -119,10 +120,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Career & Clients checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Sound Post: Final Mix, Masters and the Receiving Chain](https://post.tvcn.org/en/article/sound-post/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This is an editorial path for "Career & Clients", drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

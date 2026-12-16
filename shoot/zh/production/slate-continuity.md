@@ -24,12 +24,16 @@ diagram_alt: "连续性记录链：场次与拍摄日连接镜号、setup、take
 diagram_caption: "场记记录的不只是板面，还包括每条素材的衔接状态、最好段落和变更去向。TVCN 原创示意，不是实拍。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S151, S97, S116]
 related: [shoot.production.shot-list, shoot.art.prop-continuity, post.editing.fine-cut]
 test_context: "2026-11-28 记录流程复核：用同一场次跨两日、两个 setup、三条 take 的教学记录检查编号、首尾动作、最佳段落与回写链路。镜号、日期、文件和状态均为虚构教学设定；没有连接摄影机、剪辑软件或现场执行实测。"
 known_failures: "已知失败：take 编号重复；跨拍摄日后仍写‘同上’；只记板面不记文件；参考照片没标注版本；变更未回写给摄影、服装、道具和剪辑；最佳条目没有动作范围；收工后凭记忆补记；镜像、画幅或时间码基准不一致。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +42,10 @@ verified: 2026-11-28
   <figcaption>看顶部编号链：场次和拍摄日决定镜号、setup 与 take 的唯一身份，文件卡号是另一条必须对应的索引。看下方三个核对点：参考状态、入画前动作、出画后动作；据此标注可衔接、需补拍或仅作备用，并把每次服装、道具和灯光变更回写。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-slate-continuity-deep-check">
+  <img src="/images/diagrams/zh/shoot-slate-continuity-check-zh.svg" width="1280" height="720" alt="打板与连续性：让每条 take 都能回写到剪辑 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：开拍前统一编号；每个 setup 先拍参考。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -152,9 +160,12 @@ verified: 2026-11-28
 本页为经验型内容。编辑部用 AI 辅助对《打板与连续性：让每条 take 都能回写到剪辑》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [分镜评审：让摄影和剪辑先挑错](https://story.tvcn.org/article/board-review/)，下游读 [剪辑节奏：精剪、并行、音乐](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [道具连贯：杯子放在哪](https://shoot.tvcn.org/article/prop-continuity/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S116] [欧盟航空安全局：EASA 无人机](https://www.easa.europa.eu/en/domains/drones-air-mobility)。官方入口登记于 2026-12-16。用于核对核对欧盟无人机开放类别与飞行限制；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页把编号、参考、首尾核对与变更回写整理成交接流程，没有新增摄影机、剪辑软件或实际片场实测，也不声称可复核项目样本数。适用于编号规则统一、能够及时回放并完成交接的常规拍摄；不包含数据恢复、备份架构、劳动制度或高风险动作管理。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

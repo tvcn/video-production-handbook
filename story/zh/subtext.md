@@ -24,6 +24,8 @@ authors:
 - TVCN 故事组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.table-read, story.story.theme-through-action, shoot.camera.composition]
 verified: 2026-11-23
 sources:
@@ -31,6 +33,7 @@ sources:
 - S42
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>别让台词把潜台词说破；说破就没有潜台词了。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>看“给每句台词加一个隐藏动作：她嘴上说随便，手却把菜单合上”和“让演员演手，不演台词”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-subtext-deep-check">
+  <img src="/images/diagrams/zh/story-subtext-check-zh.svg" width="1280" height="720" alt="潜台词：台词下面那件事 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：给每句台词加一个隐藏动作；让演员演手。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -103,8 +110,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「潜台词：台词下面那件事」这一个问题”，优先动作是“给每句台词加一个隐藏动作：她嘴上说随便，手却把菜单合上。”，验证时看“每句关键台词都有一个相反或偏移的动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“给每句台词加一个隐藏动作：她嘴上说随便，手却把菜单合上。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>表面任务</td><td>每场有一个清楚的表面目标</td><td>逐场写</td></tr><tr><td>隐藏目的</td><td>每个角色有一个不能说的目的</td><td>人物小传</td></tr><tr><td>阻力</td><td>对手不配合</td><td>看对手戏</td></tr><tr><td>停顿</td><td>关键处有不说出口的停顿</td><td>回放</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每句关键台词都有一个相反或偏移的动作。</li><li><strong>2.</strong> 演员演的是手和身体，不是把潜台词念出来。</li><li><strong>3.</strong> 观众能说出角色嘴上要什么、实际要什么。</li></ul>

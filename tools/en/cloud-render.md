@@ -146,6 +146,16 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 
 Experience page. An AI-assisted desk review of the page Cloud Render: Cost and Transfer checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Time a real 10 GB upload on the target platform  |
+| Observed result | A 10 GB upload is timed, giving real upstream speed |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Render Budget](https://animation.tvcn.org/en/article/deep-render-budget/) sideways.
 

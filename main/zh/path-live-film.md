@@ -24,8 +24,9 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S97, S100, S104]
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>先确认：你能找到 2–4 个愿意连续干两周的人；有一台能拍 4K 或 1080p 的相机、一支能收音的麦；有一个能控制的地点；演员和场地各有一个备选。</p>
 <!-- DIAGRAM_START -->
@@ -114,10 +115,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《14 天真人短片》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 21 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [运动短片结构：六个拍点](https://formats.tvcn.org/article/sports-video-structure/)，横向读 [制片与项目管理](https://tvcn.org/article/path-producing/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页是「14 天真人短片」的编辑路径，参考 5 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

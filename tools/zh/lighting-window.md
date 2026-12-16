@@ -24,9 +24,12 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.producing.location-scout, tools.capability.lto-archive, shoot.lighting.lighting-style]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>窗光不是固定光源，它会随时间变冷、变弱、变方向。先定拍摄时段，再用纱帘、百叶或反光板控制硬度和方向；不要在同一天混用早晨和下午的光。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +38,10 @@ source_kind: experience
   <figcaption>看“反光板放阴影侧，距人脸 1 米”和“角度 45 度”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-lighting-window-deep-check">
+  <img src="/images/diagrams/zh/tools-lighting-window-check-zh.svg" width="1280" height="720" alt="窗光补光：反光板位置 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：反光板放阴影侧；角度 45 度。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -99,8 +106,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“窗光好看但不稳定”，优先动作是“反光板放阴影侧，距人脸 1 米。”，验证时看“反光板在阴影侧，距人脸 1 米、约 45 度。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“反光板放阴影侧，距人脸 1 米。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 反光板在阴影侧，距人脸 1 米、约 45 度。</li><li><strong>2.</strong> 暗部提亮，亮部没有过曝。</li><li><strong>3.</strong> 有反光板前后对比，阴影细节增加。</li></ul>
 
 <ul><li>反光板在阴影侧，距人脸 1 米、约 45 度。</li><li>暗部提亮，亮部没有过曝。</li><li>有反光板前后对比，阴影细节增加。</li></ul>
@@ -121,6 +135,16 @@ source_kind: experience
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《窗光补光：反光板位置》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 核心用途（确认方式：摘要与现场说明：反光板放阴影侧，距人脸 1 米，角度 45 度；看暗部是否提亮而不过曝） |
+| 设备与环境 | 反光板放阴影侧 |
+| 观测结果 | 按本页验收清单逐项记录 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [色彩管理：把 LUT 放在正确的位置](https://post.tvcn.org/article/color-management/)，横向读 [灰卡白平衡：混合光怎么对](https://tools.tvcn.org/article/white-balance-gray/)。

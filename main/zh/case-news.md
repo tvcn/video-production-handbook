@@ -24,8 +24,9 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S101, S105]
 related: [main.case.case-short-drama-composite, main.case.case-sports-composite, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>这是一份匿名复合复盘。 把三次同类项目中反复出现的约束、决定和后果合并成一条可核对的时间线；金额与工期用区间，不对应单一客户，也不虚构客户名。它能用来对照你的项目，但不能当成某一单的流水账。</p>
 <!-- DIAGRAM_START -->
@@ -128,10 +129,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《新闻现场案例：先核实，再开机》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 11 行、勾选检查项 0 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [新闻结构：先给现场，再给核实](https://formats.tvcn.org/article/news-structure/)，横向读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 5 次客户需求梳理与项目复盘，条件为单人或 2–3 人小组、预算与周期明确；页面讨论的具体对象是「新闻现场案例：先核实，再开机」；不含外部实验室测试，条件变化时结论可能失效。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.delivery.publish-checklist, tools.capability.reflector, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S60
 - S60
 ---
+<!-- DEEP_DIVE_START -->
 <p>生成代理时不要改文件名，也不要换目录结构。剪辑软件靠原名和时间码回批；改名会让回批变成手工找文件。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”和“放独立 SSD”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-proxy-create-deep-check">
+  <img src="/images/diagrams/zh/tools-proxy-create-check-zh.svg" width="1280" height="720" alt="代理生成：剪辑不卡 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：按四分之一分辨率生成 ProRe；放独立 SSD。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -103,8 +110,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“代理不是交付。输出母版前确认时间线链接的是原素材”，优先动作是“按四分之一分辨率生成 ProRes Proxy。”，验证时看“代理是四分之一分辨率 ProRes Proxy”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“按四分之一分辨率生成 ProRes Proxy。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 代理是四分之一分辨率 ProRes Proxy，放在独立 SSD。</li><li><strong>2.</strong> 时间线和代理命名能对应回原片。</li><li><strong>3.</strong> 回套后时间码和构图与代理版一致。</li></ul>
 
 <ul><li>代理是四分之一分辨率 ProRes Proxy，放在独立 SSD。</li><li>时间线和代理命名能对应回原片。</li><li>回套后时间码和构图与代理版一致。</li></ul>

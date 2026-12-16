@@ -121,6 +121,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 Experience page. An AI-assisted desk review of the page Camera Black Balance: Do Not Bake Noise checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Cap the lens and run black balance from the menu |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.
 

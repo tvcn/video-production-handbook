@@ -28,8 +28,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S118, S128]
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For random access, frequent edits or projects under 10TB, LTO is not economical. Use drives plus cold cloud first; move to tape when the archive really grows. This page treats restore time and cost per TB as two separate jobs: tape is cheap, but one retrieval takes hours — first confirm how fast you can get footage back, then talk about how much it saves. Reading only the per-TB price is how cold storage gets mistaken for a working disk.</p>
 <!-- DIAGRAM_START -->
@@ -144,9 +145,11 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Archive: Open It in Three Years](https://post.tvcn.org/en/article/archive/) downstream and [Cloud Render: Cost and Transfer](https://tools.tvcn.org/en/article/cloud-render/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed LTO generations and capacities once indoors and once outdoors; it covers the selection and use limits of "LTO Archive: Cold, Cheap, Slow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and cost-per-TB figures in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

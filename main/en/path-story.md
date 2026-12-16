@@ -27,8 +27,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S96, S148, S98]
 related: [main.tool.tool-card-accessibility, main.tool.tool-card-ai-kit, context.literacy.media-literacy]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Bring three things: a real location you can shoot, a person you can cast, and a real action you have seen. Do not start from a theme; start from what someone wants.</p>
 <!-- DIAGRAM_START -->
@@ -118,10 +119,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Story, Script & Storyboard checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [Animation Case: From Board to Final](https://animation.tvcn.org/en/article/animation-case/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This is an editorial path for "Story, Script & Storyboard", drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

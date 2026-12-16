@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.event.event-breakdown, formats.event.event-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 
 ---
+<!-- DEEP_DIVE_START -->
 <p>A documentary template is one person, one concrete task, one visible change; do not start with the era.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>Watch "Choose one person and one task in progress." and "Shoot the task before the interview."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-documentary-template-deep-check">
+  <img src="/images/diagrams/en/formats-documentary-template-check-en.svg" width="1280" height="720" alt="Documentary Template: One Person, One Thing, One Change three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Choose one person and one task in progress; Shoot the task before the interview. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -94,6 +101,14 @@ Recompute: in 60 seconds of documentary, film 1 person doing 1 real task, keep t
 <p>Do not start with historical background; that is usually a thesis, not a film.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The film has one person and one task in progress"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Interview does not open the piece; action comes first"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with historical background; that is usually a thesis, not a film.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Documentary Template: One Person, One Thing, One Change"", with "Choose one person and one task in progress." as the first action and "The film has one person and one task in progress." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Choose one person and one task in progress.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

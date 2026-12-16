@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.assets.archive-reuse, post.accessibility.audio-description, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S13
 - S61
 ---
+<!-- DEEP_DIVE_START -->
 <p>The package includes final project, originals or proxies, fonts, LUTs, music licenses, captions, delivery files and a one-page note. Missing fonts and LUTs means a wall of errors next time.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Archive three things: media, project files, and documentation." and "Document software versions, plugins, LUTs, and recovery steps."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-archive-deep-check">
+  <img src="/images/diagrams/en/post-archive-check-en.svg" width="1280" height="720" alt="Archive: Open It in Three Years three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Archive three things; Document software versions. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Worked example: 2 TB of footage mirrored on 2 drives uses 4 TB total; verify 1 f
 <a href="../../assets/templates/archive-record.en.md" download>Download the Archive: Open It in Three Years work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Archiving is not every version.", with "Archive three things: media, project files, and documentation." as the first action and "Media, project files, and documentation are all present with matching paths" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Archive three things: media, project files, and documentation.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

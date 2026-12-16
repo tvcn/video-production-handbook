@@ -26,10 +26,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoot.camera.composition]
 test_context: "编辑复核：逐项核对双方目标、阻力、代价、升级和示例因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：未量化观众理解效果；类型、文化和制作规模会改变有效冲突强度；外部课程不证明本文示例；三幕比例、片长和现场安全须另按项目确认。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "已知限制：未量化观众理解效果；类型、文化和
   <figcaption>看左侧双方目标如何被同一阻力挡住，再看中间选项怎样减少、右侧代价怎样变重；据此删掉只提高音量的回合，把每次推进写成一个新的不可逆后果。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-conflict-deep-check">
+  <img src="/images/diagrams/zh/story-conflict-check-zh.svg" width="1280" height="720" alt="冲突：两个人都得有道理 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写双方目标句；找共同阻力。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

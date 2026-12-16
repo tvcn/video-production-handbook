@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../case-3d-arch-walkthrough/">案例拆解：45 秒 3D 建筑漫游的单镜头路径</a> · <a href="../case-2d-explainer-60s/">案例拆解：60 秒 2D 科普动画的 8 图层拆解</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 成片 30 秒、3 个场景（确认方式：脚本按 10 秒分段） |
+| 设备与环境 | 把 30 秒分成 3 场景各 10 秒 |
+| 观测结果 | 全片 30 秒、3 场景各 10 秒、共 750 帧 |
+| 失效条件 | 症状：数字出场太晚看不清；原因：第 5 秒才入且只停 1 秒；修复：提前到第 4 秒并停留 2 秒。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

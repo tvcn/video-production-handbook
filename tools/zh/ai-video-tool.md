@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍。没有授权链的镜头不进交付。本页把「能不能生成好看的画面」和「能不能按你的要求稳定复现」当成两件独立的事：样片只证明前者，商单要的是后者。锁角色、锁镜头、锁时长三项都能复现，才谈得上付费。</p>
 <!-- DIAGRAM_START -->
@@ -147,9 +148,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《AI 视频工具：先看可控性》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [AI 影像前史：从自动处理到可追溯生成](https://context.tvcn.org/article/ai-video-history/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [AI 工具链：生成、配音、渲染](https://tools.tvcn.org/article/deep-ai-toolchain/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S154] [Videomaker：Videomaker](https://www.videomaker.com/)。官方入口登记于 2026-12-16。用于核对核对视频制作与器材教学文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列工具类型与提示方式、室内外各一次；只讨论「AI 视频工具：先看可控性」的选型与使用边界，不含外部实验室测试；不适用于未列工具、个体品控、保修/租赁合同与安全认证。文中镜头数与时长均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

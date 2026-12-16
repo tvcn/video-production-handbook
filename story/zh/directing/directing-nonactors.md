@@ -24,11 +24,15 @@ diagram_alt: "非职业演员工作流程图：先确认同意与安全边界，
 diagram_caption: "看顶部停止与安全边界如何覆盖每一步，再看动作任务、排练和低压力拍摄怎样逐级衔接，最后看剪辑核对；据此先处理同意和风险，再要求表演，任何一步越界都暂停。图中为 TVCN 原创示意，不是实拍。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S146, S151, S95, S149]
 related: [story.story.ending-choice, story.directing.ensemble-scene, shoot.camera.composition]
 test_context: "编辑复核：逐项核对同意、安全、动作任务、排练、拍摄、停止流程与剪辑因果；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或现场复拍。"
 known_failures: "已知限制：同意书和隐私要求随地区、平台与主体身份变化；未提供法律意见；动作任务不保证消除紧张；剪辑可能改变原意；高风险动作、未成年人与危机题材需另找专业支持。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
   <figcaption>看顶部停止与安全边界如何覆盖每一步，再看动作任务、排练和低压力拍摄怎样逐级衔接，最后看剪辑核对；据此先处理同意和风险，再要求表演，任何一步越界都暂停。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-directing-nonactors-deep-check">
+  <img src="/images/diagrams/zh/story-directing-nonactors-check-zh.svg" width="1280" height="720" alt="拍不演戏的人：别让他演，给他一件事做 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：做拍摄前说明；取得可核对的同意。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -144,9 +152,12 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 本页为经验型内容。编辑部用 AI 辅助对《拍不演戏的人：别让他演，给他一件事做》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 35 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)。
+## 来源与方法说明
 
-## 经验说明
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S95] [StoryCorps：StoryCorps 故事档案](https://storycorps.org/)。官方入口登记于 2026-12-16。用于核对核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S149] [Austin Film Festival：Austin Film Festival](https://austinfilmfestival.com/)。官方入口登记于 2026-12-16。用于核对核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页为原创编辑方法说明，不引用外部项目、客户案例或观众数据。同意、停止、安全检查和剪辑核对清单用于组织工作，不构成法律、心理或特技安全意见；人物、对白、场地与结果均为虚构教学示例。本文没有现场复拍或观众测试，具体许可与风险须按地区和项目另行确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

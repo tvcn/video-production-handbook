@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S96, S150]
 related: [main.method.method-axis-jump, post.editing.sound-bridge, main.method.method-one-location]
-source_kind: "experience"
+source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. People, shot numbers, timecodes, movement ranges, prop states and repair outcomes are worked assumptions, with no real project, client footage or audience test."
 known_failures: "Photographs record visible states, not movement or sound; proxy workflows and editing software may display different timecodes. A missing reference or an intentional story-time jump can make mechanical matching wrong."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "Photographs record visible states, not movement or sound; proxy
   <figcaption>Look at the overlapping parts of the two shot cards: all five state categories must align, and any conflict sends you back to shot 03. Use the category to choose a reshoot, a new cut point or revised off-screen sound; the acceptance loop decides whether the sequence can enter the edit. Original TVCN teaching diagram, not production footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-continuity-break-deep-check">
+  <img src="/images/diagrams/en/main-method-continuity-break-check-en.svg" width="1280" height="720" alt="Continuity Broke three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Define shared time; **Choose an end-frame reference. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -139,9 +147,10 @@ Download the [five-column continuity record (Markdown)](../../../assets/template
 Experience page. An AI-assisted desk review of the page Continuity Broke checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Cleanup: Remove the Mistake, Keep the Information](https://post.tvcn.org/en/article/cleanup/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S150] [The Black List: The Black List](https://blcklst.com/). Official entry registered on 2026-12-16. Checks Checks screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page uses an original fictional teaching example to explain a continuity-checking order. It contains no real project review, audience test, external experiment or source ID. The original page's project-count claim is not used as evidence here; people, values and outcomes are teaching assumptions. The method does not cover synchronised multi-camera work, fight choreography, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

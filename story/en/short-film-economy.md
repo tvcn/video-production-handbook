@@ -26,6 +26,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.shot-sheet, story.storyboard.storyboard, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S42
 - S10
 ---
+<!-- DEEP_DIVE_START -->
 <p>Every extra location, actor and VFX shot adds coordination, transport and a failure point. Compress to one main location, two actors, one time block; put the savings into sound and rehearsal.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "Strike the three most expensive scenes: crowd, night" and "Rewrite with one room, two people, one prop."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-short-film-economy-deep-check">
+  <img src="/images/diagrams/en/story-short-film-economy-check-en.svg" width="1280" height="720" alt="Short-Film Economy: Cut What You Cannot Shoot three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Strike the three most expensive scenes; Rewrite with one room. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: a 10 minutes short with 3 locations and 4 people costs 20000 yua
 <a href="../../assets/templates/short-film-economy-record.en.md" download>Download the Short-Film Economy: Cut What You Cannot Shoot work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Savings are not a shorter film.", with "Strike the three most expensive scenes: crowd, night exterior, vehicles." as the first action and "The three costliest scenes are gone and the script stands without them" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Strike the three most expensive scenes: crowd, night exterior, vehicles.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

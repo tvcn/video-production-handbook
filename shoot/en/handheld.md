@@ -27,6 +27,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.lighting.hard-light, shoot.virtual-production.led-virtual-production, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S23
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>Handheld is not random shake; it turns the operator&#x27;s breath into rhythm. Stabilize the feet first, then allow movement.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Stand feet shoulder-width apart and keep elbows against" and "Walk three steps in ten seconds and let"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-handheld-deep-check">
+  <img src="/images/diagrams/en/shoot-handheld-check-en.svg" width="1280" height="720" alt="Handheld: Let Breathing Into the Frame three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Stand feet shoulder-width apart and keep…; Walk three steps in ten seconds and let the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Conditions: Handheld is not random shake;
 <a href="../../assets/templates/handheld-record.en.md" download>Download the Handheld: Let Breathing Into the Frame work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Walking footage shakes like an earthquake, not a breath", with "Stand feet shoulder-width apart, elbows against the ribs, breathe between takes" as the first action and "10-second three-step takes at 24mm and 50mm keep horizon drift under 2 percent of frame height" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

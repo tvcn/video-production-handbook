@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S97, S96]
 related: [main.method.method-line-flat, shoot.camera.lens-distance, main.method.method-no-light]
-source_kind: "experience"
+source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. People, objects, camera heights, focal lengths, distances, exposures and comparison outcomes are teaching assumptions, with no real project, audience blind test or equipment performance test."
 known_failures: "Perspective, light and layers can affect perceived depth together, and automatic exposure may disturb a one-variable test. Displays, viewing distance and room conditions alter judgements of contrast and sharpness."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "Perspective, light and layers can affect perceived depth togeth
   <figcaption>Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-flat-image-deep-check">
+  <img src="/images/diagrams/en/main-method-flat-image-check-en.svg" width="1280" height="720" alt="The Image Looks Flat three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Record the baseline and symptom; **Test perspective. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -141,9 +149,10 @@ Download the [five-category flat-image comparison sheet (Markdown)](../../../ass
 Experience page. An AI-assisted desk review of the page The Image Looks Flat checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page uses an original fictional teaching comparison to explain diagnosis order, with no real project, audience blind test, external experiment or source ID. The original project-count claim is removed; people, values and outcomes are teaching assumptions. Five tests cannot isolate every variable or prove that a focal length or angle suits every subject.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

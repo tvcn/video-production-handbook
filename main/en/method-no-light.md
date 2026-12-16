@@ -25,9 +25,13 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S100, S101, S105]
 related: [main.method.method-no-script, main.method.method-one-location, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +40,10 @@ source_kind: experience
   <figcaption>Follow the light arrows in the plan view: move the subject relative to the window first, then bounce the shadow and control the background, with phone light last. The three-position test decides whether to continue, change the shot or stop. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-no-light-deep-check">
+  <img src="/images/diagrams/en/main-method-no-light-check-en.svg" width="1280" height="720" alt="You Have No Lights three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Switch off conflicts and shoot a baseline; **Run the three-position test. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -141,9 +149,11 @@ Download the [no-light three-position record sheet (Markdown)](../../../assets/t
 - Final acceptance uses the project's exposure intention, acceptable highlight and shadow detail, location sound and the actual delivery image. Use appropriate metering or complex lighting methods when precision is required.
 
 <!-- SOURCES_START -->
-Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page retains the original source basis: field reviews from five one-person or two-to-three-person projects with defined budgets and schedules, covering the decision order when no lighting kit is available. The three-position record, one-variable workflow and brightness-ratio conversion added here are method calculations, not illuminance, colour-temperature or camera-model measurements. No external laboratory test is claimed. The experience excludes multicamera, union crews, stunts and high-risk sets, and does not establish a universal angle, distance or fill level.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

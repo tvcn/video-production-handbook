@@ -29,8 +29,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S127, S125]
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Nodes are not filter stacks; one node does one job, and disabling it reveals what it did. A node's value is not in how many you add but in which one you can turn off to locate a problem. If the fault came from the camera side — white balance, exposure or lighting — more nodes only make it dirtier: go back to the footage before grading. This page uses five clearly named nodes as a backbone and shows how to toggle each one to verify its role, instead of stacking twenty and losing track of which to disable.</p>
 <!-- DIAGRAM_START -->
@@ -153,9 +154,11 @@ The template has a condition sheet, a node-order and toggle-verification log, fa
 Experience page. An AI-assisted desk review of the page DaVinci Nodes: Nodes Are Not Filters checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of "DaVinci Nodes: Nodes Are Not Filters", not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

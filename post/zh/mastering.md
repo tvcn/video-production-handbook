@@ -24,6 +24,8 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.editing.mix-dialogue, post.accessibility.multilingual-subtitles, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S13
 - S27
 ---
+<!-- DEEP_DIVE_START -->
 <p>母版是唯一高质量文件：最高分辨率、最高码率、无字幕或独立字幕、声音分轨。平台版从母版导出，不要拿平台版再二次压缩。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“母版用最高质量 ProRes 或 DNxHR，命名写 master”和“平台版、竖版、字幕版都从母版转，不反向修改”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-mastering-deep-check">
+  <img src="/images/diagrams/zh/post-mastering-check-zh.svg" width="1280" height="720" alt="母版：交付前定一个唯一版本 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：母版用最高质量 ProRes 或；平台版、竖版、字幕版都从母版转。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -98,8 +105,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“母版不是“最大文件””，优先动作是“母版用最高质量 ProRes 或 DNxHR”，验证时看“母版是最高质量格式，文件名明确写 master。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“母版用最高质量 ProRes 或 DNxHR，命名写 master。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 母版是最高质量格式，文件名明确写 master。</li><li><strong>2.</strong> 所有平台版都能追溯到同一个母版，没有反向覆盖。</li><li><strong>3.</strong> 母版在干净机器上能打开、播放和回套项目。</li></ul>
 
 <ul><li>母版是最高质量格式，文件名明确写 master。</li><li>所有平台版都能追溯到同一个母版，没有反向覆盖。</li><li>母版在干净机器上能打开、播放和回套项目。</li></ul>

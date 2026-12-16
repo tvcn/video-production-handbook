@@ -78,6 +78,16 @@ Conditions: one day, 8 shots, 2 takes each. Recalc: 8 x 2 = 16 takes max; at an 
 ## Same-site next reads
 <a href="../article-hybrid-format/">Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent</a> · <a href="../case-live-podcast-video/">Case breakdown: a 3-camera setup for a 60-minute live podcast video</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Solo shoot, one day, 8 shots, one phone or camera (confirm by: Eight-row list and backup pack) |
+| Equipment and setting | Fill the header with date |
+| Observed result | Header lists date, place, theme and main action |
+| Failure condition | Symptom: Phone storage fills up; Cause: Space not cleared before shooting; Fix: Clear twice the planned 30 minutes of space. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../template-vlog-shot-list/">Vlog 拍摄清单模板：1 天 8 镜随手拍</a> · <a href="../article-hybrid-format/">混合片型边界：3 分钟口播加纪录段落怎么不散</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 5 集系列短片、每集 3 分钟（确认方式：1 页圣经与每集交付表） |
+| 设备与环境 | 在圣经第 1 部分写系列名、1 句核心设定、5 集标题和每集 180 秒时长 |
+| 观测结果 | 圣经 1 页含 3 个部分：系列设定、视觉规则、交付表 |
+| 失效条件 | 症状：片头时长不一致；原因：模板被手动改过；修复：锁定片头工程并重新导出。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

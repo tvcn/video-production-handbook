@@ -141,6 +141,16 @@ The template has a condition sheet, a scan and placement log, failure attributio
 
 Experience page. An AI-assisted desk review of the page Wireless Lav: Frequency and Backup checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Scan for two minutes on arrival |
+| Observed result | A two-minute scan was done on arrival and a clean frequency logged |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
 

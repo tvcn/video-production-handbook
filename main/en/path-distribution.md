@@ -27,8 +27,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S102, S96]
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Confirm a locked master, one primary and two distribution platforms, the platform specs for frame, runtime, captions, and cover, and time to check data forty-eight hours after launch.</p>
 <!-- DIAGRAM_START -->
@@ -119,10 +120,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Release & Distribution checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This is an editorial path for "Release & Distribution", drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

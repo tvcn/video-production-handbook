@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../template-mg-storyboard/">MG 动态分镜表：3 场景 4 图层模板</a> · <a href="../history-cel-to-digital/">从赛璐珞到数码上色：动画制作流程的 3 次迁移</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 1 个角色、3 条骨骼链（确认方式：绑定工程与控制器命名表） |
+| 设备与环境 | 在表里写清角色名、版本号和 3 条骨骼链名称 |
+| 观测结果 | 表头含角色名、版本号和 3 条骨骼链 |
+| 失效条件 | 症状：重新打开后控制器失效；原因：脚本未随工程打包；修复：把脚本嵌入工程并重新保存。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

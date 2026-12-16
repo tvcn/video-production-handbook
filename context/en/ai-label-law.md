@@ -32,9 +32,12 @@ sources:
 test_context: Desktop review of the China mainland Measures for Labeling AI-Generated and Synthetic Content and the European Commission's AI Act Article 50 page, both accessed 2026-11-28; target-platform regional rules checked as a workflow. No forensic file experiment; not legal advice.
 known_failures: Platform interfaces and regional rules change; transcoding may strip tool-added metadata; AI Act roles, exceptions and transition arrangements require case review; news, advertising, finance, health and cross-border uses need professional review.
 verified: 2026-11-28
+depth: deep
+deep_minutes: 9
 related: [context.history.ai-video-history, context.literacy.algorithm-feed, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -43,6 +46,10 @@ source_kind: sourced
   <figcaption>Where to look: separate evidence for each label layer and the regional branch matching the actual release. A technical mark is not a visible disclosure, and a platform checkbox does not prove metadata survived. What to do next: complete evidence by region and effective date, then obtain professional review. Original TVCN process diagram, not statutory text.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-ai-label-law-deep-check">
+  <img src="/images/diagrams/en/context-ai-label-law-check-en.svg" width="1280" height="720" alt="AI Content Labels: Technical Marks, Platform Disclosure and  three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Build a region matrix; **Lock the legal version. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 

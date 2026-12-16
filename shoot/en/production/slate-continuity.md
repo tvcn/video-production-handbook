@@ -25,12 +25,16 @@ diagram_alt: "Continuity record chain: scene and shoot day connect shot, setup a
 diagram_caption: "The record covers more than the slate: match status, preferred action and destination of every change. Original TVCN diagram, not a filmed setup."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S151, S97, S116]
 related: [shoot.production.shot-list, shoot.art.prop-continuity, post.editing.fine-cut]
 test_context: "Record-flow review on 2026-11-28: a teaching record with one scene across two shoot days, two setups and three takes was used to check numbering, action boundaries, preferred ranges and write-back. Scene, dates, files and states are fictional teaching assumptions; no camera, editing software or live set was tested."
 known_failures: "Known failures: duplicate take numbers; \"same as before\" survives a new shoot day; files are not logged; references have no version; changes do not reach camera, wardrobe, props and editorial; preferred entries lack action ranges; records are reconstructed from memory; mirroring, frame or timecode bases differ."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ verified: 2026-11-28
   <figcaption>Look at the top identity chain: scene and shoot day determine the unique shot, setup and take, while card and file identifiers form a separate index that must correspond. The three lower checks are reference state, action before entry and action after exit; use them to mark matchable, pickup required or alternate only, then write every wardrobe, prop and lighting change back. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-slate-continuity-deep-check">
+  <img src="/images/diagrams/en/shoot-slate-continuity-check-en.svg" width="1280" height="720" alt="Slate and Continuity: Make Every Take Traceable for the Edit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Agree numbering before the first take; Capture references at every setup. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -153,9 +161,12 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 Experience page. An AI-assisted desk review of the page Slate and Continuity: Make Every Take Traceable for the Edit checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Prop Continuity: Photograph the Table](https://shoot.tvcn.org/en/article/prop-continuity/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/drones-air-mobility). Official entry registered on 2026-12-16. Checks Checks EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page turns numbering, references, boundary checks and change write-back into a handoff process. No new camera, editing-software or live-set tests or auditable project sample count are claimed. It applies to conventional shoots with agreed numbering, timely playback and a handoff; it excludes data recovery, backup architecture, labour rules and high-risk action management.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -28,12 +28,15 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.music-license, context.history.muybridge, formats.documentary.documentary-template]
 test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>蒙太奇让两个镜头并置产生第三个意思：观众不是被动接收画面，而是在剪辑点之间建立因果。它把电影从“记录”推进到“论证”和“情绪构造”。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -42,6 +45,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-montage-deep-check">
+  <img src="/images/diagrams/zh/context-montage-check-zh.svg" width="1280" height="720" alt="蒙太奇：镜头开始有因果 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：选敖德萨阶梯段落；把方向相反的镜头配对。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -122,8 +129,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“只数镜头总数，没逐镜记时长和方向”，优先动作是“选敖德萨阶梯段落，逐镜记时长和运动方向。”，验证时看“[ ] 逐镜记录了时长和运动方向，不只看总镜头数”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“逐镜记录了时长和运动方向，不只看总镜头数”作为第一项，配合“选敖德萨阶梯段落，逐镜记时长和运动方向。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 逐镜记录了时长和运动方向，不只看总镜头数
 - [ ] 能指出一对方向相反的镜头，并解释观众如何读出因果
 - [ ] 分析落在剪辑组织上，不只描述血腥场面

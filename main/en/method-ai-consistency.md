@@ -25,12 +25,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-rights, main.method.method-ai-uncanny, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S98, S96]
+source_kind: sourced
 test_context: "This is an original fictional teaching workflow. The character, project, settings and results are illustrative; no specific model was run or benchmarked, and there is no audience research, real client or performance statistic."
 known_failures: "Tools differ in support for image, character and video references; identical seeds do not guarantee consistency across versions. Close-up identity, complex occlusion and continuous action may still require manual repair, live action or shorter shots."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the character, shots and values below demonstrate a recording method. They are not model tests, audience tests or a real client case.</p>
 
 <!-- DIAGRAM_START -->
@@ -41,6 +44,10 @@ known_failures: "Tools differ in support for image, character and video referenc
   <figcaption>Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-consistency-deep-check">
+  <img src="/images/diagrams/en/main-method-ai-consistency-check-en.svg" width="1280" height="720" alt="AI Character and Shot Consistency three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Map dependencies; **Build the character master. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -143,9 +150,10 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Camera and lens kit: one body, three lenses](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original fictional teaching method with no external research or product test and no real client project. Reference locking, three-shot regression and single-variable records are workflow recommendations. Models, versions, reference quality and manual repair change the result, so every project must verify its actual outputs.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

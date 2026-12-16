@@ -78,6 +78,16 @@ Conditions: 30 pages, 90 minutes, three blocks, three note categories. Recalc: e
 ## Same-site next reads
 <a href="../case-short-drama-pilot/">Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot</a> · <a href="../case-documentary-interview/">Case breakdown: a 5-minute documentary built around one interviewee</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 30-page script, 6-10 people, 90 minutes (confirm by: Read log and timer) |
+| Equipment and setting | Before the read |
+| Observed result | 30 pages in 3 blocks with 20 minutes reading and 10 discussion each |
+| Failure condition | Symptom: Page numbers mismatch; Cause: Print and digital drafts differ; Fix: Unify page numbers and reprint. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

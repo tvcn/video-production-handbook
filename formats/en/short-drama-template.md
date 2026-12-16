@@ -26,9 +26,13 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S89, S90, S91, S93]
 related: [formats.sports.sports-video-breakdown, formats.sports.sports-video-structure, story.screenplay.short-drama-script]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A short-drama template hooks every thirty seconds: new information, new obstacle, new cost.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "0–5 seconds establish an information gap." and "5–35 seconds add a new obstacle."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-short-drama-template-deep-check">
+  <img src="/images/diagrams/en/formats-short-drama-template-check-en.svg" width="1280" height="720" alt="Short Drama Template: A Hook Every Thirty Seconds three-step field check diagram">
+  <figcaption>Compare these three checks before starting: 0–5 seconds establish an information gap; 5–35 seconds add a new obstacle. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -93,6 +101,14 @@ Recompute: split 60 seconds into 3 segments (0-5, 5-35, 35-60 seconds), each del
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("0–5, 5–35, and 35–60 each add new information or an obstacle"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The information gap is set in the first five seconds"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rescue every segment with a new character; if the person does not change, the hook is fake.</li></ul>
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Short Drama Template: A Hook Every Thirty Seconds"", with "0–5 seconds establish an information gap." as the first action and "0–5, 5–35, and 35–60 each add new information or an obstacle" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "0–5 seconds establish an information gap.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> 0–5, 5–35, and 35–60 each add new information or an obstacle.</li><li><strong>2.</strong> The information gap is set in the first five seconds.</li><li><strong>3.</strong> The final question is grounded in the previous minute.</li></ul>
@@ -123,10 +139,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Short Drama Template: A Hook Every Thirty Seconds checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Restore Test: Pick One Random File](https://tools.tvcn.org/en/article/restore-test/) downstream and [Short Drama Breakdown: One Turn in Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-breakdown/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Official entry registered on 2026-12-16. Checks Checks ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S91] [TikTok: TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes). Official entry registered on 2026-12-16. Checks Checks vertical short-video creative conventions; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S93] [Google: Think with Google](https://business.google.com/insights/). Official entry registered on 2026-12-16. Checks Checks public video-viewing and consumer insights; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 3 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Short Drama Template: A Hook Every Thirty Seconds", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

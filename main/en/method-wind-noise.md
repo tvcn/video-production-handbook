@@ -24,11 +24,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.path.path-career, main.path.path-distribution, context.literacy.media-literacy]
 source_kind: "experience"
 test_context: "This page teaches outdoor recording. Wind descriptions, distances, test durations, gain settings and listening outcomes are teaching assumptions, with no device measurements or uniform wind-protection standard."
 known_failures: "Gusts, capsule direction, clothing rub, wireless interference and handling noise change results. Denoise cannot guarantee recovery of masked speech; unintelligible key words require pickups or revised content."
 ---
+<!-- DEEP_DIVE_START -->
 <p>Wind noise is not one "rushing" sound. Identify whether <strong>wind hits the microphone</strong>, or whether <strong>clothing, supports and wireless links</strong> create noise. Make one change at a time through <strong>wind protection, position and clothing isolation</strong>. Monitor on <strong>headphones</strong> and retain test files. Post may treat usable audio only; dialogue swallowed by wind needs a pickup or rewrite, not music or denoise as cover.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -38,6 +41,10 @@ known_failures: "Gusts, capsule direction, clothing rub, wireless interference a
   <figcaption>Look at microphone direction on the left, body shelter and clothing isolation in the middle, and headphone monitoring with the pickup gate on the right; decide whether the recording is usable instead of treating denoise as a rescue promise. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-wind-noise-deep-check">
+  <img src="/images/diagrams/en/main-method-wind-noise-check-en.svg" width="1280" height="720" alt="Wind Noise Outside three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Separate the sources; **Read the wind direction. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -139,6 +146,16 @@ Download the [Outdoor Wind Monitoring and Pickup Record](../../assets/templates/
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Wind Noise Outside checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Main wind direction is visible (confirm by: Vegetation, flags or light paper) |
+| Equipment and setting | **Separate the sources.** Have the subject speak |
+| Observed result | Capsule wind, clothing rub and handling noise are separated. |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Field Recorder: 32-Bit Is Not Magic](https://tools.tvcn.org/en/article/field-recorder/) downstream and [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) sideways.

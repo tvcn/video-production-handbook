@@ -24,6 +24,8 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.editing.transitions, post.editing.versioning, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>别把点贴在纯色墙或反光面；跟踪器没有信息可抓。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“贴三个跟踪点：一个有纹理的角、一个高对比标记、一个备用”和“点被挡就切手动关键帧”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-tracking-deep-check">
+  <img src="/images/diagrams/zh/post-tracking-check-zh.svg" width="1280" height="720" alt="跟踪：点要贴在实处 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：贴三个跟踪点；点被挡就切手动关键帧。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -106,8 +113,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「跟踪：点要贴在实处」这一个问题”，优先动作是“贴三个跟踪点：一个有纹理的角、一个高对比标记、一个备用。”，验证时看“reprojection 误差在成片尺寸下不超过 1–2 像素”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“贴三个跟踪点：一个有纹理的角、一个高对比标记、一个备用。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <ul><li>reprojection 误差在成片尺寸下不超过 1–2 像素；放大到 200% 仍不滑。</li><li>整段回放，跟踪面没有缩放漂移、滑步或突然跳点。</li><li>遮挡段有手动关键帧，过渡没有硬切。</li><li>记录跟踪软件、版本、镜头、焦距、解算误差和手动 key 帧数。</li></ul>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 三个点中至少两个在整段里可见、有纹理。</li><li><strong>2.</strong> 遮挡发生时已经切到手动关键帧，没有硬跳。</li><li><strong>3.</strong> 回放整段，跟踪面没有滑移或缩放漂移。</li></ul>

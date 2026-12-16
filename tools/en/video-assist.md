@@ -135,6 +135,16 @@ Experience page. An AI-assisted desk review of the page Video Assist: Playback o
   <figcaption>Three video-assist checks: frame rate and down-conversion, latency and exposure tools, and timecode with record sync.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Set up the monitoring chain and measure camera-t |
+| Observed result | Director names a random scene and take; it plays within thirty seconds |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Mirrorless for Video: Heat, Rolling Shutter, Crop](https://tools.tvcn.org/en/article/mirrorless-video/) sideways.
 

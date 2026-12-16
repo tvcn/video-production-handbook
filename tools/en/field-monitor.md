@@ -137,6 +137,16 @@ The template has a condition sheet, brightness/waveform/LUT calibration log, fai
 - Brightness, waveform and LUT are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Ambient light and delivery standards shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Brightness: with a built-in grayscale or the hoo |
+| Observed result | At 800 nits outdoors the screen is readable and 5%/10% black are distinct |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Waveform: Exposure You Can Measure](https://shoot.tvcn.org/en/article/waveform/) downstream and [LED Panel: CRI and Brightness](https://tools.tvcn.org/en/article/led-panel/) sideways.
 

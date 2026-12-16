@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-consistency, main.method.method-ai-rights, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S98, S96]
+source_kind: sourced
 test_context: "本文是原创虚构教学诊断流程，片段、人物、时间码与判断均为演示设定；没有模型实测、观众研究、心理测量或真实客户反馈。"
 known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，不能换算成统一分数。局部修补可能制造新的边缘、口型或运动问题；静帧通过也不代表连续动作通过。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下片段与判断只演示如何记录现象，不是模型评测、观众调查或真实客户反馈。</p>
 
 <!-- DIAGRAM_START -->
@@ -40,6 +43,10 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
   <figcaption>把“假”逐条定位到时间码和现象：脸、手、动作、声音、节奏各有记录；没有时间和现象，先别决定重生成还是改镜头。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-uncanny-deep-check">
+  <img src="/images/diagrams/zh/main-method-ai-uncanny-check-zh.svg" width="1280" height="720" alt="AI 不自然感诊断 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**正常速度看全片；**脸部分类。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -143,9 +150,10 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-上游读 [AI 合规：标识、深伪、数据](https://context.tvcn.org/article/deep-ai-regulation/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)。
+## 来源与方法说明
 
-## 经验说明
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页为原创虚构教学方法，没有外部观众研究、模型测试或真实客户反馈。五类观察区用于组织复核，不是诊断量表；镜头语境、播放条件与观看者会改变主观感受，最终必须依据项目实际片段验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

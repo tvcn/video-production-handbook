@@ -77,6 +77,16 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ## 同站延伸
 <a href="../article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a> · <a href="../history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a>
 <p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 室内自然光或常亮灯、1 台相机（确认方式：1 个互换算例与 2 张对照照） |
+| 设备与环境 | 先拍 1 张 1/50 秒、ISO 100 的基准图 |
+| 观测结果 | 基准曝光为 1/50 秒、ISO 100、光圈固定 |
+| 失效条件 | 症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

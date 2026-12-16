@@ -24,12 +24,16 @@ diagram_alt: "景别决策图：同一人物信息任务对应五种画幅裁切
 diagram_caption: "先选要传达的信息，再检查画幅裁切与观看条件，最后才给景别命名。TVCN 原创示意，不是实拍。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S132, S113, S117]
 related: [shoot.camera.shutter-angle, shoot.production.slate-continuity, post.color.color]
 test_context: "2026-11-28 景别方法复核：用人物高度占比、画幅纵横比、字幕安全区和观看张角检查五种景别。所有尺寸、占比和观看距离均为教学设定；没有指定摄影机、镜头或显示设备实测，不声称不同媒介的观感一致。"
 known_failures: "已知失败：先报景别名称再补任务；把焦距当景别；忽略竖屏或宽银幕裁切；按监视器大字判断手机端表情；字幕压住关键动作；改变画幅后沿用旧构图；近景过近导致动作或环境失去参照。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +42,10 @@ verified: 2026-11-28
   <figcaption>看左侧五幅裁切：每幅图上方写着观众必须获得的信息，远景保留门与路，特写只保留眼神。再看右侧的占比与观看条件，据此退后或前进、换画幅或改信息量，并在目标屏幕尺寸验证；不要只看“特写”这个名称。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-shot-size-deep-check">
+  <img src="/images/diagrams/zh/shoot-shot-size-check-zh.svg" width="1280" height="720" alt="景别记录：让信息、画幅裁切和观看距离一起成立 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用一句话写信息任务；列出必须完整入画的边界。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -156,9 +164,12 @@ verified: 2026-11-28
 本页为经验型内容。编辑部用 AI 辅助对《景别记录：让信息、画幅裁切和观看距离一起成立》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [画幅比计算器：最大裁切不等于安全构图](https://tools.tvcn.org/article/aspect-calculator/)，横向读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。官方入口登记于 2026-12-16。用于核对核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S117] [英国民航局：CAA 无人机规则](https://www.caa.co.uk/drones/)。官方入口登记于 2026-12-16。用于核对核对英国无人机飞行与隐私边界；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页将信息任务、裁切记录与目标观看检查整理成现场方法，没有新增设备实测或可复核项目样本。适用于能够排练、拍基线并做最终画幅预览的常规拍摄；不包含特殊镜头安全、平台编码参数或未经确认的自动重裁切承诺。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

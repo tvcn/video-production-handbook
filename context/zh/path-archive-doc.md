@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../tool-release-check/">发布前版权与授权自检表：12 项逐条过</a> · <a href="../history-newsreel/">新闻短片形态演变：从影院新闻片到竖屏快讯</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 个人、10 天、3 分钟、公开档案素材（确认方式：5 阶段日程与素材台账） |
+| 设备与环境 | 第 1–2 天定 1 句主题和 3 个时间节点 |
+| 观测结果 | 10 天按 5 阶段各 2 天推进并留每日记录 |
+| 失效条件 | 症状：素材来源不明；原因：下载时没存链接；修复：回到原始站点补链接或删除。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

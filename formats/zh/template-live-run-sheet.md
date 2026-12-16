@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../template-series-bible/">系列片圣经模板：5 集统一设定与交付表</a> · <a href="../template-vlog-shot-list/">Vlog 拍摄清单模板：1 天 8 镜随手拍</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 60 分钟、12 段、每段 5 分钟（确认方式：流程单 12 行逐段签字） |
+| 设备与环境 | 在表头写节目名、开播时间、总时长 60 分钟、12 段和检查人姓名 |
+| 观测结果 | 表头写清 60 分钟、12 段、开播时间和检查人 |
+| 失效条件 | 症状：流程单和实际开播时间差 5 分钟；原因：表头时间没更新；修复：以倒计时为准改表并通知全员。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.materials, animation.motion-graphics.mg-infographic, formats.documentary.documentary-template]
 sources:
 - S63
@@ -31,6 +33,7 @@ sources:
 - S59
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>走路、跑步、呼吸的循环，第一帧和最后一帧必须能无缝接上。先做关键姿势，再补中间帧；接点处多留一帧重叠，循环才不跳。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>看“首尾各画同一帧”和“中间 8 到 12 帧”两处，核对本页“循环动作首尾帧必须对得上，否则每转一圈就抖一下”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-loop-cycle-deep-check">
+  <img src="/images/diagrams/zh/animation-loop-cycle-check-zh.svg" width="1280" height="720" alt="循环动作：首尾怎么接 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：首尾各画同一帧；中间 8 到 12 帧。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -98,8 +105,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“循环长度由动作决定，不由音乐决定”，优先动作是“首尾各画同一帧。”，验证时看“首帧和尾帧是同一姿势，位置和形状一致。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“首尾各画同一帧。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 首帧和尾帧是同一姿势，位置和形状一致。</li><li><strong>2.</strong> 中间 8 到 12 帧，节奏均匀。</li><li><strong>3.</strong> 循环播放十圈，接缝处没有跳一下或黏一下。</li></ul>
 
 <ul><li>首帧和尾帧是同一姿势，位置和形状一致。</li><li>中间 8 到 12 帧，节奏均匀。</li><li>循环播放十圈，接缝处没有跳一下或黏一下。</li></ul>

@@ -77,6 +77,16 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ## 同站延伸
 <a href="../history-weather-window/">外景拍摄与天气窗口：从看天出工到 3 小时窗口表</a> · <a href="../literacy-lens-focal/">焦段语言：广角、标准、长焦各给观众的 3 种信息</a>
 <p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 外景对白、3 级风以内、领夹或枪麦（确认方式：3 招处理与 30 秒测试） |
+| 设备与环境 | 第 1 招套防风罩：领夹麦加防风毛衣 |
+| 观测结果 | 领夹麦或枪麦已加防风毛衣或防风笼 |
+| 失效条件 | 症状：风噪里夹着衣服摩擦声；原因：麦克风蹭到衣领；修复：用胶带做减震环并把线绕到背后。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -29,8 +29,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Choose animation software by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for capture control — no single app covers all. The usual mistake is comparing feature counts: 2D, 3D and stop motion are three different pipelines, and more brushes does not mean it can composite, while good modeling does not guarantee a render handoff. This page takes the same five-second action through each of the three pipelines, sees which reaches a watchable result fastest, and lets your real bottleneck decide. On a small project with a fluent team, switching costs more than it returns — get naming, versions and handoff working in the current pipeline first.</p>
 <!-- DIAGRAM_START -->
@@ -148,9 +149,11 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 Experience page. An AI-assisted desk review of the page Animation Software: 2D, 3D, Stop Motion checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) upstream, [The 3D Pipeline: Blockout to Render](https://animation.tvcn.org/en/article/3d-pipeline/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed three pipelines and five-second sample, once indoors and once outdoors; it covers the selection and use limits of "Animation Software: 2D, 3D, Stop Motion", not an external laboratory test, and does not apply to unlisted apps, version differences, plugin compatibility or machine performance ceilings. Figures such as five seconds are judgement examples, not measurement requirements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

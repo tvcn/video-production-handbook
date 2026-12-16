@@ -78,6 +78,16 @@ Conditions: camera price CNY 20,000, 3-day rental 1,200, 12 use days a year, ann
 ## Same-site next reads
 <a href="../tool-budget-trim/">Budget trim tool: which 3 lines to cut first when trimming 10%</a> · <a href="../tool-location-scout-sheet/">Location scout tool: 6 checks in 30 minutes per location</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Three-day shoot, one camera, two lenses (confirm by: Rental, annual use days and maintenance) |
+| Equipment and setting | List the 3-day rental quote and gear price |
+| Observed result | Lists 3-day rental, price, 12-month use days and annual upkeep |
+| Failure condition | Symptom: Rental quote omits insurance; Cause: Only body rental compared; Fix: Add insurance and damage deductible to the 3-day total. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

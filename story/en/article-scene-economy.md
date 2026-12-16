@@ -78,6 +78,16 @@ Conditions: six scenes, three zones, two days, two lighting setups. Recalc: 6 sc
 ## Same-site next reads
 <a href="../tool-read-through-check/">Table-read check tool: 90 minutes and 3 categories of notes</a> · <a href="../case-short-drama-pilot/">Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One interior location, 6 scenes, 2 days (confirm by: Zone sheet and shooting order) |
+| Equipment and setting | Draw three zones on the floor plan |
+| Observed result | Six scenes assigned across 3 zones, 2 each |
+| Failure condition | Symptom: Window light changes too much; Cause: Shooting times not logged; Fix: Shoot both window-zone scenes in the same time window. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

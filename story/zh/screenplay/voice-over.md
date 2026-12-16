@@ -25,10 +25,13 @@ diagram_caption: "从左侧静音画面进入三项判断：画面已经说清�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.want-stakes, story.directing.actor-adjustment, shoot.camera.composition]
 sources:
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +40,10 @@ sources:
   <figcaption>从左侧静音画面进入三项判断：画面已经说清的删除，画面缺少事实的补事实，人物有立场的保留判断；最后核对谁在说、何时说、用哪一版录音。能拍出来的内容不要用旁白复述。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-voice-over-deep-check">
+  <img src="/images/diagrams/zh/story-voice-over-check-zh.svg" width="1280" height="720" alt="旁白：别替观众总结 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把旁白逐句编号；将每句标为可见复述、必要事实、人。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

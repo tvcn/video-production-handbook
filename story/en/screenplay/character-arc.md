@@ -27,10 +27,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.camera.composition]
 test_context: "Editorial review: checked repeated pressure, three choices, failed retreat, cost and opening/closing states item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: no audience-comprehension data; not every character needs positive growth or exactly three choices; culture, genre and runtime alter pacing; the course does not validate the fictional case or fixed model."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Known limits: no audience-comprehension data; not every charact
   <figcaption>Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as "becomes braver" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-character-arc-deep-check">
+  <img src="/images/diagrams/en/story-character-arc-check-en.svg" width="1280" height="720" alt="Character Arc: Not Better, Different Choices three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Find the default reaction; Write the old benefit. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

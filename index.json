@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1146,
     "diagrams": 1146,
-    "deep_documents": 374,
-    "deep_pairs": 187
+    "deep_documents": 800,
+    "deep_pairs": 400
   },
   "sites": [
     {
@@ -239,8 +239,8 @@
       "canonical_path": "/article/path-post/",
       "status": "published",
       "diagram": "/images/diagrams/zh/path-post.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/path-post.md"
     },
     {
@@ -255,8 +255,8 @@
       "canonical_path": "/en/article/path-post/",
       "status": "published",
       "diagram": "/images/diagrams/en/path-post.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/path-post.md"
     },
     {
@@ -623,8 +623,8 @@
       "canonical_path": "/article/method-ai-consistency/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-ai-consistency.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-ai-consistency.md"
     },
     {
@@ -639,8 +639,8 @@
       "canonical_path": "/en/article/method-ai-consistency/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-ai-consistency.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-ai-consistency.md"
     },
     {
@@ -655,8 +655,8 @@
       "canonical_path": "/article/method-ai-rights/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-ai-rights.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-ai-rights.md"
     },
     {
@@ -671,8 +671,8 @@
       "canonical_path": "/en/article/method-ai-rights/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-ai-rights.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-ai-rights.md"
     },
     {
@@ -687,8 +687,8 @@
       "canonical_path": "/article/method-ai-uncanny/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-ai-uncanny.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-ai-uncanny.md"
     },
     {
@@ -703,8 +703,8 @@
       "canonical_path": "/en/article/method-ai-uncanny/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-ai-uncanny.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-ai-uncanny.md"
     },
     {
@@ -719,8 +719,8 @@
       "canonical_path": "/article/method-audio-hiss/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-audio-hiss.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-audio-hiss.md"
     },
     {
@@ -735,8 +735,8 @@
       "canonical_path": "/en/article/method-audio-hiss/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-audio-hiss.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-audio-hiss.md"
     },
     {
@@ -751,8 +751,8 @@
       "canonical_path": "/article/method-axis-jump/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-axis-jump.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-axis-jump.md"
     },
     {
@@ -767,8 +767,8 @@
       "canonical_path": "/en/article/method-axis-jump/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-axis-jump.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-axis-jump.md"
     },
     {
@@ -783,8 +783,8 @@
       "canonical_path": "/article/method-budget-overrun/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-budget-overrun.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-budget-overrun.md"
     },
     {
@@ -799,8 +799,8 @@
       "canonical_path": "/en/article/method-budget-overrun/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-budget-overrun.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-budget-overrun.md"
     },
     {
@@ -847,8 +847,8 @@
       "canonical_path": "/article/method-color-cast/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-color-cast.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-color-cast.md"
     },
     {
@@ -863,8 +863,8 @@
       "canonical_path": "/en/article/method-color-cast/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-color-cast.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-color-cast.md"
     },
     {
@@ -879,8 +879,8 @@
       "canonical_path": "/article/method-continuity-break/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-continuity-break.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-continuity-break.md"
     },
     {
@@ -895,8 +895,8 @@
       "canonical_path": "/en/article/method-continuity-break/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-continuity-break.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-continuity-break.md"
     },
     {
@@ -911,8 +911,8 @@
       "canonical_path": "/article/method-crew-conflict/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-crew-conflict.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-crew-conflict.md"
     },
     {
@@ -927,8 +927,8 @@
       "canonical_path": "/en/article/method-crew-conflict/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-crew-conflict.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-crew-conflict.md"
     },
     {
@@ -943,8 +943,8 @@
       "canonical_path": "/article/method-dark-footage/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-dark-footage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-dark-footage.md"
     },
     {
@@ -959,8 +959,8 @@
       "canonical_path": "/en/article/method-dark-footage/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-dark-footage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-dark-footage.md"
     },
     {
@@ -1007,8 +1007,8 @@
       "canonical_path": "/article/method-ending-weak/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-ending-weak.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-ending-weak.md"
     },
     {
@@ -1023,8 +1023,8 @@
       "canonical_path": "/en/article/method-ending-weak/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-ending-weak.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-ending-weak.md"
     },
     {
@@ -1071,8 +1071,8 @@
       "canonical_path": "/article/method-first-idea/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-first-idea.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-first-idea.md"
     },
     {
@@ -1087,8 +1087,8 @@
       "canonical_path": "/en/article/method-first-idea/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-first-idea.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-first-idea.md"
     },
     {
@@ -1103,8 +1103,8 @@
       "canonical_path": "/article/method-flat-image/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-flat-image.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-flat-image.md"
     },
     {
@@ -1119,8 +1119,8 @@
       "canonical_path": "/en/article/method-flat-image/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-flat-image.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-flat-image.md"
     },
     {
@@ -1199,8 +1199,8 @@
       "canonical_path": "/article/method-no-actor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-no-actor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-no-actor.md"
     },
     {
@@ -1215,8 +1215,8 @@
       "canonical_path": "/en/article/method-no-actor/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-no-actor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-no-actor.md"
     },
     {
@@ -1295,8 +1295,8 @@
       "canonical_path": "/article/method-no-light/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-no-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-no-light.md"
     },
     {
@@ -1311,8 +1311,8 @@
       "canonical_path": "/en/article/method-no-light/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-no-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-no-light.md"
     },
     {
@@ -1327,8 +1327,8 @@
       "canonical_path": "/article/method-no-script/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-no-script.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-no-script.md"
     },
     {
@@ -1343,8 +1343,8 @@
       "canonical_path": "/en/article/method-no-script/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-no-script.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-no-script.md"
     },
     {
@@ -1359,8 +1359,8 @@
       "canonical_path": "/article/method-one-location/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-one-location.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-one-location.md"
     },
     {
@@ -1375,8 +1375,8 @@
       "canonical_path": "/en/article/method-one-location/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-one-location.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-one-location.md"
     },
     {
@@ -1391,8 +1391,8 @@
       "canonical_path": "/article/method-overexposed/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-overexposed.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-overexposed.md"
     },
     {
@@ -1407,8 +1407,8 @@
       "canonical_path": "/en/article/method-overexposed/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-overexposed.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-overexposed.md"
     },
     {
@@ -1423,8 +1423,8 @@
       "canonical_path": "/article/method-pacing-flat/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-pacing-flat.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-pacing-flat.md"
     },
     {
@@ -1439,8 +1439,8 @@
       "canonical_path": "/en/article/method-pacing-flat/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-pacing-flat.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-pacing-flat.md"
     },
     {
@@ -1455,8 +1455,8 @@
       "canonical_path": "/article/method-phone-only/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-phone-only.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-phone-only.md"
     },
     {
@@ -1471,8 +1471,8 @@
       "canonical_path": "/en/article/method-phone-only/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-phone-only.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-phone-only.md"
     },
     {
@@ -1487,8 +1487,8 @@
       "canonical_path": "/article/method-platform-reject/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-platform-reject.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-platform-reject.md"
     },
     {
@@ -1503,8 +1503,8 @@
       "canonical_path": "/en/article/method-platform-reject/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-platform-reject.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-platform-reject.md"
     },
     {
@@ -1583,8 +1583,8 @@
       "canonical_path": "/article/method-scene-boring/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-scene-boring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-scene-boring.md"
     },
     {
@@ -1599,8 +1599,8 @@
       "canonical_path": "/en/article/method-scene-boring/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-scene-boring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-scene-boring.md"
     },
     {
@@ -1647,8 +1647,8 @@
       "canonical_path": "/article/method-story-slow/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-story-slow.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-story-slow.md"
     },
     {
@@ -1663,8 +1663,8 @@
       "canonical_path": "/en/article/method-story-slow/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-story-slow.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-story-slow.md"
     },
     {
@@ -1679,8 +1679,8 @@
       "canonical_path": "/article/method-subtitle-bad/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-subtitle-bad.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-subtitle-bad.md"
     },
     {
@@ -1695,8 +1695,8 @@
       "canonical_path": "/en/article/method-subtitle-bad/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-subtitle-bad.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-subtitle-bad.md"
     },
     {
@@ -1711,8 +1711,8 @@
       "canonical_path": "/article/method-thumbnail-weak/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-thumbnail-weak.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-thumbnail-weak.md"
     },
     {
@@ -1727,8 +1727,8 @@
       "canonical_path": "/en/article/method-thumbnail-weak/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-thumbnail-weak.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-thumbnail-weak.md"
     },
     {
@@ -1743,8 +1743,8 @@
       "canonical_path": "/article/method-title-boring/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-title-boring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-title-boring.md"
     },
     {
@@ -1759,8 +1759,8 @@
       "canonical_path": "/en/article/method-title-boring/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-title-boring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-title-boring.md"
     },
     {
@@ -1807,8 +1807,8 @@
       "canonical_path": "/article/method-transition-jarring/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-transition-jarring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-transition-jarring.md"
     },
     {
@@ -1823,8 +1823,8 @@
       "canonical_path": "/en/article/method-transition-jarring/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-transition-jarring.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-transition-jarring.md"
     },
     {
@@ -1839,8 +1839,8 @@
       "canonical_path": "/article/method-wind-noise/",
       "status": "published",
       "diagram": "/images/diagrams/zh/method-wind-noise.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/method-wind-noise.md"
     },
     {
@@ -1855,8 +1855,8 @@
       "canonical_path": "/en/article/method-wind-noise/",
       "status": "published",
       "diagram": "/images/diagrams/en/method-wind-noise.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/method-wind-noise.md"
     },
     {
@@ -1871,8 +1871,8 @@
       "canonical_path": "/article/tool-card-accessibility/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-accessibility.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-accessibility.md"
     },
     {
@@ -1887,8 +1887,8 @@
       "canonical_path": "/en/article/tool-card-accessibility/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-accessibility.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-accessibility.md"
     },
     {
@@ -1935,8 +1935,8 @@
       "canonical_path": "/article/tool-card-audio-kit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-audio-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-audio-kit.md"
     },
     {
@@ -1951,8 +1951,8 @@
       "canonical_path": "/en/article/tool-card-audio-kit/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-audio-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-audio-kit.md"
     },
     {
@@ -1999,8 +1999,8 @@
       "canonical_path": "/article/tool-card-interview-kit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-interview-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-interview-kit.md"
     },
     {
@@ -2015,8 +2015,8 @@
       "canonical_path": "/en/article/tool-card-interview-kit/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-interview-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-interview-kit.md"
     },
     {
@@ -2031,8 +2031,8 @@
       "canonical_path": "/article/tool-card-lighting-kit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-lighting-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-lighting-kit.md"
     },
     {
@@ -2047,8 +2047,8 @@
       "canonical_path": "/en/article/tool-card-lighting-kit/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-lighting-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-lighting-kit.md"
     },
     {
@@ -2095,8 +2095,8 @@
       "canonical_path": "/article/tool-card-storage-kit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-storage-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-storage-kit.md"
     },
     {
@@ -2111,8 +2111,8 @@
       "canonical_path": "/en/article/tool-card-storage-kit/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-storage-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-storage-kit.md"
     },
     {
@@ -2127,8 +2127,8 @@
       "canonical_path": "/article/tool-card-travel-kit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tool-card-travel-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/tool-card-travel-kit.md"
     },
     {
@@ -2143,8 +2143,8 @@
       "canonical_path": "/en/article/tool-card-travel-kit/",
       "status": "published",
       "diagram": "/images/diagrams/en/tool-card-travel-kit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/tool-card-travel-kit.md"
     },
     {
@@ -2159,8 +2159,8 @@
       "canonical_path": "/article/case-brand-product-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-brand-product-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-brand-product-composite.md"
     },
     {
@@ -2175,8 +2175,8 @@
       "canonical_path": "/en/article/case-brand-product-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-brand-product-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-brand-product-composite.md"
     },
     {
@@ -2191,8 +2191,8 @@
       "canonical_path": "/article/case-corporate-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-corporate-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-corporate-composite.md"
     },
     {
@@ -2207,8 +2207,8 @@
       "canonical_path": "/en/article/case-corporate-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-corporate-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-corporate-composite.md"
     },
     {
@@ -2223,8 +2223,8 @@
       "canonical_path": "/article/case-documentary-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-documentary-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-documentary-composite.md"
     },
     {
@@ -2239,8 +2239,8 @@
       "canonical_path": "/en/article/case-documentary-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-documentary-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-documentary-composite.md"
     },
     {
@@ -2255,8 +2255,8 @@
       "canonical_path": "/article/case-event-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-event-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-event-composite.md"
     },
     {
@@ -2271,8 +2271,8 @@
       "canonical_path": "/en/article/case-event-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-event-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-event-composite.md"
     },
     {
@@ -2287,8 +2287,8 @@
       "canonical_path": "/article/case-experimental/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-experimental.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-experimental.md"
     },
     {
@@ -2303,8 +2303,8 @@
       "canonical_path": "/en/article/case-experimental/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-experimental.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-experimental.md"
     },
     {
@@ -2319,8 +2319,8 @@
       "canonical_path": "/article/case-food-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-food-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-food-composite.md"
     },
     {
@@ -2335,8 +2335,8 @@
       "canonical_path": "/en/article/case-food-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-food-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-food-composite.md"
     },
     {
@@ -2351,8 +2351,8 @@
       "canonical_path": "/article/case-interview-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-interview-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-interview-composite.md"
     },
     {
@@ -2367,8 +2367,8 @@
       "canonical_path": "/en/article/case-interview-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-interview-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-interview-composite.md"
     },
     {
@@ -2383,8 +2383,8 @@
       "canonical_path": "/article/case-music-performance-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-music-performance-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-music-performance-composite.md"
     },
     {
@@ -2399,8 +2399,8 @@
       "canonical_path": "/en/article/case-music-performance-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-music-performance-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-music-performance-composite.md"
     },
     {
@@ -2479,8 +2479,8 @@
       "canonical_path": "/article/case-short-drama-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-short-drama-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-short-drama-composite.md"
     },
     {
@@ -2495,8 +2495,8 @@
       "canonical_path": "/en/article/case-short-drama-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-short-drama-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-short-drama-composite.md"
     },
     {
@@ -2511,8 +2511,8 @@
       "canonical_path": "/article/case-sports-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-sports-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-sports-composite.md"
     },
     {
@@ -2527,8 +2527,8 @@
       "canonical_path": "/en/article/case-sports-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-sports-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-sports-composite.md"
     },
     {
@@ -2543,8 +2543,8 @@
       "canonical_path": "/article/case-vertical-series-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/case-vertical-series-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/case-vertical-series-composite.md"
     },
     {
@@ -2559,8 +2559,8 @@
       "canonical_path": "/en/article/case-vertical-series-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/case-vertical-series-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/case-vertical-series-composite.md"
     },
     {
@@ -2639,8 +2639,8 @@
       "canonical_path": "/article/spine-course-5m/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-course-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-course-5m.md"
     },
     {
@@ -2655,8 +2655,8 @@
       "canonical_path": "/en/article/spine-course-5m/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-course-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-course-5m.md"
     },
     {
@@ -2671,8 +2671,8 @@
       "canonical_path": "/article/spine-event-90s/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-event-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-event-90s.md"
     },
     {
@@ -2687,8 +2687,8 @@
       "canonical_path": "/en/article/spine-event-90s/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-event-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-event-90s.md"
     },
     {
@@ -2703,8 +2703,8 @@
       "canonical_path": "/article/spine-interview-5m/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-intv-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-interview-5m.md"
     },
     {
@@ -2719,8 +2719,8 @@
       "canonical_path": "/en/article/spine-interview-5m/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-intv-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-interview-5m.md"
     },
     {
@@ -2735,8 +2735,8 @@
       "canonical_path": "/article/spine-phone-75s/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-phone-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-phone-75s.md"
     },
     {
@@ -2751,8 +2751,8 @@
       "canonical_path": "/en/article/spine-phone-75s/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-phone-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-phone-75s.md"
     },
     {
@@ -2767,8 +2767,8 @@
       "canonical_path": "/article/spine-product-15s/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-ad-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-product-15s.md"
     },
     {
@@ -2783,8 +2783,8 @@
       "canonical_path": "/en/article/spine-product-15s/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-ad-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-product-15s.md"
     },
     {
@@ -2799,8 +2799,8 @@
       "canonical_path": "/article/spine-sales-60s/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-sales-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-sales-60s.md"
     },
     {
@@ -2815,8 +2815,8 @@
       "canonical_path": "/en/article/spine-sales-60s/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-sales-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-sales-60s.md"
     },
     {
@@ -2831,8 +2831,8 @@
       "canonical_path": "/article/spine-talk-60s/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-talk-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-talk-60s.md"
     },
     {
@@ -2847,8 +2847,8 @@
       "canonical_path": "/en/article/spine-talk-60s/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-talk-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-talk-60s.md"
     },
     {
@@ -2863,8 +2863,8 @@
       "canonical_path": "/article/spine-vlog-3m/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wf-vlog-route-overview-01-zh.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/zh/spine-vlog-3m.md"
     },
     {
@@ -2879,8 +2879,8 @@
       "canonical_path": "/en/article/spine-vlog-3m/",
       "status": "published",
       "diagram": "/images/diagrams/en/wf-vlog-route-overview-01-en.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "main/en/spine-vlog-3m.md"
     },
     {
@@ -3311,8 +3311,8 @@
       "canonical_path": "/article/child-actors/",
       "status": "published",
       "diagram": "/images/diagrams/zh/child-actors.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/child-actors.md"
     },
     {
@@ -3327,8 +3327,8 @@
       "canonical_path": "/en/article/child-actors/",
       "status": "published",
       "diagram": "/images/diagrams/en/child-actors.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/child-actors.md"
     },
     {
@@ -3375,8 +3375,8 @@
       "canonical_path": "/article/directing-nonactors/",
       "status": "published",
       "diagram": "/images/diagrams/zh/directing-nonactors.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/directing/directing-nonactors.md"
     },
     {
@@ -3391,8 +3391,8 @@
       "canonical_path": "/en/article/directing-nonactors/",
       "status": "published",
       "diagram": "/images/diagrams/en/directing-nonactors.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/directing/directing-nonactors.md"
     },
     {
@@ -3407,8 +3407,8 @@
       "canonical_path": "/article/ensemble-scene/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ensemble-scene.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/ensemble-scene.md"
     },
     {
@@ -3423,8 +3423,8 @@
       "canonical_path": "/en/article/ensemble-scene/",
       "status": "published",
       "diagram": "/images/diagrams/en/ensemble-scene.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/ensemble-scene.md"
     },
     {
@@ -3439,8 +3439,8 @@
       "canonical_path": "/article/notes-to-actor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/notes-to-actor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/notes-to-actor.md"
     },
     {
@@ -3455,8 +3455,8 @@
       "canonical_path": "/en/article/notes-to-actor/",
       "status": "published",
       "diagram": "/images/diagrams/en/notes-to-actor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/notes-to-actor.md"
     },
     {
@@ -3535,8 +3535,8 @@
       "canonical_path": "/article/interview-questions/",
       "status": "published",
       "diagram": "/images/diagrams/zh/interview-questions.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/interview/interview-questions.md"
     },
     {
@@ -3551,8 +3551,8 @@
       "canonical_path": "/en/article/interview-questions/",
       "status": "published",
       "diagram": "/images/diagrams/en/interview-questions.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/interview/interview-questions.md"
     },
     {
@@ -3567,8 +3567,8 @@
       "canonical_path": "/article/adaptation/",
       "status": "published",
       "diagram": "/images/diagrams/zh/adaptation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/adaptation.md"
     },
     {
@@ -3583,8 +3583,8 @@
       "canonical_path": "/en/article/adaptation/",
       "status": "published",
       "diagram": "/images/diagrams/en/adaptation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/adaptation.md"
     },
     {
@@ -3599,8 +3599,8 @@
       "canonical_path": "/article/character-arc/",
       "status": "published",
       "diagram": "/images/diagrams/zh/character-arc.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/screenplay/character-arc.md"
     },
     {
@@ -3615,8 +3615,8 @@
       "canonical_path": "/en/article/character-arc/",
       "status": "published",
       "diagram": "/images/diagrams/en/character-arc.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/screenplay/character-arc.md"
     },
     {
@@ -3631,8 +3631,8 @@
       "canonical_path": "/article/comedy-writing/",
       "status": "published",
       "diagram": "/images/diagrams/zh/comedy-writing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/comedy-writing.md"
     },
     {
@@ -3647,8 +3647,8 @@
       "canonical_path": "/en/article/comedy-writing/",
       "status": "published",
       "diagram": "/images/diagrams/en/comedy-writing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/comedy-writing.md"
     },
     {
@@ -3663,8 +3663,8 @@
       "canonical_path": "/article/conflict/",
       "status": "published",
       "diagram": "/images/diagrams/zh/conflict.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/screenplay/conflict.md"
     },
     {
@@ -3679,8 +3679,8 @@
       "canonical_path": "/en/article/conflict/",
       "status": "published",
       "diagram": "/images/diagrams/en/conflict.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/screenplay/conflict.md"
     },
     {
@@ -3759,8 +3759,8 @@
       "canonical_path": "/article/monologue/",
       "status": "published",
       "diagram": "/images/diagrams/zh/monologue.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/monologue.md"
     },
     {
@@ -3775,8 +3775,8 @@
       "canonical_path": "/en/article/monologue/",
       "status": "published",
       "diagram": "/images/diagrams/en/monologue.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/monologue.md"
     },
     {
@@ -3791,8 +3791,8 @@
       "canonical_path": "/article/rewrite-pass/",
       "status": "published",
       "diagram": "/images/diagrams/zh/rewrite-pass.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/rewrite-pass.md"
     },
     {
@@ -3807,8 +3807,8 @@
       "canonical_path": "/en/article/rewrite-pass/",
       "status": "published",
       "diagram": "/images/diagrams/en/rewrite-pass.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/rewrite-pass.md"
     },
     {
@@ -3919,8 +3919,8 @@
       "canonical_path": "/article/short-drama-script/",
       "status": "published",
       "diagram": "/images/diagrams/zh/short-drama-script.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/short-drama-script.md"
     },
     {
@@ -3935,8 +3935,8 @@
       "canonical_path": "/en/article/short-drama-script/",
       "status": "published",
       "diagram": "/images/diagrams/en/short-drama-script.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/short-drama-script.md"
     },
     {
@@ -3951,8 +3951,8 @@
       "canonical_path": "/article/subtext/",
       "status": "published",
       "diagram": "/images/diagrams/zh/subtext.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/subtext.md"
     },
     {
@@ -3967,8 +3967,8 @@
       "canonical_path": "/en/article/subtext/",
       "status": "published",
       "diagram": "/images/diagrams/en/subtext.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/subtext.md"
     },
     {
@@ -4015,8 +4015,8 @@
       "canonical_path": "/article/three-act/",
       "status": "published",
       "diagram": "/images/diagrams/zh/three-act.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/screenplay/three-act.md"
     },
     {
@@ -4031,8 +4031,8 @@
       "canonical_path": "/en/article/three-act/",
       "status": "published",
       "diagram": "/images/diagrams/en/three-act.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/screenplay/three-act.md"
     },
     {
@@ -4047,8 +4047,8 @@
       "canonical_path": "/article/voice-over/",
       "status": "published",
       "diagram": "/images/diagrams/zh/voice-over.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/screenplay/voice-over.md"
     },
     {
@@ -4063,8 +4063,8 @@
       "canonical_path": "/en/article/voice-over/",
       "status": "published",
       "diagram": "/images/diagrams/en/voice-over.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/screenplay/voice-over.md"
     },
     {
@@ -4143,8 +4143,8 @@
       "canonical_path": "/article/obstacle-escalation/",
       "status": "published",
       "diagram": "/images/diagrams/zh/obstacle-escalation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/obstacle-escalation.md"
     },
     {
@@ -4159,8 +4159,8 @@
       "canonical_path": "/en/article/obstacle-escalation/",
       "status": "published",
       "diagram": "/images/diagrams/en/obstacle-escalation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/obstacle-escalation.md"
     },
     {
@@ -4207,8 +4207,8 @@
       "canonical_path": "/article/short-film-economy/",
       "status": "published",
       "diagram": "/images/diagrams/zh/short-film-economy.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/short-film-economy.md"
     },
     {
@@ -4223,8 +4223,8 @@
       "canonical_path": "/en/article/short-film-economy/",
       "status": "published",
       "diagram": "/images/diagrams/en/short-film-economy.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/short-film-economy.md"
     },
     {
@@ -4239,8 +4239,8 @@
       "canonical_path": "/article/subplot/",
       "status": "published",
       "diagram": "/images/diagrams/zh/subplot.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/subplot.md"
     },
     {
@@ -4255,8 +4255,8 @@
       "canonical_path": "/en/article/subplot/",
       "status": "published",
       "diagram": "/images/diagrams/en/subplot.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/subplot.md"
     },
     {
@@ -4495,8 +4495,8 @@
       "canonical_path": "/article/storyboard/",
       "status": "published",
       "diagram": "/images/diagrams/zh/storyboard.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/zh/storyboard/storyboard.md"
     },
     {
@@ -4511,8 +4511,8 @@
       "canonical_path": "/en/article/storyboard/",
       "status": "published",
       "diagram": "/images/diagrams/en/storyboard.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "story/en/storyboard/storyboard.md"
     },
     {
@@ -4719,8 +4719,8 @@
       "canonical_path": "/article/set-dressing/",
       "status": "published",
       "diagram": "/images/diagrams/zh/set-dressing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/set-dressing.md"
     },
     {
@@ -4735,8 +4735,8 @@
       "canonical_path": "/en/article/set-dressing/",
       "status": "published",
       "diagram": "/images/diagrams/en/set-dressing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/set-dressing.md"
     },
     {
@@ -4847,8 +4847,8 @@
       "canonical_path": "/article/axis-line/",
       "status": "published",
       "diagram": "/images/diagrams/zh/axis-line.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/camera/axis-line.md"
     },
     {
@@ -4863,8 +4863,8 @@
       "canonical_path": "/en/article/axis-line/",
       "status": "published",
       "diagram": "/images/diagrams/en/axis-line.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/camera/axis-line.md"
     },
     {
@@ -4879,8 +4879,8 @@
       "canonical_path": "/article/camera-move/",
       "status": "published",
       "diagram": "/images/diagrams/zh/camera-move.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/camera/camera-move.md"
     },
     {
@@ -4895,8 +4895,8 @@
       "canonical_path": "/en/article/camera-move/",
       "status": "published",
       "diagram": "/images/diagrams/en/camera-move.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/camera/camera-move.md"
     },
     {
@@ -4943,8 +4943,8 @@
       "canonical_path": "/article/exposure/",
       "status": "published",
       "diagram": "/images/diagrams/zh/exposure.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/camera/exposure.md"
     },
     {
@@ -4959,8 +4959,8 @@
       "canonical_path": "/en/article/exposure/",
       "status": "published",
       "diagram": "/images/diagrams/en/exposure.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/camera/exposure.md"
     },
     {
@@ -5007,8 +5007,8 @@
       "canonical_path": "/article/interval-shooting/",
       "status": "published",
       "diagram": "/images/diagrams/zh/interval-shooting.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/interval-shooting.md"
     },
     {
@@ -5023,8 +5023,8 @@
       "canonical_path": "/en/article/interval-shooting/",
       "status": "published",
       "diagram": "/images/diagrams/en/interval-shooting.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/interval-shooting.md"
     },
     {
@@ -5039,8 +5039,8 @@
       "canonical_path": "/article/lens-distance/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lens-distance.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/camera/lens-distance.md"
     },
     {
@@ -5055,8 +5055,8 @@
       "canonical_path": "/en/article/lens-distance/",
       "status": "published",
       "diagram": "/images/diagrams/en/lens-distance.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/camera/lens-distance.md"
     },
     {
@@ -5135,8 +5135,8 @@
       "canonical_path": "/article/shot-size/",
       "status": "published",
       "diagram": "/images/diagrams/zh/shot-size.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/camera/shot-size.md"
     },
     {
@@ -5151,8 +5151,8 @@
       "canonical_path": "/en/article/shot-size/",
       "status": "published",
       "diagram": "/images/diagrams/en/shot-size.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/camera/shot-size.md"
     },
     {
@@ -5487,8 +5487,8 @@
       "canonical_path": "/article/false-color/",
       "status": "published",
       "diagram": "/images/diagrams/zh/false-color.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/false-color.md"
     },
     {
@@ -5503,8 +5503,8 @@
       "canonical_path": "/en/article/false-color/",
       "status": "published",
       "diagram": "/images/diagrams/en/false-color.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/false-color.md"
     },
     {
@@ -5519,8 +5519,8 @@
       "canonical_path": "/article/log-footage/",
       "status": "published",
       "diagram": "/images/diagrams/zh/log-footage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/log-footage.md"
     },
     {
@@ -5535,8 +5535,8 @@
       "canonical_path": "/en/article/log-footage/",
       "status": "published",
       "diagram": "/images/diagrams/en/log-footage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/log-footage.md"
     },
     {
@@ -5743,8 +5743,8 @@
       "canonical_path": "/article/ratio/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ratio.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/lighting/ratio.md"
     },
     {
@@ -5759,8 +5759,8 @@
       "canonical_path": "/en/article/ratio/",
       "status": "published",
       "diagram": "/images/diagrams/en/ratio.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/lighting/ratio.md"
     },
     {
@@ -5807,8 +5807,8 @@
       "canonical_path": "/article/live-encoding/",
       "status": "published",
       "diagram": "/images/diagrams/zh/live-encoding.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/live-encoding.md"
     },
     {
@@ -5823,8 +5823,8 @@
       "canonical_path": "/en/article/live-encoding/",
       "status": "published",
       "diagram": "/images/diagrams/en/live-encoding.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/live-encoding.md"
     },
     {
@@ -5839,8 +5839,8 @@
       "canonical_path": "/article/handheld/",
       "status": "published",
       "diagram": "/images/diagrams/zh/handheld.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/handheld.md"
     },
     {
@@ -5855,8 +5855,8 @@
       "canonical_path": "/en/article/handheld/",
       "status": "published",
       "diagram": "/images/diagrams/en/handheld.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/handheld.md"
     },
     {
@@ -5935,8 +5935,8 @@
       "canonical_path": "/article/multicam-sync/",
       "status": "published",
       "diagram": "/images/diagrams/zh/multicam-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/multicam-sync.md"
     },
     {
@@ -5951,8 +5951,8 @@
       "canonical_path": "/en/article/multicam-sync/",
       "status": "published",
       "diagram": "/images/diagrams/en/multicam-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/multicam-sync.md"
     },
     {
@@ -5999,8 +5999,8 @@
       "canonical_path": "/article/camera-height/",
       "status": "published",
       "diagram": "/images/diagrams/zh/camera-height.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/production/camera-height.md"
     },
     {
@@ -6015,8 +6015,8 @@
       "canonical_path": "/en/article/camera-height/",
       "status": "published",
       "diagram": "/images/diagrams/en/camera-height.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/production/camera-height.md"
     },
     {
@@ -6031,8 +6031,8 @@
       "canonical_path": "/article/scene-space/",
       "status": "published",
       "diagram": "/images/diagrams/zh/scene-space.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/production/scene-space.md"
     },
     {
@@ -6047,8 +6047,8 @@
       "canonical_path": "/en/article/scene-space/",
       "status": "published",
       "diagram": "/images/diagrams/en/scene-space.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/production/scene-space.md"
     },
     {
@@ -6095,8 +6095,8 @@
       "canonical_path": "/article/slate-continuity/",
       "status": "published",
       "diagram": "/images/diagrams/zh/slate-continuity.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/production/slate-continuity.md"
     },
     {
@@ -6111,8 +6111,8 @@
       "canonical_path": "/en/article/slate-continuity/",
       "status": "published",
       "diagram": "/images/diagrams/en/slate-continuity.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/production/slate-continuity.md"
     },
     {
@@ -6127,8 +6127,8 @@
       "canonical_path": "/article/permit/",
       "status": "published",
       "diagram": "/images/diagrams/zh/permit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/permit.md"
     },
     {
@@ -6143,8 +6143,8 @@
       "canonical_path": "/en/article/permit/",
       "status": "published",
       "diagram": "/images/diagrams/en/permit.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/permit.md"
     },
     {
@@ -6159,8 +6159,8 @@
       "canonical_path": "/article/risk-assessment/",
       "status": "published",
       "diagram": "/images/diagrams/zh/risk-assessment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/risk-assessment.md"
     },
     {
@@ -6175,8 +6175,8 @@
       "canonical_path": "/en/article/risk-assessment/",
       "status": "published",
       "diagram": "/images/diagrams/en/risk-assessment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/risk-assessment.md"
     },
     {
@@ -6351,8 +6351,8 @@
       "canonical_path": "/article/led-volume/",
       "status": "published",
       "diagram": "/images/diagrams/zh/led-volume.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/zh/led-volume.md"
     },
     {
@@ -6367,8 +6367,8 @@
       "canonical_path": "/en/article/led-volume/",
       "status": "published",
       "diagram": "/images/diagrams/en/led-volume.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "shoot/en/led-volume.md"
     },
     {
@@ -6447,8 +6447,8 @@
       "canonical_path": "/article/audio-description/",
       "status": "published",
       "diagram": "/images/diagrams/zh/audio-description.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/audio-description.md"
     },
     {
@@ -6463,8 +6463,8 @@
       "canonical_path": "/en/article/audio-description/",
       "status": "published",
       "diagram": "/images/diagrams/en/audio-description.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/audio-description.md"
     },
     {
@@ -6479,8 +6479,8 @@
       "canonical_path": "/article/multilingual-subtitles/",
       "status": "published",
       "diagram": "/images/diagrams/zh/multilingual-subtitles.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/multilingual-subtitles.md"
     },
     {
@@ -6495,8 +6495,8 @@
       "canonical_path": "/en/article/multilingual-subtitles/",
       "status": "published",
       "diagram": "/images/diagrams/en/multilingual-subtitles.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/multilingual-subtitles.md"
     },
     {
@@ -6607,8 +6607,8 @@
       "canonical_path": "/article/backup-recovery/",
       "status": "published",
       "diagram": "/images/diagrams/zh/backup-recovery.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/backup-recovery.md"
     },
     {
@@ -6623,8 +6623,8 @@
       "canonical_path": "/en/article/backup-recovery/",
       "status": "published",
       "diagram": "/images/diagrams/en/backup-recovery.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/backup-recovery.md"
     },
     {
@@ -6703,8 +6703,8 @@
       "canonical_path": "/article/proxy-cache/",
       "status": "published",
       "diagram": "/images/diagrams/zh/proxy-cache.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/proxy-cache.md"
     },
     {
@@ -6719,8 +6719,8 @@
       "canonical_path": "/en/article/proxy-cache/",
       "status": "published",
       "diagram": "/images/diagrams/en/proxy-cache.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/proxy-cache.md"
     },
     {
@@ -6735,8 +6735,8 @@
       "canonical_path": "/article/color/",
       "status": "published",
       "diagram": "/images/diagrams/zh/color.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/color/color.md"
     },
     {
@@ -6751,8 +6751,8 @@
       "canonical_path": "/en/article/color/",
       "status": "published",
       "diagram": "/images/diagrams/en/color.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/color/color.md"
     },
     {
@@ -6799,8 +6799,8 @@
       "canonical_path": "/article/hdr/",
       "status": "published",
       "diagram": "/images/diagrams/zh/hdr.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/hdr.md"
     },
     {
@@ -6815,8 +6815,8 @@
       "canonical_path": "/en/article/hdr/",
       "status": "published",
       "diagram": "/images/diagrams/en/hdr.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/hdr.md"
     },
     {
@@ -6863,8 +6863,8 @@
       "canonical_path": "/article/lut/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lut.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/lut.md"
     },
     {
@@ -6879,8 +6879,8 @@
       "canonical_path": "/en/article/lut/",
       "status": "published",
       "diagram": "/images/diagrams/en/lut.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/lut.md"
     },
     {
@@ -6927,8 +6927,8 @@
       "canonical_path": "/article/scopes/",
       "status": "published",
       "diagram": "/images/diagrams/zh/scopes.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/scopes.md"
     },
     {
@@ -6943,8 +6943,8 @@
       "canonical_path": "/en/article/scopes/",
       "status": "published",
       "diagram": "/images/diagrams/en/scopes.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/scopes.md"
     },
     {
@@ -6959,8 +6959,8 @@
       "canonical_path": "/article/secondary-correction/",
       "status": "published",
       "diagram": "/images/diagrams/zh/secondary-correction.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/secondary-correction.md"
     },
     {
@@ -6975,8 +6975,8 @@
       "canonical_path": "/en/article/secondary-correction/",
       "status": "published",
       "diagram": "/images/diagrams/en/secondary-correction.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/secondary-correction.md"
     },
     {
@@ -7247,8 +7247,8 @@
       "canonical_path": "/article/archive/",
       "status": "published",
       "diagram": "/images/diagrams/zh/archive.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/archive.md"
     },
     {
@@ -7263,8 +7263,8 @@
       "canonical_path": "/en/article/archive/",
       "status": "published",
       "diagram": "/images/diagrams/en/archive.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/archive.md"
     },
     {
@@ -7311,8 +7311,8 @@
       "canonical_path": "/article/mastering/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mastering.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/mastering.md"
     },
     {
@@ -7327,8 +7327,8 @@
       "canonical_path": "/en/article/mastering/",
       "status": "published",
       "diagram": "/images/diagrams/en/mastering.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/mastering.md"
     },
     {
@@ -7375,8 +7375,8 @@
       "canonical_path": "/article/qc/",
       "status": "published",
       "diagram": "/images/diagrams/zh/qc.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/qc.md"
     },
     {
@@ -7391,8 +7391,8 @@
       "canonical_path": "/en/article/qc/",
       "status": "published",
       "diagram": "/images/diagrams/en/qc.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/qc.md"
     },
     {
@@ -7407,8 +7407,8 @@
       "canonical_path": "/article/cutting-points/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cutting-points.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/editing/cutting-points.md"
     },
     {
@@ -7423,8 +7423,8 @@
       "canonical_path": "/en/article/cutting-points/",
       "status": "published",
       "diagram": "/images/diagrams/en/cutting-points.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/editing/cutting-points.md"
     },
     {
@@ -7503,8 +7503,8 @@
       "canonical_path": "/article/mix-dialogue/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mix-dialogue.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/editing/mix-dialogue.md"
     },
     {
@@ -7519,8 +7519,8 @@
       "canonical_path": "/en/article/mix-dialogue/",
       "status": "published",
       "diagram": "/images/diagrams/en/mix-dialogue.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/editing/mix-dialogue.md"
     },
     {
@@ -7535,8 +7535,8 @@
       "canonical_path": "/article/parallel-editing/",
       "status": "published",
       "diagram": "/images/diagrams/zh/parallel-editing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/parallel-editing.md"
     },
     {
@@ -7551,8 +7551,8 @@
       "canonical_path": "/en/article/parallel-editing/",
       "status": "published",
       "diagram": "/images/diagrams/en/parallel-editing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/parallel-editing.md"
     },
     {
@@ -7663,8 +7663,8 @@
       "canonical_path": "/article/subtitles/",
       "status": "published",
       "diagram": "/images/diagrams/zh/subtitles.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/editing/subtitles.md"
     },
     {
@@ -7679,8 +7679,8 @@
       "canonical_path": "/en/article/subtitles/",
       "status": "published",
       "diagram": "/images/diagrams/en/subtitles.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/editing/subtitles.md"
     },
     {
@@ -7695,8 +7695,8 @@
       "canonical_path": "/article/transitions/",
       "status": "published",
       "diagram": "/images/diagrams/zh/transitions.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/editing/transitions.md"
     },
     {
@@ -7711,8 +7711,8 @@
       "canonical_path": "/en/article/transitions/",
       "status": "published",
       "diagram": "/images/diagrams/en/transitions.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/editing/transitions.md"
     },
     {
@@ -7855,8 +7855,8 @@
       "canonical_path": "/article/room-tone/",
       "status": "published",
       "diagram": "/images/diagrams/zh/room-tone.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/sound/room-tone.md"
     },
     {
@@ -7871,8 +7871,8 @@
       "canonical_path": "/en/article/room-tone/",
       "status": "published",
       "diagram": "/images/diagrams/en/room-tone.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/sound/room-tone.md"
     },
     {
@@ -7887,8 +7887,8 @@
       "canonical_path": "/article/sound/",
       "status": "published",
       "diagram": "/images/diagrams/zh/sound.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/sound/sound.md"
     },
     {
@@ -7903,8 +7903,8 @@
       "canonical_path": "/en/article/sound/",
       "status": "published",
       "diagram": "/images/diagrams/en/sound.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/sound/sound.md"
     },
     {
@@ -7919,8 +7919,8 @@
       "canonical_path": "/article/sound-post/",
       "status": "published",
       "diagram": "/images/diagrams/zh/sound-post.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/sound/sound-post.md"
     },
     {
@@ -7935,8 +7935,8 @@
       "canonical_path": "/en/article/sound-post/",
       "status": "published",
       "diagram": "/images/diagrams/en/sound-post.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/sound/sound-post.md"
     },
     {
@@ -7983,8 +7983,8 @@
       "canonical_path": "/article/title-design/",
       "status": "published",
       "diagram": "/images/diagrams/zh/title-design.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/title-design.md"
     },
     {
@@ -7999,8 +7999,8 @@
       "canonical_path": "/en/article/title-design/",
       "status": "published",
       "diagram": "/images/diagrams/en/title-design.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/title-design.md"
     },
     {
@@ -8015,8 +8015,8 @@
       "canonical_path": "/article/cg-integration/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cg-integration.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/cg-integration.md"
     },
     {
@@ -8031,8 +8031,8 @@
       "canonical_path": "/en/article/cg-integration/",
       "status": "published",
       "diagram": "/images/diagrams/en/cg-integration.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/cg-integration.md"
     },
     {
@@ -8079,8 +8079,8 @@
       "canonical_path": "/article/keying/",
       "status": "published",
       "diagram": "/images/diagrams/zh/keying.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/keying.md"
     },
     {
@@ -8095,8 +8095,8 @@
       "canonical_path": "/en/article/keying/",
       "status": "published",
       "diagram": "/images/diagrams/en/keying.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/keying.md"
     },
     {
@@ -8111,8 +8111,8 @@
       "canonical_path": "/article/rotoscoping/",
       "status": "published",
       "diagram": "/images/diagrams/zh/rotoscoping.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/rotoscoping.md"
     },
     {
@@ -8127,8 +8127,8 @@
       "canonical_path": "/en/article/rotoscoping/",
       "status": "published",
       "diagram": "/images/diagrams/en/rotoscoping.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/rotoscoping.md"
     },
     {
@@ -8143,8 +8143,8 @@
       "canonical_path": "/article/tracking/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tracking.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/tracking.md"
     },
     {
@@ -8159,8 +8159,8 @@
       "canonical_path": "/en/article/tracking/",
       "status": "published",
       "diagram": "/images/diagrams/en/tracking.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/tracking.md"
     },
     {
@@ -8175,8 +8175,8 @@
       "canonical_path": "/article/vfx-composite/",
       "status": "published",
       "diagram": "/images/diagrams/zh/vfx-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/zh/vfx/vfx-composite.md"
     },
     {
@@ -8191,8 +8191,8 @@
       "canonical_path": "/en/article/vfx-composite/",
       "status": "published",
       "diagram": "/images/diagrams/en/vfx-composite.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "post/en/vfx/vfx-composite.md"
     },
     {
@@ -8431,8 +8431,8 @@
       "canonical_path": "/article/2d-camera/",
       "status": "published",
       "diagram": "/images/diagrams/zh/2d-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/2d-camera.md"
     },
     {
@@ -8447,8 +8447,8 @@
       "canonical_path": "/en/article/2d-camera/",
       "status": "published",
       "diagram": "/images/diagrams/en/2d-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/2d-camera.md"
     },
     {
@@ -8463,8 +8463,8 @@
       "canonical_path": "/article/2d-compositing/",
       "status": "published",
       "diagram": "/images/diagrams/zh/2d-compositing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/2d-compositing.md"
     },
     {
@@ -8479,8 +8479,8 @@
       "canonical_path": "/en/article/2d-compositing/",
       "status": "published",
       "diagram": "/images/diagrams/en/2d-compositing.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/2d-compositing.md"
     },
     {
@@ -8495,8 +8495,8 @@
       "canonical_path": "/article/animation-lip-sync/",
       "status": "published",
       "diagram": "/images/diagrams/zh/animation-lip-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/2d/animation-lip-sync.md"
     },
     {
@@ -8511,8 +8511,8 @@
       "canonical_path": "/en/article/animation-lip-sync/",
       "status": "published",
       "diagram": "/images/diagrams/en/animation-lip-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/2d/animation-lip-sync.md"
     },
     {
@@ -8559,8 +8559,8 @@
       "canonical_path": "/article/loop-cycle/",
       "status": "published",
       "diagram": "/images/diagrams/zh/loop-cycle.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/loop-cycle.md"
     },
     {
@@ -8575,8 +8575,8 @@
       "canonical_path": "/en/article/loop-cycle/",
       "status": "published",
       "diagram": "/images/diagrams/en/loop-cycle.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/loop-cycle.md"
     },
     {
@@ -8591,8 +8591,8 @@
       "canonical_path": "/article/run-cycle/",
       "status": "published",
       "diagram": "/images/diagrams/zh/run-cycle.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/run-cycle.md"
     },
     {
@@ -8607,8 +8607,8 @@
       "canonical_path": "/en/article/run-cycle/",
       "status": "published",
       "diagram": "/images/diagrams/en/run-cycle.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/run-cycle.md"
     },
     {
@@ -8687,8 +8687,8 @@
       "canonical_path": "/article/layout/",
       "status": "published",
       "diagram": "/images/diagrams/zh/layout.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/layout.md"
     },
     {
@@ -8703,8 +8703,8 @@
       "canonical_path": "/en/article/layout/",
       "status": "published",
       "diagram": "/images/diagrams/en/layout.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/layout.md"
     },
     {
@@ -8719,8 +8719,8 @@
       "canonical_path": "/article/lighting-3d/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lighting-3d.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/lighting-3d.md"
     },
     {
@@ -8735,8 +8735,8 @@
       "canonical_path": "/en/article/lighting-3d/",
       "status": "published",
       "diagram": "/images/diagrams/en/lighting-3d.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/lighting-3d.md"
     },
     {
@@ -8751,8 +8751,8 @@
       "canonical_path": "/article/materials/",
       "status": "published",
       "diagram": "/images/diagrams/zh/materials.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/materials.md"
     },
     {
@@ -8767,8 +8767,8 @@
       "canonical_path": "/en/article/materials/",
       "status": "published",
       "diagram": "/images/diagrams/en/materials.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/materials.md"
     },
     {
@@ -8783,8 +8783,8 @@
       "canonical_path": "/article/modeling/",
       "status": "published",
       "diagram": "/images/diagrams/zh/modeling.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/modeling.md"
     },
     {
@@ -8799,8 +8799,8 @@
       "canonical_path": "/en/article/modeling/",
       "status": "published",
       "diagram": "/images/diagrams/en/modeling.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/modeling.md"
     },
     {
@@ -8815,8 +8815,8 @@
       "canonical_path": "/article/render/",
       "status": "published",
       "diagram": "/images/diagrams/zh/render.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/render.md"
     },
     {
@@ -8831,8 +8831,8 @@
       "canonical_path": "/en/article/render/",
       "status": "published",
       "diagram": "/images/diagrams/en/render.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/render.md"
     },
     {
@@ -9295,8 +9295,8 @@
       "canonical_path": "/article/mg-rhythm/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mg-rhythm.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/mg-rhythm.md"
     },
     {
@@ -9311,8 +9311,8 @@
       "canonical_path": "/en/article/mg-rhythm/",
       "status": "published",
       "diagram": "/images/diagrams/en/mg-rhythm.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/mg-rhythm.md"
     },
     {
@@ -9327,8 +9327,8 @@
       "canonical_path": "/article/mg-transition/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mg-transition.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/mg-transition.md"
     },
     {
@@ -9343,8 +9343,8 @@
       "canonical_path": "/en/article/mg-transition/",
       "status": "published",
       "diagram": "/images/diagrams/en/mg-transition.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/mg-transition.md"
     },
     {
@@ -9359,8 +9359,8 @@
       "canonical_path": "/article/mg-typography/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mg-typography.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/mg-typography.md"
     },
     {
@@ -9375,8 +9375,8 @@
       "canonical_path": "/en/article/mg-typography/",
       "status": "published",
       "diagram": "/images/diagrams/en/mg-typography.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/mg-typography.md"
     },
     {
@@ -9423,8 +9423,8 @@
       "canonical_path": "/article/asset-handoff/",
       "status": "published",
       "diagram": "/images/diagrams/zh/asset-handoff.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/asset-handoff.md"
     },
     {
@@ -9439,8 +9439,8 @@
       "canonical_path": "/en/article/asset-handoff/",
       "status": "published",
       "diagram": "/images/diagrams/en/asset-handoff.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/asset-handoff.md"
     },
     {
@@ -9487,8 +9487,8 @@
       "canonical_path": "/article/anticipation/",
       "status": "published",
       "diagram": "/images/diagrams/zh/anticipation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/anticipation.md"
     },
     {
@@ -9503,8 +9503,8 @@
       "canonical_path": "/en/article/anticipation/",
       "status": "published",
       "diagram": "/images/diagrams/en/anticipation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/anticipation.md"
     },
     {
@@ -9551,8 +9551,8 @@
       "canonical_path": "/article/armature/",
       "status": "published",
       "diagram": "/images/diagrams/zh/armature.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/armature.md"
     },
     {
@@ -9567,8 +9567,8 @@
       "canonical_path": "/en/article/armature/",
       "status": "published",
       "diagram": "/images/diagrams/en/armature.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/armature.md"
     },
     {
@@ -9615,8 +9615,8 @@
       "canonical_path": "/article/stop-motion-motion-blur/",
       "status": "published",
       "diagram": "/images/diagrams/zh/stop-motion-motion-blur.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/stop-motion-motion-blur.md"
     },
     {
@@ -9631,8 +9631,8 @@
       "canonical_path": "/en/article/stop-motion-motion-blur/",
       "status": "published",
       "diagram": "/images/diagrams/en/stop-motion-motion-blur.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/stop-motion-motion-blur.md"
     },
     {
@@ -9647,8 +9647,8 @@
       "canonical_path": "/article/stop-motion-set/",
       "status": "published",
       "diagram": "/images/diagrams/zh/stop-motion-set.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/zh/stop-motion-set.md"
     },
     {
@@ -9663,8 +9663,8 @@
       "canonical_path": "/en/article/stop-motion-set/",
       "status": "published",
       "diagram": "/images/diagrams/en/stop-motion-set.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "animation/en/stop-motion-set.md"
     },
     {
@@ -10223,8 +10223,8 @@
       "canonical_path": "/article/brand-film-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/brand-film-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/brand-film-template.md"
     },
     {
@@ -10239,8 +10239,8 @@
       "canonical_path": "/en/article/brand-film-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/brand-film-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/brand-film-template.md"
     },
     {
@@ -10671,8 +10671,8 @@
       "canonical_path": "/article/documentary-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/documentary-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/documentary-template.md"
     },
     {
@@ -10687,8 +10687,8 @@
       "canonical_path": "/en/article/documentary-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/documentary-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/documentary-template.md"
     },
     {
@@ -10799,8 +10799,8 @@
       "canonical_path": "/article/event-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/event-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/event-template.md"
     },
     {
@@ -10815,8 +10815,8 @@
       "canonical_path": "/en/article/event-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/event-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/event-template.md"
     },
     {
@@ -11151,8 +11151,8 @@
       "canonical_path": "/article/interview-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/interview-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/interview-template.md"
     },
     {
@@ -11167,8 +11167,8 @@
       "canonical_path": "/en/article/interview-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/interview-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/interview-template.md"
     },
     {
@@ -11343,8 +11343,8 @@
       "canonical_path": "/article/music-video-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/music-video-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/music-video-template.md"
     },
     {
@@ -11359,8 +11359,8 @@
       "canonical_path": "/en/article/music-video-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/music-video-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/music-video-template.md"
     },
     {
@@ -11439,8 +11439,8 @@
       "canonical_path": "/article/news-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/news-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/news-template.md"
     },
     {
@@ -11455,8 +11455,8 @@
       "canonical_path": "/en/article/news-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/news-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/news-template.md"
     },
     {
@@ -11503,8 +11503,8 @@
       "canonical_path": "/article/product-ad-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/product-ad-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/product-ad-template.md"
     },
     {
@@ -11519,8 +11519,8 @@
       "canonical_path": "/en/article/product-ad-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/product-ad-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/product-ad-template.md"
     },
     {
@@ -11695,8 +11695,8 @@
       "canonical_path": "/article/short-drama-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/short-drama-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/short-drama-template.md"
     },
     {
@@ -11711,8 +11711,8 @@
       "canonical_path": "/en/article/short-drama-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/short-drama-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/short-drama-template.md"
     },
     {
@@ -11887,8 +11887,8 @@
       "canonical_path": "/article/talking-head-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/talking-head-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/talking-head-template.md"
     },
     {
@@ -11903,8 +11903,8 @@
       "canonical_path": "/en/article/talking-head-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/talking-head-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/talking-head-template.md"
     },
     {
@@ -11983,8 +11983,8 @@
       "canonical_path": "/article/tutorial-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tutorial-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/tutorial-template.md"
     },
     {
@@ -11999,8 +11999,8 @@
       "canonical_path": "/en/article/tutorial-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/tutorial-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/tutorial-template.md"
     },
     {
@@ -12079,8 +12079,8 @@
       "canonical_path": "/article/vlog-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/vlog-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/vlog-template.md"
     },
     {
@@ -12095,8 +12095,8 @@
       "canonical_path": "/en/article/vlog-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/vlog-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/vlog-template.md"
     },
     {
@@ -12175,8 +12175,8 @@
       "canonical_path": "/article/wedding-template/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wedding-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/zh/wedding-template.md"
     },
     {
@@ -12191,8 +12191,8 @@
       "canonical_path": "/en/article/wedding-template/",
       "status": "published",
       "diagram": "/images/diagrams/en/wedding-template.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "formats/en/wedding-template.md"
     },
     {
@@ -12879,8 +12879,8 @@
       "canonical_path": "/article/audio-noise-fix/",
       "status": "published",
       "diagram": "/images/diagrams/zh/audio-noise-fix.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/audio-noise-fix.md"
     },
     {
@@ -12895,8 +12895,8 @@
       "canonical_path": "/en/article/audio-noise-fix/",
       "status": "published",
       "diagram": "/images/diagrams/en/audio-noise-fix.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/audio-noise-fix.md"
     },
     {
@@ -13711,8 +13711,8 @@
       "canonical_path": "/article/overheat-fix/",
       "status": "published",
       "diagram": "/images/diagrams/zh/overheat-fix.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/overheat-fix.md"
     },
     {
@@ -13727,8 +13727,8 @@
       "canonical_path": "/en/article/overheat-fix/",
       "status": "published",
       "diagram": "/images/diagrams/en/overheat-fix.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/overheat-fix.md"
     },
     {
@@ -13743,8 +13743,8 @@
       "canonical_path": "/article/rent-camera/",
       "status": "published",
       "diagram": "/images/diagrams/zh/rent-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/rent-camera.md"
     },
     {
@@ -13759,8 +13759,8 @@
       "canonical_path": "/en/article/rent-camera/",
       "status": "published",
       "diagram": "/images/diagrams/en/rent-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/rent-camera.md"
     },
     {
@@ -13839,8 +13839,8 @@
       "canonical_path": "/article/budget-contingency/",
       "status": "published",
       "diagram": "/images/diagrams/zh/budget-contingency.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/producing/budget-contingency.md"
     },
     {
@@ -13855,8 +13855,8 @@
       "canonical_path": "/en/article/budget-contingency/",
       "status": "published",
       "diagram": "/images/diagrams/en/budget-contingency.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/producing/budget-contingency.md"
     },
     {
@@ -13935,8 +13935,8 @@
       "canonical_path": "/article/casting/",
       "status": "published",
       "diagram": "/images/diagrams/zh/casting.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/producing/casting.md"
     },
     {
@@ -13951,8 +13951,8 @@
       "canonical_path": "/en/article/casting/",
       "status": "published",
       "diagram": "/images/diagrams/en/casting.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/producing/casting.md"
     },
     {
@@ -13967,8 +13967,8 @@
       "canonical_path": "/article/location-scout/",
       "status": "published",
       "diagram": "/images/diagrams/zh/location-scout.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/producing/location-scout.md"
     },
     {
@@ -13983,8 +13983,8 @@
       "canonical_path": "/en/article/location-scout/",
       "status": "published",
       "diagram": "/images/diagrams/en/location-scout.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/producing/location-scout.md"
     },
     {
@@ -13999,8 +13999,8 @@
       "canonical_path": "/article/stripboard/",
       "status": "published",
       "diagram": "/images/diagrams/zh/stripboard.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/producing/stripboard.md"
     },
     {
@@ -14015,8 +14015,8 @@
       "canonical_path": "/en/article/stripboard/",
       "status": "published",
       "diagram": "/images/diagrams/en/stripboard.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/producing/stripboard.md"
     },
     {
@@ -14031,8 +14031,8 @@
       "canonical_path": "/article/treatment/",
       "status": "published",
       "diagram": "/images/diagrams/zh/treatment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/treatment.md"
     },
     {
@@ -14047,8 +14047,8 @@
       "canonical_path": "/en/article/treatment/",
       "status": "published",
       "diagram": "/images/diagrams/en/treatment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/treatment.md"
     },
     {
@@ -14191,8 +14191,8 @@
       "canonical_path": "/article/color-checker/",
       "status": "published",
       "diagram": "/images/diagrams/zh/color-checker.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/color-checker.md"
     },
     {
@@ -14207,8 +14207,8 @@
       "canonical_path": "/en/article/color-checker/",
       "status": "published",
       "diagram": "/images/diagrams/en/color-checker.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/color-checker.md"
     },
     {
@@ -14223,8 +14223,8 @@
       "canonical_path": "/article/dual-system-sync/",
       "status": "published",
       "diagram": "/images/diagrams/zh/dual-system-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/dual-system-sync.md"
     },
     {
@@ -14239,8 +14239,8 @@
       "canonical_path": "/en/article/dual-system-sync/",
       "status": "published",
       "diagram": "/images/diagrams/en/dual-system-sync.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/dual-system-sync.md"
     },
     {
@@ -14255,8 +14255,8 @@
       "canonical_path": "/article/export-h264/",
       "status": "published",
       "diagram": "/images/diagrams/zh/export-h264.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/export-h264.md"
     },
     {
@@ -14271,8 +14271,8 @@
       "canonical_path": "/en/article/export-h264/",
       "status": "published",
       "diagram": "/images/diagrams/en/export-h264.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/export-h264.md"
     },
     {
@@ -14287,8 +14287,8 @@
       "canonical_path": "/article/export-prores/",
       "status": "published",
       "diagram": "/images/diagrams/zh/export-prores.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/export-prores.md"
     },
     {
@@ -14303,8 +14303,8 @@
       "canonical_path": "/en/article/export-prores/",
       "status": "published",
       "diagram": "/images/diagrams/en/export-prores.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/export-prores.md"
     },
     {
@@ -14319,8 +14319,8 @@
       "canonical_path": "/article/exposure-check/",
       "status": "published",
       "diagram": "/images/diagrams/zh/exposure-check.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/exposure-check.md"
     },
     {
@@ -14335,8 +14335,8 @@
       "canonical_path": "/en/article/exposure-check/",
       "status": "published",
       "diagram": "/images/diagrams/en/exposure-check.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/exposure-check.md"
     },
     {
@@ -14351,8 +14351,8 @@
       "canonical_path": "/article/follow-focus-practice/",
       "status": "published",
       "diagram": "/images/diagrams/zh/follow-focus-practice.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/follow-focus-practice.md"
     },
     {
@@ -14367,8 +14367,8 @@
       "canonical_path": "/en/article/follow-focus-practice/",
       "status": "published",
       "diagram": "/images/diagrams/en/follow-focus-practice.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/follow-focus-practice.md"
     },
     {
@@ -14415,8 +14415,8 @@
       "canonical_path": "/article/handheld-brace/",
       "status": "published",
       "diagram": "/images/diagrams/zh/handheld-brace.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/handheld-brace.md"
     },
     {
@@ -14431,8 +14431,8 @@
       "canonical_path": "/en/article/handheld-brace/",
       "status": "published",
       "diagram": "/images/diagrams/en/handheld-brace.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/handheld-brace.md"
     },
     {
@@ -14447,8 +14447,8 @@
       "canonical_path": "/article/lav-hidden/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lav-hidden.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/lav-hidden.md"
     },
     {
@@ -14463,8 +14463,8 @@
       "canonical_path": "/en/article/lav-hidden/",
       "status": "published",
       "diagram": "/images/diagrams/en/lav-hidden.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/lav-hidden.md"
     },
     {
@@ -14479,8 +14479,8 @@
       "canonical_path": "/article/lighting-one-light/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lighting-one-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/lighting-one-light.md"
     },
     {
@@ -14495,8 +14495,8 @@
       "canonical_path": "/en/article/lighting-one-light/",
       "status": "published",
       "diagram": "/images/diagrams/en/lighting-one-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/lighting-one-light.md"
     },
     {
@@ -14511,8 +14511,8 @@
       "canonical_path": "/article/lighting-window/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lighting-window.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/lighting-window.md"
     },
     {
@@ -14527,8 +14527,8 @@
       "canonical_path": "/en/article/lighting-window/",
       "status": "published",
       "diagram": "/images/diagrams/en/lighting-window.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/lighting-window.md"
     },
     {
@@ -14543,8 +14543,8 @@
       "canonical_path": "/article/nd-calculate/",
       "status": "published",
       "diagram": "/images/diagrams/zh/nd-calculate.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/nd-calculate.md"
     },
     {
@@ -14559,8 +14559,8 @@
       "canonical_path": "/en/article/nd-calculate/",
       "status": "published",
       "diagram": "/images/diagrams/en/nd-calculate.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/nd-calculate.md"
     },
     {
@@ -14607,8 +14607,8 @@
       "canonical_path": "/article/proxy-create/",
       "status": "published",
       "diagram": "/images/diagrams/zh/proxy-create.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/proxy-create.md"
     },
     {
@@ -14623,8 +14623,8 @@
       "canonical_path": "/en/article/proxy-create/",
       "status": "published",
       "diagram": "/images/diagrams/en/proxy-create.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/proxy-create.md"
     },
     {
@@ -14639,8 +14639,8 @@
       "canonical_path": "/article/restore-test/",
       "status": "published",
       "diagram": "/images/diagrams/zh/restore-test.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/restore-test.md"
     },
     {
@@ -14655,8 +14655,8 @@
       "canonical_path": "/en/article/restore-test/",
       "status": "published",
       "diagram": "/images/diagrams/en/restore-test.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/restore-test.md"
     },
     {
@@ -14671,8 +14671,8 @@
       "canonical_path": "/article/room-tone-record/",
       "status": "published",
       "diagram": "/images/diagrams/zh/room-tone-record.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/room-tone-record.md"
     },
     {
@@ -14687,8 +14687,8 @@
       "canonical_path": "/en/article/room-tone-record/",
       "status": "published",
       "diagram": "/images/diagrams/en/room-tone-record.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/room-tone-record.md"
     },
     {
@@ -14735,8 +14735,8 @@
       "canonical_path": "/article/slider-shot/",
       "status": "published",
       "diagram": "/images/diagrams/zh/slider-shot.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/slider-shot.md"
     },
     {
@@ -14751,8 +14751,8 @@
       "canonical_path": "/en/article/slider-shot/",
       "status": "published",
       "diagram": "/images/diagrams/en/slider-shot.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/slider-shot.md"
     },
     {
@@ -14767,8 +14767,8 @@
       "canonical_path": "/article/subtitle-srt/",
       "status": "published",
       "diagram": "/images/diagrams/zh/subtitle-srt.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/subtitle-srt.md"
     },
     {
@@ -14783,8 +14783,8 @@
       "canonical_path": "/en/article/subtitle-srt/",
       "status": "published",
       "diagram": "/images/diagrams/en/subtitle-srt.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/subtitle-srt.md"
     },
     {
@@ -14799,8 +14799,8 @@
       "canonical_path": "/article/sync-multicam/",
       "status": "published",
       "diagram": "/images/diagrams/zh/sync-multicam.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/sync-multicam.md"
     },
     {
@@ -14815,8 +14815,8 @@
       "canonical_path": "/en/article/sync-multicam/",
       "status": "published",
       "diagram": "/images/diagrams/en/sync-multicam.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/sync-multicam.md"
     },
     {
@@ -15823,8 +15823,8 @@
       "canonical_path": "/article/scope-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/scope-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/scope-monitor.md"
     },
     {
@@ -15839,8 +15839,8 @@
       "canonical_path": "/en/article/scope-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/en/scope-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/scope-monitor.md"
     },
     {
@@ -15983,8 +15983,8 @@
       "canonical_path": "/article/ssd-raid/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ssd-raid.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/ssd-raid.md"
     },
     {
@@ -15999,8 +15999,8 @@
       "canonical_path": "/en/article/ssd-raid/",
       "status": "published",
       "diagram": "/images/diagrams/en/ssd-raid.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/ssd-raid.md"
     },
     {
@@ -16303,8 +16303,8 @@
       "canonical_path": "/article/aspect-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/aspect-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/aspect-calculator.md"
     },
     {
@@ -16319,8 +16319,8 @@
       "canonical_path": "/en/article/aspect-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/aspect-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/aspect-calculator.md"
     },
     {
@@ -16335,8 +16335,8 @@
       "canonical_path": "/article/bitrate-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/bitrate-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/bitrate-calculator.md"
     },
     {
@@ -16351,8 +16351,8 @@
       "canonical_path": "/en/article/bitrate-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/bitrate-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/bitrate-calculator.md"
     },
     {
@@ -16367,8 +16367,8 @@
       "canonical_path": "/article/budget-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/budget-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/budget-calculator.md"
     },
     {
@@ -16383,8 +16383,8 @@
       "canonical_path": "/en/article/budget-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/budget-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/budget-calculator.md"
     },
     {
@@ -16399,8 +16399,8 @@
       "canonical_path": "/article/dof-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/dof-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/dof-calculator.md"
     },
     {
@@ -16415,8 +16415,8 @@
       "canonical_path": "/en/article/dof-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/dof-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/dof-calculator.md"
     },
     {
@@ -16431,8 +16431,8 @@
       "canonical_path": "/article/nd-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/nd-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/nd-calculator.md"
     },
     {
@@ -16447,8 +16447,8 @@
       "canonical_path": "/en/article/nd-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/nd-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/nd-calculator.md"
     },
     {
@@ -16463,8 +16463,8 @@
       "canonical_path": "/article/storage-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/zh/storage-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/storage-calculator.md"
     },
     {
@@ -16479,8 +16479,8 @@
       "canonical_path": "/en/article/storage-calculator/",
       "status": "published",
       "diagram": "/images/diagrams/en/storage-calculator.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/storage-calculator.md"
     },
     {
@@ -16495,8 +16495,8 @@
       "canonical_path": "/article/subtitle-cps/",
       "status": "published",
       "diagram": "/images/diagrams/zh/subtitle-cps.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/zh/subtitle-cps.md"
     },
     {
@@ -16511,8 +16511,8 @@
       "canonical_path": "/en/article/subtitle-cps/",
       "status": "published",
       "diagram": "/images/diagrams/en/subtitle-cps.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "tools/en/subtitle-cps.md"
     },
     {
@@ -16911,8 +16911,8 @@
       "canonical_path": "/article/ai-label-law/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ai-label-law.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/ai-label-law.md"
     },
     {
@@ -16927,8 +16927,8 @@
       "canonical_path": "/en/article/ai-label-law/",
       "status": "published",
       "diagram": "/images/diagrams/en/ai-label-law.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/ai-label-law.md"
     },
     {
@@ -16975,8 +16975,8 @@
       "canonical_path": "/article/insurance-equipment/",
       "status": "published",
       "diagram": "/images/diagrams/zh/insurance-equipment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/insurance-equipment.md"
     },
     {
@@ -16991,8 +16991,8 @@
       "canonical_path": "/en/article/insurance-equipment/",
       "status": "published",
       "diagram": "/images/diagrams/en/insurance-equipment.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/insurance-equipment.md"
     },
     {
@@ -17103,7 +17103,7 @@
       "canonical_path": "/article/media-literacy/",
       "status": "published",
       "diagram": "/images/diagrams/zh/media-literacy.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/zh/literacy/media-literacy.md"
     },
@@ -17119,7 +17119,7 @@
       "canonical_path": "/en/article/media-literacy/",
       "status": "published",
       "diagram": "/images/diagrams/en/media-literacy.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/en/literacy/media-literacy.md"
     },
@@ -17135,7 +17135,7 @@
       "canonical_path": "/article/copyright/",
       "status": "published",
       "diagram": "/images/diagrams/zh/copyright.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "9",
       "file": "context/zh/rights/copyright.md"
     },
@@ -17151,7 +17151,7 @@
       "canonical_path": "/en/article/copyright/",
       "status": "published",
       "diagram": "/images/diagrams/en/copyright.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "9",
       "file": "context/en/rights/copyright.md"
     },
@@ -17167,8 +17167,8 @@
       "canonical_path": "/article/screen-size/",
       "status": "published",
       "diagram": "/images/diagrams/zh/screen-size.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/viewing/screen-size.md"
     },
     {
@@ -17183,8 +17183,8 @@
       "canonical_path": "/en/article/screen-size/",
       "status": "published",
       "diagram": "/images/diagrams/en/screen-size.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/viewing/screen-size.md"
     },
     {
@@ -17327,8 +17327,8 @@
       "canonical_path": "/article/16mm/",
       "status": "published",
       "diagram": "/images/diagrams/zh/16mm.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/16mm.md"
     },
     {
@@ -17343,8 +17343,8 @@
       "canonical_path": "/en/article/16mm/",
       "status": "published",
       "diagram": "/images/diagrams/en/16mm.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/16mm.md"
     },
     {
@@ -17391,8 +17391,8 @@
       "canonical_path": "/article/camera-obscura/",
       "status": "published",
       "diagram": "/images/diagrams/zh/camera-obscura.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/camera-obscura.md"
     },
     {
@@ -17407,8 +17407,8 @@
       "canonical_path": "/en/article/camera-obscura/",
       "status": "published",
       "diagram": "/images/diagrams/en/camera-obscura.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/camera-obscura.md"
     },
     {
@@ -17423,8 +17423,8 @@
       "canonical_path": "/article/digital-cinema/",
       "status": "published",
       "diagram": "/images/diagrams/zh/digital-cinema.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/digital-cinema.md"
     },
     {
@@ -17439,8 +17439,8 @@
       "canonical_path": "/en/article/digital-cinema/",
       "status": "published",
       "diagram": "/images/diagrams/en/digital-cinema.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/digital-cinema.md"
     },
     {
@@ -17455,8 +17455,8 @@
       "canonical_path": "/article/dslr-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/dslr-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/dslr-video.md"
     },
     {
@@ -17471,8 +17471,8 @@
       "canonical_path": "/en/article/dslr-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/dslr-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/dslr-video.md"
     },
     {
@@ -17487,8 +17487,8 @@
       "canonical_path": "/article/edison-kinetoscope/",
       "status": "published",
       "diagram": "/images/diagrams/zh/edison-kinetoscope.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/edison-kinetoscope.md"
     },
     {
@@ -17503,8 +17503,8 @@
       "canonical_path": "/en/article/edison-kinetoscope/",
       "status": "published",
       "diagram": "/images/diagrams/en/edison-kinetoscope.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/edison-kinetoscope.md"
     },
     {
@@ -17583,8 +17583,8 @@
       "canonical_path": "/article/lumiere/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lumiere.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/lumiere.md"
     },
     {
@@ -17599,8 +17599,8 @@
       "canonical_path": "/en/article/lumiere/",
       "status": "published",
       "diagram": "/images/diagrams/en/lumiere.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/lumiere.md"
     },
     {
@@ -17615,8 +17615,8 @@
       "canonical_path": "/article/montage/",
       "status": "published",
       "diagram": "/images/diagrams/zh/montage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/montage.md"
     },
     {
@@ -17631,8 +17631,8 @@
       "canonical_path": "/en/article/montage/",
       "status": "published",
       "diagram": "/images/diagrams/en/montage.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/montage.md"
     },
     {
@@ -17647,8 +17647,8 @@
       "canonical_path": "/article/muybridge/",
       "status": "published",
       "diagram": "/images/diagrams/zh/muybridge.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/muybridge.md"
     },
     {
@@ -17663,8 +17663,8 @@
       "canonical_path": "/en/article/muybridge/",
       "status": "published",
       "diagram": "/images/diagrams/en/muybridge.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/muybridge.md"
     },
     {
@@ -17711,8 +17711,8 @@
       "canonical_path": "/article/smartphone-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/smartphone-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/smartphone-video.md"
     },
     {
@@ -17727,8 +17727,8 @@
       "canonical_path": "/en/article/smartphone-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/smartphone-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/smartphone-video.md"
     },
     {
@@ -17775,8 +17775,8 @@
       "canonical_path": "/article/streaming/",
       "status": "published",
       "diagram": "/images/diagrams/zh/streaming.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/streaming.md"
     },
     {
@@ -17791,8 +17791,8 @@
       "canonical_path": "/en/article/streaming/",
       "status": "published",
       "diagram": "/images/diagrams/en/streaming.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/streaming.md"
     },
     {
@@ -17807,8 +17807,8 @@
       "canonical_path": "/article/technicolor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/technicolor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/technicolor.md"
     },
     {
@@ -17823,8 +17823,8 @@
       "canonical_path": "/en/article/technicolor/",
       "status": "published",
       "diagram": "/images/diagrams/en/technicolor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/technicolor.md"
     },
     {
@@ -17839,8 +17839,8 @@
       "canonical_path": "/article/vfx-history/",
       "status": "published",
       "diagram": "/images/diagrams/zh/vfx-history.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/vfx-history.md"
     },
     {
@@ -17855,8 +17855,8 @@
       "canonical_path": "/en/article/vfx-history/",
       "status": "published",
       "diagram": "/images/diagrams/en/vfx-history.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/vfx-history.md"
     },
     {
@@ -17871,8 +17871,8 @@
       "canonical_path": "/article/video-tape/",
       "status": "published",
       "diagram": "/images/diagrams/zh/video-tape.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/video-tape.md"
     },
     {
@@ -17887,8 +17887,8 @@
       "canonical_path": "/en/article/video-tape/",
       "status": "published",
       "diagram": "/images/diagrams/en/video-tape.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/video-tape.md"
     },
     {
@@ -17903,8 +17903,8 @@
       "canonical_path": "/article/accessibility-caption/",
       "status": "published",
       "diagram": "/images/diagrams/zh/accessibility-caption.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/accessibility-caption.md"
     },
     {
@@ -17919,8 +17919,8 @@
       "canonical_path": "/en/article/accessibility-caption/",
       "status": "published",
       "diagram": "/images/diagrams/en/accessibility-caption.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/accessibility-caption.md"
     },
     {
@@ -17935,8 +17935,8 @@
       "canonical_path": "/article/data-security/",
       "status": "published",
       "diagram": "/images/diagrams/zh/data-security.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/data-security.md"
     },
     {
@@ -17951,8 +17951,8 @@
       "canonical_path": "/en/article/data-security/",
       "status": "published",
       "diagram": "/images/diagrams/en/data-security.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/data-security.md"
     },
     {
@@ -17967,7 +17967,7 @@
       "canonical_path": "/article/documentary-ethics/",
       "status": "published",
       "diagram": "/images/diagrams/zh/documentary-ethics.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/zh/documentary-ethics.md"
     },
@@ -17983,7 +17983,7 @@
       "canonical_path": "/en/article/documentary-ethics/",
       "status": "published",
       "diagram": "/images/diagrams/en/documentary-ethics.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/en/documentary-ethics.md"
     },
@@ -17999,8 +17999,8 @@
       "canonical_path": "/article/location-release/",
       "status": "published",
       "diagram": "/images/diagrams/zh/location-release.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/location-release.md"
     },
     {
@@ -18015,8 +18015,8 @@
       "canonical_path": "/en/article/location-release/",
       "status": "published",
       "diagram": "/images/diagrams/en/location-release.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/location-release.md"
     },
     {
@@ -18031,7 +18031,7 @@
       "canonical_path": "/article/privacy-blur/",
       "status": "published",
       "diagram": "/images/diagrams/zh/privacy-blur.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "7",
       "file": "context/zh/privacy-blur.md"
     },
@@ -18047,7 +18047,7 @@
       "canonical_path": "/en/article/privacy-blur/",
       "status": "published",
       "diagram": "/images/diagrams/en/privacy-blur.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "7",
       "file": "context/en/privacy-blur.md"
     },
@@ -18063,8 +18063,8 @@
       "canonical_path": "/article/algorithm-feed/",
       "status": "published",
       "diagram": "/images/diagrams/zh/algorithm-feed.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/algorithm-feed.md"
     },
     {
@@ -18079,8 +18079,8 @@
       "canonical_path": "/en/article/algorithm-feed/",
       "status": "published",
       "diagram": "/images/diagrams/en/algorithm-feed.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/algorithm-feed.md"
     },
     {
@@ -18095,8 +18095,8 @@
       "canonical_path": "/article/clickbait/",
       "status": "published",
       "diagram": "/images/diagrams/zh/clickbait.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/clickbait.md"
     },
     {
@@ -18111,8 +18111,8 @@
       "canonical_path": "/en/article/clickbait/",
       "status": "published",
       "diagram": "/images/diagrams/en/clickbait.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/clickbait.md"
     },
     {
@@ -18159,8 +18159,8 @@
       "canonical_path": "/article/edit-manipulation/",
       "status": "published",
       "diagram": "/images/diagrams/zh/edit-manipulation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/edit-manipulation.md"
     },
     {
@@ -18175,8 +18175,8 @@
       "canonical_path": "/en/article/edit-manipulation/",
       "status": "published",
       "diagram": "/images/diagrams/en/edit-manipulation.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/edit-manipulation.md"
     },
     {
@@ -18255,8 +18255,8 @@
       "canonical_path": "/article/news-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/news-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/news-video.md"
     },
     {
@@ -18271,8 +18271,8 @@
       "canonical_path": "/en/article/news-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/news-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/news-video.md"
     },
     {
@@ -18287,8 +18287,8 @@
       "canonical_path": "/article/platform-rules/",
       "status": "published",
       "diagram": "/images/diagrams/zh/platform-rules.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/platform-rules.md"
     },
     {
@@ -18303,8 +18303,8 @@
       "canonical_path": "/en/article/platform-rules/",
       "status": "published",
       "diagram": "/images/diagrams/en/platform-rules.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/platform-rules.md"
     },
     {
@@ -18319,7 +18319,7 @@
       "canonical_path": "/article/source-check/",
       "status": "published",
       "diagram": "/images/diagrams/zh/source-check.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/zh/source-check.md"
     },
@@ -18335,7 +18335,7 @@
       "canonical_path": "/en/article/source-check/",
       "status": "published",
       "diagram": "/images/diagrams/en/source-check.svg",
-      "depth": "",
+      "depth": "deep",
       "deep_minutes": "8",
       "file": "context/en/source-check.md"
     },
@@ -18351,8 +18351,8 @@
       "canonical_path": "/article/sponsorship-disclosure/",
       "status": "published",
       "diagram": "/images/diagrams/zh/sponsorship-disclosure.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/sponsorship-disclosure.md"
     },
     {
@@ -18367,8 +18367,8 @@
       "canonical_path": "/en/article/sponsorship-disclosure/",
       "status": "published",
       "diagram": "/images/diagrams/en/sponsorship-disclosure.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/sponsorship-disclosure.md"
     },
     {
@@ -18383,8 +18383,8 @@
       "canonical_path": "/article/statistics-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/statistics-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/zh/statistics-video.md"
     },
     {
@@ -18399,8 +18399,8 @@
       "canonical_path": "/en/article/statistics-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/statistics-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "9",
       "file": "context/en/statistics-video.md"
     }
   ]

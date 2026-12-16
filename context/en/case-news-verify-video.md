@@ -78,6 +78,16 @@ Conditions: 60 seconds, 90 minutes, 2 facts, 3 sources each. Recalc: 60 seconds 
 ## Same-site next reads
 <a href="../case-crowdfunded-doc/">Case breakdown: budget and rights ledger for a crowdfunded documentary short</a> · <a href="../case-community-oral-history/">Case breakdown: 4 releases and archive handoff for a community oral-history short</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 60-second news short within 90 minutes (confirm by: Three-source sheet and clip time log) |
+| Equipment and setting | List 2 key facts and find 3 independent sources  |
+| Observed result | Two key facts have 3 independent sources each, 6 notes total |
+| Failure condition | Symptom: Subtitle misspells a name; Cause: Only one spelling source was checked; Fix: Verify against an official document or the person's own account. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

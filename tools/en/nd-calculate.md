@@ -26,6 +26,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.calculator.nd-calculator, tools.capability.nd-gel, shoot.camera.axis-line]
 verified: 2026-11-23
 source_kind: sourced
@@ -34,6 +36,7 @@ sources:
 - S29
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>ND calculation fixes shutter and aperture first, then counts stops; guessing the filter is dark nine times out of ten.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Set 1/50 and f/2.8." and "Meter ambient EV with a meter or the"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-nd-calculate-deep-check">
+  <img src="/images/diagrams/en/tools-nd-calculate-check-en.svg" width="1280" height="720" alt="ND Calculation: Wide Open in Daylight three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set 1/50 and f/2; Meter ambient EV with a meter or the camera. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Recompute: lock 1/50 at f/2.8, measure each ND with 5 minutes of testing, record
 <a href="../../assets/templates/nd-calculate-record.en.md" download>Download the ND Calculation: Wide Open in Daylight work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "ND Calculation: Wide Open in Daylight", these three moves make it worse", with "Set 1/50 and f/2.8." as the first action and "Shutter 1/50 and aperture f/2.8 are locked first." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Set 1/50 and f/2.8.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

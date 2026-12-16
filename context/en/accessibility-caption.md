@@ -28,6 +28,8 @@ sources:
 - S39
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.ai-label-law, context.history.ai-video-history, formats.documentary.documentary-template]
 test_context: 'Review setup: Windows 11 + Chrome; checked against public films, scripts
   and platform pages; not frame-by-frame testing.'
@@ -36,6 +38,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Accessible captions need contrast, placement off the subject and readable speed. White with a black edge or translucent box; no thin or low-contrast gray. Two lines max on mobile, timing at roughly 12–15 characters per second.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -44,6 +47,10 @@ source_kind: sourced
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-accessibility-caption-deep-check">
+  <img src="/images/diagrams/en/context-accessibility-caption-check-en.svg" width="1280" height="720" alt="Accessible Captions: Let People Who Cannot Hear Follow three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Label speakers and name them when voices…; Write key sounds as [door slam]. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -119,6 +126,14 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 <a href="../../assets/templates/accessibility-caption-record.en.md" download>Download the Accessible Captions: Let People Who Cannot Hear Follow work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Auto captions do not go live unchecked.", with "Label speakers and name them when voices change." as the first action and "[ ] Speaker labels appear when voices change" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Speaker labels appear when voices change" and note the date, conditions and observed result while running "Label speakers and name them when voices change.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

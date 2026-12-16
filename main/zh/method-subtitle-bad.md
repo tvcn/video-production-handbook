@@ -24,11 +24,14 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-thumbnail-weak, main.method.method-title-boring, context.history.16mm]
 source_kind: experience
 test_context: "本文为字幕修复方法；示例时间码、25 帧、行宽、位置和字数均为教学设定，不冒充平台统一字幕规范，也未做软件性能或设备实测。"
 known_failures: "变帧率、起始时间偏移、代理、软件版本和播放器渲染会造成不同结果；自动识别会误写专名数字，导出也可能覆盖或叠加旧字幕，必须按目标文件回放。"
 ---
+<!-- DEEP_DIVE_START -->
 <p>字幕难读或错误，不要先描粗字体。先确认<strong>时间基准</strong>：序列帧率、时间轴起点、原素材起点和导出起点是否一致；随后处理<strong>语义断行、专名、数字、遮挡</strong>，最后删除旧字幕层并重新导入。所有参数与案例均为教学设定。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -38,6 +41,10 @@ known_failures: "变帧率、起始时间偏移、代理、软件版本和播放
   <figcaption>看上方的时间基准、中间的语义断行与画面遮挡、下方的重新导入回放；据此定位字幕错误属于时间轴、文本、排版还是导出，不靠缩小字号掩盖。TVCN 原创示意，非实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-subtitle-bad-deep-check">
+  <img src="/images/diagrams/zh/main-method-subtitle-bad-check-zh.svg" width="1280" height="720" alt="字幕难读 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**记录基准；**检查漂移。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -134,6 +141,16 @@ known_failures: "变帧率、起始时间偏移、代理、软件版本和播放
 - 经验来自 4 个项目复盘，只覆盖字幕时间、文本、排版和导入，不含自动识别准确率测试。
 - 平台界面与无障碍要求会变化，以当前目标播放器和交付规范验收，不套用统一字数上限。
 - 自动字幕不能替代人工校对；涉及法律、医疗或财务文本时应另找专业人员核实。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 序列帧率已知（确认方式：项目设置） |
+| 设备与环境 | **记录基准 |
+| 观测结果 | 序列、素材和导出的时间基准已记录。 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [SRT 字幕：编码、时间轴、标点](https://tools.tvcn.org/article/subtitle-srt/)，横向读 [只有手机](https://tvcn.org/article/method-phone-only/)。

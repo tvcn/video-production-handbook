@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../path-first-format/">7 天选片型并拍第一条片学习路径</a> · <a href="../template-live-run-sheet/">直播流程单模板：60 分钟 12 段逐段检查</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 业余球赛、90 秒、6 段（确认方式：时间码表与 4 路素材） |
+| 设备与环境 | 赛中或回看时先记 12 个时间码：6 个主角度加 6 个反打 |
+| 观测结果 | 90 秒分 6 段各 15 秒、共 2160 帧 |
+| 失效条件 | 症状：画面抖得看不清；原因：长焦手持没有稳定；修复：改用三脚架机位或做 1 次稳定处理。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

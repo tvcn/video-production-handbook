@@ -31,9 +31,12 @@ sources:
 test_context: 桌面条文复核：中国大陆《人工智能生成合成内容标识办法》与欧盟 AI Act 第 50 条官方页面，均访问于 2026-11-28；另按流程检查目标平台地区版规则。未做文件取证实验，不构成法律意见。
 known_failures: 平台界面和地区版规则会变化；工具导出的元数据可能被剪辑或转码移除；AI Act 角色、例外与过渡安排需个案判断；新闻、广告、金融、医疗及跨境场景需专业复核。
 verified: 2026-11-28
+depth: deep
+deep_minutes: 9
 related: [context.history.ai-video-history, context.literacy.algorithm-feed, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -42,6 +45,10 @@ source_kind: sourced
   <figcaption>看哪里：三层标识是否各有证据，右侧地区分支是否对应实际发布地；技术标识不等于可见披露，平台勾选也不证明元数据保留。据此做什么：按地区和生效日补齐证据并交专业复核。图中为 TVCN 原创流程示意，不是法律文本。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-ai-label-law-deep-check">
+  <img src="/images/diagrams/zh/context-ai-label-law-check-zh.svg" width="1280" height="720" alt="AI 内容标识：技术标识、平台披露与地区法律 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**建立地区矩阵**；**锁定法律版本**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 

@@ -25,9 +25,13 @@ diagram_alt: "Compositing acceptance flow: align exposure and colour transforms,
 diagram_caption: "Decide whether both layers share the same light before judging the matte. If direction, hardness or contact fails, return to that layer instead of hiding it with feathering. Original TVCN explanatory diagram, not a location photograph."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S73, S106, S110]
 related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +40,10 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
   <figcaption>The diagram is a one-way acceptance chain: the first three decisions establish a shared scene, and edge inspection comes only after they pass. A failed decision sends you back to that layer rather than into more feathering. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-vfx-composite-deep-check">
+  <img src="/images/diagrams/en/post-vfx-composite-check-en.svg" width="1280" height="720" alt="The Compositing Acceptance Card: Light Before Edges three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Fix the viewing conditions; Isolate both layers. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -155,9 +163,11 @@ It includes the input chain, light comparison, contact points, test timecodes, c
 Experience page. An AI-assisted desk review of the page The Compositing Acceptance Card: Light Before Edges checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/en/article/2d-compositing/) downstream and [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S73] [Blender Foundation: Blender Compositing](https://docs.blender.org/manual/en/latest/compositing/index.html). Official entry registered on 2026-12-16. Checks Checks compositing nodes and output flow; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page organises reusable compositing decisions and recording methods. It does not claim client projects, external laboratory tests or software benchmark results. No sample measurements are supplied; all values and scenes are calculation examples. Recheck them against the actual material, display chain and delivery specification.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

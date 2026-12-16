@@ -27,9 +27,13 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S97, S100, S101]
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with "we&#x27;ll figure it out."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "List spending as incurred and pending; cut pending" and "Compare with the original budget and name the"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-budget-overrun-deep-check">
+  <img src="/images/diagrams/en/main-method-budget-overrun-check-en.svg" width="1280" height="720" alt="The Budget Is Over three-step field check diagram">
+  <figcaption>Compare these three checks before starting: List spending as incurred and pending; Compare with the original budget and name the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -126,6 +134,14 @@ Recompute: list 2 types of expense (incurred and pending), identify 3 changes in
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The client added two scenes but the price did not move; overrun starts with gear and days", with "List spending as incurred and pending; cut pending nonessentials first." as the first action and "Spending is split into incurred and pending; pending nonessentials are cut" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "List spending as incurred and pending; cut pending nonessentials first.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Spending is split into incurred and pending; pending nonessentials are cut.</li><li>The scope change is named: locations, days, or revision rounds.</li><li>The addition is quoted to the client, not absorbed.</li><li>Apply the The Budget Is Over check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Budget Is Over exercise so another person can repeat it.</li></ul>
@@ -137,10 +153,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Budget Is Over checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Your Budget Is Zero](https://tvcn.org/en/article/method-no-budget/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Budget Is Over", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

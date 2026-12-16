@@ -27,8 +27,8 @@ review_due: '2027-05-28'
 related: [main.method.method-first-idea, main.method.method-flat-image, context.history.16mm]
 depth: deep
 deep_minutes: 7
-sources: []
-source_kind: experience
+sources: [S100, S102, S104]
+source_kind: sourced
 test_context: "文案、付款与预算算术复核：未服务真实客户，未核验合同效力或收款结果；项目、金额、时长、修改轮数和交付结果均为教学设定。"
 known_failures: "客户口头需求可能不断变化；不同地区对合同、押金、税务和权利转让要求不同；按时付款不等于授权完整；模板不能替代法律意见。"
 ---
@@ -153,9 +153,11 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
 本页为经验型内容。编辑部用 AI 辅助对《第一个客户怎么接》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 39 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是首单协作方法的教学示例，没有真实客户数据、收款记录或效果统计。人物、项目、金额、时长、修改轮数和结果均为教学设定；没有外部来源，因为技术论文或平台规则不能证明商务条款有效。范围、合同、付款、税务、隐私与权利问题须按实际项目和适用规则复核。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

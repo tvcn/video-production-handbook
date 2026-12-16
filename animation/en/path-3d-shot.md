@@ -78,6 +78,16 @@ Conditions: 5 seconds, 24fps, 1 shot, 3 materials, 2 lights. Recalc: 5 seconds x
 ## Same-site next reads
 <a href="../template-animatic-sheet/">Animatic sheet: a 6-shot rhythm check template</a> · <a href="../template-rig-checklist/">Rig handoff checklist: a 3-bone-chain test template</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One person, 5 days, 5 seconds, 1 shot (confirm by: One stage per calendar day) |
+| Equipment and setting | Day 1: block three main objects and one camera w |
+| Observed result | Five days cover five stages with five stage files |
+| Failure condition | Symptom: Blockout proportions look top-heavy; Cause: Objects were scaled without real units; Fix: Rescale in meters and check camera height. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

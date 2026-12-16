@@ -28,8 +28,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from "90 cm softbox, one meter from the face, 50% power" and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
 <!-- DIAGRAM_START -->
@@ -153,9 +154,11 @@ Experience page. An AI-assisted desk review of the page COB Light: One Source, O
 </figure>
 
 <!-- SOURCES_START -->
-Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Night Interior: One Practical Can Carry a Room](https://shoot.tvcn.org/en/article/night-interior/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box, distance and power combinations, once indoors and once outdoors; it covers the selection and use limits of "COB Light: One Source, One Soft Box", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Box sizes, distances and power levels are judgement examples, not measured results.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

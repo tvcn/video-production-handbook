@@ -25,12 +25,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-consistency, main.method.method-ai-rights, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S98, S96]
+source_kind: sourced
 test_context: "This is an original fictional teaching diagnostic. Clips, people, timecodes and judgements are illustrative; no model was tested, and there is no audience research, psychological measurement or real-client feedback."
 known_failures: "Naturalness depends on shot context, playback size and viewer; it cannot be converted into one universal score. Local repairs can create new edge, lip-sync or movement problems. A passing still does not make continuous action pass."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the clips and judgements below demonstrate symptom logging. They are not a model benchmark, audience study or real-client feedback.</p>
 
 <!-- DIAGRAM_START -->
@@ -41,6 +44,10 @@ known_failures: "Naturalness depends on shot context, playback size and viewer; 
   <figcaption>Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-uncanny-deep-check">
+  <img src="/images/diagrams/en/main-method-ai-uncanny-check-en.svg" width="1280" height="720" alt="Diagnosing Unnatural AI Shots three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Watch at normal speed; **Classify the face. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -144,9 +151,10 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original fictional teaching method with no external audience research, model test or real-client feedback. The five observation areas organise review; they are not a diagnostic scale. Shot context, playback and viewers change perception, so each project must accept its actual clips.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

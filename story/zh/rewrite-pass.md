@@ -24,6 +24,8 @@ authors:
 - TVCN 故事组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.scene-description, story.story.scene-sequence, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S42
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <p>别用解释补漏洞；解释越多，动作越少。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“先搜“因为、所以、感到”，每找到一个就删掉”和“把删掉的信息换成一个动作或物件”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-rewrite-pass-deep-check">
+  <img src="/images/diagrams/zh/story-rewrite-pass-check-zh.svg" width="1280" height="720" alt="改稿：先删解释，再补动作 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先搜“因为、所以、感到”；把删掉的信息换成一个动作或物件。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -105,8 +112,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「改稿：先删解释，再补动作」这一个问题”，优先动作是“先搜“因为、所以、感到”，每找到一个就删掉。”，验证时看“全文搜不到“因为、所以、感到”这类解释词。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先搜“因为、所以、感到”，每找到一个就删掉。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>每场变化</td><td>每场能写出一句“从 X 到 Y”</td><td>逐场表</td></tr><tr><td>说/做比例</td><td>每页至少一个动作</td><td>页面标记</td></tr><tr><td>解释</td><td>角色不解释自己的心理</td><td>搜索“因为/其实”</td></tr><tr><td>结尾</td><td>最后动作承担主题</td><td>读最后三页</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 全文搜不到“因为、所以、感到”这类解释词。</li><li><strong>2.</strong> 删掉的信息都换成了可拍的动作或物件。</li><li><strong>3.</strong> 一页最多只有一个解释句，其余靠画面成立。</li></ul>

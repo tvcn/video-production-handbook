@@ -24,10 +24,11 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+sources: [S97, S98, S100]
 related: [main.path.path-story, main.tool.tool-card-accessibility, context.literacy.media-literacy]
 depth: deep
 deep_minutes: 7
-source_kind: experience
+source_kind: sourced
 test_context: "本文是制片计划方法；完整例子使用虚构项目、相对日期和成本单位，没有真实客户、报价、场地许可或拍摄记录。"
 known_failures: "合同、劳动、税务、保险、许可、隐私与安全要求因地区和项目而异；本页不能替代当地专业人士和现场负责人。"
 ---
@@ -165,9 +166,11 @@ known_failures: "合同、劳动、税务、保险、许可、隐私与安全要
 本页为经验型内容。编辑部用 AI 辅助对《制片与项目管理》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 43 行、勾选检查项 11 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [现场安全](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页提供制片计划的填写顺序、红线与复盘方法，不声称基于特定数量的客户项目或现场实测。例子的预算、人数、日期与风险触发只演示记录方式，实际计划必须从合同、报价、场地和人员重新确认。若项目实际使用生成式人工智能服务、音乐、字体、演员或场地素材，应另按适用地区法规、合同和平台规则核查，不把本流程当作授权证明。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

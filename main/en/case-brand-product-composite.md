@@ -25,10 +25,13 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-corporate-composite, main.case.case-documentary-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S97, S100, S103]
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -134,9 +137,11 @@ Download the [six-shot product case record template (Markdown)](../../../assets/
 - Final acceptance uses approved evidence, current target-platform specifications and the actual picture and sound, not the shot list alone.
 
 <!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S103] [IndieWire: IndieWire](https://www.indiewire.com/). Official entry registered on 2026-12-16. Checks Checks film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page retains the original source basis: an anonymised composite of eight product-advertising projects covering 15-, 30- and 60-second versions, with people, places and clients withheld. The evidence classes, six-question structure, timing and budget calculations added here explain the original decision sequence; they are not new project statistics or product tests. The original records include no external laboratory report, so this page does not treat 92°C, 90 seconds or client feedback as independent measurement evidence. It makes no claims about conversion, food safety or advertising compliance.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

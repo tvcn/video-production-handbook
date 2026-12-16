@@ -28,8 +28,11 @@ review_due: '2027-05-28'
 sources:
 - S16
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +41,10 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
   <figcaption>Rewrite from left to right along the top, test the answer for locatable detail in the middle, and use the consent boundary below to keep, follow up or remove. Original TVCN process diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-interview-questions-deep-check">
+  <img src="/images/diagrams/en/story-interview-questions-check-en.svg" width="1280" height="720" alt="Stop Asking &quot;How Did You Feel&quot;: Ask for an Action three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the film&#x27;s question in one sentence; Before recording. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

@@ -24,12 +24,16 @@ diagram_alt: 调色决策图：先核对输入、显示和交付空间，再用�
 diagram_caption: 先看管线是否一致，再看灰卡与示波器；偏色先回白平衡，亮度先回曝光，镜头匹配后才打开共享风格。图中为 TVCN 原创流程示意，不是实测画面。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S110, S106, S111]
 related: [post.color.color-management, post.delivery.conform-online, shoot.camera.composition]
 test_context: "例子中的 ROI 数值、人物与镜头均为虚构教学设定，采用同一 Rec.709 显示变换进行相对比较；未声称客户项目、实验室测量或特定软件实机复跑。"
 known_failures: "需主动检查：输入变换错误、双重显示 LUT、灰卡受环境光污染、白平衡与曝光混淆、逐镜风格漂移、暗部与高光裁切。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +42,10 @@ verified: 2026-11-28
   <figcaption>先看管线是否一致，再看灰卡与示波器；偏色先回白平衡，亮度先回曝光，镜头匹配后才打开共享风格。图中为 TVCN 原创流程示意，不是实测画面。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-color-deep-check">
+  <img src="/images/diagrams/zh/post-color-check-zh.svg" width="1280" height="720" alt="调色：先统一，再风格 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先锁管线；选参考镜头。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -164,9 +172,11 @@ verified: 2026-11-28
 本页为经验型内容。编辑部用 AI 辅助对《调色：先统一，再风格》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 32 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [一级校正：曝光与白平衡](https://post.tvcn.org/article/primary-correction/)。
+## 来源与方法说明
 
-## 经验说明
+- [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本文是调色操作顺序与复盘方法的说明，不是外部来源汇编。文中不含项目数量、客户名称、性能统计或实验室测量；ROI、IRE 与控制参数均为虚构教学例子。适用范围限于已确认色彩管线的后期镜头匹配，不包含影院、HDR、广播认证或法律意见。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

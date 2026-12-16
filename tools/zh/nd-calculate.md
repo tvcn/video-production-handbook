@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.calculator.nd-calculator, tools.capability.nd-gel, shoot.camera.axis-line]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S29
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>别用“看起来差不多”换 ND；档数不对，人脸会暗两档。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“先定 1/50 和 f/2.8”和“用测光表或相机测环境 EV”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-nd-calculate-deep-check">
+  <img src="/images/diagrams/zh/tools-nd-calculate-check-zh.svg" width="1280" height="720" alt="ND 计算：大光圈白天怎么曝光 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先定 1/50 和 f/2.8；用测光表或相机测环境 EV。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -98,8 +105,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「ND 计算：大光圈白天怎么曝光」这一个问题”，优先动作是“先定 1/50 和 f/2.8。”，验证时看“快门 1/50、光圈 f/2.8 是先定死的。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先定 1/50 和 f/2.8。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>基准</td><td>无 ND 时快门/光圈/ISO 记录</td><td>曝光表</td></tr><tr><td>实际档位</td><td>每片 ND 的减光量有记录</td><td>实拍对照</td></tr><tr><td>暗角</td><td>广角四角不明显变暗</td><td>白墙测试</td></tr><tr><td>运动</td><td>快门保持 1/50 附近</td><td>看运动模糊</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 快门 1/50、光圈 f/2.8 是先定死的。</li><li><strong>2.</strong> 环境 EV 有测光读数，不是估的。</li><li><strong>3.</strong> 算出的档数与实际 ND 一致，换后曝光落在目标内。</li></ul>

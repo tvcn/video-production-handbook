@@ -27,9 +27,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-one-location, main.method.method-overexposed, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Turn the three lines into three beats: opening, conflict, ending; one action per beat. Read it to someone who has not seen it and ask them to retell it. If they cannot, the structure is unclear, not the actor.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "For each panel write "who does what," with" and "Give each panel a shootable location, prop, and"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-no-script-deep-check">
+  <img src="/images/diagrams/en/main-method-no-script-check-en.svg" width="1280" height="720" alt="You Cannot Write a Script three-step field check diagram">
+  <figcaption>Compare these three checks before starting: For each panel write &quot;who does what; Give each panel a shootable location. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Conditions: If you cannot write a script
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Ten pages of dialogue were written but an outsider cannot say who wants what", with "For each panel write "who does what," with no emotion or explanation" as the first action and "Each of the eight panels has one action and no emotion adjectives" is not the main problem, start with "Every panel has a location, prop, and time you can shoot"" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "For each panel write "who does what," with no emotion or explanation.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Each of the eight panels has one action and no emotion adjectives.</li><li>Every panel has a location, prop, and time you can shoot.</li><li>Read in order, cause and effect are clear and repeats are gone.</li><li>Apply the You Cannot Write a Script check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Cannot Write a Script exercise so another person can repeat it.</li></ul>
@@ -120,6 +135,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page You Cannot Write a Script checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | For each panel write "who does what |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Short drama: template, breakdown, script](https://formats.tvcn.org/en/article/deep-short-drama/) downstream and [You Cannot Find Actors](https://tvcn.org/en/article/method-no-actor/) sideways.

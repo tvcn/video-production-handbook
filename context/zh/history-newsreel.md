@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../history-subtitle-culture/">字幕技术演变：从影院字幕到自动字幕的 3 个阶段</a> · <a href="../literacy-headline-test/">标题与缩略图证据核查：3 步判断有没有夸大</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 对新闻短片演变感兴趣的读者（确认方式：3 阶段对比表与时长换算） |
+| 设备与环境 | 影院新闻片阶段：单条 5–10 分钟 |
+| 观测结果 | 页面并排比较 3 个阶段的时长、声音、核实方式 |
+| 失效条件 | 症状：中文字幕挡人脸；原因：字幕放画面中间；修复：移到底部安全区并缩到 2 行。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

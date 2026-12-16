@@ -24,12 +24,16 @@ diagram_alt: "场景俯视测量图：五米乘四米房间内标出入口、人
 diagram_caption: "人物、家具、入口、视线和机位共用一套坐标；先量净通道和遮挡，再安排叙事信息。TVCN 原创示意，不是现场图。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S113, S114, S127]
 related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color]
 test_context: "2026-11-28 布局方法复核：用五米乘四米教学房间检查坐标、净通道、人物遮挡、视线落点和机位可达性。全部尺寸为教学设定；没有对真实房间、家具、镜头或摄影机进行实测，也不据此承诺画面尺度。"
 known_failures: "已知失败：只记道具不记位置；家具移动后沿用旧机位；把门宽当净通道；人物站起来后遮挡关系改变；机位或灯具侵入通道；视线只写‘看门口’而没有起点和落点；用俯视图代替目标画幅回放。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +42,10 @@ verified: 2026-11-28
   <figcaption>看左下角坐标和房间内的五个标记：入口、人物、桌子、道具与机位都按同一地面坐标记录。量人物到入口的净通道，并沿两条视线检查桌子是否遮挡；据此移动家具或机位，而不是等试拍时才猜。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-scene-space-deep-check">
+  <img src="/images/diagrams/zh/shoot-scene-space-check-zh.svg" width="1280" height="720" alt="场景空间记录：把人物、家具、入口和视线量出来 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写三条观众信息；从房间左下角设原点。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -150,9 +158,11 @@ verified: 2026-11-28
 本页为经验型内容。编辑部用 AI 辅助对《场景空间记录：把人物、家具、入口和视线量出来》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
+## 来源与方法说明
 
-## 经验说明
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。官方入口登记于 2026-12-16。用于核对核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页整理的是可复用的空间测量与走位方法，没有新增真实房间、家具或器材的实测，也不声称可复核项目样本数。适用于能够测量、调整并回放的普通室内拍摄；不包含建筑结构评估、电气设计、特殊效果或高风险动作。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

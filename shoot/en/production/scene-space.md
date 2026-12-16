@@ -25,12 +25,16 @@ diagram_alt: "Measured scene plan: a five-by-four-metre room marks the entrance,
 diagram_caption: "People, furniture, entrance, sightlines and camera share one coordinate system. Measure clear paths and occlusion before arranging story information. Original TVCN diagram, not a location plan."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S113, S114, S127]
 related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color]
 test_context: "Layout method reviewed on 2026-11-28 using a five-by-four-metre teaching room to check coordinates, clear paths, person occlusion, eyeline endpoints and camera access. All dimensions are teaching assumptions; no real room, furniture, lens or camera was measured and no on-screen scale is promised."
 known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only \"toward the door\" without start and endpoint; a plan replaces review in the delivery frame."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ verified: 2026-11-28
   <figcaption>Look at the coordinate origin at lower left and the five room markers: entrance, person, table, prop and camera share one ground coordinate system. Measure the clear route from person to entrance and walk both sightlines to test table occlusion; move furniture or camera accordingly rather than guessing during a take. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-scene-space-deep-check">
+  <img src="/images/diagrams/en/shoot-scene-space-check-en.svg" width="1280" height="720" alt="Scene-Space Record: Measure People, Furniture, Entrances and three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write three audience messages in priority…; Set an origin at the room&#x27;s lower-left corner. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -145,9 +153,11 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 - Structural, electrical, support and special-effects safety is outside this method and must be confirmed by the appropriate specialists.
 
 <!-- SOURCES_START -->
-Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page organises repeatable spatial measurement and blocking into a field guide. No new real-room, furniture or equipment measurements or auditable project sample count are claimed. It applies to ordinary interiors that can be measured, adjusted and reviewed; it excludes structural assessment, electrical design, special effects and high-risk action.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

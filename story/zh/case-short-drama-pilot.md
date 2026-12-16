@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../case-documentary-interview/">案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构</a> · <a href="../path-scene-rewrite/">5 天一场戏重写学习路径</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 2 分钟竖屏首集、4 场（确认方式：场次表与 3 个钩子时间点） |
+| 设备与环境 | 用 1 句话写清主角在 2 分钟内想要什么、谁阻挡、失败会失去什么 |
+| 观测结果 | 全片 120 秒、4 场各 30 秒 |
+| 失效条件 | 症状：首集人物太多；原因：4 场出现了 5 个有名角色；修复：删到 3 个以内，只留主角、对手和 1 个见证者。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

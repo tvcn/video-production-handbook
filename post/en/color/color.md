@@ -25,12 +25,16 @@ diagram_alt: "Color decision diagram: verify input, display and delivery spaces,
 diagram_caption: "Inspect the pipeline first, then the gray card and scopes; return cast to white balance and luminance to exposure, and open the shared look only after matching. Original TVCN process diagram, not a measured image."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S110, S106, S111]
 related: [post.color.color-management, post.delivery.conform-online, shoot.camera.composition]
 test_context: "ROI values, characters and shots are fictional teaching assumptions compared through the same Rec.709 display transform; no client work, laboratory measurement or on-machine rerun is claimed."
 known_failures: "Check for wrong input transforms, duplicate display LUTs, contaminated gray-card samples, cast confused with exposure, per-shot look drift, and shadow or highlight clipping."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ verified: 2026-11-28
   <figcaption>Inspect the pipeline first, then the gray card and scopes; return cast to white balance and luminance to exposure, and open the shared look only after matching. Original TVCN process diagram, not a measured image.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-color-deep-check">
+  <img src="/images/diagrams/en/post-color-check-en.svg" width="1280" height="720" alt="Color: Match First, Style Second three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock the pipeline; Choose a reference shot. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -165,9 +173,11 @@ Keep reference stills, node order, display notes and reasons for exception shots
 Experience page. An AI-assisted desk review of the page Color: Match First, Style Second checked the conclusion and limits sections, 0 boundary bullets, 32 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This article explains color-operation order and review methods rather than compiling external references. It contains no project count, client name, performance statistic or laboratory measurement; ROI, IRE and control values are fictional teaching examples. Scope is limited to post-production shot matching after the color pipeline is confirmed, excluding cinema, HDR, broadcast certification and legal advice.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

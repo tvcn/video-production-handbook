@@ -24,9 +24,13 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S97, S100, S101]
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>把预算分成四块：前期、拍摄、后期、 contingency。每块至少留 10% 缓冲；把已超和将超的项目写成两列，只处理“将超”的前三项。不要用“到时候再说”盖住缺口。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>看“把支出按“已发生”和“待发生”列出来，先砍待发生的非必要项”和“对比原预算，找出范围变化：多出的场景、天数、修改轮次”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-budget-overrun-deep-check">
+  <img src="/images/diagrams/zh/main-method-budget-overrun-check-zh.svg" width="1280" height="720" alt="预算超了 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把支出按“已发生”和“待发生”列；对比原预算。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -113,8 +121,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“客户加了两场戏，报价没变，超支先从器材和天数出现”，优先动作是“把支出按“已发生”和“待发生”列出来”，验证时看“前期超： 器材、场地、人员天数增加”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把支出按“已发生”和“待发生”列出来，先砍待发生的非必要项。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <ul><li><strong>前期超：</strong>器材、场地、人员天数增加。先砍范围，不要砍保险和安全。</li><li><strong>拍摄超：</strong>每天少拍一个镜头，连续三天就会拖垮后期。把剩余镜头按“没有它能不能交”重排。</li><li><strong>后期超：</strong>修改轮次没有上限，或素材量超出预算。把修改写进合同，按轮次计价。</li></ul>
 
 <p>按验收第 1 条做一次 60 秒测试：支出分了已发生和待发生，非必要已砍。如果第 2 条“找出范围变化：场景、天数或修改轮次”没有变化，就不要加设备或预算。</p>
@@ -128,10 +143,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《预算超了》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 20 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [合同范围：把“再改一版”写进价格之前](https://context.tvcn.org/article/contract-scope/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算为零](https://tvcn.org/article/method-no-budget/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「预算超了」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

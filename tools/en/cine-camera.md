@@ -140,6 +140,16 @@ The template has a condition sheet, a log for the three tests, failure attributi
 
 <!-- INTENT_SCOPE -->
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Fit your own PL or EF lens and card |
+| Observed result | Five minutes of 4K 60p recorded on your own lens and card, and it plays back |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
 

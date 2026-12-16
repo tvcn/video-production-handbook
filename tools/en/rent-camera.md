@@ -27,6 +27,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.guide.rent-lighting, tools.tutorial.restore-test, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S53
 - S33
 ---
+<!-- DEEP_DIVE_START -->
 <p>A cheap day rate with no backup, a long pickup and no insurance can cost more than the rental when the camera stops. Ask: same-model backup, early pickup, damage liability, tech support hours.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "At pickup, shoot 4K video of all six" and "Test recording, autofocus, stabilization, ports, and batteries one"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-rent-camera-deep-check">
+  <img src="/images/diagrams/en/tools-rent-camera-check-en.svg" width="1280" height="720" alt="Renting a Camera: Insurance, Deposit, Check three-step field check diagram">
+  <figcaption>Compare these three checks before starting: At pickup; Test recording. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Conditions: Insurance
 <a href="../../assets/templates/rent-camera-record.en.md" download>Download the Renting a Camera: Insurance, Deposit, Check work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not save rent by taking an unfamiliar body.", with "At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen" as the first action and "Pickup video covers six sides, mount, sensor, shutter, and screen in 4K" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

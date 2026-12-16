@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.calculators.fov, tools.capability.gimbal, shoot.camera.composition]
 sources:
 - S31
@@ -31,6 +33,7 @@ sources:
 - S53
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>跟焦练习从固定距离开始：让对象在一条直线上走，你只做呼吸和手腕微调，不做大幅追焦。每次拍 10 秒，回放看焦点是否在眼睛上，而不是看画面抖不抖。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>看“在 1 米、2 米、3 米贴标记”和“让助手按 1-2-3-2-1 走”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-follow-focus-practice-deep-check">
+  <img src="/images/diagrams/zh/tools-follow-focus-practice-check-zh.svg" width="1280" height="720" alt="跟焦练习：三步走 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：在 1 米、2 米、3 米贴标记；让助手按 1-2-3-2-1 走。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -103,8 +110,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“不要用自动对焦的“抓到一次”当掌握。手动跟焦要看整个过程”，优先动作是“在 1 米、2 米、3 米贴标记。”，验证时看“2、3 米有地面标记，顺序是 1-2-3-2-1。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“在 1 米、2 米、3 米贴标记。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 1、2、3 米有地面标记，顺序是 1-2-3-2-1。</li><li><strong>2.</strong> 十次练习里至少八次误差小于 5 厘米。</li><li><strong>3.</strong> 跟焦时看的是胸口，不是嘴。</li></ul>
 
 <ul><li>1、2、3 米有地面标记，顺序是 1-2-3-2-1。</li><li>十次练习里至少八次误差小于 5 厘米。</li><li>跟焦时看的是胸口，不是嘴。</li></ul>

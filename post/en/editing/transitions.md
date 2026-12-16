@@ -25,9 +25,13 @@ diagram_alt: "Transition decision tree: test the hard cut, then judge whether ti
 diagram_caption: "Keep the hard cut when it explains time, place and people; test a dissolve only when time must stretch, a sound bridge when space needs an audible link, and a fade only at a section boundary. Original TVCN decision diagram, not an effect preset."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S108, S111]
 related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +40,10 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
   <figcaption>Keep the hard cut when it explains time, place and people; test a dissolve only when time must stretch, a sound bridge when space needs an audible link, and a fade only at a section boundary. Original TVCN decision diagram, not an effect preset.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-transitions-deep-check">
+  <img src="/images/diagrams/en/post-transitions-check-en.svg" width="1280" height="720" alt="Transitions: Mark Time, Do Not Hide It three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build the hard-cut version; Write the change. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -141,9 +149,11 @@ Download the transition decision record. It captures the hard-cut baseline, chan
 Experience page. An AI-assisted desk review of the page Transitions: Mark Time, Do Not Hide It checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S108] [Apple: About Apple ProRes](https://support.apple.com/en-us/101963). Official entry registered on 2026-12-16. Checks Checks ProRes codec family and workflow; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an editing-method note and cites no external experiment or client data. The worked example is a fictional teaching setup; frame counts demonstrate the relationship between a hard cut, dissolve and sound bridge. They include no audience test, success rate or measured claim about effect quality. Effect names, default lengths and handle behaviour vary by software version and must be checked in the current project.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

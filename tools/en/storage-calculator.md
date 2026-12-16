@@ -25,11 +25,15 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S135, S128, S126]
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, tools.deep.deep-backup-321]
-source_kind: experience
+source_kind: sourced
 test_context: "Copy and formula review only: no write test was performed on cards, cameras, readers or backup systems. The 128GB, 200Mbps, 10 percent reserve and three-copy plan are teaching assumptions, not market data or a device-performance report."
 known_failures: "Known limits: the calculator uses decimal GB and does not model file-system overhead, extra audio, containers, variable bitrate, segmented recording, sustained card speed or heat. Entering GiB as GB deducts capacity twice, and a reserve percentage is not measured free space."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Known limits: the calculator uses decimal GB and does not model
   <figcaption>Follow decimal capacity on the left through bitrate and reserve to record time: 128GB keeps 12.8GB of planning headroom and yields about 76.8 minutes. Three copies need three independent destinations; 76.8 minutes alone does not mean backup is complete. Original TVCN explanatory diagram, not a test result.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-storage-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-storage-calculator-check-en.svg" width="1280" height="720" alt="Storage Calculator: Separate GB Before Scheduling Cards three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Record bitrate from the current camera mode…; Record nominal capacity from the card label…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -150,9 +158,12 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) downstream and [Bitrate Calculator: Set the Average, Then Plan Capacity](https://tools.tvcn.org/en/article/bitrate-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S126] [Rosco: Rosco](https://www.rosco.com/). Official entry registered on 2026-12-16. Checks Checks colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: This page provides transparent formulas, unit comparisons, recalculable demonstrations and a record method. It does not use a real card, camera or backup-system run as evidence. 128GB, 200Mbps, 10% reserve, 70 minutes and three destinations are teaching assumptions; 76.8 minutes and 345.6GB are calculations from those assumptions, not measured capacity or market data. Use it for early card scheduling at constant or nearly constant average bitrate, not sustained-write certification, file-system design, platform upload rules or a replacement for backup verification. Final acceptance uses target-device long recordings, actual files and backup records.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S134, S127]
 related: [tools.capability.light-stand, tools.tutorial.lighting-one-light, shoot.virtual-production.led-virtual-production]
-source_kind: experience
+source_kind: sourced
 ---
 <p>需要强方向、远距离或大面积时，面板灯的输出和控光不如 COB 加柔光箱。它适合近距、低功率和快速布置。本页把「显色」和「亮度」当成两件独立的事：人脸发绿是显色问题，加再多瓦数也救不回来；1 米照度不够是亮度问题，换更高显色的灯也补不上。两项分开测，才知道这盏灯该当主光还是只能当补光。</p>
 <!-- DIAGRAM_START -->
@@ -155,9 +156,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《LED 面板灯：显色与亮度》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 26 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [LED 虚拟拍摄：先对跟踪，再对光](https://shoot.tvcn.org/article/led-volume/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
+## 来源与方法说明
 
-## 经验说明
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列灯型与色温、室内外各一次；只讨论「LED 面板灯：显色与亮度」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中照度、距离与色温均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

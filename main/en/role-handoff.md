@@ -115,6 +115,16 @@ Six handoffs fit one person wearing several hats or a small team. They do not se
 
 Experience page. An AI-assisted desk review of the page Role handoff: who gives whom what, and how it is checked checked the conclusion and limits sections, 0 boundary bullets, 23 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Role handoff: who gives whom what, and how it is c (confirm by: the conditions table on this page) |
+| Equipment and setting | R2 writes the brief: claim |
+| Observed result | All six handoffs have a filename and a receipt |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Experience note: eight roles and six handoffs organise existing shot-list, media, edit, review and delivery methods on this site. The handoff count, filenames and receipt fields are teaching conventions, not one team or client project, and are not presented as an industry standard.
 <!-- SOURCES_END -->

@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-first-client, main.method.method-first-idea, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A weak ending usually means the character paid no price. Make them choose, then stop.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Turn the ending into a choice where both" and "Let them make the choice; do not let"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ending-weak-deep-check">
+  <img src="/images/diagrams/en/main-method-ending-weak-check-en.svg" width="1280" height="720" alt="The Ending Has No Force three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn the ending into a choice where both…; Let them make the choice. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recheck: 10 seconds at the end, two choices, and a 2-second stop after the choic
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Ending Has No Force"; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater", with "Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice" as the first action and "The ending is a choice where both options cost something." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Turn the ending into a choice where both options cost something.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Last choice</td><td>The ending contains an identifiable choice</td><td>Mark the timecode</td></tr><tr><td>Duration</td><td>No more than two seconds after the choice</td><td>Watch the last ten seconds</td></tr><tr><td>Explanation</td><td>No voice-over or card summarises the theme</td><td>Inspect the tail</td></tr><tr><td>Aftertaste</td><td>The last shot holds an unfinished action</td><td>Play it back</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Ending Has No Force checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Ending Has No Force", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

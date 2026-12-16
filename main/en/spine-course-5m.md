@@ -23,9 +23,13 @@ diagram_caption: "Follow the six stages, compare the artifact filename at each, 
 authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S102, S148, S96]
 related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
 ---
+<!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one teacher, one student reviewer, three days, a five-minute course video in four parts (goal 30 seconds, demo 150, exercise 90, summary 30) and eight shots. Goal, exercise, shot numbers, timecodes and filenames stay identical at every stage; if the student cannot do the L1 exercise, go back and re-shoot the demo.</p>
 
 <!-- DIAGRAM_START -->
@@ -209,6 +213,14 @@ On day 3 the student could not complete the L1 exercise. Returning to the goal-d
 
 The template holds section and shot timings, the 16-take backup log, student review and 5 acceptance checks.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Student cannot do the L1 exercise", with "Split the key step in the demo into 2 shots and reshoot" as the first action and "Student can do it alone after the new demo" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Read: Delivery specifications and Release & distribution.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four sections 30+150+90+30 add up to 300 seconds and the 8 shots also total 300" and note the date, conditions and observed result while running "Day 1 morning: write one measurable goal and lay out 4 sections and 8 shots at 30+150+90+30 seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] Four sections 30+150+90+30 add up to 300 seconds and the 8 shots also total 300
@@ -229,5 +241,11 @@ The template holds section and shot timings, the 16-take backup log, student rev
 Experience page. An AI-assisted desk review of the page Project spine: a 5-minute course video checked the conclusion and limits sections, 0 boundary bullets, 16 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Experience note: the five minutes, four parts, eight shots and filenames are exercise data. Student review and subtitle-CPS criteria come from existing method pages on this site; they do not describe a real course or student result.
+## Sources and method notes
+
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

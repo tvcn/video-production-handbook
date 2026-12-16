@@ -78,6 +78,16 @@ Conditions: original budget CNY 100,000, target 90,000, cut 10,000. Recalc: lodg
 ## Same-site next reads
 <a href="../tool-location-scout-sheet/">Location scout tool: 6 checks in 30 minutes per location</a> · <a href="../tool-shoot-day-timer/">Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Short-film budget under CNY 100,000 cut by 10% (confirm by: Budget sheet and 3 cut categories) |
+| Equipment and setting | Mark four protected classes on the budget sheet |
+| Observed result | Cut target 10,000 with new budget 90,000 |
+| Failure condition | Symptom: Cut total misadded; Cause: Three items sum to 9,500; Fix: Re-add each line and confirm 10,000. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

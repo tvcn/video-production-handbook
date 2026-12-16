@@ -25,6 +25,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.calculators.fov, tools.capability.gimbal, shoot.camera.composition]
 sources:
 - S31
@@ -32,6 +34,7 @@ sources:
 - S53
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Start at a fixed distance: the subject walks a straight line while you only breathe and micro-adjust the wrist. Shoot ten seconds, play back and check whether focus stays on the eye, not whether the frame is steady.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Watch "Mark one, two, and three meters." and "Have the assistant walk 1-2-3-2-1."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-follow-focus-practice-deep-check">
+  <img src="/images/diagrams/en/tools-follow-focus-practice-check-en.svg" width="1280" height="720" alt="Follow Focus Practice: Mark, Watch, Breathe three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Mark one; Have the assistant walk 1-2-3-2-1. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Conditions: Three steps: mark the barrel
 <a href="../../assets/templates/follow-focus-practice-record.en.md" download>Download the Follow Focus Practice: Mark, Watch, Breathe work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "One autofocus hit is not mastery.", with "Mark one, two, and three meters." as the first action and "One, two, and three meters are marked and walked 1-2-3-2-1." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Mark one, two, and three meters.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

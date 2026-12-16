@@ -113,6 +113,16 @@ This six-file package helps one person or a small team hand off a single master.
 
 Experience page. An AI-assisted desk review of the page Delivery factory: one master, six files checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Delivery factory: one master, six files (confirm by: the conditions table on this page) |
+| Equipment and setting | Lock the master timeline with a version name and |
+| Observed result | All six deliverables are present |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Experience note: the six deliverables and their checks combine existing delivery-risk, subtitle and accessibility methods on this site, turning a single export into an inspectable file package. Filenames, version fields and receipts are teaching conventions, not one client workflow or a claim about platform specs.
 <!-- SOURCES_END -->

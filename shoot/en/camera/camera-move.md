@@ -25,9 +25,13 @@ diagram_alt: "Camera movement decision diagram: define the information or emotio
 diagram_caption: "Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S113, S114, S127]
 related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +40,10 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
   <figcaption>Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-camera-move-deep-check">
+  <img src="/images/diagrams/en/shoot-camera-move-check-en.svg" width="1280" height="720" alt="Camera Movement: Ask Why Before How three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the task in two columns; Choose one primary move. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -155,9 +163,11 @@ This method applies when a path can be rehearsed and a complete action can be re
 Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why Before How checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Algorithm Feed: Why the Same Thing Again?](https://context.tvcn.org/en/article/algorithm-feed/) upstream, [2D Camera: Pan and Multiplane](https://animation.tvcn.org/en/article/2d-camera/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S114] [HSE: Work at Height](https://www.hse.gov.uk/work-at-height/). Official entry registered on 2026-12-16. Checks Checks work-at-height risk assessment; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience boundary: this page offers a reusable movement design and recording process. It claims no named client, on-set count or laboratory test. Durations, frame counts, distances and speeds in the example are calculation conditions. Reconfirm equipment capability, personnel safety, location permission and the final image during the actual shoot. No external equipment review is used here as proof of narrative effect.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

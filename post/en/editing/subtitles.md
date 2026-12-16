@@ -26,12 +26,15 @@ diagram_caption: "Confirm the language and viewing task before breaking lines by
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.titles.title-design, post.vfx.tracking, shoot.camera.composition]
 sources:
 - S68
 - S06
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -40,6 +43,10 @@ sources:
   <figcaption>Confirm the language and viewing task before breaking lines by meaning; compress, split or retime overloaded cues rather than shrinking type, then verify in the target player. Original TVCN process diagram, not a platform rule.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-subtitles-deep-check">
+  <img src="/images/diagrams/en/post-subtitles-check-en.svg" width="1280" height="720" alt="Subtitles: Help Them Read, Not Just Transcribe three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Create a master card; Write the counting rules. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

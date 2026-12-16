@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.color.hdr-workflow, post.vfx.keying, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S30
 - S26
 ---
+<!-- DEEP_DIVE_START -->
 <p>HDR is not lifting shadows infinitely; it preserves information from window to dark corner. Expose so highlights just avoid clipping, confirmed with false color or waveform; leave noise room in shadows and decide later how far to push.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Confirm the monitor supports HDR and the footage" and "Make a separate pass for HDR10 or HLG"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-hdr-deep-check">
+  <img src="/images/diagrams/en/post-hdr-check-en.svg" width="1280" height="720" alt="HDR: You Need HDR on Set and in the Room three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Confirm the monitor supports HDR and the…; Make a separate pass for HDR10 or HLG delivery. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -105,6 +112,14 @@ Recompute: shoot 10-bit Log, build HDR10 and HLG as 2 separate versions, keep th
 <a href="../../assets/templates/hdr-record.en.md" download>Download the HDR: You Need HDR on Set and in the Room work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "HDR is not a look filter.", with "Confirm the monitor supports HDR and the footage is 10-bit Log" as the first action and "Footage is 10-bit Log and the monitoring chain truly supports HDR" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Confirm the monitor supports HDR and the footage is 10-bit Log.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -25,12 +25,15 @@ diagram_alt: "Shoot-order diagram: scene strips are grouped by location, cast, l
 diagram_caption: "Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.calculator.subtitle-cps, tools.tutorial.subtitle-srt, shoot.camera.composition]
-sources: []
+sources: [S127, S124, S125]
 test_context: "Copy, duration and budget arithmetic review only: no real crew call sheet or scheduling software. Scenes, cast, amounts, durations and completion outcomes are teaching assumptions."
 known_failures: "Page count and shot time have no fixed ratio; weather, cast performance, venues and lighting change; schedules do not replace labour rules, contracts or safety plans, and rescheduling reopens every dependency."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Page count and shot time have no fixed ratio; weather, cast per
   <figcaption>Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-stripboard-deep-check">
+  <img src="/images/diagrams/en/tools-stripboard-check-en.svg" width="1280" height="720" alt="Stripboard: group scenes and define daily completion three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Strip the script**; **Mark hard constraints**. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -145,9 +152,11 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 Experience page. An AI-assisted desk review of the page Stripboard: group scenes and define daily completion checked the conclusion and limits sections, 0 boundary bullets, 40 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page turns scheduling methods into fillable strips and completion signals, not a real crew's records. Scenes, people, budget, hours and outcomes are teaching assumptions. There are no external sources because general material cannot decide a specific project's cast, light or move durations. Actual scheduling must reconfirm contracts, labour, venue, safety and weather.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

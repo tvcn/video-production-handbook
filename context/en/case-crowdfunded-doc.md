@@ -78,6 +78,16 @@ Conditions: CNY 100,000 total, 5 expense lines, 4 rights categories, 6 months. R
 ## Same-site next reads
 <a href="../case-community-oral-history/">Case breakdown: 4 releases and archive handoff for a community oral-history short</a> · <a href="../path-media-project/">7-day compliance path for a campus media project</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Three-person team, 8 minutes, CNY 100,000 (confirm by: Budget sheet and rights checklist) |
+| Equipment and setting | Set five budget lines with caps and reserve 15%  |
+| Observed result | Five budget lines total CNY 100,000 with 15,000 or 15% contingency |
+| Failure condition | Symptom: Ledger does not balance; Cause: One location deposit was missed; Fix: Add it and recompute the five lines. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

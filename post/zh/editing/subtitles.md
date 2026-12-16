@@ -25,12 +25,15 @@ diagram_caption: "先确认字幕服务哪一种语言与观看任务，再按�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.titles.title-design, post.vfx.tracking, shoot.camera.composition]
 sources:
 - S68
 - S06
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -39,6 +42,10 @@ sources:
   <figcaption>先确认字幕服务哪一种语言与观看任务，再按意思断行；超速时优先压缩、拆分或调整停留，不缩小字号，最后用目标播放器复验。图中为 TVCN 原创流程图，不是平台审核规则。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-subtitles-deep-check">
+  <img src="/images/diagrams/zh/post-subtitles-check-zh.svg" width="1280" height="720" alt="字幕：让观众读完，不是逐字抄 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：建立母版卡；写计数规则。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

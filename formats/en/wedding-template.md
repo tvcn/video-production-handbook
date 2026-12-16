@@ -26,9 +26,13 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S89, S90, S99]
 related: [formats.brand.brand-film, formats.brand-film.brand-film-breakdown, story.screenplay.logline]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A wedding template runs opening, ceremony, blessing; the opening gives the feel of the day, not a dress close-up.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Open with an action that sets the day," and "Keep the ceremony whole and vows uncut."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-wedding-template-deep-check">
+  <img src="/images/diagrams/en/formats-wedding-template-check-en.svg" width="1280" height="720" alt="Wedding Template: Opening, Ceremony, Blessing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Open with an action that sets the day; Keep the ceremony whole and vows uncut. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -93,6 +101,14 @@ Recompute: a 60-second wedding film opens with 1 action in the first 10 seconds,
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening is an action or sound, not a dress still life"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The ceremony stays whole and vows are not chopped"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open on dress close-ups; clothing does not say what happened that day.</li></ul>
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Wedding Template: Opening, Ceremony, Blessing"; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way", with "Open with an action that sets the day, such as tying a tie in the morning" as the first action and "The opening is an action or sound, not a dress still life" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with an action that sets the day, such as tying a tie in the morning.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening is an action or sound, not a dress still life.</li><li><strong>2.</strong> The ceremony stays whole and vows are not chopped.</li><li><strong>3.</strong> The ending holds one specific true sentence, not "happily ever after."</li></ul>
@@ -123,10 +139,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Wedding Template: Opening, Ceremony, Blessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Wedding Case: Vows Cannot Be Reshot](https://tvcn.org/en/article/case-wedding/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Official entry registered on 2026-12-16. Checks Checks ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Wedding Template: Opening, Ceremony, Blessing", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

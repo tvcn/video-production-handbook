@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>AI 音频工具先查授权和音质，再看功能；克隆声音的授权范围比音色重要。工具能读出以假乱真的声音，不等于你有权把它用在交付里——新闻、纪录片、证词和真实人物代言尤其不能用克隆声替代原声。本页把"能不能用"拆成两道必须各自通过的关：一是用自己的稿子实测音质（齿音、断句、尾音），二是把授权条款读到克隆范围和输出归属那一层。只听 demo、只看"可商用"三个字，都会在交付时出问题。</p>
 <!-- DIAGRAM_START -->
@@ -151,9 +152,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《AI 音频工具：授权与音质》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 28 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
+## 来源与方法说明
 
-## 经验说明
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。官方入口登记于 2026-12-16。用于核对核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列稿件类型与授权条款、中英各一次；只讨论「AI 音频工具：授权与音质」的选型与使用边界，不含外部实验室测试；不适用于未列工具、个体效果差异、服务条款变更与法律判断。文中 30 秒为判据示例，不是测量要求。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

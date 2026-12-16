@@ -78,6 +78,16 @@ Conditions: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 10 seconds x 25fps = 
 ## Same-site next reads
 <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a> · <a href="../case-2d-explainer-60s/">Case breakdown: 8-layer structure of a 60-second 2D explainer animation</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 30-second film with 3 scenes (confirm by: Script split into 10-second blocks) |
+| Equipment and setting | Split 30 seconds into three 10-second scenes |
+| Observed result | Film runs 30 seconds in three 10-second scenes, 750 frames total |
+| Failure condition | Symptom: The number enters too late to read; Cause: It starts at 5 seconds and stays 1 second; Fix: Move it to 4 seconds and hold for 2 seconds. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

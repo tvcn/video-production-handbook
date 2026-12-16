@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Accessibility check: captions, contrast, audio description, loudness, flicker; one by one before delivery. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -37,6 +40,10 @@ source_kind: experience
   <figcaption>Read from Minimum on the left: treat an accurate caption file, readable caption styling, text for essential information as the delivery floor, add SDH captions (sound effects and speakers), an audio-description script, contrast checks, keyboard-operable pages for working conditions, and use multilingual captions, described audio mix, flash testing, tests with real users for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-accessibility-deep-check">
+  <img src="/images/diagrams/en/main-tool-card-accessibility-check-en.svg" width="1280" height="720" alt="Accessibility Check Kit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write Minimum as three condition rows; Run only the minimum tier for 20 minutes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -122,6 +129,16 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Write Minimum as three condition rows: material |
+| Observed result | Captions name speakers and key sounds at a compliant rate |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [QC: Black Frames, Frozen Frames, Dead Audio](https://post.tvcn.org/en/article/qc/) downstream and [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) sideways.

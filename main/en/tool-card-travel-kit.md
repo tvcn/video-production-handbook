@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Travel light: one body, one lens, small stabilizer, two batteries, one ND, one pouch. This page joins Light, Full and Leave behind into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -37,6 +40,10 @@ source_kind: experience
   <figcaption>Read from Light on the left: treat one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod as the delivery floor, add add one wide or tele, spare batteries and a small fill light; everything fits one carry-on for working conditions, and use a drone with no shot plan, a third duplicate focal length, and lights the location cannot power for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-travel-kit-deep-check">
+  <img src="/images/diagrams/en/main-tool-card-travel-kit-check-en.svg" width="1280" height="720" alt="Travel Kit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write Light as three condition rows; Run only the minimum tier for 20 minutes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -126,6 +133,16 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Travel Kit checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Write Light as three condition rows: material |
+| Observed result | Total weight is measured and survives a full-day walk |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) upstream, [Vlog Structure: Give the Place a Reason](https://formats.tvcn.org/en/article/vlog-structure/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.

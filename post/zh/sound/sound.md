@@ -25,6 +25,8 @@ diagram_caption: "先看对白是否不靠字幕也能听懂，再补空间，�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.editing.sound-bridge, post.sound.sound-post, shoot.camera.axis-line]
 sources:
 - S27
@@ -33,6 +35,7 @@ test_context: "复核方式为逐层检查操作条件与验收动作；例子�
 known_failures: "需主动检查：音乐掩盖辅音、降噪后人声金属化、环境声在切点归零、房间声音色不一致、无音乐版结构散、仅声音顺序混乱。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -41,6 +44,10 @@ verified: 2026-11-28
   <figcaption>先看对白是否不靠字幕也能听懂，再补空间，最后加音乐；音乐掩盖辅音或环境声突然中断时，退回对应层修复。图中为 TVCN 原创流程图，不是实测界面。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-sound-deep-check">
+  <img src="/images/diagrams/zh/post-sound-check-zh.svg" width="1280" height="720" alt="声音：先对白，再音乐 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：锁定参考版本；对白单独听。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

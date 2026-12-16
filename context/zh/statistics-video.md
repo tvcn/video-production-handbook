@@ -28,9 +28,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.streaming, context.history.technicolor, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>做数据视频，先把三件事写在画面上：时间范围、样本量、来源。轴从零开始还是截断，会改变观众对差距的判断；不说明，就等于误导。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-statistics-video-deep-check">
+  <img src="/images/diagrams/zh/context-statistics-video-check-zh.svg" width="1280" height="720" alt="数据视频：图表有没有骗人 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：看纵轴是否从零开始；找分母和样本量。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -114,8 +121,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“图表不是装饰。不要为了好看换颜色、换比例、换 3D”，优先动作是“看纵轴是否从零开始，截断会放大差异。”，验证时看“[ ] 纵轴是否从零开始看过”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“纵轴是否从零开始看过”作为第一项，配合“看纵轴是否从零开始，截断会放大差异。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 纵轴是否从零开始看过
 - [ ] 分母、样本量和比较口径确认过
 - [ ] 自己重画过，数字对不上就标“无法核实”

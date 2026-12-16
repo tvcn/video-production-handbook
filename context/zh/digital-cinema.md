@@ -26,9 +26,12 @@ sources:
 - S13
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.documentary-ethics, context.history.dslr-video, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>数字影院把发行从洗印和运输胶片，变成加密文件和服务器密钥。影院的放映机、色彩标准和声道被统一到一套可复制的规格，胶片逐渐退出日常放映。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -37,6 +40,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-digital-cinema-deep-check">
+  <img src="/images/diagrams/zh/context-digital-cinema-check-zh.svg" width="1280" height="720" alt="数字影院：胶片退场 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：查放映机是 DCI 2K 还是 ；确认 P3 色域和服务器密钥有效。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -116,8 +123,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把“数字放映”当统一规格，2K/4K 和 P3 没分清”，优先动作是“查放映机是 DCI 2K 还是 4K。”，验证时看“[ ] 放映分辨率明确是 DCI 2K 或 4K”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“放映分辨率明确是 DCI 2K 或 4K”作为第一项，配合“查放映机是 DCI 2K 还是 4K。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 放映分辨率明确是 DCI 2K 或 4K
 - [ ] P3 色域和密钥有效期都有记录
 - [ ] 能说出一个数字放映的新失败点，如密钥或压缩

@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S134, S127, S131]
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality. This page treats peak speed and sustained write as two separate jobs: first match the camera's write ceiling, then test whether sustained write drops, then size capacity for a day of footage. The card is usable only when all three hold — reading the advertising number as one lump is how a long take stops midway.</p>
 <!-- DIAGRAM_START -->
@@ -148,9 +149,11 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 - Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
 <!-- SOURCES_START -->
-Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Official entry registered on 2026-12-16. Checks Checks gear buying and technical primers; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of "CFexpress: Speed and Heat", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

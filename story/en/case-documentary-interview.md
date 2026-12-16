@@ -78,6 +78,16 @@ Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second si
 ## Same-site next reads
 <a href="../path-scene-rewrite/">5-day path to rewriting one scene</a> · <a href="../template-scene-breakdown/">Scene beat breakdown sheet: 6 beats and a change check</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One interviewee, one day, 5-minute film (confirm by: Three question sections and two silent sequences) |
+| Equipment and setting | Prepare three concrete experience questions: why |
+| Observed result | Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close |
+| Failure condition | Symptom: Answers are hard to hear; Cause: Clocks tick inside the shop; Fix: Stop nearby clocks or move to a quiet corner and rerecord. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

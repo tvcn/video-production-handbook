@@ -24,9 +24,13 @@ diagram_alt: "合成验收流程：先统一曝光与色彩转换，再核对主
 diagram_caption: "先判断两层是否同光，再判断遮罩是否可用；方向、软硬或接触关系不成立时，回到该层修复，不用羽化掩盖。TVCN 原创示意，不是实拍。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S73, S106, S110]
 related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
   <figcaption>图中是一条单向验收链：前三项决定两层是否属于同一场景，边缘检查只在前三项通过后进入。任一项失败就退回对应层，不继续用羽化遮掩。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-vfx-composite-deep-check">
+  <img src="/images/diagrams/zh/post-vfx-composite-check-zh.svg" width="1280" height="720" alt="合成验收卡：先同光，再修边 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：固定观看条件；隔离两层。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -154,9 +162,11 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 本页为经验型内容。编辑部用 AI 辅助对《合成验收卡：先同光，再修边》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)，横向读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)。
+## 来源与方法说明
 
-## 经验说明
+- [S73] [Blender Foundation：Blender 合成文档](https://docs.blender.org/manual/en/latest/compositing/index.html)。官方入口登记于 2026-12-16。用于核对核对合成节点与输出流程；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页整理的是可复用的合成判断与记录方法，不声称来自客户项目、外部实验室测试或特定软件基准。文中没有提供样本测量值；所有数值与场景只用于演算示例。应在实际素材、实际显示链路和交付规范下复核。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

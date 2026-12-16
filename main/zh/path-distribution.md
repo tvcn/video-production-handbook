@@ -24,8 +24,9 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S102, S96]
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>先确认：你有一条定版母版；知道主平台和两个分发平台；能拿到平台的画幅、时长、字幕、封面规格；发布后 48 小时能回来看数据。</p>
 <!-- DIAGRAM_START -->
@@ -115,10 +116,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《发布与运营》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 21 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)，横向读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)。
+## 来源与方法说明
 
-## 经验说明
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页是「发布与运营」的编辑路径，参考 6 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

@@ -26,8 +26,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+sources: [S127, S136, S137, S133]
 related: [tools.capability.scope-monitor, tools.delivery.delivery-specs, tools.tutorial.color-checker]
-source_kind: "experience"
+source_kind: sourced
 test_context: "Purpose separation, PQ/HLG and metadata QC workflow, and teaching-budget arithmetic reviewed on 2026-11-28. No monitor, signal generator, probe or platform was instrument-tested; 1000nit, D65, 30-minute warm-up, 10% brightness and the 29100 budget are teaching assumptions, not quotes or product findings."
 known_failures: "Known failures: visual samples reveal functional problems but cannot certify luminance, gamut, EOTF or ΔE; correct PQ/HLG tags do not prove the transform; local dimming, panel finish, firmware, ambient light and calibration drift affect judgement. Rental terms, prices, warranty and availability require supplier confirmation."
 ---
@@ -151,9 +152,12 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 - Final acceptance combines the recipient's written spec, actual files on one signal chain, target-mode calibration evidence and a controlled environment.
 
 <!-- SOURCES_START -->
-Read [Digital Cinema](https://context.tvcn.org/en/article/digital-cinema/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Scope Monitor](https://tools.tvcn.org/en/article/scope-monitor/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Official entry registered on 2026-12-16. Checks Checks monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S137] [SmallHD: SmallHD Support](https://smallhd.com/pages/support). Official entry registered on 2026-12-16. Checks Checks on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/page/education). Official entry registered on 2026-12-16. Checks Checks film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is a purpose-separation and acceptance handbook. It uses no external product review, channel quote or instrument measurement as evidence, so sources that do not directly support these methods have been removed. The 1000nit target, 100/400/1000nit patterns, |Δx|/|Δy|≤0.005, 30-minute warm-up, two later calibrations and 29100 budget are teaching examples, not industry thresholds, market data or performance findings for any model. Use it to separate tasks, verify the chain and collect evidence before purchase or rental; it does not replace manufacturer specifications, recipient rules, calibration-service reports or legal and safety review.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

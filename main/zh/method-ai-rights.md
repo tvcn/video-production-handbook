@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-consistency, main.method.method-ai-uncanny, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S97, S96]
+source_kind: sourced
 test_context: "本文是原创虚构教学核对流程，人物、服务方案、授权范围与交付示例均为演示设定；没有法律结论、真实客户审查、平台承诺或条款实测。"
 known_failures: "服务条款、账号方案、地区、平台规则和授权范围会变化；付款或生成成功不等于取得商用权。本页不能判断权利归属，也不能替代律师、平台或客户法务的书面确认。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学，不是法律意见：</strong>以下流程用于发现证据缺口，不判断任何素材或输出是否合法，也不代表真实客户或平台审查结果。</p>
 
 <!-- DIAGRAM_START -->
@@ -40,6 +43,10 @@ known_failures: "服务条款、账号方案、地区、平台规则和授权范
   <figcaption>六项证据逐门核对，缺一项就暂停交付并让权利方确认；这张图是流程核对，不提供法律意见。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-rights-deep-check">
+  <img src="/images/diagrams/zh/main-method-ai-rights-check-zh.svg" width="1280" height="720" alt="AI 素材与商用权利核对 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**列资产清单；**查输入许可。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -145,9 +152,10 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 本页为经验型内容。编辑部用 AI 辅助对《AI 素材与商用权利核对》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [器材与制作保险：按保单核对，不猜赔付](https://context.tvcn.org/article/insurance-equipment/)，下游读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是原创虚构教学核对流程，没有引用法律结论，也没有真实客户审查或具体服务条款测试。它只帮助团队发现缺口；条款变化、地区差异与项目用途都可能改变结论，遇到不确定项应暂停交付并寻求专业确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

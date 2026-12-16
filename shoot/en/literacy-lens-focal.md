@@ -78,6 +78,16 @@ Conditions: one position, one take each at 24mm and 85mm, subject 3 meters away.
 ## Same-site next reads
 <a href="../article-exposure-swap/">Exposure swaps: doubling ISO equals one stop of shutter</a> · <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Beginners watching and shooting video (confirm by: Three-focal comparison and one test shoot) |
+| Equipment and setting | Identify focal lengths: 24mm is wide |
+| Observed result | Explains what 24mm, 50mm and 85mm each convey |
+| Failure condition | Symptom: Phone zoom looks soft; Cause: Digital zoom used; Fix: Switch to an optical lens or walk closer. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

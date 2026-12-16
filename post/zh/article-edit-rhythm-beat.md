@@ -77,6 +77,16 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../case-doc-roughcut/">案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</a> · <a href="../case-vertical-drama-post/">案例拆解：2 分钟竖屏短剧的后期交付包</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 60 秒短片、3 秒与 6 秒两种单位（确认方式：主切点表与粗剪时间线） |
+| 设备与环境 | 把 60 秒分成 10 个 6 秒单元 |
+| 观测结果 | 60 秒分为 10 个 6 秒单元和 10 个主切点 |
+| 失效条件 | 症状：镜头跳轴；原因：相邻镜头人物方向相反；修复：补 1 个中性镜头或调整切点。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

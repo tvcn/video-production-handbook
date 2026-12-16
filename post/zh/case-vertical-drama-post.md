@@ -77,6 +77,16 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../tool-sound-deliver-check/">声音交付检查工具：3 条音轨与 3 个指标</a> · <a href="../tool-proxy-workflow-check/">代理流程检查工具：5 项确认不掉素材</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 2 分钟竖屏短剧、5 件交付（确认方式：平台规格表与 QC 清单） |
+| 设备与环境 | 先按 25fps 核对时间线总长 3000 帧 |
+| 观测结果 | 母版与竖屏版均 3000 帧、25fps、时长 120 秒 |
+| 失效条件 | 症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

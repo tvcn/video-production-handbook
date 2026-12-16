@@ -32,10 +32,13 @@ sources:
 - S17
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.sponsorship-disclosure, context.literacy.statistics-video, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -44,6 +47,10 @@ source_kind: sourced
   <figcaption>Save the material and isolate the claim, then trace the first post and independent support. Use only what the evidence supports; otherwise narrow the claim or disclose the gap. Failed reverse search changes the route, not the truth value. Original TVCN explanatory diagram, not a real case record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-source-check-deep-check">
+  <img src="/images/diagrams/en/context-source-check-check-en.svg" width="1280" height="720" alt="Source Check: Who Posted It First? three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Freeze the claim; Preserve the discovery. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 

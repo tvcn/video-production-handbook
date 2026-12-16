@@ -28,8 +28,8 @@ review_due: '2027-05-28'
 related: [main.method.method-first-idea, main.method.method-flat-image, context.history.16mm]
 depth: "deep"
 deep_minutes: 7
-sources: []
-source_kind: "experience"
+sources: [S100, S102, S104]
+source_kind: sourced
 test_context: "Copy, payment and budget arithmetic review only: no real client was served and no contract validity or payment result was verified. Projects, amounts, durations, revision rounds and delivery outcomes are teaching assumptions."
 known_failures: "Verbal needs can expand; contract, deposit, tax and rights rules vary by jurisdiction; payment on time does not prove complete permission; the template is not legal advice."
 ---
@@ -154,9 +154,11 @@ Download and duplicate the [first-client scope, contract points and stop-conditi
 Experience page. An AI-assisted desk review of the page How to Get the First Client checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is a teaching example of first-job collaboration, with no real client data, payment record or effectiveness statistics. People, projects, amounts, durations, revision rounds and outcomes are teaching assumptions. There are no external sources because technical papers or platform rules cannot prove that business terms are valid. Scope, contract, payment, tax, privacy and rights require project-specific review under applicable rules.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

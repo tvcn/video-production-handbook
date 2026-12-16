@@ -27,6 +27,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.production.scene-space, shoot.camera.sensor-size, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S36
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>A risk sheet is not every possible bad thing; it is the three to five that would make today unshootable: weather, key person absent, gear failure, location refused, transport cut. For each, write trigger, backup and decision time.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Fill four boxes: who can be hurt, what" and "Read it aloud before rolling and assign an"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-risk-assessment-deep-check">
+  <img src="/images/diagrams/en/shoot-risk-assessment-check-en.svg" width="1280" height="720" alt="Risk Assessment: Fill One Page Before You Roll three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Fill four boxes; Read it aloud before rolling and assign an…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Worked example: 5 people for 3 days is 15 person-days of cover; a 2 hours storm 
 <a href="../../assets/templates/risk-assessment-record.en.md" download>Download the Risk Assessment: Fill One Page Before You Roll work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A risk sheet is not insurance.", with "Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital" as the first action and "All four boxes contain specifics, not "be careful."" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../case-tutorial-series/">案例拆解：5 集×3 分钟教程系列的结构与交付</a> · <a href="../case-sports-highlight/">案例拆解：90 秒体育集锦的 6 段节奏与素材管理</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 2 位主持人、60 分钟、3 机位（确认方式：机位表与切换表） |
+| 设备与环境 | 机位 1 拍双人全景 |
+| 观测结果 | 3 机位分工明确：1 全景加 2 特写，全部 25fps |
+| 失效条件 | 症状：声画不同步；原因：录音机和相机帧率不同；修复：统一 25fps 并用拍手板对齐。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

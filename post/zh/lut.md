@@ -24,6 +24,8 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.delivery.mastering, post.editing.mix-dialogue, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S30
 - S30
 ---
+<!-- DEEP_DIVE_START -->
 <p>别把 LUT 当修复工具；它只会把问题染成统一的颜色。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“套 LUT 前先把曝光和白平衡做平”和“套完检查黑位是否发灰、高光是否染色”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-lut-deep-check">
+  <img src="/images/diagrams/zh/post-lut-check-zh.svg" width="1280" height="720" alt="LUT：起点不是终点 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：套 LUT 前先把曝光和白平衡做；套完检查黑位是否发灰、高光是否染。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -105,8 +112,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「LUT：起点不是终点」这一个问题”，优先动作是“套 LUT 前先把曝光和白平衡做平。”，验证时看“套 LUT 前素材曝光正确、白平衡中性”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“套 LUT 前先把曝光和白平衡做平。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <ul><li>套 LUT 前素材曝光正确、白平衡中性；黑位在波形上不抬、不压死。</li><li>套完后高光没有明显偏色，肤色没有统一变成橙/绿。</li><li>降低 LUT 强度到 50%，画面仍成立；说明底子是对的。</li><li>记录 LUT 名称、输入色彩空间、强度、节点顺序；交付前看一遍 Rec.709。</li></ul>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 套 LUT 前素材已经曝光正确、白平衡中性。</li><li><strong>2.</strong> 套完后黑位没有发灰，高光没有明显偏色。</li><li><strong>3.</strong> 降低 LUT 强度后，画面仍能回到可交付的状态。</li></ul>

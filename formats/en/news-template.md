@@ -25,6 +25,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.ad.product-ad, formats.product-ad.product-ad-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S16
 - S16
 ---
+<!-- DEEP_DIVE_START -->
 <p>A news template runs scene, context, impact; every segment answers a viewer question.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>Watch "What happened on scene." and "Why it happened."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-news-template-deep-check">
+  <img src="/images/diagrams/en/formats-news-template-check-en.svg" width="1280" height="720" alt="News Template: Scene, Context, Impact three-step field check diagram">
+  <figcaption>Compare these three checks before starting: What happened on scene; Why it happened. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -95,6 +102,14 @@ Recompute: split 60 seconds of news into 3 parts (scene, background, impact), ea
 <p>Do not turn context into a history lecture; viewers need why this happened now.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The three parts answer what happened, why, and what next"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Context keeps only what directly explains the current event"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn context into a history lecture; viewers need why this happened now.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "News Template: Scene, Context, Impact"; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way", with "What happened on scene." as the first action and "The three parts answer what happened, why, and what next." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "What happened on scene.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

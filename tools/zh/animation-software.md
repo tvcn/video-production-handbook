@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S124, S125]
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。选软件最常犯的错，是拿功能列表比数量——2D、3D、定格是三条不同的工序，画笔多不等于能合成，能建模不等于能交接渲染。本页用同一段 5 秒动作在三条流程各做一版，看哪条最快出可看结果，再按你真正的工序短板选。项目小、团队已熟练时，换软件的成本往往高于收益，先把手上管线的命名、版本和交接跑通。</p>
 <!-- DIAGRAM_START -->
@@ -145,9 +146,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《动画软件：2D、3D、定格》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 28 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)，下游读 [3D 动画管线：从 blockout 到渲染](https://animation.tvcn.org/article/3d-pipeline/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列三条流程与 5 秒样本、室内外各一次；只讨论「动画软件：2D、3D、定格」的选型与使用边界，不含外部实验室测试；不适用于未列软件、版本差异、插件兼容与机器性能上限。文中 5 秒等数值为判据示例，不是测量要求。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

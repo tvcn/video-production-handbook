@@ -28,9 +28,12 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.16mm, context.history.photography.1839, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>录像带让电视可以重播、可以归档、可以按节目单播出；拍摄不必同步直播，剪辑也不必在胶片上剪。它把“一次性的现场”变成“可以反复使用的素材”。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-video-tape-deep-check">
+  <img src="/images/diagrams/zh/context-video-tape-check-zh.svg" width="1280" height="720" alt="录像带：电视可以重播 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：按线性顺序剪一条；记录每次硬切的位置。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -119,8 +126,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“拿非线性习惯套录带，以为可以随意跳回”，优先动作是“按线性顺序剪一条，不许跳回。”，验证时看“[ ] 剪辑按线性顺序完成，没有跳回前段”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“剪辑按线性顺序完成，没有跳回前段”作为第一项，配合“按线性顺序剪一条，不许跳回。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 剪辑按线性顺序完成，没有跳回前段
 - [ ] 每个硬切都有位置记录
 - [ ] 能指出至少一种录带痕迹，如抖动或色彩边缘

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.2d.2d-compositing, animation.3d.3d-pipeline, formats.documentary.documentary-template]
 sources:
 - S63
@@ -31,6 +33,7 @@ sources:
 - S59
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>二维动画的摄影机移动，先想多层景片怎么排：前景、中景、背景各在一层，移动时速度不同，才有空间。所有层一起平移，观众只看到一张画在滑。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>看“把背景分远山、中景、近树三层”和“pan 时速度按 1 比 2 比 4”两处，核对本页“二维运镜不是把整张图平移”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-2d-camera-deep-check">
+  <img src="/images/diagrams/zh/animation-2d-camera-check-zh.svg" width="1280" height="720" alt="二维运镜：pan 与 multiplane 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把背景分远山、中景、近树三层；pan 时速度按 1 比 2 比。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -108,8 +115,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“2D 摄影机不能替代透视”，优先动作是“把背景分远山、中景、近树三层。”，验证时看“远、中、近三层速度不同，比例接近 1:2:4。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把背景分远山、中景、近树三层。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 远、中、近三层速度不同，比例接近 1:2:4。</li><li><strong>2.</strong> 人物层和背景层分开，没有跟着背景一起滑。</li><li><strong>3.</strong> pan 一遍能看出前景快、远景慢的空间感。</li></ul>
 
 <ul><li>远、中、近三层速度不同，比例接近 1:2:4。</li><li>人物层和背景层分开，没有跟着背景一起滑。</li><li>pan 一遍能看出前景快、远景慢的空间感。</li></ul>

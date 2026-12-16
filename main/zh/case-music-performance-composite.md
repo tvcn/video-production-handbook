@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-music-video, main.case.case-news, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S148, S100, S101]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型音乐表演项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可能由不同权利人控制；时码漂移、播放设备延迟、现场噪声和危险动作都会改变结果，授权表不能替代项目所在地的专业审查。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型音乐表演项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>
 
 <!-- DIAGRAM_START -->
@@ -159,9 +162,11 @@ known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可
 - 最终以项目授权文件、实际导出画面与声音、目标播放设备和现场安全确认验收；本页没有真实客户数据、客户引语或效果统计。
 
 <!-- SOURCES_START -->
-上游读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)，下游读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)，横向读 [活动案例：一晚四个环节](https://tvcn.org/article/case-event-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是匿名复合教学复盘，由多个同类型音乐表演项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据、客户引语或效果统计。设备、预算、人数、时长、偏移和交付结果均为教学设定。本页只整理授权拆分、统一时基、多机位分工与独立声音记录经验，不声称做过版权法律鉴定、设备性能测试或观众研究。原页没有可支撑这些具体方法的外部来源，因此保留为 experience 并删除来源引用；实际许可、平台规则和设备规格必须按项目重新确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

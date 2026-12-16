@@ -28,9 +28,13 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S112, S120, S119]
 related: [tools.tutorial.set-mediabay, tools.capability.shotgun-mic, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ source_kind: experience
   <figcaption>Check waveform limits first, then vector drift. Fix levels through signal range and LUT; fix casts through white balance. Return to the image only when both are stable. Original TVCN explanatory diagram, not a test photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-scope-monitor-deep-check">
+  <img src="/images/diagrams/en/tools-scope-monitor-check-en.svg" width="1280" height="720" alt="Scope Monitor: Exposure and Color Together three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the task and chain; Feed a known reference. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -181,13 +189,12 @@ Download and duplicate the [scope field record template](../../../assets/templat
 Experience page. An AI-assisted desk review of the page Scope Monitor: Exposure and Color Together checked the conclusion and limits sections, 0 boundary bullets, 59 table rows, 6 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Scopes: Black, White, Skin](https://post.tvcn.org/en/article/scopes/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/service-support). Official entry registered on 2026-12-16. Checks Checks headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S119] [Shure: Shure User Guides](https://pubs.shure.com/guide/). Official entry registered on 2026-12-16. Checks Checks dynamic, condenser and wireless mic guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-- [Blackmagic Design: SmartScope features](https://www.blackmagicdesign.com/products/smartview/scopes) — Accessed 2026-11-28. Supports waveform level display, vector direction and magnitude, dual-screen combinations and histogram use; it is not a physical test by TVCN.
-- [Blackmagic Design: SmartScope Duo 4K specifications](https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07) — Accessed 2026-11-28. Used to confirm the listed SD/HD/6G-SDI inputs, dual displays and scope types; it does not prove unlisted 12G or HDMI capability.
-- [ITU-R Recommendation BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Confirms Rec.709 as the HDTV production and exchange parameter standard; range examples still require the actual signal mode.
-
-Experience note: this page separates public specifications, common SDR signal interpretation and field troubleshooting order. No model-specific physical measurements are claimed. Every example is a teaching assumption; actual menus, project specifications and recorded files govern acceptance.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

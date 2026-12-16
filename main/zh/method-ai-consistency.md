@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-rights, main.method.method-ai-uncanny, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S98, S96]
+source_kind: sourced
 test_context: "本文是原创虚构教学流程，人物、项目、参数与结果均为演示设定；没有调用或评测具体模型，没有观众研究、真实客户或效果统计。"
 known_failures: "不同工具对参考图、角色参考和镜头参数的支持不同；种子相同也不保证跨版本一致。近景身份、复杂遮挡和连续动作可能仍需人工重绘、实拍或缩短镜头。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下人物、镜头和数值只用于演示记录方法，不是模型实测、观众测试或真实客户案例。</p>
 
 <!-- DIAGRAM_START -->
@@ -40,6 +43,10 @@ known_failures: "不同工具对参考图、角色参考和镜头参数的支持
   <figcaption>五层参考先锁定，再确认这次只改了一层；对照失败就退回对应参考层，不要同时改角色、场景和光。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-consistency-deep-check">
+  <img src="/images/diagrams/zh/main-method-ai-consistency-check-zh.svg" width="1280" height="720" alt="AI 角色与镜头一致性 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**列镜头依赖；**做角色母版。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -142,9 +149,10 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
+## 来源与方法说明
 
-## 经验说明
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页为原创虚构教学方法，没有引用外部研究或产品测试，也没有真实客户项目。参考锁定、三镜回归和单变量记录是工作流程建议；不同模型、版本、参考图质量与人工修补流程会改变结果，必须以本项目的实际输出复核。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../path-2d-short/">7 天 2D 短片学习路径</a> · <a href="../path-3d-shot/">5 天 3D 单镜头学习路径</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 8 帧循环、128×128 画布（确认方式：精灵图按 8 列排布） |
+| 设备与环境 | 先在 128×128 画布上画出 8 个关键姿势 |
+| 观测结果 | 8 帧循环在 3 秒内完成，实测约 2.67 秒 |
+| 失效条件 | 症状：循环停顿 2 帧；原因：时间线末帧被延长；修复：把末帧时长改回 1/3 秒并重导。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

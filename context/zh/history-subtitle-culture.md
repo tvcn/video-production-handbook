@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../literacy-headline-test/">标题与缩略图证据核查：3 步判断有没有夸大</a> · <a href="../literacy-synthetic-voice/">合成声音识别：3 个线索与 1 次求证</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 关心字幕质量与无障碍的读者（确认方式：3 阶段对比表） |
+| 设备与环境 | 影院手写字幕阶段：字幕直接烧在胶片上 |
+| 观测结果 | 3 个阶段按顺序排列并比较制作方式与校对责任 |
+| 失效条件 | 症状：字幕单行超过 2 行；原因：一句没断句；修复：按语义断成 2 行并保持每秒 4 字。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

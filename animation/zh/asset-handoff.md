@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.blockout, animation.deep.deep-2d-layer-depth, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S59
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>交接包必须让别人在没有你的电脑上打开：贴图用相对路径、缓存写清版本、文件名带场景和日期。不要用“最终版 final final”当版本号。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“命名写项目_资产_版本”和“交接到共享盘，附依赖清单和缓存路径”两处，核对本页“资产交接写清命名、版本、缓存和依赖”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-asset-handoff-deep-check">
+  <img src="/images/diagrams/zh/animation-asset-handoff-check-zh.svg" width="1280" height="720" alt="资产交接：命名、版本、缓存 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：命名写项目_资产_版本；交接到共享盘。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -95,8 +102,15 @@ sources:
 
 <p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“资产名包含项目、资产和版本，能直接排序”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“共享盘里有依赖清单和缓存路径”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把资产放在个人桌面；下一个人找不到。</li></ul>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“交接不是把整个工程文件夹压给你”，优先动作是“命名写项目_资产_版本。”，验证时看“资产名包含项目、资产和版本，能直接排序。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“命名写项目_资产_版本。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 资产名包含项目、资产和版本，能直接排序。</li><li><strong>2.</strong> 共享盘里有依赖清单和缓存路径。</li><li><strong>3.</strong> 下一个人按清单能打开资产，不需要问原作者。</li></ul>
 
 <ul><li>资产名包含项目、资产和版本，能直接排序。</li><li>共享盘里有依赖清单和缓存路径。</li><li>下一个人按清单能打开资产，不需要问原作者。</li></ul>

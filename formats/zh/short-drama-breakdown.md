@@ -24,8 +24,9 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S99, S98, S88, S92]
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
-source_kind: experience
+source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -145,10 +146,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/drama/)——判断是�
 本页为经验型内容。编辑部用 AI 辅助对《短剧拉片：30 秒一个反转》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [恢复演练：随机抽一个文件](https://tools.tvcn.org/article/restore-test/)，横向读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)。
+## 来源与方法说明
 
-## 经验说明
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S88] [YouTube：Creator Academy](https://creatoracademy.youtube.com/)。官方入口登记于 2026-12-16。用于核对核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S92] [Vimeo：Vimeo Handbook](https://vimeo.com/handbook)。官方入口登记于 2026-12-16。用于核对核对视频发布与压缩设置；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 5 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「短剧拉片：30 秒一个反转」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

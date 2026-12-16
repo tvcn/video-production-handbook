@@ -26,10 +26,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.directing.child-actors, story.screenplay.comedy-writing, shoot.camera.composition]
 test_context: "编辑复核：逐项核对同一压力、三次选择、失败回退、代价和首尾状态；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或实拍复跑。"
 known_failures: "已知限制：没有观众理解数据；并非所有人物都需要正向成长或三次选择；文化、类型和片长会改变节奏；外部课程不验证本文虚构案例或固定模型。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "已知限制：没有观众理解数据；并非所有人物都
   <figcaption>看三格上方是否始终是同一类压力，再看每格中人物实际做了什么、失去了什么；据此把“变勇敢了”等标签换成可观察选择，并对照首尾动作确认状态变化。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-character-arc-deep-check">
+  <img src="/images/diagrams/zh/story-character-arc-check-zh.svg" width="1280" height="720" alt="人物弧光：不是变好，是选择变了 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：找默认反应；写旧收益。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

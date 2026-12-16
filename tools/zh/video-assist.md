@@ -134,6 +134,16 @@ source_kind: experience
   <figcaption>视频监视器的三项检查：帧率下变换、延迟与曝光参考、时码与录制同步；确认后再让导演看画面。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 多机位或导演不在监视器旁（确认方式：现场机位数量、导演站位） |
+| 设备与环境 | 架好监看链路 |
+| 观测结果 | 导演随机报一个场次镜号，三十秒内调到对应那条 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [微单拍视频：过热、果冻、裁切](https://tools.tvcn.org/article/mirrorless-video/)。
 

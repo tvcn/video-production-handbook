@@ -78,6 +78,16 @@ Conditions: 60-second clip, 4 characters per second, 24fps, 2 proofing passes. R
 ## Same-site next reads
 <a href="../literacy-headline-test/">Headline and thumbnail evidence check: 3 steps to spot exaggeration</a> · <a href="../literacy-synthetic-voice/">Recognizing synthetic voice: 3 clues and 1 verification step</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Readers concerned with subtitle quality and access (confirm by: Three-era comparison table) |
+| Equipment and setting | Cinema hand-lettered era: titles burned into fil |
+| Observed result | Three eras ordered and compared on production and proofreading |
+| Failure condition | Symptom: Caption spills past 2 lines; Cause: One sentence was not broken; Fix: Split into 2 lines within 4 characters per second. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

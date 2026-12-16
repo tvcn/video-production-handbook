@@ -33,10 +33,13 @@ sources:
 - S01
 - S16
 - S17
+depth: deep
+deep_minutes: 9
 related: [context.history.montage, context.law.music-license, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -45,6 +48,10 @@ source_kind: sourced
   <figcaption>看哪里：四条分支能否回到同一证据链；来源可追溯不等于事件被证明，情绪强也不等于证据多。据此做什么：先写下允许陈述的范围，再决定是否转发。图中为 TVCN 原创示意，不是真实案件记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-media-literacy-deep-check">
+  <img src="/images/diagrams/zh/context-media-literacy-check-zh.svg" width="1280" height="720" alt="媒介素养：一条视频的五个问题 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**冻结命题**；**保存发现现场**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 

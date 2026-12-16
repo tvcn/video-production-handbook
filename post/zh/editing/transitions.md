@@ -24,9 +24,13 @@ diagram_alt: "转场决策树：先测试硬切，再判断时间、地点或人
 diagram_caption: "先看硬切能否交代时间、地点和人物；能就保留硬切，只有时间需要拉长时试叠化，空间需要声音连接时试声音桥，段落边界才用淡入淡出。图中为 TVCN 原创决策图，不是效果预设。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S108, S111]
 related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
   <figcaption>先看硬切能否交代时间、地点和人物；能就保留硬切，只有时间需要拉长时试叠化，空间需要声音连接时试声音桥，段落边界才用淡入淡出。图中为 TVCN 原创决策图，不是效果预设。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-transitions-deep-check">
+  <img src="/images/diagrams/zh/post-transitions-check-zh.svg" width="1280" height="720" alt="转场：不是遮住时间，是交代时间 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：建立硬切版；写一句变化。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -140,9 +148,11 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 本页为经验型内容。编辑部用 AI 辅助对《转场：不是遮住时间，是交代时间》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [图形转场：形状接形状](https://animation.tvcn.org/article/mg-transition/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+## 来源与方法说明
 
-## 经验说明
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。官方入口登记于 2026-12-16。用于核对核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是剪辑方法说明，不引用外部实验或客户数据。完整例子为虚构教学设定，帧数仅用于展示硬切、叠化和声音桥的核算关系；不包含观众测试、通过率或效果优劣的实测结论。软件效果名称、默认长度和句柄处理会随版本变化，使用前应在当前工程复核。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -78,6 +78,16 @@ Conditions: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.
 ## Same-site next reads
 <a href="../template-rig-checklist/">Rig handoff checklist: a 3-bone-chain test template</a> · <a href="../template-mg-storyboard/">Motion-graphics storyboard: a 3-scene, 4-layer template</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 15-second animatic with 6 shots (confirm by: Six-row shot check) |
+| Equipment and setting | Fill the header with title |
+| Observed result | Header states 15 seconds, 6 shots, 24fps |
+| Failure condition | Symptom: Animatic and sheet disagree; Cause: Frame numbers were entered at 25fps; Fix: Switch every row to 24fps and 60-frame shots. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

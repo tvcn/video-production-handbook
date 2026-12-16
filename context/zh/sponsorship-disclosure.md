@@ -28,9 +28,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.statistics-video, context.history.streaming, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>商业合作要在观众产生购买判断之前披露，不是片尾一行小字。口播开头说“这条由某某品牌支持”，或画面持续标“广告”，让观众在知道利益关系的情况下继续看。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-sponsorship-disclosure-deep-check">
+  <img src="/images/diagrams/zh/context-sponsorship-disclosure-check-zh.svg" width="1280" height="720" alt="赞助披露：广告要让人看见 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：在视频前三秒或口播第一句说“本片；画面加角标。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -114,8 +121,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“披露不会自动毁掉信任”，优先动作是“在视频前三秒或口播第一句说“本片由某品牌赞助”。”，验证时看“[ ] 前三秒或口播第一句说了赞助”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前三秒或口播第一句说了赞助”作为第一项，配合“在视频前三秒或口播第一句说“本片由某品牌赞助”。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 前三秒或口播第一句说了赞助
 - [ ] 画面角标和简介第一行重复了
 - [ ] 说明对方是否审稿或改稿，没有藏利益关系

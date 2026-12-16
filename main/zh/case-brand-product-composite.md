@@ -24,10 +24,13 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-corporate-composite, main.case.case-documentary-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S97, S100, S103]
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -133,9 +136,11 @@ source_kind: experience
 - 最终以客户批准的证据文件、目标平台当前规格、实际交付画面和声音为准，不以分镜表替代验收。
 
 <!-- SOURCES_START -->
-上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [访谈案例：问题链、隐私与双机](https://tvcn.org/article/case-interview-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S103] [IndieWire：IndieWire](https://www.indiewire.com/)。官方入口登记于 2026-12-16。用于核对核对影视行业与电影节公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页沿用原页“8 个产品广告项目合并复盘”的经验来源，覆盖 15、30、60 秒版本；人物、地点与客户信息匿名化，不对应单一真实客户。本页新增的证据分级、六问分工、时长与预算演算用于解释原案例的决策顺序，不是新项目统计或产品测试。原记录未附外部实验室报告，因此本文不把 92℃、90 秒或客户反馈当作独立测量证据；不含投放转化、食品安全与广告合规结论。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

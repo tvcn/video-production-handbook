@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.export-prores, tools.tutorial.exposure-check, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>别用 5 Mbps 传 4K；一有运动，画面就糊成块。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -95,8 +98,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“平台 1080p 导出，码率没底”，优先动作是“按平台规格取 10–16 Mbps，4K 用 35 Mbps 以上”，验证时看“用 MediaInfo 看码率落在建议区间”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>编码</td><td>H.264 High，level 与分辨率匹配</td><td>MediaInfo</td></tr><tr><td>码率</td><td>高运动段无块</td><td>30 秒测试上传</td></tr><tr><td>音频</td><td>AAC 48kHz，声道正确，不削波</td><td>单独监听</td></tr><tr><td>色彩</td><td>平台回放不偏色</td><td>对比源片</td></tr></tbody></table></div><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-export-h264.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 分辨率对应码率在建议区间内。</li><li><strong>2.</strong> 编码方式为两遍，不是单遍赶时间。</li><li><strong>3.</strong> 音频 AAC 192 kbps，声画同步。</li></ul>

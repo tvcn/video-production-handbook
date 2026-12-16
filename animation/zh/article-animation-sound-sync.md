@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../case-stop-motion-ad/">案例拆解：15 秒黏土定格广告的 24fps 交接</a> · <a href="../case-mg-product-launch/">案例拆解：30 秒 MG 产品发布短片的 4 图层节奏</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 15 秒动画、24fps、3 条音轨（确认方式：同步表与时间线标记） |
+| 设备与环境 | 录好最终对白 |
+| 观测结果 | 15 秒、24fps、总帧数 360 帧 |
+| 失效条件 | 症状：对白丢字；原因：录音时喷麦；修复：换离嘴 15 厘米并重录该句。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

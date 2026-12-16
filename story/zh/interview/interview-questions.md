@@ -27,8 +27,11 @@ review_due: '2027-05-28'
 sources:
 - S16
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.composition]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +40,10 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
   <figcaption>沿上方从左到右改写问题，在中间判断回答是否含可定位细节；下方看同意边界决定保留、补问或删除。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-interview-questions-deep-check">
+  <img src="/images/diagrams/zh/story-interview-questions-check-zh.svg" width="1280" height="720" alt="采访别问“你有什么感受”：把问题换成动作 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先写影片的一句问题；录制前确认用途、平台、地区、署名。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

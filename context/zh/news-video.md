@@ -28,9 +28,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.photography.photo-history, context.literacy.platform-rules, formats.news.news-breakdown]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>新闻视频不是报纸稿配画面。第一帧就要让观众看到正在发生的事，第一句说清时间地点；核实、背景、影响都放在后面，不要用历史开头。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-news-video-deep-check">
+  <img src="/images/diagrams/zh/context-news-video-check-zh.svg" width="1280" height="720" alt="新闻视频：现场、二手信源与核实 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：标清哪段是记者现场；找第二个独立来源、原始上传者和时。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -114,8 +121,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“没有核实的信息，不能用确定语气和煽情音乐”，优先动作是“标清哪段是记者现场，哪段是网友转载。”，验证时看“[ ] 标清了记者现场和网友转载”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“标清了记者现场和网友转载”作为第一项，配合“标清哪段是记者现场，哪段是网友转载。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 标清了记者现场和网友转载
 - [ ] 第二独立来源、原始上传者和时间地点找过
 - [ ] 无法核实的画面标了“未核实”，没配确定结论

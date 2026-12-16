@@ -24,6 +24,8 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.sound.music-editing, post.editing.parallel-editing, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S06
 - S65
 ---
+<!-- DEEP_DIVE_START -->
 <p>多语言字幕分轨交付：每条轨只放一种语言，时间码对齐，样式分开。不要把中英叠在同一行；移动端会挤成一团，也无法单独关闭。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“一行只放一种语言”和“用字幕轨切换，或出两个独立版本”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-multilingual-subtitles-deep-check">
+  <img src="/images/diagrams/zh/post-multilingual-subtitles-check-zh.svg" width="1280" height="720" alt="多语言字幕：别一行塞两种语言 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：一行只放一种语言；用字幕轨切换。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -98,8 +105,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“翻译不是逐字替换。地名、术语和语气要找目标语言的习惯”，优先动作是“一行只放一种语言。”，验证时看“每一行只有一种语言，没有中英叠在一起。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“一行只放一种语言。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每一行只有一种语言，没有中英叠在一起。</li><li><strong>2.</strong> 字幕轨能独立切换，或两个版本各自完整。</li><li><strong>3.</strong> 字号和行数在手机上可读，没有为了塞双语缩小。</li></ul>
 
 <ul><li>每一行只有一种语言，没有中英叠在一起。</li><li>字幕轨能独立切换，或两个版本各自完整。</li><li>字号和行数在手机上可读，没有为了塞双语缩小。</li></ul>

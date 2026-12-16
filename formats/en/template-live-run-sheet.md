@@ -78,6 +78,16 @@ Conditions: 60 minutes, 12 segments, 5 minutes each. Recalc: 60 x 60 = 3,600 sec
 ## Same-site next reads
 <a href="../template-series-bible/">Series bible template: shared rules and delivery sheet for 5 episodes</a> · <a href="../template-vlog-shot-list/">Vlog shot list template: 8 shots for a one-day shoot</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 60 minutes, 12 segments of 5 minutes (confirm by: Twelve-row sheet signed per segment) |
+| Equipment and setting | Fill the header with show name |
+| Observed result | Header states 60 minutes, 12 segments, air time and reviewer |
+| Failure condition | Symptom: Sheet and actual air time differ by 5 minutes; Cause: Header time not updated; Fix: Update from the countdown and notify everyone. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

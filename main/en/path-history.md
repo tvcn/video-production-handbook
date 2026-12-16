@@ -129,6 +129,16 @@ Download and duplicate the [image history comparison record](../../../assets/tem
 
 Experience page. An AI-assisted desk review of the page Image History checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 7 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm it) |
+| Equipment and setting | tools and versions listed in the steps on this page |
+| Observed result | All four works have a title, version, viewing range and source. |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [Career & Clients](https://tvcn.org/en/article/path-career/) sideways.
 

@@ -78,6 +78,16 @@ Conditions: force-3 wind, lav mic, 30-second test with 3 sentences, mic 20 centi
 ## Same-site next reads
 <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a> · <a href="../literacy-lens-focal/">Focal length language: what wide, normal and telephoto each tell the viewer</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Outdoor dialogue in winds up to force 3, lav or shotgun mic (confirm by: Three fixes and a 30-second test) |
+| Equipment and setting | Fix 1 |
+| Observed result | Lav or shotgun has a furry cover or blimp |
+| Failure condition | Symptom: Wind noise mixed with clothing rustle; Cause: Mic rubs the collar; Fix: Tape a strain relief loop and route cable behind the back. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

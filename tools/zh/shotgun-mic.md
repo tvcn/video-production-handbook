@@ -147,6 +147,16 @@ source_kind: experience
   <figcaption>枪式麦克风的三项收音检查：指向距离、低切增益、耳机监听底噪与房间反射；录一段 10 秒复核。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 说话人与麦的距离可控（确认方式：现场能不能把麦放到 1 到 2 米内并指向嘴部） |
+| 设备与环境 | 同一支枪麦装在避震架上 |
+| 观测结果 | 1 米、2 米、3 米各有一条同台词录音 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
 

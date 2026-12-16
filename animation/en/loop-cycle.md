@@ -26,6 +26,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.materials, animation.motion-graphics.mg-infographic, formats.documentary.documentary-template]
 sources:
 - S63
@@ -33,6 +35,7 @@ sources:
 - S59
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Walk, run and breathing cycles must connect first and last frame invisibly. Build key poses, then in-betweens; overlap one frame at the seam so the loop does not pop.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ source_kind: sourced
   <figcaption>Watch "Draw the same pose at the head and" and "Fill eight to twelve frames between them."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-loop-cycle-deep-check">
+  <img src="/images/diagrams/en/animation-loop-cycle-check-en.svg" width="1280" height="720" alt="Loop Cycle: Match the First and Last Frame three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Draw the same pose at the head and tail; Fill eight to twelve frames between them. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: a 12 frames walk at 24 fps loops in 0.5 seconds; the last 2 fram
 <a href="../../assets/templates/loop-cycle-record.en.md" download>Download the Loop Cycle: Match the First and Last Frame work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Loop length comes from the action, not the music.", with "Draw the same pose at the head and tail." as the first action and "First and last frames are the same pose in position and shape" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Draw the same pose at the head and tail.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

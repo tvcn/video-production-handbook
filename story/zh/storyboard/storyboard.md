@@ -25,6 +25,8 @@ diagram_caption: "先看上方一句话怎样展开为八格，再看右侧五�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.subplot, story.screenplay.subtext, shoot.camera.composition]
 sources:
 - S42
@@ -33,6 +35,7 @@ test_context: "复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: "已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。"
 verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -41,6 +44,10 @@ verified: 2026-11-22
   <figcaption>先看上方一句话怎样展开为八格，再看右侧五字段和覆盖检查；任何一格缺少新增信息或无法拍摄，就在开拍前重排。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-storyboard-deep-check">
+  <img src="/images/diagrams/zh/story-storyboard-check-zh.svg" width="1280" height="720" alt="分镜表：把一句话拆成 8 个能拍的镜头 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把场景写成一句话；把一句话拆成信息顺序。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

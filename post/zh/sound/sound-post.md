@@ -26,10 +26,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S27, S35]
+depth: deep
+deep_minutes: 9
 related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "复核方式为交付 brief 字段核对、BS.1770 术语检查、虚构数值演算和接收链路故障分段；未声称客户文件实测、特定软件复跑、平台转码通过或广播认证。"
 known_failures: "需主动检查：预混未锁定即终混、总线增益重复计入、响度达标却真峰值超限、立体声缺相或左右反转、母版与编码文件混淆、平台转码后削顶、接收端解码或播放路由错误、用试听参数代替书面目标。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
   <figcaption>先看预混是否锁定、路由与声道是否符合 brief，再看母版测量和编码文件；接收端无声或失真时沿文件、解码、设备和播放路径逐段排查。图中为 TVCN 原创流程图，不是实测界面。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-sound-post-deep-check">
+  <img src="/images/diagrams/zh/post-sound-post-check-zh.svg" width="1280" height="720" alt="声音后期：终混、母版与接收链路测量 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：建立交付卡；锁定输入。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

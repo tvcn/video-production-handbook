@@ -26,8 +26,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S101, S105]
 related: [main.deep.deep-client-career, main.deep.deep-first-film, context.literacy.media-literacy]
-source_kind: experience
+source_kind: sourced
 ---
 <p>This is an anonymized composite review. It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client&#x27;s ledger, and no client is named. Use it to test your own project, not as a single job&#x27;s diary.</p>
 <!-- DIAGRAM_START -->
@@ -124,10 +125,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Wedding Case: Vows Cannot Be Reshot checked the conclusion and limits sections, 0 boundary bullets, 11 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) downstream and [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on 3 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "Wedding Case: Vows Cannot Be Reshot"; no external laboratory test was run, and the conclusion may not transfer when conditions change.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

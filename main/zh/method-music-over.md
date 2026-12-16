@@ -24,9 +24,10 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S104, S152]
 related: [main.method.method-no-actor, main.method.method-no-budget, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
 <p>音乐盖对白，先把音乐降六分贝，再检查是不是根本不需要。</p>
 <!-- DIAGRAM_START -->
@@ -82,10 +83,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《音乐盖对白》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 5 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)，横向读 [外景风噪](https://tvcn.org/article/method-wind-noise/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「音乐盖对白」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

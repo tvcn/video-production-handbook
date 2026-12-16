@@ -29,9 +29,12 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.video-tape, context.history.16mm, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Effects moved from glass paintings, miniatures and optical compositing to digital matte painting, CG and real-time engines. The tools changed; the core did not: shoot a believable plate, then make the composite obey the same light, shadow, haze and lens.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-vfx-history-deep-check">
+  <img src="/images/diagrams/en/context-vfx-history-check-en.svg" width="1280" height="720" alt="VFX History: From Glass Paintings to CG three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build a timeline across glass painting; Inspect Star Wars optical printer traces. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -113,6 +120,14 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 <a href="../../../assets/templates/vfx-history-record.en.md" download>Download the VFX History: From Glass Paintings to CG work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not bury a wrong plate under more layers.", with "Build a timeline across glass painting, miniatures, optical compositing, CG." as the first action and "[ ] The timeline covers glass painting, miniatures, optical compositing, and CG" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The timeline covers glass painting, miniatures, optical compositing, and CG" and note the date, conditions and observed result while running "Build a timeline across glass painting, miniatures, optical compositing, CG.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

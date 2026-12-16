@@ -78,6 +78,16 @@ Conditions: 60 minutes, 3 cameras, 2 mics, one cut every 15 seconds. Recalc: 60 
 ## Same-site next reads
 <a href="../case-tutorial-series/">Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</a> · <a href="../case-sports-highlight/">Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Two hosts, 60 minutes, 3 cameras (confirm by: Camera roles and switch sheet) |
+| Equipment and setting | Camera 1 takes a two-shot wide |
+| Observed result | Three camera roles: 1 wide plus 2 close-ups, all 25fps |
+| Failure condition | Symptom: Audio and picture drift; Cause: Recorder and camera frame rates differ; Fix: Set both to 25fps and align with a clap. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

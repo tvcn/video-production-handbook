@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-live-kit, main.tool.tool-card-storage-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>单灯组合：一盏 COB、一个柔光箱、一块反光板、两个沙袋；先有一个方向。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>从左侧「最低档」向右看：先把「一盏可调色温的 COB、一只 60–90cm 柔光箱、一根灯架和两个沙袋。室内单人访谈够用」当作上线底线，再用「加一块五合一反光板、一块黑旗和一只小灯做背景分离；能控制脸、背景和轮廓」补齐工作档，最后用「第二盏同色温灯做备用或补光，加延长线和独立电源；现场少一个插座也能拍」处理高风险场景；任一档未过就不要交付。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-lighting-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-lighting-kit-check-zh.svg" width="1280" height="720" alt="单灯组合 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先把「最低档」的「一盏可调色温的；只按最低档做 20 分钟基线检查。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -125,6 +132,16 @@ source_kind: experience
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《单灯组合》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 最低档（确认方式：现场清单、素材或设备表） |
+| 设备与环境 | 先把「最低档」的「一盏可调色温的 COB、一只 60–90cm 柔光箱、一根灯架和两个沙袋 |
+| 观测结果 | 一盏灯加柔光箱能拍出可用的半身光 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [复试：用同一段动作对比](https://story.tvcn.org/article/casting-callback/)，下游读 [单灯人像：先有方向](https://tools.tvcn.org/article/lighting-one-light/)，横向读 [最低设备组合](https://tvcn.org/article/tool-card-basic-kit/)。

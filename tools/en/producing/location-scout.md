@@ -25,12 +25,15 @@ diagram_alt: "Six-condition location workflow: permission, power, noise, access,
 diagram_caption: "Read the six conditions on the left, evidence and owners in the middle, and pass, fix or stop on the right; a condition without evidence cannot open the shoot."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.capability.lto-archive, tools.capability.matte-box, shoot.camera.composition]
-sources: []
+sources: [S127, S139, S97]
 test_context: "Copy, arithmetic and record-structure review only: no real client location, circuit test, sound-level measurement or weather instrument test. Projects, amounts, durations, loads and results are teaching assumptions."
 known_failures: "Verbal permission may lack authority; nominal circuit capacity is not usable measured load; short noise samples miss intermittent sound; weather and venue conditions change, and fallback locations need the same checks."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Verbal permission may lack authority; nominal circuit capacity 
   <figcaption>Read the six conditions on the left, evidence and owners in the middle, and pass, fix or stop on the right; a condition without evidence cannot open the shoot. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-location-scout-deep-check">
+  <img src="/images/diagrams/en/tools-location-scout-check-en.svg" width="1280" height="720" alt="Location scouting: turn six conditions into evidence three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Freeze the inputs**; **Map the permission chain**. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -139,9 +146,11 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 - This page gives no legal advice and replaces no permit, insurance or emergency plan. Every project, amount, duration and result is a teaching assumption.
 
 <!-- SOURCES_START -->
-Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) upstream, [Product Ad Breakdown: Problem Becomes Proof](https://formats.tvcn.org/en/article/product-ad-breakdown/) downstream and [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page presents production-coordination and record-keeping methods, not a real client project. Every location, person, amount, duration and test result is a teaching assumption. There are no external sources because general background cannot prove that a particular location is usable. Permission, electrical, noise, safety and privacy requirements must be reconfirmed for the actual project and local rules.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

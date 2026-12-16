@@ -26,6 +26,8 @@ diagram_caption: "Check whether dialogue works without subtitles before adding s
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.editing.sound-bridge, post.sound.sound-post, shoot.camera.axis-line]
 sources:
 - S27
@@ -34,6 +36,7 @@ test_context: "Review method: check the operating conditions and acceptance acti
 known_failures: "Check explicitly for music masking consonants, metallic denoise artefacts, ambience dropping to zero at cuts, mismatched room tone, a weak no-music structure, and confusing audio-only order."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -42,6 +45,10 @@ verified: 2026-11-28
   <figcaption>Check whether dialogue works without subtitles before adding space and music; if music masks consonants or ambience drops out, return to that layer. Original TVCN process diagram, not a measured interface.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-sound-deep-check">
+  <img src="/images/diagrams/en/post-sound-check-en.svg" width="1280" height="720" alt="Sound: Dialogue First, Music Later three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock the reference; Listen to dialogue alone. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

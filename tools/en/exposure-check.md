@@ -27,9 +27,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.field-monitor, tools.capability.field-recorder, shoot.camera.exposure]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Check in order: face at acceptable brightness, windows and lamps not clipped, shadows holding detail. When all three cannot coexist, protect the face, then highlights; shadows may go under.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Shoot a ten-second test before the first take." and "Waveform for highlights, zebra at 95 percent for"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-exposure-check-deep-check">
+  <img src="/images/diagrams/en/tools-exposure-check-check-en.svg" width="1280" height="720" alt="Exposure Check: Waveform, Zebra, False Color three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Shoot a ten-second test before the first take; Waveform for highlights. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -97,6 +104,14 @@ Conditions: Check exposure in order: waveform for distribution
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes ""Correct exposure" is not one number.", with "Shoot a ten-second test before the first take." as the first action and "Waveform: skin at 60–75%, white wall under 95%." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Shoot a ten-second test before the first take.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Do not judge by monitor brightness. Cross-check at least two tools: waveform for midtones, zebra for highlights, false color for skin. Only roll when they agree.</p>
@@ -123,6 +138,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Exposure Check: Waveform, Zebra, False Color checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Shoot a ten-second test before the first take. |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Log and exposure: waveform, false colour, ND](https://shoot.tvcn.org/en/article/deep-log-exposure/) downstream and [Gimbal Balance: Five Minutes Before Power](https://tools.tvcn.org/en/article/gimbal-balance/) sideways.

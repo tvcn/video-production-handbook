@@ -28,12 +28,15 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.portrait-rights, context.law.privacy-blur, formats.documentary.documentary-template]
 test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>平台规则不是玄学算法，首先看四类硬线：画面与标题是否误导、版权与音乐是否授权、敏感类别是否允许、未成年人是否被消费。每条硬线都能在社区规范里找到原文。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -42,6 +45,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-platform-rules-deep-check">
+  <img src="/images/diagrams/zh/context-platform-rules-check-zh.svg" width="1280" height="720" alt="平台规则：什么会被限流 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：查重复搬运或二次剪辑；删绝对化和承诺性用语。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -117,8 +124,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“规则会变，平台也会执行不一。不要用“别人也发了”当许可”，优先动作是“查重复搬运或二次剪辑，加自己的解说、实拍或可核查素材。”，验证时看“[ ] 搬运或二剪加了自述、实拍或可核查素材”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“搬运或二剪加了自述、实拍或可核查素材”作为第一项，配合“查重复搬运或二次剪辑，加自己的解说、实拍或可核查素材。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 搬运或二剪加了自述、实拍或可核查素材
 - [ ] 绝对化和承诺性用语删了，改成可验证说法
 - [ ] 诱导互动去掉，敏感画面做了遮挡或说明

@@ -26,12 +26,15 @@ sources:
 - S11
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.clickbait, context.law.contract-scope, formats.documentary.documentary-template]
 test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>暗箱证明图像可以先被投影、再被描绘或记录。它把“观看”变成一个可以被装置化的过程，为镜头、取景和后来的摄影提供了物理基础。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-camera-obscura-deep-check">
+  <img src="/images/diagrams/zh/context-camera-obscura-check-zh.svg" width="1280" height="720" alt="暗箱：图像先学会倒过来 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用鞋盒做暗箱；看像是否倒置。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -120,8 +127,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“直接背成像原理，没做过一个能投倒像的暗箱”，优先动作是“用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米。”，验证时看“[ ] 鞋盒暗箱能投出倒像”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米”作为第一项，配合“用鞋盒做暗箱：针孔 0.5 毫米，屏幕距孔 15 厘米。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米
 - [ ] 能量出倒像的大小，并说清它与孔距的关系
 - [ ] 针孔扩大后画面变亮但变糊，这个交换被记录

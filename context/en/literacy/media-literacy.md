@@ -34,10 +34,13 @@ sources:
 - S01
 - S16
 - S17
+depth: deep
+deep_minutes: 9
 related: [context.history.montage, context.law.music-license, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -46,6 +49,10 @@ source_kind: sourced
   <figcaption>Where to look: whether each branch returns to the same evidence chain. Traceable provenance does not prove the event, and strong emotion does not add evidence. What to do next: define the permitted statement before sharing. Original TVCN explanatory diagram, not a real case record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-media-literacy-deep-check">
+  <img src="/images/diagrams/en/context-media-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy: Five Questions for Any Video three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Freeze the proposition; **Save the discovery context. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 

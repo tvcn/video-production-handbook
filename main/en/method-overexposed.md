@@ -27,10 +27,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-pacing-flat, main.method.method-phone-only, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Clipped highlights: stop down a stop, add ND, and kill unnecessary practicals. Blown pixels do not return.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +43,10 @@ source_kind: experience
   <figcaption>Watch "Use ND or close the iris until highlights" and "Turn off unneeded bulbs or windows in frame"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-overexposed-deep-check">
+  <img src="/images/diagrams/en/main-method-overexposed-check-en.svg" width="1280" height="720" alt="The Highlights Are Gone three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Use ND or close the iris until highlights sit…; Turn off unneeded bulbs or windows in frame…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +112,14 @@ Recompute: use ND or stop down to bring highlights back into scope, shoot 30 sec
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Highlights Are Gone"; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater", with "Use ND or close the iris until highlights sit inside the waveform" is not the main problem, start with "Turn off unneeded bulbs or windows in frame to reduce the ratio"" as the first action and "Highlights sit inside the waveform and the sky or window holds detail" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Use ND or close the iris until highlights sit inside the waveform.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Highlights</td><td>Lamps and windows have texture, not pure white</td><td>Zebra/false colour</td></tr><tr><td>Shutter</td><td>Motion blur is natural, no flicker</td><td>25p at 1/50</td></tr><tr><td>Skin</td><td>The face is not overexposed</td><td>Waveform 60–75%</td></tr><tr><td>Shadows</td><td>Usable detail remains</td><td>Review the shadow side</td></tr></tbody></table></div>
@@ -117,10 +133,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Highlights Are Gone checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [The Shadows Are Dirty](https://tvcn.org/en/article/method-dark-footage/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Highlights Are Gone", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

@@ -78,6 +78,16 @@ Conditions: 45 seconds, 24fps, 3 path segments, 3 materials. Recalc: 45 seconds 
 ## Same-site next reads
 <a href="../case-2d-explainer-60s/">Case breakdown: 8-layer structure of a 60-second 2D explainer animation</a> · <a href="../case-loop-game-asset/">Case breakdown: delivering an 8-frame looping game prop at 24fps</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 45-second film with 1 virtual camera (confirm by: Timeline check for 3 path segments) |
+| Equipment and setting | Split the 45-second path into 10 seconds at the  |
+| Observed result | Film runs 45 seconds at 24fps, 1080 frames total |
+| Failure condition | Symptom: Floor reflection looks like a mirror; Cause: Roughness was left at 0; Fix: Set roughness to 0.25 and re-render the segment. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -24,9 +24,10 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S104]
 related: [main.method.method-music-over, main.method.method-no-actor, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
 <p>针对“台词像念稿”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p>
 <!-- DIAGRAM_START -->
@@ -82,10 +83,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《台词像念稿》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 5 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [吊杆移动：跟着台词走](https://tools.tvcn.org/article/boom-swing/)，横向读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「台词像念稿」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

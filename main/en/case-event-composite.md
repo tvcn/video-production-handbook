@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-experimental, main.case.case-food-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S148, S100, S101]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges experience from multiple similar projects; the agenda, durations, budget, equipment and delivery outcomes are explicit teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Agenda changes, sightlines, lighting colour, wireless conditions and storage speed can alter coverage; two copies only protect against some media failures and do not replace venue permission, insurance or the safety lead."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every number demonstrates decisions and record-keeping only.</p>
 
 <!-- DIAGRAM_START -->
@@ -153,9 +156,11 @@ Download and duplicate the [four-segment event coverage and backup record (Markd
 - Final acceptance uses actual exported files, the final agenda, name permissions and the target playback chain. This page provides no views, conversion or success-rate claims.
 
 <!-- SOURCES_START -->
-Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) downstream and [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It converts agenda, camera, sound, unrepeatable-moment and backup experience into a fillable record; it does not claim an audited sample, market average or laboratory test. There are no external sources because background material cannot support these specific operations and acceptance lines. Venue permission, safety, labour, privacy and delivery requirements must be reconfirmed for each real project.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

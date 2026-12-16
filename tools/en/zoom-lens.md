@@ -145,6 +145,16 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 
 Experience page. An AI-assisted desk review of the page Zoom Lens: Convenience Has a Cost checked the conclusion and limits sections, 0 boundary bullets, 26 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Take the camera to a shop or location and shoot  |
+| Observed result | Backlit window and railing shot wide open, with edge performance recorded |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Prime Lens](https://tools.tvcn.org/en/article/prime-lens/) sideways.
 

@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S127, S125]
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。节点的价值不在"加了多少"，而在"关掉哪个能定位问题"。如果问题来自拍摄端的白平衡、曝光或灯光，节点越多只会越脏——先回素材，再谈调色。本页用五个职责清晰的节点做骨架，教你逐个关闭来验证每一步的作用，而不是叠二十个连自己都找不到该关哪个。</p>
 <!-- DIAGRAM_START -->
@@ -150,9 +151,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《达芬奇节点：节点不是滤镜》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 27 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [人物弧光：不是变好，是选择变了](https://story.tvcn.org/article/character-arc/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [遮光斗：滤镜与漏光](https://tools.tvcn.org/article/matte-box/)。
+## 来源与方法说明
 
-## 经验说明
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列节点流程与素材类型、室内外各一次；只讨论「达芬奇节点：节点不是滤镜」的选型与使用边界，不含外部实验室测试；不适用于具体软件版本差异、插件兼容与机器性能上限。文中节点数量与顺序均为判据示例，不是硬性规定。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

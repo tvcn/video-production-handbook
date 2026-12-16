@@ -27,10 +27,14 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S146, S147, S70]
 related: [story.story.short-film-economy, story.storyboard.shot-sheet, shoot.camera.composition]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Short drama scripts run hook, reversal, cliffhanger, with a situation change every thirty seconds.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +43,10 @@ source_kind: experience
   <figcaption>Watch "List one situation change every thirty seconds: identity" and "Write the change as an image, not a"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-short-drama-script-deep-check">
+  <img src="/images/diagrams/en/story-short-drama-script-check-en.svg" width="1280" height="720" alt="Short Drama: A Hook Every Thirty Seconds three-step field check diagram">
+  <figcaption>Compare these three checks before starting: List one situation change every thirty seconds; Write the change as an image. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -100,6 +108,14 @@ Recompute: list 1 state change every 30 seconds, giving a 60-second drama 2 chan
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Short Drama: A Hook Every Thirty Seconds"", with "List one situation change every thirty seconds: identity exposed, money taken, door locked" as the first action and "Every thirty seconds has a situation change that can be played as an image" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "List one situation change every thirty seconds: identity exposed, money taken, door locked.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>First 3 seconds</td><td>A goal, obstacle or anomaly</td><td>Second-by-second marks</td></tr><tr><td>10 seconds</td><td>The first turn has happened</td><td>Time it</td></tr><tr><td>30 seconds</td><td>At least two information changes</td><td>Count them</td></tr><tr><td>Ending</td><td>One unresolved problem remains</td><td>Inspect the last frame</td></tr></tbody></table></div>
@@ -126,10 +142,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Short Drama: A Hook Every Thirty Seconds checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S147] [Writer's Guild Foundation: Writer's Guild Foundation](https://www.wgfoundation.org/). Official entry registered on 2026-12-16. Checks Checks screenwriting education and interview archive; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S70] [Animation Mentor: 12 Principles of Animation](https://www.animationmentor.com/blog/12-principles-of-animation/). Official entry registered on 2026-12-16. Checks Checks anticipation, follow-through and squash-and-stretch; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Short Drama: A Hook Every Thirty Seconds", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

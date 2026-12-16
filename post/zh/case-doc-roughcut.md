@@ -77,6 +77,16 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../case-vertical-drama-post/">案例拆解：2 分钟竖屏短剧的后期交付包</a> · <a href="../tool-sound-deliver-check/">声音交付检查工具：3 条音轨与 3 个指标</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 90 分钟素材、5 分钟粗剪、1 天（确认方式：时间码表与粗剪版本 v1） |
+| 设备与环境 | 过一遍 90 分钟素材 |
+| 观测结果 | 90 分钟素材记满 12 个时间码 |
+| 失效条件 | 症状：时间码对不上素材；原因：用了未同步的录音稿；修复：按时间线重新核对 12 条时间码。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

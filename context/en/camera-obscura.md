@@ -27,6 +27,8 @@ sources:
 - S11
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.clickbait, context.law.contract-scope, formats.documentary.documentary-template]
 test_context: 'Review setup: Windows 11 + Chrome; checked against public films, scripts
   and platform pages; not frame-by-frame testing.'
@@ -35,6 +37,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>The camera obscura proved an image could be projected before it was drawn or recorded. It turned viewing into a process that could be built as a device, laying the physical basis for lenses, framing and photography.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-camera-obscura-deep-check">
+  <img src="/images/diagrams/en/context-camera-obscura-check-en.svg" width="1280" height="720" alt="Camera Obscura: The Image Learned to Stand Upside Down three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build one from a shoebox; Check that the image is inverted and measure…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -123,6 +130,14 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 <a href="../../../assets/templates/camera-obscura-record.en.md" download>Download the Camera Obscura: The Image Learned to Stand Upside Down work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not treat the camera obscura as a "retro filter." It is an imaging principle, not a visual style", with "Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole" as the first action and "[ ] The shoebox projects an inverted image with a 0" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The shoebox projects an inverted image with a 0.5 mm pinhole and 15 cm screen distance" and note the date, conditions and observed result while running "Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

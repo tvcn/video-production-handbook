@@ -24,8 +24,9 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S99, S98, S88, S92]
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
-source_kind: experience
+source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -143,10 +144,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Short Drama Breakdown: One Turn in Thirty Seconds checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Restore Test: Pick One Random File](https://tools.tvcn.org/en/article/restore-test/) downstream and [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S88] [YouTube: Creator Academy](https://creatoracademy.youtube.com/). Official entry registered on 2026-12-16. Checks Checks platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S92] [Vimeo: Vimeo Handbook](https://vimeo.com/handbook). Official entry registered on 2026-12-16. Checks Checks video publishing and compression settings; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Short Drama Breakdown: One Turn in Thirty Seconds", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

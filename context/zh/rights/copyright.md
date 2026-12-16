@@ -35,10 +35,13 @@ sources:
 - S02
 - S03
 - S22
+depth: deep
+deep_minutes: 9
 related: [context.law.data-security, context.deep.deep-ai-regulation, formats.documentary.documentary-template]
 deep_minutes: 9
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -47,6 +50,10 @@ source_kind: sourced
   <figcaption>先看顶部地区、核查日期和发布用途；再沿中间六类素材逐项对照许可证据；最后看底部三种发布决定。授权文件没有写清地区和生效日期时，选择暂停，不自行补成永久。图中为TVCN原创流程示意，不是法律意见。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-copyright-deep-check">
+  <img src="/images/diagrams/zh/context-copyright-check-zh.svg" width="1280" height="720" alt="版权核查：把地区、期限和证据写进发布决定 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先写发布条件；建资产清单。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

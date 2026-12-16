@@ -29,6 +29,8 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.portrait-rights, context.law.privacy-blur, formats.documentary.documentary-template]
 test_context: 'Review setup: Windows 11 + Chrome; checked against public films, scripts
   and platform pages; not frame-by-frame testing.'
@@ -37,6 +39,7 @@ known_failures: 'Known failures: public case data is incomplete; platform specs 
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Platform rules are not mystical algorithms. Start with four hard lines: whether image and title mislead, whether music and footage are licensed, whether the category is allowed, and whether minors are being exploited. Each line has text in the community guidelines.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -45,6 +48,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-platform-rules-deep-check">
+  <img src="/images/diagrams/en/context-platform-rules-check-en.svg" width="1280" height="720" alt="Platform Rules: What Gets Throttled three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check for reposted or re-edited material; Remove absolute and promise-based claims. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -120,6 +127,14 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 <a href="../../../assets/templates/platform-rules-record.en.md" download>Download the Platform Rules: What Gets Throttled work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Rules change and enforcement varies.", with "Check for reposted or re-edited material; add your own narration, footage, or verifiable material" as the first action and "[ ] Reposted or re-edited material now carries narration, original footage, or verifiable material" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Reposted or re-edited material now carries narration, original footage, or verifiable material" and note the date, conditions and observed result while running "Check for reposted or re-edited material; add your own narration, footage, or verifiable material.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.assets.backup-recovery, post.vfx.cg-integration, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S06
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>Audio description is not narrating every image. Write three kinds: who does what, spatial relations, on-screen text. Do not repeat what characters already say.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Leave a gap every 20 to 30 seconds" and "Say who moves, where they go, and what"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-audio-description-deep-check">
+  <img src="/images/diagrams/en/post-audio-description-check-en.svg" width="1280" height="720" alt="Audio Description: Say What Matters three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Leave a gap every 20 to 30 seconds and never…; Say who moves. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +111,14 @@ Recompute: leave 1 gap in 30 seconds of dialogue, cover who moves, where and wha
 <a href="../../assets/templates/audio-description-record.en.md" download>Download the Audio Description: Say What Matters work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Description is not commentary.", with "Leave a gap every 20 to 30 seconds and never cover dialogue" as the first action and "Description lands in dialogue gaps and never covers a key line" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Leave a gap every 20 to 30 seconds and never cover dialogue.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

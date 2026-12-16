@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.sync-multicam, tools.test.test-protocols, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>别用 ANSI 存中文 SRT；到平台上全是问号。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“存 UTF-8”和“时间轴精确到毫秒”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-subtitle-srt-deep-check">
+  <img src="/images/diagrams/zh/tools-subtitle-srt-check-zh.svg" width="1280" height="720" alt="SRT 字幕：编码、时间轴、标点 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：存 UTF-8；时间轴精确到毫秒。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -97,8 +104,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「SRT 字幕：编码、时间轴、标点」这一个问题”，优先动作是“存 UTF-8。”，验证时看“文件是 UTF-8，中文在播放器里正常显示。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“存 UTF-8。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>编码</td><td>UTF-8 无 BOM，平台不乱码</td><td>文本编辑器</td></tr><tr><td>同步</td><td>首句/末句误差不超过 1 帧</td><td>播放器核对</td></tr><tr><td>行长</td><td>每行不超过 16 字，最多两行</td><td>最长行统计</td></tr><tr><td>标点</td><td>全角/半角统一</td><td>通读</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 文件是 UTF-8，中文在播放器里正常显示。</li><li><strong>2.</strong> 时间轴精确到毫秒，首尾没有重叠。</li><li><strong>3.</strong> 每条不超过 2 行、每行 16 字，标点完整。</li></ul>

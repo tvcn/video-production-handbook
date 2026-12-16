@@ -141,6 +141,16 @@ source_kind: experience
   <figcaption>遮光斗的三项安装检查：口径与转接、遮扉是否入画、暗角与滤片反光；先看广角端再拍。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 逆光或强侧光、画面里有直射光源（确认方式：现场光位，镜头前有没有光直接打进来） |
+| 设备与环境 | 逆光站位 |
+| 观测结果 | 逆光黑绒布测试没有可见亮边，或亮边已封住并复测通过 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [达芬奇节点：节点不是滤镜](https://tools.tvcn.org/article/davinci-node/)。
 

@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.event.event-breakdown, formats.event.event-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 
 ---
+<!-- DEEP_DIVE_START -->
 <p>别从时代背景开始；那通常是论文，不是片子。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“选一个人和一件正在做的事”和“先拍他做事，不先拍采访”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-documentary-template-deep-check">
+  <img src="/images/diagrams/zh/formats-documentary-template-check-zh.svg" width="1280" height="720" alt="纪录模板：一个人、一件事、一个变化 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：选一个人和一件正在做的事；先拍他做事。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -92,8 +99,15 @@ sources:
 
 <p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“片中有一个人和一件正在做的事”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“采访没有出现在最前面，先看到动作”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 第 3 条验收“有一个能看见的变化，不只是人物自己说。””没人复核，交片时才发现。</li></ul>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「纪录模板：一个人”，优先动作是“选一个人和一件正在做的事。”，验证时看“片中有一个人和一件正在做的事。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“选一个人和一件正在做的事。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 片中有一个人和一件正在做的事。</li><li><strong>2.</strong> 采访没有出现在最前面，先看到动作。</li><li><strong>3.</strong> 有一个能看见的变化，不只是人物自己说。”</li></ul>
 
 <ul><li>片中有一个人和一件正在做的事。</li><li>采访没有出现在最前面，先看到动作。</li><li>有一个能看见的变化，不只是人物自己说。”</li></ul>

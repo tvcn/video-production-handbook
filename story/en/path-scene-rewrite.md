@@ -78,6 +78,16 @@ Conditions: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 d
 ## Same-site next reads
 <a href="../template-scene-breakdown/">Scene beat breakdown sheet: 6 beats and a change check</a> · <a href="../template-dialogue-pass/">Dialogue polish log: 3 passes from 400 to 280 characters</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One writer, 5 days, one two-page scene (confirm by: Revision log and read-aloud check) |
+| Equipment and setting | Day 1: read the original scene and list three pr |
+| Observed result | Five days follow 1/1/2/1 with drafts v1-v4 |
+| Failure condition | Symptom: Characters sound alike; Cause: Every line is a complete statement; Fix: Let one interrupt and answer sideways. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

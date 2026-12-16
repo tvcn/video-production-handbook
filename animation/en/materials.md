@@ -26,6 +26,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.motion-graphics.mg-infographic, animation.motion-graphics.mg-rhythm, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>Do not start with "metal" or "wood"; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same "metal" can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "Test three spheres under one light with roughness" and "Compare highlight size and edge softness."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-materials-deep-check">
+  <img src="/images/diagrams/en/animation-materials-check-en.svg" width="1280" height="720" alt="Materials: Roughness and Specular three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Test three spheres under one light with…; Compare highlight size and edge softness. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Recompute: test 3 spheres under 1 lamp with roughness from 0.2 to 0.8; state the
 <a href="../../assets/templates/materials-record.en.md" download>Download the Materials: Roughness and Specular work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Materials cannot save a model.", with "Test three spheres under one light with roughness from 0.2 to 0" as the first action and "Three spheres show clearly different highlight sizes under one light." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Test three spheres under one light with roughness from 0.2 to 0.8.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

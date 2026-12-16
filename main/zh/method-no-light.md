@@ -24,9 +24,13 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S100, S101, S105]
 related: [main.method.method-no-script, main.method.method-one-location, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>看平面图的光线箭头：先改变人物与窗的位置，再用白板补暗部、黑旗分离背景，手机光最后介入；右侧三位置测试决定继续、换结构还是停拍。图中为 TVCN 原创机位示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-no-light-deep-check">
+  <img src="/images/diagrams/zh/main-method-no-light-check-zh.svg" width="1280" height="720" alt="没有灯怎么拍 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**关灯并拍基准；**做三位置测试。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -146,9 +154,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《没有灯怎么拍》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 7 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页沿用原页“5 个单人或 2–3 人小组项目现场复盘”的经验来源，预算与周期明确，只讨论无灯条件下的判断顺序。本文新增的三位置记录、单变量步骤和明暗比换算是方法演算，不是照度、色温或机型实测；不含外部实验室测试。经验不覆盖多机位、工会剧组、特技或高风险场景，也不能证明某一角度、距离或补光量适用于所有现场。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

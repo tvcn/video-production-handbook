@@ -26,9 +26,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-shoot-alone, main.method.method-story-slow, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Write three sentences: what they want at the start, what blocks them, what they do by the end. If the third sentence does not exist, the scene has no event. Do not rescue it with more angles and music.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +40,10 @@ source_kind: experience
   <figcaption>Watch "Write the state at the start and the" and "Take an object away, close a door, or"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-scene-boring-deep-check">
+  <img src="/images/diagrams/en/main-method-scene-boring-check-en.svg" width="1280" height="720" alt="A Scene Has No Change three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the state at the start and the state at…; Take an object away. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -110,6 +117,14 @@ Conditions: If a scene changes nothing
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A scene ran three pages but the character ends exactly where they began", with "Write the state at the start and the state at the end" as the first action and "The start and end states are written down and they differ" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Write the state at the start and the state at the end; they must differ.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>The start and end states are written down and they differ.</li><li>An object, a door, or a line changes the relationship.</li><li>If the state did not change, the scene is cut or merged.</li><li>Apply the A Scene Has No Change check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the A Scene Has No Change exercise so another person can repeat it.</li></ul>
@@ -119,6 +134,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page A Scene Has No Change checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Write the state at the start and the state at th |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.

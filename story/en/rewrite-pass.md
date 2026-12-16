@@ -27,6 +27,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.scene-description, story.story.scene-sequence, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -35,6 +37,7 @@ sources:
 - S42
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <p>Rewrite by deleting explanation first, then adding one visible action; often they are the same fix.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Search for "because," "so," and "feels"; delete every" and "Replace the deleted information with an action or"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-rewrite-pass-deep-check">
+  <img src="/images/diagrams/en/story-rewrite-pass-check-en.svg" width="1280" height="720" alt="Rewrite: Delete the Explanation, Add the Action three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Search for &quot;because; Replace the deleted information with an…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Worked example: a 4 minute draft cut to 3 minutes removes 25% of runtime; a 90 p
 <a href="../../assets/templates/rewrite-pass-record.en.md" download>Download the Rewrite: Delete the Explanation, Add the Action work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Rewrite: Delete the Explanation, Add the Action"", with "Search for "because," "so," and "feels"; delete every hit." as the first action and "The page has no "because," "so," or "feels" explaining the action" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Search for "because," "so," and "feels"; delete every hit.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

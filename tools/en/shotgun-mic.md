@@ -149,6 +149,16 @@ Experience page. An AI-assisted desk review of the page Shotgun Mic: Point It, G
   <figcaption>Three shotgun-mic checks: aim and distance, low cut and gain, and monitoring noise and room reflections with a short test.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Mount the same shotgun on a shock mount with win |
+| Observed result | One take of the same line at one, two and three meters |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
 

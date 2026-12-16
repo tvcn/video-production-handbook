@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.test.test-protocols, tools.capability.timecode, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S67
 - S67
 ---
+<!-- DEEP_DIVE_START -->
 <p>没有时间码时，用一声拍手、一句台词或闪光作为共同事件。每台机器都拍到，剪辑时按波形对齐；不要靠“看起来差不多”手动拖。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“时间码同步后，再拍手一次”和“剪辑里建多机位片段”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-sync-multicam-deep-check">
+  <img src="/images/diagrams/zh/tools-sync-multicam-check-zh.svg" width="1280" height="720" alt="多机位同步：时间码与手动 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：时间码同步后；剪辑里建多机位片段。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -102,8 +109,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“同步一次不等于全程同步”，优先动作是“时间码同步后，再拍手一次。”，验证时看“所有机位时间码同步，另有一次拍手兜底。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“时间码同步后，再拍手一次。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 所有机位时间码同步，另有一次拍手兜底。</li><li><strong>2.</strong> 剪辑里建立了多机位片段，机位数量正确。</li><li><strong>3.</strong> 切换按机位图，能说清每个镜头来自哪台。</li></ul>
 
 <ul><li>所有机位时间码同步，另有一次拍手兜底。</li><li>剪辑里建立了多机位片段，机位数量正确。</li><li>切换按机位图，能说清每个镜头来自哪台。</li></ul>

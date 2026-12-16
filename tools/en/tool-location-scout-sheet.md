@@ -78,6 +78,16 @@ Conditions: one location, six checks, 30 minutes. Recalc: 6 x 5 minutes = 30 min
 ## Same-site next reads
 <a href="../tool-shoot-day-timer/">Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours</a> · <a href="../tool-crew-role-check/">Small-crew role check tool: 4 people, 3 duties each for one day</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One location, 30 minutes, 6 checks (confirm by: Sheet plus 3 site photos) |
+| Equipment and setting | Walk the outside of the location and note access |
+| Observed result | Six checks completed within 30 minutes |
+| Failure condition | Symptom: Phone noise readings vary; Cause: Only sampled 1 second; Fix: Average 30 seconds before logging. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

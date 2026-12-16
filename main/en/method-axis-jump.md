@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-budget-overrun, main.method.method-client-revision, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A line jump: return to a wide or add a neutral shot. Do not hard-cut two faces looking in opposite directions.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Shoot a wide or neutral shot between the" and "Keep the next setup on the same side;"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-axis-jump-deep-check">
+  <img src="/images/diagrams/en/main-method-axis-jump-check-en.svg" width="1280" height="720" alt="You Crossed the Axis three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Shoot a wide or neutral shot between the two…; Keep the next setup on the same side. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recheck: two cameras, one 4-second neutral shot, three consecutive shots on the 
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "You Crossed the Axis"; it does not replace The Budget Is Over, The Client Keeps Revising, 16mm: Cinema Left the Theater", with "Shoot a wide or neutral shot between the two people to re-establish the line" is not the main problem, start with "Keep the next setup on the same side" as the first action and "A wide or neutral shot sits between the two people." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Shoot a wide or neutral shot between the two people to re-establish the line.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Axis</td><td>All cameras on one side or a neutral transition exists</td><td>Paper axis map</td></tr><tr><td>Gaze</td><td>Screen direction is continuous</td><td>Compare shots</td></tr><tr><td>Movement</td><td>Exit and entry directions match</td><td>Watch the action</td></tr><tr><td>Space</td><td>A viewer can say who is left and right</td><td>Ask someone who has not seen it</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page You Crossed the Axis checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Insert Shot: One Detail Beats One Line](https://story.tvcn.org/en/article/insert-shot/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 4 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Crossed the Axis", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

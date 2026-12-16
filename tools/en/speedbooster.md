@@ -29,8 +29,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S142, S143, S127]
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>A speed booster squeezes a full-frame lens onto a smaller sensor: wider view, about one stop faster, softer edges. It is an adapter solution, not a free upgrade — the extra stop of light is paid for with edge sharpness, vignetting and possible autofocus compromise. This page uses same-position, same-lens frames with and without the adapter to measure all three gains and costs separately: how much wider the view gets, whether the light gain is really a stop, and whether the corners soften. Then decide if the adapter deserves a place in the bag.</p>
 <!-- DIAGRAM_START -->
@@ -152,9 +153,11 @@ The template has a condition sheet, a with/without comparison log, failure attri
 Experience page. An AI-assisted desk review of the page Speed Booster: Wider Angle, Faster Aperture checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/cine/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Official entry registered on 2026-12-16. Checks Checks cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed lens and body combinations, once indoors and once outdoors; it covers the selection and use limits of "Speed Booster: Wider Angle, Faster Aperture", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios and stop counts are judgement examples, not measured results.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

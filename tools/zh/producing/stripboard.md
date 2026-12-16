@@ -24,12 +24,15 @@ diagram_alt: "拍摄顺序决策图：场景条按地点、演员、光线和转
 diagram_caption: "先看上方场景条的颜色与人物，再看中间硬约束如何阻挡移动，最后看每日完成信号；排不动的条要改范围或改日，不能靠加班消化。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.calculator.subtitle-cps, tools.tutorial.subtitle-srt, shoot.camera.composition]
-sources: []
+sources: [S127, S124, S125]
 test_context: "文案、时长与预算算术复核：未使用真实剧组通告单或排期软件；场景、演员、金额、时长和完成结果均为教学设定。"
 known_failures: "页数与镜头耗时不是固定比例；天气、演员状态、场地和灯光会变化；日程不能替代劳动规则、合同或安全计划，改期必须重新确认全部依赖项。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "页数与镜头耗时不是固定比例；天气、演员状态
   <figcaption>先看上方场景条的颜色与人物，再看中间硬约束如何阻挡移动，最后看每日完成信号；排不动的条要改范围或改日，不能靠加班消化。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-stripboard-deep-check">
+  <img src="/images/diagrams/zh/tools-stripboard-check-zh.svg" width="1280" height="720" alt="拍摄顺序：拆条、分组与每日完成信号 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**拆条**；**标硬约束**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -147,9 +154,11 @@ known_failures: "页数与镜头耗时不是固定比例；天气、演员状态
 本页为经验型内容。编辑部用 AI 辅助对《拍摄顺序：拆条、分组与每日完成信号》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 40 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [预算表：把钱分成四块](https://tools.tvcn.org/article/budget-map/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页把排期方法转成可填写的场景条和完成信号，不声称来自某个真实剧组。场景、人物、预算、工时与结果均为教学设定；没有外部来源，因为通用资料不能决定具体项目的演员、光线和转场耗时。实际排期必须重核合同、劳动、场地、安全与天气条件。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

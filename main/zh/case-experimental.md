@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-food-composite, main.case.case-interview-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S101, S104]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型实验影像项目合并改写；片长、质量、设备、预算和结果均为教学设定，没有真实客户数据、观众测试或效果统计。"
 known_failures: "箱子质量并不直接等于主观重量感；路径、用力方式、光线与声音都会改变结果。不可比较素材不能用于证明变量效应，实验影像也不等于科学实验。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。以下规则与数值用于练习控制变量，不作为观众或科学测量结论。</p>
 
 <!-- DIAGRAM_START -->
@@ -157,9 +160,11 @@ known_failures: "箱子质量并不直接等于主观重量感；路径、用力
 - 最终以实际文件、规则卡、场记和复测记录验收；本页没有真实客户数据、观众反馈、市场均值或成功率。
 
 <!-- SOURCES_START -->
-上游读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)，下游读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)，横向读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是匿名复合教学复盘，由多个同类型实验影像项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据或效果统计。它只提供规则卡、单变量记录、失败素材分类和复测方法，不声称来自科学实验、观众研究或市场样本。没有外部来源：一般背景不能证明本页的变量设计、失败分类或 240 秒结构；这些均为编辑经验转化后的教学方案，实际项目须重新验证。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -78,6 +78,16 @@ Conditions: 3 minutes or 180 seconds, four parts 30/120/20/10, 2 transitions. Re
 ## Same-site next reads
 <a href="../case-live-podcast-video/">Case breakdown: a 3-camera setup for a 60-minute live podcast video</a> · <a href="../case-tutorial-series/">Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 3-minute film mixing talking head and documentary (confirm by: One spine and two transitions) |
+| Equipment and setting | Write one spine line |
+| Observed result | Four parts run 30/120/20/10 seconds for 180 total |
+| Failure condition | Symptom: Narrator sounds like reading; Cause: One sentence runs past 40 characters; Fix: Rewrite under 25 characters with one pause. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

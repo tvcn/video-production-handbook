@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../case-news-verify-video/">案例拆解：60 秒新闻短片的 3 信源核实流程</a> · <a href="../case-crowdfunded-doc/">案例拆解：众筹纪录短片的预算与授权账</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 听到 30 秒疑似合成语音的普通用户（确认方式：3 线索加 1 次求证） |
+| 设备与环境 | 听韵律：正常说话有轻重快慢 |
+| 观测结果 | 30 秒语音逐句检查 6 处停顿并记录 |
+| 失效条件 | 症状：把口音当合成证据；原因：带方言的停顿被误判；修复：只看 3 个线索并补求证。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

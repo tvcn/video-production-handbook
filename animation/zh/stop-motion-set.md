@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.principles.weight, animation.2d.2d-animation, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S12
 - S50
 ---
+<!-- DEEP_DIVE_START -->
 <p>定格布景不是微缩景观。每个需要调整的位置都要留出至少两指宽的操作口；墙、家具和地面要能单独拆装，否则一碰就全倒。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“先量人偶身高”和“按镜头透视算布景尺寸”两处，核对本页“定格布景先定人偶比例，再按镜头透视做大小”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-stop-motion-set-deep-check">
+  <img src="/images/diagrams/zh/animation-stop-motion-set-check-zh.svg" width="1280" height="720" alt="定格布景：尺度与透视线 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先量人偶身高；按镜头透视算布景尺寸。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -110,8 +117,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“布景不是越满越好。前景留遮挡，后景留空，手才有地方”，优先动作是“按镜头透视算布景尺寸。”，验证时看“人偶身高和布景尺寸有一份换算记录。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先量人偶身高。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 人偶身高和布景尺寸有一份换算记录。</li><li><strong>2.</strong> 镜头到背景有一条透视线，主要物件都对齐。</li><li><strong>3.</strong> 人偶站在门、桌旁比例成立，不靠镜头藏。</li></ul>
 
 <ul><li>人偶身高和布景尺寸有一份换算记录。</li><li>镜头到背景有一条透视线，主要物件都对齐。</li><li>人偶站在门、桌旁比例成立，不靠镜头藏。</li></ul>

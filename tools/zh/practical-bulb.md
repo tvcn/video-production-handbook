@@ -140,6 +140,16 @@ source_kind: experience
   <figcaption>实用灯泡的三项上镜检查：电压灯座、色温可控、频闪与过热；先在相机快门下发亮观察再布置。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 是否可调色温与亮度（确认方式：灯泡能调 3200K、能接 dimmer 降到 30%） |
+| 设备与环境 | 换可调色温灯泡 |
+| 观测结果 | 灯泡能调到 3200K 并接调光器降到 30% |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 

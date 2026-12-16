@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-ai-kit, main.tool.tool-card-audio-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>无障碍检查：字幕、对比度、口述影像、音量、闪烁；交付前逐项过。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>从左侧「最低档」向右看：先把「准确的字幕文件、可读的字幕样式、关键信息的文字补充」当作上线底线，再用「听障字幕（含音效/说话人）、口述影像脚本、对比度检查、键盘可操作的页面」补齐工作档，最后用「多语言字幕、音频描述混音、闪屏检测、真实用户测试」处理高风险场景；任一档未过就不要交付。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-accessibility-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-accessibility-check-zh.svg" width="1280" height="720" alt="无障碍检查 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先把「最低档」的「准确的字幕文件；只按最低档做 20 分钟基线检查。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -119,6 +126,16 @@ source_kind: experience
 - 本页只解决「无障碍检查」这一个问题；不替代 AI 工作流、录音入门组合、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数。
 - 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；结果都是判据，不是测量数据。
 - 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 最低档（确认方式：现场清单、素材或设备表） |
+| 设备与环境 | 先把「最低档」的「准确的字幕文件、可读的字幕样式、关键信息的文字补充」写成三行条件表：素材、环境 |
+| 观测结果 | 字幕有说话人和关键音效，语速合规 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [技术检查：黑帧、静帧、断音](https://post.tvcn.org/article/qc/)，横向读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)。

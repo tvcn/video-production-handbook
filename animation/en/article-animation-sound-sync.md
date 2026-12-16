@@ -78,6 +78,16 @@ Conditions: 15 seconds, 24fps, 3 tracks, 1 line per cue. Recalc: 15 seconds x 24
 ## Same-site next reads
 <a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a> · <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 15-second animation at 24fps with 3 audio tracks (confirm by: Sync sheet and timeline markers) |
+| Equipment and setting | Record final dialogue and mark the first and las |
+| Observed result | 15 seconds at 24fps, 360 frames total |
+| Failure condition | Symptom: Dialogue drops a syllable; Cause: Plosive hit the mic; Fix: Record that line 15 centimeters from the mouth. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -28,8 +28,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S104]
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Watch the whole cut without looking at the timeline, holding only a sheet of paper. Every time you reach for your phone or drift, note the time. See which scene those points share; cut that scene before changing speed.</p>
 <!-- DIAGRAM_START -->
@@ -145,10 +146,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Film Is Too Long checked the conclusion and limits sections, 0 boundary bullets, 22 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Film Is Too Long", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

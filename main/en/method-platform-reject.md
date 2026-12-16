@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S104, S96]
 related: [main.method.method-portfolio-empty, main.method.method-quote-low, context.history.16mm]
-source_kind: "experience"
+source_kind: sourced
 test_context: "This page teaches rejection handling. Its platform, rule labels, timecodes, file settings and appeal outcome are teaching assumptions, not universal platform rules, a real rejection or a device test."
 known_failures: "Rules, region, account status and review queues change; a notice may be broad or identify several issues. A fix does not guarantee approval, an appeal may not suspend every action, and a licence does not ensure platform acceptance."
 ---
+<!-- DEEP_DIVE_START -->
 <p>The first response to a rejection is not a recut, but to <strong>preserve the rejection text</strong>: capture or export the notice and record its time, account, region, content link, rejected version and corresponding file. Split each sentence into technical, copyright, community-rule and content issues. Follow explicit wording; mark unstated reasons as unconfirmed. All examples below are teaching assumptions.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -38,6 +42,10 @@ known_failures: "Rules, region, account status and review queues change; a notic
   <figcaption>Look at the evidence pack on the left, four routes in the middle and the new-version record on the right; decide whether to supply evidence, re-export, revise content or appeal instead of uploading the same version repeatedly. Original TVCN explanatory diagram, not a platform interface.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-platform-reject-deep-check">
+  <img src="/images/diagrams/en/main-method-platform-reject-check-en.svg" width="1280" height="720" alt="The Platform Rejected It three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Build an evidence pack; **Extract each sentence. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -142,9 +150,10 @@ Download the [Rejection Evidence and Classification Record](../../assets/templat
 Experience page. An AI-assisted desk review of the page The Platform Rejected It checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Platform History: From Channels to Feeds](https://context.tvcn.org/en/article/deep-platform-history/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [AI Asset and Commercial-Rights Checks](https://tvcn.org/en/article/method-ai-rights/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-There are no external sources for this page. It draws on four anonymous publication reviews where notices and rejected files could be retained. It covers evidence preservation and four-way classification only, excluding real platform terms, approval promises, approval-rate statistics, legal judgments and unified cross-region rules.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

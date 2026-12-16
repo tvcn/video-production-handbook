@@ -78,6 +78,16 @@ Conditions: one headline with 2 numbers, one thumbnail, an 800-character body. R
 ## Same-site next reads
 <a href="../literacy-synthetic-voice/">Recognizing synthetic voice: 3 clues and 1 verification step</a> · <a href="../case-news-verify-video/">Case breakdown: a 3-source verification flow for a 60-second news short</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | General users seeing emotional headlines and thumbnails (confirm by: Three-step check sheet) |
+| Equipment and setting | Check the thumbnail: reverse-search for the orig |
+| Observed result | Thumbnail has a reverse-search record and original date |
+| Failure condition | Symptom: Reverse search finds nothing; Cause: Image is a secondhand crop; Fix: Search again with an original-page screenshot. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

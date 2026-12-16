@@ -24,9 +24,12 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.room-tone-record, tools.capability.scope-monitor, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>每月随机抽一个项目，从备份恢复到另一块盘，打开工程、链接素材、导出 10 秒。恢复失败，备份就等于没有。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +38,10 @@ source_kind: experience
   <figcaption>看“随机抽一个文件”和“从备份拷到另一台机器”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-restore-test-deep-check">
+  <img src="/images/diagrams/zh/tools-restore-test-check-zh.svg" width="1280" height="720" alt="恢复演练：随机抽一个文件 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：随机抽一个文件；从备份拷到另一台机器。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -96,8 +103,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“RAID 和同步盘不是备份。它们会同步误删、同步加密”，优先动作是“随机抽一个文件。”，验证时看“随机抽取，不是挑最熟悉的文件。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“随机抽一个文件。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>记录恢复耗时和缺失文件；如果每次都要手工找，说明目录结构或校验有问题。</p>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 随机抽取，不是挑最熟悉的文件。</li><li><strong>2.</strong> 恢复到另一台机器，不是原机原路径。</li><li><strong>3.</strong> 文件能打开播放；失败时有重做记录。</li></ul>
@@ -114,6 +128,16 @@ source_kind: experience
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“随机抽一个文件”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- INTENT_SCOPE -->
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 核心用途（确认方式：摘要与现场说明：随机抽一个文件，从备份拷到另一台机器，打开播放；失败就重做备份） |
+| 设备与环境 | 随机抽一个文件 |
+| 观测结果 | 按本页验收清单逐项记录 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [ProRes 导出：归档与交付](https://tools.tvcn.org/article/export-prores/)。

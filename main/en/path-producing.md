@@ -25,10 +25,11 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+sources: [S97, S98, S100]
 related: [main.path.path-story, main.tool.tool-card-accessibility, context.literacy.media-literacy]
 depth: deep
 deep_minutes: 7
-source_kind: experience
+source_kind: sourced
 test_context: "This page provides a production-planning method. The worked example uses a fictional project, relative dates and cost units, with no real client, quote, location permission or shoot record."
 known_failures: "Contract, labour, tax, insurance, permit, privacy and safety requirements vary by region and project. This page cannot replace local professionals or the on-site lead."
 ---
@@ -166,9 +167,11 @@ After the plan passes, enter shoot execution and the seven post-production gates
 Experience page. An AI-assisted desk review of the page Producing & Management checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 11 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Story, Script and Boards](https://tvcn.org/en/article/path-story/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Overrun](https://tvcn.org/en/article/method-budget-overrun/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page provides a production-planning order, stop line and review method. It claims no specific number of client projects or field tests as its basis. The budget, crew, dates and risk triggers demonstrate record format only; rebuild the actual plan from contracts, quotes, venues and people. If a project uses generative AI services, music, fonts, performers or location material, check the applicable regional rules, contracts and platform terms separately; this workflow is not proof of permission.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

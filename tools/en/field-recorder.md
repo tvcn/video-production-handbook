@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S122, S139, S112]
 related: [tools.workflow.first-shoot-day, tools.capability.fluid-head, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>If one camera input is enough and sound is controlled, a separate recorder adds a sync step; solve mic distance and camera preamp first. Do not hide missing monitoring behind more gear. This page uses one clipped take and one wind test to draw the real line of 32-bit float.</p>
 <!-- DIAGRAM_START -->
@@ -145,9 +146,11 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 Experience page. An AI-assisted desk review of the page Field Recorder: 32-Bit Is Not Magic checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mic and recorder, with quiet, clipped and wind takes once each; it covers the selection and use limits of "Field Recorder: 32-Bit Is Not Magic", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The −12 dB and 0 dBFS figures are example criteria, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

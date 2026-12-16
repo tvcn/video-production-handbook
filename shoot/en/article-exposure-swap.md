@@ -78,6 +78,16 @@ Conditions: baseline 1/50, ISO 100, aperture fixed. Recalc: shutter 1/50 to 1/10
 ## Same-site next reads
 <a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Indoor ambient or continuous light, one camera (confirm by: One swap example and two comparison stills) |
+| Equipment and setting | Shoot a baseline at 1/50 and ISO 100 |
+| Observed result | Baseline is 1/50, ISO 100, aperture fixed |
+| Failure condition | Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -24,11 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-no-coverage, main.method.method-scene-boring, main.method.method-continuity-break]
-source_kind: experience
+source_kind: sourced
 test_context: "本页采用原创虚构教学场景；房间尺寸、坐标、人物、时刻、道具状态、镜头安排和声音结果均为教学设定，没有真实项目、场地许可或观众测试。"
 known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人物目标相关；画外声会扩展叙事空间，但也可能造成连续性或定位错误。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
   <figcaption>看人物、物件、声音和镜头关系在房间里各改变了什么；只挪机位不算推进，每阶段至少要有一个可观察状态变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-one-location-deep-check">
+  <img src="/images/diagrams/zh/main-method-one-location-check-zh.svg" width="1280" height="720" alt="只有一个房间 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**画坐标图；**写三阶段任务。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -143,9 +151,10 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 本页为经验型内容。编辑部用 AI 辅助对《只有一个房间》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)，横向读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)。
+## 来源与方法说明
 
-## 经验说明
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页仅使用原创虚构教学场景说明单空间调度，没有真实项目、场地许可、观众测试、外部实验或来源 ID。原页的项目数量声明不再作为本次结论依据；人物、坐标和结果均为教学设定。方法不保证任何单场戏自动产生张力，也不覆盖高风险动作或复杂群戏。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

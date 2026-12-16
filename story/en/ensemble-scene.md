@@ -27,6 +27,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.insert-shot, story.interview.interview-questions, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S16
 - S10
 ---
+<!-- DEEP_DIVE_START -->
 <p>A group scene is chaotic not because there are many people but because power is unclear. Draw a gaze map: who wants to speak, who blocks, who watches. Every position and look answers those three questions.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Give each person an action and a goal:" and "Fill one page before rolling so nobody stands"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-ensemble-scene-deep-check">
+  <img src="/images/diagrams/en/story-ensemble-scene-check-en.svg" width="1280" height="720" alt="Ensemble Scene: Give Everyone a Task three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Give each person an action and a goal; Fill one page before rolling so nobody stands…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Worked example: a 4 minute scene with 5 characters averages 48 seconds each; blo
 <a href="../../assets/templates/ensemble-scene-record.en.md" download>Download the Ensemble Scene: Give Everyone a Task work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Ensemble is not equal dialogue.", with "Give each person an action and a goal: find keys, avoid a call, wait for someone" as the first action and "Everyone in frame has an action and a goal; nobody stands empty" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Give each person an action and a goal: find keys, avoid a call, wait for someone.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

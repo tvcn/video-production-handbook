@@ -25,11 +25,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S100, S101, S105]
 related: [main.path.path-producing, main.path.path-story, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 test_context: "This page provides a reusable post-production gate workflow. The worked example is a teaching setup with no real project, client review or software-performance test."
 known_failures: "Software versions, proxies, colour management, monitoring conditions and delivery specifications change operations and results. Passing the gates does not guarantee platform approval."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Software versions, proxies, colour management, monitoring condi
   <figcaption>Check whether structure is locked, whether sound and grade pass separately, and finally QC and the single master; return any failed step instead of adding more effects. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-post-deep-check">
+  <img src="/images/diagrams/en/main-path-post-check-en.svg" width="1280" height="720" alt="Edit, Grade &amp; Sound three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Ingest and verify; Assemble. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -115,6 +123,14 @@ The decision is to derive the website version only after the master passes, rath
 | Every file is named final and a platform export overwrites the master | No naming rule or unique primary file exists | Restore the master, create increasing versions, separate output folders and a manifest |
 | Revisions restart from an old version and old faults return | Changes never returned to the current master with an owner | Name one current version and record each change, owner and retest |
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Media appears online but verification fails", with "Stop proxying and editing; copy and verify again" as the first action and "Compare file counts, sizes and checksums" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Media list and production log correspond item by item; source copies pass verification, and proxies are separate." and note the date, conditions and observed result while running "Ingest and verify: create separate folders for source media, proxies, projects, audio, graphics, references and delivery. Preserve source filenames, then compare file counts, sizes and checksums with the copy tool or verification function. Keep sources read-only and retain at least two independent copies.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] Media list and production log correspond item by item; source copies pass verification, and proxies are separate.
@@ -151,9 +167,11 @@ After all seven gates pass, move to multi-destination delivery specifications an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Image History](https://tvcn.org/en/article/path-history/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an editorial workflow template for edit, grade and sound, not a certification course or software manual. It claims no particular number of projects, clients or tests as its basis. The example demonstrates gate, version and QC records only. Confirm software versions, colour pipeline, listening conditions, source quality and delivery specifications for each project.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

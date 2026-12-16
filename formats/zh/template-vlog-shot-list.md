@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../article-hybrid-format/">混合片型边界：3 分钟口播加纪录段落怎么不散</a> · <a href="../case-live-podcast-video/">案例拆解：60 分钟直播播客视频化的 3 机位方案</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 单人、1 天、8 镜、1 台手机或相机（确认方式：清单 8 行与备份包） |
+| 设备与环境 | 在表头写日期、地点、Vlog 主题和 1 个主要动作 |
+| 观测结果 | 表头含日期、地点、主题和主动作 |
+| 失效条件 | 症状：手机存储满了；原因：开拍前没清空间；修复：按清单预计 30 分钟清出 2 倍空间。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

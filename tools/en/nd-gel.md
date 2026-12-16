@@ -134,6 +134,16 @@ The template has a gel inventory, colour and brightness samples, failure attribu
 - Colour temperature, dimming and heat are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Lamp type and environment shift gel behaviour; acceptance is always on the target set's white balance and skin playback.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Label every gel with its name and strength |
+| Observed result | CTO and CTB each have a comparable colour-temperature sample |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
 

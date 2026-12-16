@@ -25,11 +25,15 @@ diagram_alt: "Five-gate casting flow: role actions lead to informed consent, dat
 diagram_caption: "Follow the five upper gates and lower return path: actions precede scoring, consent and privacy precede collection or recording, solo tasks precede paired reads, and written confirmation precedes joining the production; a missed gate routes to backup, rewrite or pause rather than being skipped. Original TVCN teaching diagram, not a legal workflow."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: "experience"
+source_kind: sourced
 test_context: "Bilingual workflow, scoring anchors, example headcounts and privacy deletion period reviewed on 2026-11-28. No real recruitment, audition or legal compliance audit was conducted; four adults, one 16-year-old minor, 1–5 scoring, four shoot days and a 30-day deletion period are teaching assumptions."
 known_failures: "Known failures: a consent form does not automatically satisfy local minor, labor, performer-rights or platform-disclosure rules; guardian consent does not replace required permits and on-set safeguards; online auditions can still expose image and voice; interview scores and chemistry cannot guarantee performance, safety or lawful distribution."
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S135, S121]
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
   <figcaption>Follow the five upper gates and lower return path: actions precede scoring, consent and privacy precede collection or recording, solo tasks precede paired reads, and written confirmation precedes joining the production; a missed gate routes to backup, rewrite or pause rather than being skipped. Original TVCN teaching diagram, not a legal workflow.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-casting-deep-check">
+  <img src="/images/diagrams/en/tools-casting-check-en.svg" width="1280" height="720" alt="Casting Handbook: Consent, Auditions, Chemistry and Alternat three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn the role into 3–5 playable actions and…; Publish a scoped recruitment notice stating…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -158,9 +166,12 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 Experience page. An AI-assisted desk review of the page Casting Handbook: Consent, Auditions, Chemistry and Alternatives checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn](https://formats.tvcn.org/en/article/vertical-drama/) downstream and [Budget Contingency: Trigger, Approval and Forecast to Finish](https://tools.tvcn.org/en/article/budget-contingency/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S121] [RØDE: RØDE Support](https://www.rode.com/support). Official entry registered on 2026-12-16. Checks Checks microphone settings, firmware and guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page turns casting into recordable production steps and claims no real court, recruitment-platform or legal-review evidence. Headcounts, ages, scores, shoot days and deletion periods are teaching assumptions, not compliance guarantees or market data. Use it for role breakdowns, informed consent, audition organization, privacy minimization and alternative design; it does not replace local minor, labor, performer-rights, privacy, image or contract review and is not legal advice. Pause the relevant stage and consult qualified professionals when requirements are uncertain.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

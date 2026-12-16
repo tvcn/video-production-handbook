@@ -26,6 +26,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.drama.vertical-drama, formats.vlog.vlog-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>A tutorial template uses goal, steps, acceptance; every step has an observable result.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "State the goal: what the viewer will have" and "Split into three steps, each with an observable"; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-tutorial-template-deep-check">
+  <img src="/images/diagrams/en/formats-tutorial-template-check-en.svg" width="1280" height="720" alt="Tutorial Template: Goal, Steps, Check three-step field check diagram">
+  <figcaption>Compare these three checks before starting: State the goal; Split into three steps. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -96,6 +103,14 @@ Recompute: a 60-second tutorial states its goal in the first 5 seconds, breaks i
 <p>Do not use "when done" as acceptance; viewers do not know what done means.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening states what the viewer will have"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each of three steps has an observable result, such as an on-screen prompt"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use "when done" as acceptance; viewers do not know what done means.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Tutorial Template: Goal, Steps, Check"; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way", with "State the goal: what the viewer will have at the end" as the first action and "The opening states what the viewer will have." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "State the goal: what the viewer will have at the end.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

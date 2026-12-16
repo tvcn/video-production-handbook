@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.stop-motion.stop-motion, animation.stop-motion.stop-motion-motion-blur, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S59
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>The key is not how high the leg lifts but when the foot lands and when the body is lowest. Mark contact and airborne frames, then in-between; a wrong contact makes the whole cycle slide.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Draw four key poses: contact, down, passing, airborne." and "Roll the foot from heel to toe."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-run-cycle-deep-check">
+  <img src="/images/diagrams/en/animation-run-cycle-check-en.svg" width="1280" height="720" alt="Run Cycle: Feet and Center of Gravity three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Draw four key poses; Roll the foot from heel to toe. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -100,6 +107,14 @@ Recompute: draw 4 frames, keep the centre of gravity within 1 head height, and p
 <a href="../../assets/templates/run-cycle-record.en.md" download>Download the Run Cycle: Feet and Center of Gravity work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Running is not fast walking.", with "Draw four key poses: contact, down, passing, airborne." as the first action and "All four key poses read: contact, down, passing, airborne." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Draw four key poses: contact, down, passing, airborne.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

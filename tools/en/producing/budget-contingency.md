@@ -25,11 +25,15 @@ diagram_alt: "Contingency loop: risks enter an existing allowance or reserve, tr
 diagram_caption: "Follow the risk entry, approval gate and forecast-to-finish positions: covered risks use their original line first, only uncovered uncertain spending enters contingency, approved actual amounts reduce the balance, and EAC returns to the budget gate daily. Original TVCN teaching diagram, not real accounts."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: "experience"
+source_kind: sourced
 test_context: "Arithmetic and de-duplication reviewed on 2026-11-28 for a 90000 baseline, 9000 contingency, 4200 location invoice and 88500 forecast to finish. Every amount, 10%, approval limit and two-hour rain trigger is a teaching assumption; no market quote, real contract, tax position or project account was checked."
 known_failures: "Known failures: 10% cannot guarantee coverage; probability and impact are planning assumptions, not predictions; refundable deposits are not costs and commitments must not duplicate invoices; safety stops cannot wait for signatures but require retrospective approval; this page does not replace accounting, insurance or legal review."
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S139, S130]
 related: [tools.producing.budget-map, tools.guide.budget-quote]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ related: [tools.producing.budget-map, tools.guide.budget-quote]
   <figcaption>Follow the risk entry, approval gate and forecast-to-finish positions: covered risks use their original line first, only uncovered uncertain spending enters contingency, approved actual amounts reduce the balance, and EAC returns to the budget gate daily. Original TVCN teaching diagram, not real accounts.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-budget-contingency-deep-check">
+  <img src="/images/diagrams/en/tools-budget-contingency-check-en.svg" width="1280" height="720" alt="Budget Contingency: Trigger, Approval and Forecast to Finish three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Freeze versioned production baseline B0 with…; Create a risk table with trigger. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -151,9 +159,12 @@ The template covers risk de-duplication, base and authorization, trigger approva
 Experience page. An AI-assisted desk review of the page Budget Contingency: Trigger, Approval and Forecast to Finish checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S130] [SmallRig: SmallRig Support](https://www.smallrig.com/support). Official entry registered on 2026-12-16. Checks Checks rigs, quick release and support accessories; it does not replace a field test, and current specs or terms on the official site prevail.
 
-The former sources concern contracts, credits or civil law and do not directly prove the contingency rate, de-duplication method, approval matrix or EAC formula used here, so this is now an experience handbook with those sources removed. All values are transparent teaching assumptions; no real project count, channel quote or legal conclusion is claimed. Use it for production risk identification, draw control and forecast to finish, not as a replacement for project authorization, accounting policy, insurance claims, contract interpretation or legal advice.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

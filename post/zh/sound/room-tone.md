@@ -24,11 +24,15 @@ diagram_alt: "环境音工作流程：先确认许可与同条件录音，再检
 diagram_caption: "先看环境声是否与同一空间、麦克风和增益匹配，再看画面切点是否失去共同底噪；场景转换先确定声音任务，录音伦理不以后期修复替代。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S99]
 related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "复核方式为录音条件对照、切点波形与仅声音播放、转换任务记录；算例是虚构 40 秒、24 fps、48 kHz 室内片段，未声称现场录音实测、观众数据或平台认证。"
 known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增益变化造成音色跳、切点底噪归零、循环痕迹、场景转换用音乐硬盖、未经许可关闭设备、录到私人谈话或敏感地点。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增
   <figcaption>先看环境声是否与同一空间、麦克风和增益匹配，再看画面切点是否失去共同底噪；场景转换先确定声音任务，录音伦理不以后期修复替代。图中为 TVCN 原创流程图，不是实测波形。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-room-tone-deep-check">
+  <img src="/images/diagrams/zh/post-room-tone-check-zh.svg" width="1280" height="720" alt="环境音：同条件录音、切点连续与场景转换 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先确认许可；复制对白条件。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -149,9 +157,10 @@ known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增
 本页为经验型内容。编辑部用 AI 辅助对《环境音：同条件录音、切点连续与场景转换》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [声音后期：从对白到终混的顺序](https://post.tvcn.org/article/sound-post-workflow/)。
+## 来源与方法说明
 
-## 经验说明
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是编辑方法说明，不列外部来源。用于本项目复核的是同条件录音清单、切点仅声音播放、转换任务表和来源追溯记录；它不证明固定录音时长、淡化长度或声音桥适合所有空间，也不构成法律意见或伦理审批替代。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../history-stop-motion-evolution/">定格动画技术演进：从逐帧摆拍到数字合成</a> · <a href="../literacy-animation-claim/">动画演示里的夸大识别：3 个问题拆穿效果示意</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 了解动画流程演变的读者（确认方式：本页 3 阶段时间线） |
+| 设备与环境 | 先看 1930–1980 年代赛璐珞阶段：每层透明片叠在背景上 |
+| 观测结果 | 页面按 3 个阶段排列且有 1 张对比表 |
+| 失效条件 | 症状：阶段表时间写错；原因：把数码上色写成 1970 年代；修复：改为 1990 年代后与里程碑表核对。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

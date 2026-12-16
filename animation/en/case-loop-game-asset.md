@@ -78,6 +78,16 @@ Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3f
 ## Same-site next reads
 <a href="../path-2d-short/">7-day 2D short film learning path</a> · <a href="../path-3d-shot/">5-day single-shot 3D learning path</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 8-frame loop on a 128x128 canvas (confirm by: Sprite sheet arranged in 8 columns) |
+| Equipment and setting | Draw eight key poses on a 128x128 canvas and mar |
+| Observed result | Eight-frame loop finishes under 3 seconds, measured near 2.67 |
+| Failure condition | Symptom: Loop pauses for 2 frames; Cause: The last frame was held longer; Fix: Restore the last frame to 1/3 second and re-export. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

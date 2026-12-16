@@ -78,6 +78,16 @@ Conditions: 60 seconds, 4 sections, 24fps, 8 layers max. Recalc: 4 sections x 15
 ## Same-site next reads
 <a href="../case-loop-game-asset/">Case breakdown: delivering an 8-frame looping game prop at 24fps</a> · <a href="../path-2d-short/">7-day 2D short film learning path</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 60-second film in 4 sections within 8 layers (confirm by: Storyboard and layer panel) |
+| Equipment and setting | Split 60 seconds into four 15-second sections |
+| Observed result | Film runs 60 seconds in four 15-second sections, 1440 frames total |
+| Failure condition | Symptom: Arrow points at the wrong prop; Cause: Keyframes are off by 3 frames; Fix: Shift the arrow in-point 3 frames later and recheck. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

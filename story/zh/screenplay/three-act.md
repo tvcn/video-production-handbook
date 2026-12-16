@@ -26,10 +26,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.voice-over, story.story.want-stakes, shoot.camera.composition]
 test_context: "编辑复核：逐项核对三幕功能、转折触发、方法变化、因果链和结尾代价；图解按 1280×720 静态 XML 与文字边界检查。未做观众测试、客户验证或影片逐帧分析。"
 known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比例；短片类型与非线性叙事会改变功能顺序；外部课程不验证本文虚构案例；实际片长、制作资源与平台限制须另查。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比
   <figcaption>看第一幕的触发为何迫使人物出发、第二幕的方法为何被迫改变、第三幕的选择为何由前两幕造成；据此删掉只按分钟摆放的桥段，用因为所以链补足转折的因果。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-three-act-deep-check">
+  <img src="/images/diagrams/zh/story-three-act-check-zh.svg" width="1280" height="720" alt="三幕片的骨架：把人物往墙上逼 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写核心因果句；建立第一幕起点。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

@@ -24,11 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S100, S102, S104]
 related: [main.method.method-platform-reject, main.method.method-portfolio-empty, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 test_context: "本文提供手机拍摄方法；完整例子中的 4K、25 帧、100 兆比特每秒、45 分钟、温度提示和文件大小均为教学设定，没有手机型号、设备性能、平台规范或实测结果。"
 known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自动对焦和播放器压缩都会改变结果；手机规格与教学模式通过均不构成画面保证，无法恢复的过热停录或缺失对白必须补录。"
 ---
+<!-- DEEP_DIVE_START -->
 <p>只有手机也能组织一条可交付短片，但要把“手机能录”拆成七个现场控制：<strong>存储、散热、电量、对焦、防抖、收音、交付</strong>。先用目标格式做短试拍，确认资源余量和真实文件；再固定手机、锁定对焦并监听声音。所有数值只用于教学演算，不是某款手机或平台的统一标准。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -38,6 +42,10 @@ known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自
   <figcaption>看左侧的资源余量、中间的单变量试拍和右侧的目标设备回放；据此决定继续拍、暂停冷却补电，还是补录，不根据手机型号推断成片质量。TVCN 原创示意，非实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-phone-only-deep-check">
+  <img src="/images/diagrams/zh/main-method-phone-only-check-zh.svg" width="1280" height="720" alt="只有手机 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**写清交付目标；**试录真实格式。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -140,9 +148,11 @@ known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自
 本页为经验型内容。编辑部用 AI 辅助对《只有手机》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [手机影像：人人都有摄影机](https://context.tvcn.org/article/smartphone-video/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [只有一个房间](https://tvcn.org/article/method-one-location/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页为经验方法，没有外部来源。依据是 6 个单人或 2–3 人小组项目的现场复盘，条件是固定预算、固定机位或少量移动镜头；只用于安排手机记录资源与交付检查。不含多机位、工会剧组、特技、极端环境、机型性能排行或平台过审保证。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

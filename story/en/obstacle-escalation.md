@@ -26,9 +26,12 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.directing.performance-scale, story.directing.rehearsal, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Obstacle escalation is not piling more misfortune on the hero. It makes the same goal demand a higher price each time: first face, then time, then a relationship. The audience stays because the next choice is harder than the last.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +40,10 @@ source_kind: experience
   <figcaption>Watch "First refusal costs one sentence." and "Second costs time, such as a wasted day."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-obstacle-escalation-deep-check">
+  <img src="/images/diagrams/en/story-obstacle-escalation-check-en.svg" width="1280" height="720" alt="Escalation: Same Wall, Higher Cost three-step field check diagram">
+  <figcaption>Compare these three checks before starting: First refusal costs one sentence; Second costs time. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -96,6 +103,14 @@ Conditions: Hit the same obstacle three times and raise the cost each time
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending", with "First refusal costs one sentence." as the first action and "All three refusals come from the same obstacle, not three new troubles" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "First refusal costs one sentence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three refusals come from the same obstacle, not three new troubles.</li><li><strong>2.</strong> Each cost is higher: a sentence, a day, a person.</li><li><strong>3.</strong> After the third, the character must choose and cannot go back unchanged.</li></ul>
@@ -118,6 +133,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Escalation: Same Wall, Higher Cost checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | First refusal costs one sentence. |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) sideways.

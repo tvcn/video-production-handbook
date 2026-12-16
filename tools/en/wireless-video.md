@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Wireless video sells convenience, not reliability — it will not suit follow focus just because the box says "low latency," and working in an empty room today says nothing about tomorrow's Wi-Fi and crowds. This page breaks "can I use it" into three measurable things: end-to-end latency, where the dropouts fall across the set, and what happens when signal is lost. Measure before you decide who gets the feed, instead of putting the whole crew on one link that stops everyone at once.</p>
 <!-- DIAGRAM_START -->
@@ -138,9 +139,11 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 - Verify against the actual walk-test on the target set and the delivery standard.
 
 <!-- SOURCES_START -->
-Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Wireless Lav: Frequency and Backup](https://tools.tvcn.org/en/article/lav-system/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S138] [Teradek: Teradek Support](https://teradek.com/pages/support). Official entry registered on 2026-12-16. Checks Checks wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S145] [Accsoon: Accsoon Support](https://accsoon.com/support/). Official entry registered on 2026-12-16. Checks Checks wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed walk-test environments and equipment combinations, once indoors and once outdoors; it covers the selection and use limits of "Wireless Video: Latency and Interference", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency and dropouts are judgement examples, not measured results.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

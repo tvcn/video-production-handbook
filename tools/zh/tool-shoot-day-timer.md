@@ -77,6 +77,16 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-crew-role-check/">小团队分工检查工具：4 人拍 1 天各担 3 件事</a> · <a href="../article-gear-rental-math/">器材租赁算账：3 天拍摄租还是买的 3 个临界点</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 1 天 8 小时、6 场戏、30 分钟块（确认方式：16 格时间块表） |
+| 设备与环境 | 先把 8 小时换成 16 个 30 分钟块 |
+| 观测结果 | 8 小时拆为 16 个 30 分钟块 |
+| 失效条件 | 症状：时间块和实际不符；原因：通告单没按块写；修复：把时间、块号一起发给全员。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

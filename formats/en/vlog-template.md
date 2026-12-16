@@ -26,6 +26,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.wedding.wedding-breakdown, formats.wedding.wedding-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S29
 - S14
 ---
+<!-- DEEP_DIVE_START -->
 <p>A vlog template runs departure, encounter, change; the change can be small but must happen.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Open with the reason for departure." and "Capture the person or event encountered, letting surprise"; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-vlog-template-deep-check">
+  <img src="/images/diagrams/en/formats-vlog-template-check-en.svg" width="1280" height="720" alt="Vlog Template: Go, Meet, Change three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Open with the reason for departure; Capture the person or event encountered. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -94,6 +101,14 @@ Recompute: a vlog in 60 seconds runs 3 sections (depart, encounter, change), giv
 <p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening states why the trip happens before scenery"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The middle includes an unplanned person or event enters"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "An aerial landscape opens the vlog and the reason for the trip is missing", with "Open with one line: why this place, this time" as the first action and "The first five seconds state a reason, not a skyline" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Open with the reason for departure.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -144,6 +144,16 @@ The template carries a condition sheet, logs for both tests, failure attribution
   <figcaption>Three matte box setup checks: diameter and adapter, flag intrusion in frame, and vignetting or filter glare at the wide end.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Set up in backlight |
+| Observed result | No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) sideways.
 

@@ -26,6 +26,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.table-read, story.story.theme-through-action, shoot.camera.composition]
 verified: 2026-11-23
 sources:
@@ -33,6 +35,7 @@ sources:
 - S42
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Subtext is saying A while wanting B; the director makes B visible.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ source_kind: sourced
   <figcaption>Watch "Give each line a hidden action: she says" and "Let the actor play the hand, not the"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-subtext-deep-check">
+  <img src="/images/diagrams/en/story-subtext-check-en.svg" width="1280" height="720" alt="Subtext: The Thing Under the Line three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Give each line a hidden action; Let the actor play the hand. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: a 2 pages scene of 120 words per page has 240 words; cut 30% of 
 <a href="../../assets/templates/subtext-record.en.md" download>Download the Subtext: The Thing Under the Line work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Subtext: The Thing Under the Line", these three moves make it worse", with "Give each line a hidden action: she says "whatever" and closes the menu" as the first action and "Every key line has a contradicting or offsetting action." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Give each line a hidden action: she says "whatever" and closes the menu.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

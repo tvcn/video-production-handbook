@@ -27,6 +27,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.publish.thumbnail, formats.tutorial.tutorial-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S29
 - S16
 ---
+<!-- DEEP_DIVE_START -->
 <p>A talking-head template is one claim, three examples, one action; examples must be visible on camera.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Write one claim that fits in a sentence." and "Add three shootable examples, each under ten seconds."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-talking-head-template-deep-check">
+  <img src="/images/diagrams/en/formats-talking-head-template-check-en.svg" width="1280" height="720" alt="Talking Head Template: One Claim, Three Proofs, One Action three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write one claim that fits in a sentence; Add three shootable examples. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +106,14 @@ Conditions: One claim
 <p>Do not use three adjectives as examples; if the camera cannot show it, viewers will not remember.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The claim fits one sentence with no second center"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("All three examples are filmable and each runs under ten seconds"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use three adjectives as examples; if the camera cannot show it, viewers will not remember.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Talking Head Template: One Claim, Three Proofs, One Action"", with "Write one claim that fits in a sentence." as the first action and "The claim fits one sentence with no second center." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Write one claim that fits in a sentence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

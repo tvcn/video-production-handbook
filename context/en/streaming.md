@@ -29,9 +29,12 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.technicolor, context.history.vfx-history, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Streaming turned viewing from channels and schedules into lists and recommendations. Titles, first frames, artwork and metadata began deciding whether anyone clicked; distribution no longer depended only on cinemas and TV windows.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-streaming-deep-check">
+  <img src="/images/diagrams/en/context-streaming-check-en.svg" width="1280" height="720" alt="Streaming: Watching Became a List three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Compare runtimes for the same genre on…; Count what the first thirty seconds deliver. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -120,6 +127,14 @@ Conditions: Streaming turned viewing from a schedule into a list
 <a href="../../../assets/templates/streaming-record.en.md" download>Download the Streaming: Watching Became a List work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not cut every film into the same opening for recommendations", with "Compare runtimes for the same genre on streaming and TV." as the first action and "[ ] Runtime differences between streaming and TV are named" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Runtime differences between streaming and TV are named" and note the date, conditions and observed result while running "Compare runtimes for the same genre on streaming and TV.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

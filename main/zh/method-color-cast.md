@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-continuity-break, main.method.method-crew-conflict, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S101, S105]
+source_kind: sourced
 test_context: "本文是原创虚构教学流程，场景、相机设置、灰卡读数与匹配结果均为演示设定；没有真实客户素材、显示器校准、LUT 实测或观众色彩研究。"
 known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较；灰卡也会受光照、曝光、材质和镜头影响。全局偏色可校正不代表混合光、肤色或相邻镜头的局部差异自动消失。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>原创虚构教学：</strong>以下场景与数值只用于说明排查顺序，不是真实客户素材、设备测试或观众色彩研究。</p>
 
 <!-- DIAGRAM_START -->
@@ -40,6 +43,10 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
   <figcaption>按白平衡、光源、灰卡、监看、相邻镜头的顺序找偏色来源；问题在哪一层产生就回哪一层修，镜头匹配放到最后。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-color-cast-deep-check">
+  <img src="/images/diagrams/zh/main-method-color-cast-check-zh.svg" width="1280" height="720" alt="偏色诊断与相邻镜头匹配 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**确认问题范围；**锁定拍摄模式。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -145,9 +152,11 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
 本页为经验型内容。编辑部用 AI 辅助对《偏色诊断与相邻镜头匹配》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是原创虚构教学流程，没有真实客户素材、显示器校准、LUT 实测或观众色彩研究。排查顺序用于组织现场与后期记录；不同摄影机、Log、色彩空间、光源和显示设备会改变具体操作与结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

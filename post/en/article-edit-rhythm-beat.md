@@ -78,6 +78,16 @@ Conditions: 60 seconds, ten 6-second units, at most twenty short cuts. Recalc: 6
 ## Same-site next reads
 <a href="../case-doc-roughcut/">Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut</a> · <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 60-second film with 3- and 6-second units (confirm by: Main cut sheet and rough timeline) |
+| Equipment and setting | Split 60 seconds into ten 6-second units |
+| Observed result | 60 seconds split into ten 6-second units with ten main cuts |
+| Failure condition | Symptom: Axis flips between shots; Cause: Subjects face opposite directions; Fix: Add one neutral shot or move the cut. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

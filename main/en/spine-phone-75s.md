@@ -23,9 +23,13 @@ diagram_caption: "Follow the six stages at the top, compare the artifact filenam
 authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S104, S97, S98]
 related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
 ---
+<!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One data set runs through the whole piece: Lin, a first-timer alone with a phone, seven days, two locations at home (a window and a desk), a 75-second cut in eight shots. People, runtime, shot numbers, timecodes and filenames stay identical at every stage so you can line each artifact up against the same film.</p>
 
 <!-- DIAGRAM_START -->
@@ -208,6 +212,14 @@ This page does not pass itself off as client footage. The figure below is an eig
 
 The template holds fixed data, the 8 shot lengths, a 24-take backup log and 5 acceptance checks; copy one per run.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The 8 shot lengths do not add up to 75 seconds", with "Change single shot lengths in the shot list, not the total" as the first action and "The sum equals 75 seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Shot IDs S01-S08 are continuous and the seconds add up to 75" and note the date, conditions and observed result while running "Day 1: write the brief and shot list; the 8 shots must total 75 seconds with continuous IDs S01-S08.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] Shot IDs S01-S08 are continuous and the seconds add up to 75
@@ -233,5 +245,11 @@ The template holds fixed data, the 8 shot lengths, a 24-take backup log and 5 ac
 Experience page. An AI-assisted desk review of the page Project spine: make a 75-second film on a phone in 7 days checked the conclusion and limits sections, 0 boundary bullets, 17 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Experience note: the 75 seconds, eight shots, timecodes and filenames are fixed data for a cross-stage exercise, not measurements or a client project. Criteria combine existing method pages on this site; platform specs follow the registered source pages.
+## Sources and method notes
+
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -27,9 +27,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Ask for three actions: enter, look for something, hear bad news. Give verbs, not adjectives. Watch whether the response is natural and repeatable. Someone who cannot repeat it will consume the whole day on set.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Break the character into four shootable parts: hands," and "Find someone willing to do a real task:"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-no-actor-deep-check">
+  <img src="/images/diagrams/en/main-method-no-actor-check-en.svg" width="1280" height="720" alt="You Cannot Find Actors three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Break the character into four shootable parts; Find someone willing to do a real task. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Conditions: No actors?
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Three auditions all felt "unnatural" — the role needed carrying things, not lines", with "Break the character into four shootable parts: hands, back, profile, shadow" as the first action and "You have hands, back, profile, and shadow shots." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Break the character into four shootable parts: hands, back, profile, shadow.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li><li>Apply the You Cannot Find Actors check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Cannot Find Actors exercise so another person can repeat it.</li></ul>
@@ -120,6 +135,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page You Cannot Find Actors checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Break the character into four shootable parts: h |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.

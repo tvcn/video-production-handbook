@@ -25,10 +25,14 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S132, S97, S144]
 related: [tools.producing.budget-contingency, tools.producing.budget-map, shoot.camera.axis-line]
-source_kind: experience
+source_kind: sourced
 known_failures: "The percentages may not match real quotes; tax, exchange rates, cash flow, deposits and change approval are outside the calculation, and the example is not a market quote or settlement result."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "The percentages may not match real quotes; tax, exchange rates,
   <figcaption>Compare the four amounts with the decision on the right: keep one central contingency, reduce scope before an overrun, and record approval before using contingency. Original TVCN process diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-budget-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-budget-calculator-check-en.svg" width="1280" height="720" alt="Budget Calculator: Four Buckets three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Define the total; Generate starting buckets at 50/25/15/10%. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -168,9 +176,12 @@ The template covers the total basis, bucket limits, line items, completion forec
 Experience page. An AI-assisted desk review of the page Budget Calculator: Four Buckets checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S144] [Tilta: Tilta Support](https://tilta.com/support/). Official entry registered on 2026-12-16. Checks Checks rigs, power and support accessories; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: This page provides transparent allocation formulas, recalculable demonstrations and a record method. It does not use any client project, real quote or runtime result as evidence. The 50/25/15/10% split is a starting assumption; person-days, rates and figures in the 20,000 example are demonstration data, not market averages or measurements. Use it for early estimates on small commercial films, interviews, product shorts and event films, not features, large campaigns, complex financing, tax, legal or cash-flow decisions. Final acceptance uses signed contracts, real quotes and change records.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

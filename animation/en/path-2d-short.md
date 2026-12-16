@@ -78,6 +78,16 @@ Conditions: 15 seconds, 12 shots, 24fps, 7 days. Recalc: 15 seconds x 24fps = 36
 ## Same-site next reads
 <a href="../path-3d-shot/">5-day single-shot 3D learning path</a> · <a href="../template-animatic-sheet/">Animatic sheet: a 6-shot rhythm check template</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One person, 7 days, 15 seconds, 12 shots (confirm by: Calendar split 2/2/2/1 days) |
+| Equipment and setting | Days 1-2: compress the story into one line namin |
+| Observed result | 7 days follow 2/2/2/1 with one completion note per day |
+| Failure condition | Symptom: Board sequence is hard to follow; Cause: 12 shots lack numbers and direction; Fix: Add shot number, in/out points and motion arrows. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

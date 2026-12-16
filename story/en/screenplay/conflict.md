@@ -27,10 +27,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S42]
+depth: deep
+deep_minutes: 9
 related: [story.deep.deep-coverage-board, story.deep.deep-dialogue-subtext, shoot.camera.composition]
 test_context: "Editorial review: checked goals, obstacles, costs, escalation and example causality item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or filmed rerun was performed."
 known_failures: "Known limits: audience comprehension is not quantified; genre, culture and production scale change useful intensity; the course does not validate the fictional example; act ratios, runtime and on-set safety require project-specific checks."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Known limits: audience comprehension is not quantified; genre, 
   <figcaption>Look at how the two goals are blocked on the left, how options narrow in the middle, and how costs rise on the right. Use that sequence to remove turns that only raise volume and make every turn create a new irreversible consequence. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-conflict-deep-check">
+  <img src="/images/diagrams/en/story-conflict-check-en.svg" width="1280" height="720" alt="Conflict: Both Sides Need a Point three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write one goal sentence per person; Define the shared obstacle. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

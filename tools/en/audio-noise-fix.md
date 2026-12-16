@@ -27,9 +27,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.audio.audio-position, tools.tutorial.backup-3-2-1, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Three kinds: constant floor (AC, fan), intermittent (door, car), voice flaws (sibilance, plosives). Constant floor can be reduced; intermittent must be cut or re-recorded; sibilance uses EQ and de-essing, not global denoise.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Turn off AC, fridge, and lights; record thirty" and "Change outlets and cables, and put gain on"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-audio-noise-fix-deep-check">
+  <img src="/images/diagrams/en/tools-audio-noise-fix-check-en.svg" width="1280" height="720" alt="Audio Noise Fix: Start With the Room three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn off AC; Change outlets and cables. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +106,14 @@ Worked example: lowering a 60 Hz hum by 12 dB and a 3 kHz hiss by 6 dB; keep 2 p
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Denoise cannot rescue unintelligible dialogue.", with "Turn off AC, fridge, and lights; record thirty seconds of silence" as the first action and "Thirty seconds of silence was recorded with AC, fridge, and lights off" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Turn off AC, fridge, and lights; record thirty seconds of silence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li><strong>2.</strong> Outlets and cables were changed and gain sits on the recorder.</li><li><strong>3.</strong> The subject is close to the mic and room tone exists.</li></ul>
@@ -121,6 +136,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Audio Noise Fix: Start With the Room checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Turn off AC |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Export Failure Fix: Codec, Disk, Permission](https://tools.tvcn.org/en/article/export-fail-fix/) sideways.

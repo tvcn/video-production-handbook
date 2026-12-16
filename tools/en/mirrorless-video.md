@@ -142,6 +142,16 @@ The template has a condition sheet, a log for the three tests, failure attributi
 
 Experience page. An AI-assisted desk review of the page Mirrorless for Video: Heat, Rolling Shutter, Crop checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Record 30 minutes of 4K 25p and log when tempera |
+| Observed result | A 30-minute 4K 25p run logs temperature or warnings with no unexpected stop |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Video Assist: Playback on Set](https://tools.tvcn.org/en/article/video-assist/) sideways.
 

@@ -29,9 +29,12 @@ sources:
 - S22
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.deep.deep-ai-regulation, context.deep.deep-copyright-chain, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Three levels: public, client-only, personal data. Personal material gets its own encrypted drive, permissions and archive; never mix it with marketing footage in one shared folder.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-data-security-deep-check">
+  <img src="/images/diagrams/en/context-data-security-check-en.svg" width="1280" height="720" alt="Data Security: Client Privacy and Leaks three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Encrypt portable drives and set per-project…; Do not forward raw files in chat. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -115,6 +122,14 @@ Conditions: Data security covers drives
 <a href="../../assets/templates/data-security-record.en.md" download>Download the Data Security: Client Privacy and Leaks work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Encryption is not magic.", with "Encrypt portable drives and set per-project cloud permissions." as the first action and "[ ] Portable drives are encrypted and cloud access is project-scoped" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Portable drives are encrypted and cloud access is project-scoped" and note the date, conditions and observed result while running "Encrypt portable drives and set per-project cloud permissions.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

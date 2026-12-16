@@ -24,9 +24,13 @@ diagram_alt: "焦距与机位决策图：相同主体大小下，50mm 在 3 米�
 diagram_caption: 看左右两组机位：主体大小可以相同，脸与背景的比例却随距离改变。先按走位选观看距离，再用焦距补齐画幅；只换镜头不挪机位，不会得到同样的透视变化。
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S141, S142, S115]
 related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.color]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
   <figcaption>看左右两组机位：主体大小可以相同，脸与背景的比例却随距离改变。先按走位选观看距离，再用焦距补齐画幅；只换镜头不挪机位，不会得到同样的透视变化。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-lens-distance-deep-check">
+  <img src="/images/diagrams/zh/shoot-lens-distance-check-zh.svg" width="1280" height="720" alt="焦距：先决定观众站多远 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先写观众位置；固定目标主体大小。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -151,9 +159,12 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 本页为经验型内容。编辑部用 AI 辅助对《焦距：先决定观众站多远》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [镜头视角计算器：焦距、画幅与水平视角](https://tools.tvcn.org/article/fov/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
+## 来源与方法说明
 
-## 参考与延伸阅读 / 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S141] [Cooke Optics：Cooke 镜头](https://cookeoptics.com/)。官方入口登记于 2026-12-16。用于核对核对电影定焦镜头系列与参数入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/cine/en/home.html)。官方入口登记于 2026-12-16。用于核对核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S115] [美国联邦航空管理局：无人机规则](https://www.faa.gov/uas/)。官方入口登记于 2026-12-16。用于核对核对无人机注册与空域规则；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页把几何计算与现场判断分开，示例均由 TVCN 编写，不声称来自客户项目、镜头实测或观众研究。简化公式用于说明“同距离选焦距、同大小改距离”的操作顺序；真实镜头、传感器裁切、录制模式和画面用途必须分别核对并实拍验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

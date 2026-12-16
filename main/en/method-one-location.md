@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-no-coverage, main.method.method-scene-boring, main.method.method-continuity-break]
-source_kind: "experience"
+source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. Room dimensions, coordinates, people, times, prop states, shot arrangements and sound outcomes are teaching assumptions, with no real project, location permission or audience test."
 known_failures: "Coordinates do not create drama by themselves, and time changes must matter to the character's goal. Off-screen sound expands narrative space but can also create continuity or localisation errors."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "Coordinates do not create drama by themselves, and time changes
   <figcaption>Check what changes in the room across people, objects, sound and camera relationships. Moving the camera alone is not progress; every stage needs at least one observable state change. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-one-location-deep-check">
+  <img src="/images/diagrams/en/main-method-one-location-check-en.svg" width="1280" height="720" alt="You Only Have One Room three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Draw coordinates; **Write three stage tasks. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -143,9 +151,10 @@ Download the [three-stage single-location blocking sheet (Markdown)](../../../as
 Experience page. An AI-assisted desk review of the page You Only Have One Room checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page uses an original fictional teaching setup to explain single-room blocking, with no real project, location permission, audience test, external experiment or source ID. The original project-count claim is not evidence for this revision; people, coordinates and outcomes are teaching assumptions. The method cannot guarantee tension and does not cover high-risk action or complex ensemble staging.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

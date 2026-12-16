@@ -26,6 +26,8 @@ diagram_caption: 'If highlights clip first, add ND or change the lighting contra
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.exposure.false-color, shoot.camera.frame-rate, post.color.color]
 sources:
 - S53
@@ -33,6 +35,7 @@ test_context: "Editorial review: public camera documentation, menu guidance and 
 known_failures: "Known failures: menus differ by model and firmware; uncalibrated monitors, the wrong LUT position, flicker and incorrect metering can all cause false decisions."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -41,6 +44,10 @@ verified: 2026-11-28
   <figcaption>Follow the flow to rule out motion problems, then confirm highlight margin. Aperture, ND and ISO have different jobs. If playback still clips, smears or shows noise, return to the matching symptom below. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-exposure-deep-check">
+  <img src="/images/diagrams/en/shoot-exposure-check-en.svg" width="1280" height="720" alt="The Exposure Triangle: Protect the Highlights First three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write down the frame rate; Record ten seconds of a turn. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

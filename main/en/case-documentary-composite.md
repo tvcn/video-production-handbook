@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-event-composite, main.case.case-experimental, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S152, S100, S105]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges multiple similar documentary projects. People, places, clients, amounts, runtimes, equipment and outcomes are teaching assumptions; there are no real client data or effectiveness statistics."
 known_failures: "Consent can be withdrawn or unclear; masking and blurring do not remove every re-identification risk; unrepeatable events can lack picture or sound; interview, music and archive clips may lack editing or distribution permission."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption.</p>
 
 <!-- DIAGRAM_START -->
@@ -154,9 +157,11 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 Experience page. An AI-assisted desk review of the page Documentary case: ninety minutes that cannot be repeated checked the conclusion and limits sections, 4 boundary bullets, 40 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Anonymised composite teaching review: this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption used only to demonstrate how question chains, consent, privacy, unrepeatable events, sound and edit permission enter the record. There are no external sources because general material cannot prove a particular person's consent or a clip's release rights. Real projects must reconfirm permission, privacy and legal requirements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

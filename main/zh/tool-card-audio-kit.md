@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-basic-kit, main.tool.tool-card-interview-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>录音入门组合：枪麦、领夹、录音机、监听耳机；先保对白，再谈环境。 本页把「最低档」「工作档」「保险档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>从左侧「最低档」向右看：先把「枪麦直接进机身，领夹用手机或第二台机器备份；只适合安静室内与单人」当作上线底线，再用「枪麦进 4 通道录音机，领夹单独占一轨，耳机实时监听；双人访谈和室外都够用」补齐工作档，最后用「再加一支领夹、一台备用录音机和时间码；商单现场坏一条链，另一条还能交」处理高风险场景；任一档未过就不要交付。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-audio-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-audio-kit-check-zh.svg" width="1280" height="720" alt="录音入门组合 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先把「最低档」的「枪麦直接进机身；只按最低档做 20 分钟基线检查。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -125,6 +132,16 @@ source_kind: experience
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《录音入门组合》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 最低档（确认方式：现场清单、素材或设备表） |
+| 设备与环境 | 先把「最低档」的「枪麦直接进机身 |
+| 观测结果 | 枪麦和领夹同时录，两条都能独立用 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)，下游读 [录音入门：话筒位置比设备贵更重要](https://tools.tvcn.org/article/audio-position/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。

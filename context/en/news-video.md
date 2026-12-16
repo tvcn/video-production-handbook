@@ -29,9 +29,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.photography.photo-history, context.literacy.platform-rules, formats.news.news-breakdown]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A news video is not a newspaper story with pictures. The first frame shows what is happening; the first line states time and place. Verification, context and impact come later; do not open with history.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-news-video-deep-check">
+  <img src="/images/diagrams/en/context-news-video-check-en.svg" width="1280" height="720" alt="News Video: Scene, Secondhand Source, Verification three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Label which part is the reporter on scene and…; Find a second independent source. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -115,6 +122,14 @@ Conditions: Separate scene
 <a href="../../../assets/templates/news-video-record.en.md" download>Download the News Video: Scene, Secondhand Source, Verification work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Unverified information does not get a certain tone or sentimental music", with "Label which part is the reporter on scene and which is a user repost" as the first action and "[ ] Reporter footage and user reposts are labeled" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Reporter footage and user reposts are labeled" and note the date, conditions and observed result while running "Label which part is the reporter on scene and which is a user repost.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

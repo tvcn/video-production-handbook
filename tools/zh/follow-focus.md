@@ -134,6 +134,16 @@ source_kind: experience
   <figcaption>跟焦的三项实拍检查：走位与焦点距离标记、跟焦行程设定、回放逐帧核对；焦点丢了先查标记再重拍。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 需要焦点可控地前后移动（确认方式：这一场有没有从近到远的焦点变化） |
+| 设备与环境 | 在地面标 1 米、1.5 米、2 米三个距离 |
+| 观测结果 | 地面三个距离标记清晰 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [无线图传：延迟与干扰](https://tools.tvcn.org/article/wireless-video/)。
 

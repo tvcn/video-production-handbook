@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.modeling, animation.3d.render, formats.documentary.documentary-template]
 sources:
 - S59
@@ -33,6 +35,7 @@ known_failures: 已知失败：插件/版本差异导致绑定或渲染失败；
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>文字动画最容易犯的错，是每个字飞入、旋转、变形，观众读不完。先保一行字停留足够时间，再做入场；入场不超过 0.3 秒，停留至少 1.5 秒。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -41,6 +44,10 @@ source_kind: sourced
   <figcaption>看“先做静止版，手机宽度下读清”和“再做 6 帧入场，只动位置和透明度”两处，核对本页“字效先保证静止时读得清，再决定怎么动”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-mg-typography-deep-check">
+  <img src="/images/diagrams/zh/animation-mg-typography-check-zh.svg" width="1280" height="720" alt="字效：先读清再动 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先做静止版；再做 6 帧入场。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -111,8 +118,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“字体不是装饰画。可读性优先：对比、字号、行距”，优先动作是“先做静止版，手机宽度下读清。”，验证时看“静止版在手机宽度下能读清，最长一行不出画。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先做静止版，手机宽度下读清。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 静止版在手机宽度下能读清，最长一行不出画。</li><li><strong>2.</strong> 入场只动了位置和透明度，没有同时旋转缩放。</li><li><strong>3.</strong> 静音看一遍，能说出信息出现的顺序。</li></ul>
 
 <ul><li>静止版在手机宽度下能读清，最长一行不出画。</li><li>入场只动了位置和透明度，没有同时旋转缩放。</li><li>静音看一遍，能说出信息出现的顺序。</li></ul>

@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../case-community-oral-history/">案例拆解：社区口述史短片的 4 份授权与档案交接</a> · <a href="../path-media-project/">7 天校园媒体项目合规路径</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 3 人小组、8 分钟、10 万元（确认方式：预算表与授权清单） |
+| 设备与环境 | 先列 5 项预算并给每项封顶金额 |
+| 观测结果 | 5 项预算合计 100,000 元、应急 15,000 元占 15% |
+| 失效条件 | 症状：账目对不上；原因：1 笔场地定金漏记；修复：补记录并重算 5 项合计。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

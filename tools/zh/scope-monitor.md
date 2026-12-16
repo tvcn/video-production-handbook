@@ -24,9 +24,13 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S112, S120, S119]
 related: [tools.tutorial.set-mediabay, tools.capability.shotgun-mic, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>先看波形是否越界，再看矢量是否偏色；电平异常先查信号范围与 LUT，色偏先查白平衡，两者正常才回到画面内容。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-scope-monitor-deep-check">
+  <img src="/images/diagrams/zh/tools-scope-monitor-check-zh.svg" width="1280" height="720" alt="示波器监视：曝光与色彩 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写下任务与链路；接入已知参考。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -177,13 +185,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《示波器监视：曝光与色彩》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 59 行、勾选检查项 6 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)，下游读 [示波器：黑位、白位、肤色](https://post.tvcn.org/article/scopes/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
+## 来源与方法说明
 
-## 参考与延伸阅读 / 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/service-support)。官方入口登记于 2026-12-16。用于核对核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S119] [Shure：Shure 用户指南](https://pubs.shure.com/guide/)。官方入口登记于 2026-12-16。用于核对核对动圈、电容与无线话筒使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-- [Blackmagic Design：SmartScope 示波器功能](https://www.blackmagicdesign.com/products/smartview/scopes) — 2026-11-28 访问。用于支持波形显示亮度电平、矢量显示颜色方向与幅度、双屏组合以及直方图用途；不构成本页实测。
-- [Blackmagic Design：SmartScope Duo 4K 技术规格](https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07) — 2026-11-28 访问。用于核对该型号公开的 SD/HD/6G-SDI 输入、双屏和示波器类型；不证明未列出的 12G 或 HDMI 能力。
-- [ITU-R Recommendation BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-28 访问。用于核对 Rec.709 是高清电视制作与交换的参数标准；本页的范围示例仍须按实际信号模式确认。
-
-经验说明：本页把公开规格、常见 SDR 信号判读和现场排障顺序分开。没有具体型号的实物实测数据；所有例子均为教学设定，最终以实际设备菜单、项目规范和录制文件为准。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

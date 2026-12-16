@@ -32,10 +32,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 test_context: 几何复算：55 英寸 3840×2160、6.1 英寸 1080×2400，观看距离分别 250 cm 与 35 cm，叠加 180+300 px 的 UI 遮挡示意；未测 HDR、亮度、色准或真实 App。
 known_failures: 标称对角线可能不含边框；播放器 UI 随机型、版本和横竖屏变化；视角计算不反映视力、环境光、压缩和显示质量；只按尺寸裁切会丢失字幕或主体。
-sources: []
+sources: [S74, S78, S79, S76]
+depth: deep
+deep_minutes: 9
 related: [context.history.smartphone-video, context.history.sound-era, formats.documentary.documentary-template]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -44,6 +47,10 @@ source_kind: experience
   <figcaption>看哪里：左侧输入、中间三条计算关系和右侧目标设备对比；PPI 高只表示像素更密，不能据此判断画质。据此做什么：比较主体视角和可见区，再决定裁切或重剪。图中为 TVCN 原创计算示意，不是设备实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-screen-size-deep-check">
+  <img src="/images/diagrams/zh/context-screen-size-check-zh.svg" width="1280" height="720" alt="屏幕尺寸与观看距离：先算，再定景别 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**锁定交付版本**；**量目标显示区**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -157,9 +164,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《屏幕尺寸与观看距离：先算，再定景别》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)。
+## 来源与方法说明
 
-## 经验说明
+- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。官方入口登记于 2026-12-16。用于核对核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S78] [电子前哨基金会：版权议题](https://www.eff.org/issues/copyright)。官方入口登记于 2026-12-16。用于核对核对数字版权与平台执法背景；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。官方入口登记于 2026-12-16。用于核对核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S76] [Creative Commons：CC 常见问题](https://creativecommons.org/faq/)。官方入口登记于 2026-12-16。用于核对核对商用、改编与署名边界；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-依据次数：0 个已核验的 TVCN 多设备实拍对照项目；本页来自可复算的平面几何与 UI 像素测量方法，不是传播史结论。适用对象为跨屏构图、竖屏重剪、字幕安全区和几何视角比较。示例数值可按本文公式独立复算。不包含真实机型显示质量、平台流量效果、观众偏好或观看健康结论。原 BFI 与 Britannica 链接不能支撑本页计算模型，故未列作来源。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

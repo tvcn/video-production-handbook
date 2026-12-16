@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.sound.room-tone, post.vfx.rotoscoping, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S13
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>QC runs a checklist: black frames, freeze, audio dropout, subtitle overflow, channel swap.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Check black frames, freeze, audio dropouts, subtitle overflow," and "Use a calibrated monitor and headphones, not laptop"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-qc-deep-check">
+  <img src="/images/diagrams/en/post-qc-check-en.svg" width="1280" height="720" alt="QC: Black Frames, Frozen Frames, Dead Audio three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check black frames; Use a calibrated monitor and headphones. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +111,14 @@ Recompute: log 6 checks with timecodes, watch the full cut at 1x, pause every 10
 <p>Do not judge sound on laptop speakers; you will miss low end and dropouts.</p>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Black frames, freeze, and audio dropouts are timecoded and fixed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Subtitles stay in frame and left-right channels are correct"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge sound on laptop speakers; you will miss low end and dropouts.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "QC: Black Frames, Frozen Frames, Dead Audio"", with "Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels" as the first action and "Black frames and freezes: watch from head to tail at 1x and log timecode" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

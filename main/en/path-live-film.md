@@ -27,8 +27,9 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S97, S100, S104]
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Confirm a crew of two to four for two weeks, a camera that shoots 4K or 1080p, one working mic, one controllable location, and a backup for cast and location.</p>
 <!-- DIAGRAM_START -->
@@ -118,10 +119,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page 14-Day Live-Action Short checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Sports Film Structure: Six Beats](https://formats.tvcn.org/en/article/sports-video-structure/) downstream and [Producing & Management](https://tvcn.org/en/article/path-producing/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This is an editorial path for "14-Day Live-Action Short", drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

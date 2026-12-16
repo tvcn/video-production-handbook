@@ -28,9 +28,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.contract-scope, context.rights.copyright, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>可用的钩子不是“你绝对想不到”，而是“第 37 秒，他把镜头转过来”。它承诺一个真实存在的时刻，观众点进来能找到。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-clickbait-deep-check">
+  <img src="/images/diagrams/zh/context-clickbait-check-zh.svg" width="1280" height="720" alt="标题党：标题承诺了什么，正文给了什么 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：把标题改写成一句“承诺”；看两句是否同一件事。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -114,8 +121,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“钩子可以制造悬念，不能制造错误事实”，优先动作是“把标题改写成一句“承诺”，把正文改写成一句“证据”。”，验证时看“[ ] 标题写成承诺句，正文写成证据句”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“标题写成承诺句，正文写成证据句”作为第一项，配合“把标题改写成一句“承诺”，把正文改写成一句“证据”。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 标题写成承诺句，正文写成证据句
 - [ ] 检查了两者是否同一件事、证据是否支撑
 - [ ] 能指出标题承诺 A、正文给 B 的地方

@@ -26,6 +26,8 @@ diagram_caption: "Read how the sentence becomes eight panels across the top, the
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.subplot, story.screenplay.subtext, shoot.camera.composition]
 sources:
 - S42
@@ -34,6 +36,7 @@ test_context: "Review setup: Windows 11 + Chrome; checked against public films, 
 known_failures: "Known failures: public case data is incomplete; platform specs and length limits change; re-verify per project."
 verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -42,6 +45,10 @@ verified: 2026-11-22
   <figcaption>Read how the sentence becomes eight panels across the top, then check the five fields and coverage on the right; resequence any panel that adds no information or cannot be shot. Original TVCN process diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-storyboard-deep-check">
+  <img src="/images/diagrams/en/story-storyboard-check-en.svg" width="1280" height="720" alt="The Shot Sheet: Turn One Line into Eight Shootable Shots three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the scene in one sentence; Split the sentence into information order. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

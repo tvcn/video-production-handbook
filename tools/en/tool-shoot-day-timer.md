@@ -78,6 +78,16 @@ Conditions: 8 hours, six scenes, one 30-minute block. Recalc: 8 x 60 / 30 = 16 b
 ## Same-site next reads
 <a href="../tool-crew-role-check/">Small-crew role check tool: 4 people, 3 duties each for one day</a> · <a href="../article-gear-rental-math/">Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One 8-hour day, six scenes, 30-minute blocks (confirm by: 16-block day sheet) |
+| Equipment and setting | Convert 8 hours into 16 half-hour blocks and mar |
+| Observed result | 8 hours split into 16 half-hour blocks |
+| Failure condition | Symptom: Blocks and reality diverge; Cause: Call sheet lacks block numbers; Fix: Send both clock times and block numbers to everyone. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

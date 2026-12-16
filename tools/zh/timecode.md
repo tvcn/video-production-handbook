@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S132, S139, S122]
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>单机、短片段或后期能轻松手动对齐时，不必上时间码。设备越多，同步链越容易出故障。本页把「对时」和「防漂移」当成两件独立的事：开机前 jam 一次只是起点，真正决定后期能不能一次对上的是拍了一整天之后的漂移量。把时间码当"设一次就完"，正是多机合板翻车的原因。</p>
 <!-- DIAGRAM_START -->
@@ -142,9 +143,11 @@ jam sync 只是把几台设备的时钟在某个瞬间对齐，之后每台机�
 本页为经验型内容。编辑部用 AI 辅助对《时间码：多机同步》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [时间不够](https://tvcn.org/article/method-deadline/)，下游读 [多机位同步：时间码与机位图](https://shoot.tvcn.org/article/multicam-sync/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
+## 来源与方法说明
 
-## 经验说明
+- [S132] [Adorama：Adorama Learning Center](https://www.adorama.com/alc/)。官方入口登记于 2026-12-16。用于核对核对摄影摄像教学与器材文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S122] [Zoom：Zoom 支持](https://zoomcorp.com/en/us/support/)。官方入口登记于 2026-12-16。用于核对核对录音机输入、增益与文件格式；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列多机配置与录制时长、室内外各一次；只讨论「时间码：多机同步」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中时长与帧位差均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

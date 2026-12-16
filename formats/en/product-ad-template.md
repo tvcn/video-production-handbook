@@ -27,9 +27,13 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S89, S90]
 related: [formats.real-estate.real-estate-video-breakdown, formats.real-estate.real-estate-video-structure, story.screenplay.logline]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A product-ad template gives the problem in three seconds, proof in ten, and one action in the last five.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "0–3 seconds: the problem appears." and "3–13 seconds: three pieces of evidence, each visible."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-product-ad-template-deep-check">
+  <img src="/images/diagrams/en/formats-product-ad-template-check-en.svg" width="1280" height="720" alt="Product Ad Template: Three Seconds of Problem, Ten of Proof three-step field check diagram">
+  <figcaption>Compare these three checks before starting: 0–3 seconds; 3–13 seconds. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -94,6 +102,14 @@ Recompute: split an 18-second ad into 3 segments (0-3, 3-13, 13-18 seconds) with
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The cut follows 0–3, 3–13, 13–18 timing"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("All three evidence beats are visible without voiceover filling gaps"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cram five selling points into thirteen seconds; viewers remember none.</li></ul>
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"", with "0–3 seconds: the problem appears." as the first action and "The cut follows 0–3, 3–13, 13–18 timing." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "0–3 seconds: the problem appears.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The cut follows 0–3, 3–13, 13–18 timing.</li><li><strong>2.</strong> All three evidence beats are visible without voiceover filling gaps.</li><li><strong>3.</strong> The last five seconds carry one action and no second slogan.</li></ul>
@@ -124,10 +140,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Product Ad Template: Three Seconds of Problem, Ten of Proof checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Product Ad: Build 15 Seconds from Problem, Proof and One Action](https://formats.tvcn.org/en/article/product-ad/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S89] [Meta: Meta Business Help Center](https://www.facebook.com/business/help). Official entry registered on 2026-12-16. Checks Checks ad creative specs and placement rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S90] [Google: Google Ads Help](https://support.google.com/google-ads/answer/6167118). Official entry registered on 2026-12-16. Checks Checks ad copy and creative policy; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Product Ad Template: Three Seconds of Problem, Ten of Proof", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

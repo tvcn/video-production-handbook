@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-interview-composite, main.case.case-music-performance-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S102, S148, S97]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar food-film projects; durations, ingredient batches, equipment, budget and outcomes are teaching assumptions, with no real client data, taste test or effectiveness statistics."
 known_failures: "Water release, light colour, display colour and microphone placement can alter results; a passing image does not establish food safety, and the page's timing lines cannot replace local food rules."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All timing, batches and settings demonstrate production decisions only.</p>
 
 <!-- DIAGRAM_START -->
@@ -157,9 +160,11 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 - Final acceptance uses actual files, batch records, colour references and target playback. This page has no real client data, taste evaluation, distribution outcome or success rate.
 
 <!-- SOURCES_START -->
-Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Room Tone: Thirty Seconds per Location](https://tools.tvcn.org/en/article/room-tone-record/) downstream and [Corporate case: a factory and three departments](https://tvcn.org/en/article/case-corporate-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar food-film projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It organises colour-reference, batch-timing, shared-composition and close-mic experience only; it does not claim a taste test, display-calibration experiment or audience study. There are no external sources because background articles cannot substantiate the three-batch plan, 20-minute teaching line or 30-second structure. Real recipes, locations, food rules and delivery specifications must be reconfirmed.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

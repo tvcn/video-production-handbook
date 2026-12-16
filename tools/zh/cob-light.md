@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S125, S127]
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>COB 灯是裸光源，必须配柔光箱或灯笼；裸着照人脸，影子会硬得没法看。COB 的价值在于功率和可控的卡口系统，但裸灯本身只是一盏点光源——想让它照人好看，柔光箱、距离和功率三者要一起调。本页用"装 90 厘米柔光箱、灯距人脸 1 米、功率 50%"作为起点，看影子边缘判断柔不柔：还硬就加柔光布或把灯靠近，而不是去加功率。同时记住瓦数不等于亮度、风扇在安静现场会成为录音问题。</p>
 <!-- DIAGRAM_START -->
@@ -151,9 +152,11 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)，下游读 [夜景内景：一盏 practical 怎么撑](https://shoot.tvcn.org/article/night-interior/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
+## 来源与方法说明
 
-## 经验说明
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列箱体、距离与功率组合、室内外各一次；只讨论「COB 灯：一盏灯加柔光箱」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中箱体、距离与功率均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

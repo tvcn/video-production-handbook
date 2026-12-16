@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.exposure.log-footage, shoot.lighting.mixed-light, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S23
 - S28
 ---
+<!-- DEEP_DIVE_START -->
 <p>Set bitrate at 70% of upload, keyframe every two seconds, audio 128–192 kbps. High resolution without bitrate turns motion into blocks; stable 720p beats stuttering 4K.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Measure upload speed; 1.5 times the target bitrate" and "Set a primary stream, a hotspot backup, and"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-live-encoding-deep-check">
+  <img src="/images/diagrams/en/shoot-live-encoding-check-en.svg" width="1280" height="720" alt="Live Encoding: Bitrate, Uplink, Backup three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Measure upload speed; Set a primary stream. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +106,14 @@ Recompute: measure uplink at 1.5 times the target bitrate, keep 1 backup and 1 l
 <a href="../../assets/templates/live-encoding-record.en.md" download>Download the Live Encoding: Bitrate, Uplink, Backup work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Live is not recorded.", with "Measure upload speed; 1.5 times the target bitrate is the safe margin" as the first action and "Uplink is at least 1.5 times the target bitrate and the margin is recorded" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Measure upload speed; 1.5 times the target bitrate is the safe margin.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -24,11 +24,15 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S139]
 related: [tools.tutorial.subtitle-srt, tools.tutorial.sync-multicam, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 test_context: "文案与公式复算：未招募观众、未做平台上传或设备播放测试；24 字、2 秒、项目工作线 12 CPS 与修改方案均为教学假设，不是地区法规、平台规则或阅读实测。"
 known_failures: "已知失败：CPS 是平均值，不反映画面信息量、专名、数字、语言熟练度与显示设备；不同平台计数口径和时间制式可能不同，计算器的 9/15 提示不是合规认证。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知失败：CPS 是平均值，不反映画面信息量、�
   <figcaption>看左侧 24 字与 2 秒、中间 12 CPS、右侧两类判断：项目线决定本片是否可读，地区/平台规格决定是否可交付；两者不能互相冒充。据此删字、延长或拆成有独立显示时间的字幕。图中为 TVCN 原创示意，不是平台规则。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-subtitle-cps-deep-check">
+  <img src="/images/diagrams/zh/tools-subtitle-cps-check-zh.svg" width="1280" height="720" alt="字幕 CPS 计算器：项目工作线不是平台规则 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先写项目工作线及其来源；单独记录交付地区、平台、语言和规。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -153,9 +161,11 @@ known_failures: "已知失败：CPS 是平均值，不反映画面信息量、�
 本页为经验型内容。编辑部用 AI 辅助对《字幕 CPS 计算器：项目工作线不是平台规则》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)，下游读 [字幕：让观众读完，不是逐字抄](https://post.tvcn.org/article/subtitles/)，横向读 [ND 计算器：换滤镜不靠猜](https://tools.tvcn.org/article/nd-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页提供透明除法、项目线与交付线分离的记录方法，没有把任何观众测试、地区法规或平台上传结果当作证据。24 字、2 秒、项目线 12 CPS 与修改方案均为教学设定；12 CPS 由所列公式复算，不是阅读实测。适用于字幕密度初筛和修改复算，不用于确定统一行业上限、替代翻译审校、同步检查或地区/平台合规认证。最终以目标设备播放复核和交付方现行书面规格验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

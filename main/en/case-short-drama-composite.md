@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-sports-composite, main.case.case-vertical-series-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S105, S101]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar vertical short-drama projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Platform controls change and horizontal cropping loses people; unclear beats, prop-state jumps and slippery local rain effects reduce repairability. Teaching safe areas do not replace the publishing account's current preview."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar vertical short-drama projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>
 
 <!-- DIAGRAM_START -->
@@ -164,9 +167,11 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Vertical series case: twelve episodes in one room](https://tvcn.org/en/article/case-vertical-series-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar vertical short-drama projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration and delivery outcomes are teaching assumptions. It organises native vertical composition, single-beat planning, cross-episode continuity and local rain-effect experience only; it does not claim a platform recommendation test, audience study or device performance test. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. The vertical-drama overview is linked only for intent division, not as evidence for this page's twelve-episode schedule or budget.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.stop-motion.armature, animation.pipeline.asset-handoff, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S62
 - S62
 ---
+<!-- DEEP_DIVE_START -->
 <p>动作开始前，先做一个相反的小动作：跳之前先蹲，打之前先收手，跑之前先后仰。这个反向帧让观众预判力量方向，动作才不突然。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“动作前加 4 到 6 帧反向预备”和“身体先往后 5 厘米，再往前”两处，核对本页“预备动作让观众提前知道要发生什么”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-anticipation-deep-check">
+  <img src="/images/diagrams/zh/animation-anticipation-check-zh.svg" width="1280" height="720" alt="预备动作：让观众先知道 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：动作前加 4 到 6 帧反向预备；身体先往后 5 厘米。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -103,8 +110,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“预判不是每个动作都要加。连续快速动作里加反向，会显得拖”，优先动作是“动作前加 4 到 6 帧反向预备。”，验证时看“主动作前有 4 到 6 帧反向动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“动作前加 4 到 6 帧反向预备。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 主动作前有 4 到 6 帧反向动作。</li><li><strong>2.</strong> 身体先退后进，方向能被观众预判。</li><li><strong>3.</strong> 删掉预备后动作明显变突然，说明它有效。</li></ul>
 
 <ul><li>主动作前有 4 到 6 帧反向动作。</li><li>身体先退后进，方向能被观众预判。</li><li>删掉预备后动作明显变突然，说明它有效。</li></ul>

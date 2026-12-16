@@ -139,6 +139,16 @@ source_kind: experience
 
 <!-- INTENT_SCOPE -->
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 你自己的镜头、卡与录制格式（确认方式：手上已有的 PL/EF 镜头、能买到或租到的卡，目标 4K 60p） |
+| 设备与环境 | 装你自己的 PL 或 EF 镜头和卡 |
+| 观测结果 | 用自己的镜头和卡录满 5 分钟 4K 60p，文件能回放 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
 

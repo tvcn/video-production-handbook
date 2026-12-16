@@ -78,6 +78,16 @@ Conditions: 2 minutes or 120 seconds, four 30-second scenes, 3 hooks. Recalc: 4 
 ## Same-site next reads
 <a href="../case-documentary-interview/">Case breakdown: a 5-minute documentary built around one interviewee</a> · <a href="../path-scene-rewrite/">5-day path to rewriting one scene</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 2-minute vertical pilot, 4 scenes (confirm by: Scene sheet and 3 hook timestamps) |
+| Equipment and setting | Write one line naming what the lead wants in 2 m |
+| Observed result | Film runs 120 seconds in four 30-second scenes |
+| Failure condition | Symptom: Too many characters in the pilot; Cause: 4 scenes introduce 5 named roles; Fix: Cut to 3: lead, rival and one witness. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

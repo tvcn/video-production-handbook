@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.lighting.practical-light, shoot.art.prop-continuity, post.color.color]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S36
 - S23
 ---
+<!-- DEEP_DIVE_START -->
 <p>Permits have three layers: private property needs the owner; public space may need city or police permission; special areas—airport, subway, park, historic building—have their own authority. Call first; do not gamble on the day.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "Ask: can we set a light, can we" and "Put the answers and permit contact in the"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-permit-deep-check">
+  <img src="/images/diagrams/en/shoot-permit-check-en.svg" width="1280" height="720" alt="Permits: Parks, Transit, Shops three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Ask; Put the answers and permit contact in the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: a 6 hours street shoot with 4 crew at 200 yuan per hour totals 4
 <a href="../../assets/templates/permit-record.en.md" download>Download the Permits: Parks, Transit, Shops work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A small crew is not a waiver.", with "Ask: can we set a light, can we block the pavement, can we show the storefront" as the first action and "Lighting, pavement, and storefront questions all have clear answers." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Ask: can we set a light, can we block the pavement, can we show the storefront?". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

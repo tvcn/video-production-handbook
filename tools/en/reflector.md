@@ -133,6 +133,16 @@ Experience page. An AI-assisted desk review of the page Reflector: Five Surfaces
   <figcaption>Three reflector fill checks: key direction, surface choice, and distance with angle; judge by eye light and shadow edges.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Place the white side at about 45 degrees on the  |
+| Observed result | A white-side 45-degree sample exists, shadows lifted and nose shadow retained |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 

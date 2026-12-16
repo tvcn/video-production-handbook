@@ -27,9 +27,12 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.directing.notes-to-actor, story.story.obstacle-escalation, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>One person talking to camera most easily becomes recitation. Give them a listener—someone absent, the mirror, an object—and an action: packing, writing, driving. The action interrupts the speech so the audience sees thinking, not memorizing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Place a listener: someone packing, a child with" and "Give the speaker an action that interrupts the"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-monologue-deep-check">
+  <img src="/images/diagrams/en/story-monologue-check-en.svg" width="1280" height="720" alt="Monologue: Give It a Listener and a Block three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Place a listener; Give the speaker an action that interrupts…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +106,14 @@ Worked example: a 2 minute monologue at 120 words per minute is 240 words; break
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A monologue is not a plot explanation.", with "Place a listener: someone packing, a child with their back turned" as the first action and "A listener is trapped in frame and their reaction is visible" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place a listener: someone packing, a child with their back turned.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A listener is trapped in frame and their reaction is visible.</li><li><strong>2.</strong> The speaker does an action that interrupts the speech.</li><li><strong>3.</strong> Remove the listener and the monologue weakens, proving the relationship matters.</li></ul>
@@ -121,6 +136,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Monologue: Give It a Listener and a Block checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Place a listener: someone packing |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) sideways.

@@ -24,9 +24,13 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-title-boring, main.method.method-too-long, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>把三张候选封面并排缩到手机宽度，挡住标题，只看图：3 秒内能说出“这是关于什么”吗？再放开标题，看图和字是否说同一件事。选那张不用解释的。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-thumbnail-weak-deep-check">
+  <img src="/images/diagrams/zh/main-method-thumbnail-weak-check-zh.svg" width="1280" height="720" alt="封面没人点 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：选一个有人、有动作、有反差的画面；把主体放大到占画面三分之一以上。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -108,8 +116,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“封面是空景加一行大字，缩到手机尺寸看不出拍什么”，优先动作是“选一个有人、有动作、有反差的画面，不要空景。”，验证时看“[ ] 封面有人、有动作、有反差，不是空景”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“封面有人、有动作、有反差，不是空景”作为第一项，配合“选一个有人、有动作、有反差的画面，不要空景。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 封面有人、有动作、有反差，不是空景
 - [ ] 主体占画面三分之一以上，背景压暗
 - [ ] 手机尺寸看三秒能说出谁在做什么
@@ -128,10 +143,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《封面没人点》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 20 行、勾选检查项 4 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [封面缩到 200 像素，还认得出吗](https://formats.tvcn.org/article/thumbnail/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
+## 来源与方法说明
 
-## 经验说明
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「封面没人点」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

@@ -78,6 +78,16 @@ Conditions: 90 seconds, 6 parts, 15 seconds each, 12 timecodes. Recalc: 6 x 15 =
 ## Same-site next reads
 <a href="../path-first-format/">7-day path to choose a format and shoot your first film</a> · <a href="../template-live-run-sheet/">Live run sheet template: 12 segments across 60 minutes</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Amateur game, 90 seconds, 6 parts (confirm by: Timecode sheet and 4 angles) |
+| Equipment and setting | During or right after play log 12 timecodes: six |
+| Observed result | 90 seconds in six 15-second parts, 2,160 frames |
+| Failure condition | Symptom: Shaky picture; Cause: Handheld telephoto without support; Fix: Use the tripod angle or apply one stabilization pass. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

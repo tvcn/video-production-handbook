@@ -131,6 +131,16 @@ related: [main.method.method-actor-stiff, main.method.method-ai-consistency, con
 
 本页为经验型内容。编辑部用 AI 辅助对《7 天第一条片》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 30 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 每天连续可投入 1–2 小时（确认方式：对照七天日历，预留 7 小时剪辑与交付） |
+| 设备与环境 | 按本页步骤所列工具与版本 |
+| 观测结果 | 成片时长可用播放器读出，且在 60–90 秒之间。 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)。
 

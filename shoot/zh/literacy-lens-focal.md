@@ -77,6 +77,16 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ## 同站延伸
 <a href="../article-exposure-swap/">曝光换算：ISO 翻倍等于 1 档快门怎么换</a> · <a href="../article-wind-sound/">外景抗风录声：3 招与 1 次 30 秒测试</a>
 <p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 看片和基础拍摄的入门者（确认方式：3 种焦段对比与 1 次对照拍摄） |
+| 设备与环境 | 先认焦段：全画幅等效 24mm 属广角、50mm 属标准、85mm 属长焦 |
+| 观测结果 | 说明 24mm、50mm、85mm 3 档焦段各传递什么信息 |
+| 失效条件 | 症状：手机变焦画面糊；原因：用了数码变焦；修复：改用光学焦段或走近拍摄。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

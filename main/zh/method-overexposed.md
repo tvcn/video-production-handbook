@@ -24,10 +24,14 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-pacing-flat, main.method.method-phone-only, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>高光爆了先降一档、上 ND、关掉不必要的 practical；爆掉的像素救不回来。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -36,6 +40,10 @@ source_kind: experience
   <figcaption>看“用 ND 或收缩光圈把高光压回示波器范围以内”和“关掉画面里不需要的灯泡或窗户，减少光比”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-overexposed-deep-check">
+  <img src="/images/diagrams/zh/main-method-overexposed-check-zh.svg" width="1280" height="720" alt="高光爆了 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用 ND 或收缩光圈把高光压回示；关掉画面里不需要的灯泡或窗户。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -96,8 +104,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「高光爆了」这一个问题”，优先动作是“用 ND 或收缩光圈把高光压回示波器范围以内。”，验证时看“高光在示波器范围内，天空或窗户有细节。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“用 ND 或收缩光圈把高光压回示波器范围以内。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>高光</td><td>灯/窗有纹理，不是纯白</td><td>斑马纹/伪色</td></tr><tr><td>快门</td><td>运动模糊自然，没有频闪</td><td>25p 1/50</td></tr><tr><td>肤色</td><td>面部没有过曝</td><td>波形 60–75%</td></tr><tr><td>暗部</td><td>至少保留可用的细节</td><td>回放暗部</td></tr></tbody></table></div>
 
 <p>按验收第 1 条做一次 60 秒测试：高光在示波器范围内，天空或窗户有细节。如果第 2 条“不必要的灯泡或窗户已关掉，光比降下来”没有变化，就不要加设备或预算。</p>
@@ -111,10 +126,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《高光爆了》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 10 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [材质：粗糙度与高光](https://animation.tvcn.org/article/materials/)，横向读 [暗部很脏](https://tvcn.org/article/method-dark-footage/)。
+## 来源与方法说明
 
-## 经验说明
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「高光爆了」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

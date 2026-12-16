@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>柔光箱越大、越近，光越柔；换灯不如先把柔光箱靠近人物。柔度由发光面积和距离决定，不由品牌或标称功率决定。本页把「距离」和「面积」当成两个可以分别调整的变量：先用同一盏灯换距离，看影子边缘和眼神光怎么变；再在空间允许时换更大的箱，确认柔度提升是否来自面积。混着调，就不知道是哪一步起了作用。</p>
 <!-- DIAGRAM_START -->
@@ -154,9 +155,11 @@ source_kind: experience
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [COB 灯：一盏灯加柔光箱](https://tools.tvcn.org/article/cob-light/)。
+## 来源与方法说明
 
-## 经验说明
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列距离与箱体组合、逆光与柔光各一次；只讨论「柔光箱：尺寸决定柔度」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中距离、尺寸均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

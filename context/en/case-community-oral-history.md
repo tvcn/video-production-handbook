@@ -78,6 +78,16 @@ Conditions: 3 elders, 20 minutes each, 5-minute film. Recalc: 3 x 20 minutes = 6
 ## Same-site next reads
 <a href="../path-media-project/">7-day compliance path for a campus media project</a> · <a href="../path-archive-doc/">10-day archive documentary learning path</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 3 interviewees, 2 days, 5-minute film (confirm by: Four releases and OH number sheet) |
+| Equipment and setting | Read release points aloud before recording and c |
+| Observed result | Four releases exist with copies, originals and signature dates |
+| Failure condition | Symptom: Location recording has wind noise; Cause: No windscreen on the mic; Fix: Add a windscreen, move out of the wind and rerecord. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

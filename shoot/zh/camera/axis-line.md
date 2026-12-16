@@ -25,12 +25,15 @@ diagram_caption: "先看主机位与反打是否在人物连线同侧；若已�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.production.b-roll, shoot.blocking.blocking, post.color.color]
 sources:
 - S31
 - S52
 - S53
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -39,6 +42,10 @@ sources:
   <figcaption>实线表示已建立的屏幕左右，虚线表示未经桥接的跨轴。决策不是“能不能到对面”，而是“观众是否看见位置关系改变”；没有这个过程，就留同侧或补桥接镜头。图中为 TVCN 原创示意，不是现场图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-axis-line-deep-check">
+  <img src="/images/diagrams/zh/shoot-axis-line-check-zh.svg" width="1280" height="720" alt="轴线记录表：先锁左右，再决定跨轴 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用胶带、粉笔或可移除标记确定甲、；拍一条主机位全景。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

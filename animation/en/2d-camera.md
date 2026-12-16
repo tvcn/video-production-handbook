@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.2d.2d-compositing, animation.3d.3d-pipeline, formats.documentary.documentary-template]
 sources:
 - S63
@@ -34,6 +36,7 @@ sources:
 - S59
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Camera moves in 2D start with layer layout: foreground, middle and background on separate planes, moving at different speeds to create space. Move them together and the audience sees a sliding drawing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ source_kind: sourced
   <figcaption>Watch "Split the background into far mountain, midground, near" and "Pan at speeds of 1:2:4."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-2d-camera-deep-check">
+  <img src="/images/diagrams/en/animation-2d-camera-check-en.svg" width="1280" height="720" alt="2D Camera: Pan and Multiplane three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Split the background into far mountain; Pan at speeds of 1. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Recompute: set 3 layers at far, mid and near with a 1:2:4 speed ratio, and pass 
 <a href="../../assets/templates/2d-camera-record.en.md" download>Download the 2D Camera: Pan and Multiplane work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A 2D camera cannot replace perspective.", with "Split the background into far mountain, midground, near trees." as the first action and "Far, mid, and near layers move at different speeds near 1:2:4" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Split the background into far mountain, midground, near trees.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

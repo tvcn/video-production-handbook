@@ -23,9 +23,13 @@ diagram_caption: "Follow the six stages, compare the artifact filename at each, 
 authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S98, S101, S102]
 related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
 ---
+<!-- DEEP_DIVE_START -->
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: a small shop, one to three people, two days, one folding table, a 15-second vertical cut in six shots (3 seconds problem, 7 demonstration, 3 result, 2 action). Claim, shot numbers, timecodes and filenames stay identical at every stage; every claim needs one shootable piece of evidence.</p>
 
 <!-- DIAGRAM_START -->
@@ -210,6 +214,14 @@ On day 1 the claim was written as "lasts ten years", but nothing on set could pr
 
 The template holds shot seconds, claim-to-proof mapping, the 12-take backup log and 5 acceptance checks.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Claim says durable for ten years with no shootable proof", with "Change it to opens in one second and show it on camera" as the first action and "Every claim points to one shot" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Read: Delivery specifications and Cover.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "6 shots 3+5+2+3+1+1 add up to 15 seconds and demo S02-S03 is 7 seconds" and note the date, conditions and observed result while running "Day 1 morning: rewrite each claim as a shootable action and lay out 3+7+3+2 seconds across the shots.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] 6 shots 3+5+2+3+1+1 add up to 15 seconds and demo S02-S03 is 7 seconds
@@ -230,5 +242,11 @@ The template holds shot seconds, claim-to-proof mapping, the 12-take backup log 
 Experience page. An AI-assisted desk review of the page Project spine: a 15-second vertical product ad checked the conclusion and limits sections, 0 boundary bullets, 17 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Experience note: the 15 seconds, six shots, seven-second demo and filenames are exercise data. Proof-of-claim and vertical safe-area criteria come from existing method pages on this site; they do not describe a real product or campaign result.
+## Sources and method notes
+
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

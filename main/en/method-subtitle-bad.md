@@ -24,11 +24,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-thumbnail-weak, main.method.method-title-boring, context.history.16mm]
 source_kind: "experience"
 test_context: "This page teaches subtitle repair. Timecodes, 25 fps, line widths, positions and character counts are teaching assumptions, not uniform platform rules or software and device measurements."
 known_failures: "Variable frame rate, start offsets, proxies, software versions and player rendering produce different results. Automatic recognition can alter names and numbers, while export may replace or stack old captions; review the target file."
 ---
+<!-- DEEP_DIVE_START -->
 <p>When subtitles are hard to read or wrong, do not reach for a thicker outline. Confirm the <strong>timebase</strong>: sequence rate, timeline start, source start and export start. Then fix <strong>semantic line breaks, proper names, numbers and obstructions</strong>, disable old subtitle layers and reimport. Every parameter and example is a teaching assumption.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -38,6 +41,10 @@ known_failures: "Variable frame rate, start offsets, proxies, software versions 
   <figcaption>Look at the timebase above, semantic line breaks and visual obstructions in the middle, and reimport playback below; identify whether the error is timing, text, layout or export instead of hiding it with smaller type. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-subtitle-bad-deep-check">
+  <img src="/images/diagrams/en/main-method-subtitle-bad-check-en.svg" width="1280" height="720" alt="The Subtitles Are Hard to Read three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Record the reference; **Check drift. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -134,6 +141,16 @@ Download the [Subtitle Reference and Proofreading Record](../../assets/templates
 - Experience covers four subtitle revision reviews with scripts, source files and target players; there is no recognition-accuracy or software comparison test.
 - Interface and accessibility requirements change; accept against the current player and delivery specification, not a universal character limit.
 - Automatic captions do not replace proofreading. Legal, medical or financial text needs appropriate professional verification.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Sequence rate is known (confirm by: Project settings) |
+| Equipment and setting | **Record the reference.** Write sequence rate |
+| Observed result | Sequence, source and export timebases are recorded. |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [SRT Subtitles: Encoding, Timing, Punctuation](https://tools.tvcn.org/en/article/subtitle-srt/) downstream and [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) sideways.

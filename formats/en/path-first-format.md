@@ -78,6 +78,16 @@ Conditions: 60 seconds, 7 days, 1 format, 2 takes per shot. Recalc: 7 days = 1 c
 ## Same-site next reads
 <a href="../template-live-run-sheet/">Live run sheet template: 12 segments across 60 minutes</a> · <a href="../template-series-bible/">Series bible template: shared rules and delivery sheet for 5 episodes</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One person, 7 days, 60 seconds, 1 of 3 formats (confirm by: Format test sheet and 7-day plan) |
+| Equipment and setting | Day 1: score talking head |
+| Observed result | Day 1 scores all 3 formats and picks one |
+| Failure condition | Symptom: Format scores tie; Cause: None of the three tests has specifics; Fix: Write one verifiable fact per test and rescore. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

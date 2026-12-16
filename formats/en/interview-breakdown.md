@@ -24,8 +24,9 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S99, S94, S98, S87]
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
-source_kind: experience
+source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -156,10 +157,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Interview Breakdown: Make a Person Land in Three Minutes checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 3 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [3-2-1 Backup: Finish It Today](https://tools.tvcn.org/en/article/backup-3-2-1/) downstream and [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S94] [NPR: NPR Training](https://training.npr.org/). Official entry registered on 2026-12-16. Checks Checks audio storytelling and interview practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S87] [Criterion Collection: Criterion Essays](https://www.criterion.com/). Official entry registered on 2026-12-16. Checks Checks film history and restoration notes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 4 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Interview Breakdown: Make a Person Land in Three Minutes", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

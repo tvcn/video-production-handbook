@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.2d.loop-cycle, animation.3d.materials, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>三维灯光不是把场景照亮。先定一个主光方向，让影子说明空间；再用环境光和补光控制反差。材质再真，光位错了也会像贴图。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处，核对本页“三维灯光先用主光、补光、轮廓光定结构，再用 HDRI 补环境”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-lighting-3d-deep-check">
+  <img src="/images/diagrams/zh/animation-lighting-3d-check-zh.svg" width="1280" height="720" alt="三维灯光：三点与 HDRI 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先关 HDRI；再加补光和轮廓光。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -110,8 +117,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“HDRI 不是万能。室内、夜景和强方向光需要手动补灯”，优先动作是“先关 HDRI，只用主光看形体。”，验证时看“关 HDRI 时，主光已经能把形体打出来。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先关 HDRI，只用主光看形体。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 关 HDRI 时，主光已经能把形体打出来。</li><li><strong>2.</strong> 补光和轮廓光各司其职，没有把主光打平。</li><li><strong>3.</strong> HDRI 只占 20% 到 30%，没有抢走主光。</li></ul>
 
 <ul><li>关 HDRI 时，主光已经能把形体打出来。</li><li>补光和轮廓光各司其职，没有把主光打平。</li><li>HDRI 只占 20% 到 30%，没有抢走主光。</li></ul>

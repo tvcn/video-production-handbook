@@ -78,6 +78,16 @@ Conditions: 3-minute film, 24fps, 400-character narration, 8-12 assets. Recalc: 
 ## Same-site next reads
 <a href="../tool-release-check/">Pre-release copyright and rights self-check: 12 items to clear</a> · <a href="../history-newsreel/">News short-form evolution: from cinema newsreels to vertical briefs</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One person, 10 days, 3 minutes, public archive assets (confirm by: Five-stage schedule and asset ledger) |
+| Equipment and setting | Days 1-2: define one theme line and 3 time point |
+| Observed result | Ten days split 2 per stage with daily notes |
+| Failure condition | Symptom: Asset source is unknown; Cause: Link was not saved on download; Fix: Return to the original site for a link or delete it. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

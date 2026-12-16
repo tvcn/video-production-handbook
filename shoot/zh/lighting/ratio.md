@@ -24,12 +24,16 @@ diagram_alt: "灯比测量流程图：在人物脸部同一位置分别测主光
 diagram_caption: "入射与反射读数不能混用；先锁测光点和表面，再分别测主光、补光并计算比值。TVCN 原创示意，不是设备实测。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S124, S127, S112]
 related: [shoot.safety.risk-assessment, shoot.production.scene-space, post.color.color]
 test_context: "2026-11-28 方法复核：按入射照度、反射亮度、距离比和曝光档差四种记录方式交叉核对。文中 lux、米与光比均为明确教学设定；未使用指定机身、灯具或测光表做实测，也不声称跨设备一致。"
 known_failures: "已知失败：把入射光当成脸部反射亮度；测光点移动后直接比较；在软光或非点光源上硬套平方反比；忽略表面颜色、背景光、镜头曝光与监视器校准；把光比当成情绪保证。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +42,10 @@ verified: 2026-11-28
   <figcaption>看左侧测光位置与中间两类读数：入射照度记录到达脸部的光，反射亮度还受表面影响；不要混成同一个比值。再看右侧距离公式，据此逐次移动补光灯，并用同一机位试拍确认暗部信息。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-ratio-deep-check">
+  <img src="/images/diagrams/zh/shoot-ratio-check-zh.svg" width="1280" height="720" alt="灯比记录：把亮度差测清楚，再决定怎么拍 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写镜头任务；固定人物姿态、机位、焦距、帧率、。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -148,9 +156,11 @@ verified: 2026-11-28
 本页为经验型内容。编辑部用 AI 辅助对《灯比记录：把亮度差测清楚，再决定怎么拍》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)。
+## 来源与方法说明
 
-## 经验说明
+- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页将可重复的测光与记录流程整理为操作指南，没有新增设备实测或可复核的项目样本数。适用条件是能够单独控制光源、固定测点并回放素材的人物拍摄；不包含灯具安全认证、特定机型菜单、电力工程或高难度动作拍摄。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

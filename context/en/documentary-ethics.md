@@ -28,10 +28,13 @@ sources:
 - S16
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.dslr-video, context.history.edison-kinetoscope, formats.documentary.documentary]
 deep_minutes: 8
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Consent with a real person is not a signature. They need to know who will see the film, what trouble it may bring, and whether they can watch it before the cut. Be extra careful with people who cannot carry the consequences.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-documentary-ethics-deep-check">
+  <img src="/images/diagrams/en/context-documentary-ethics-check-en.svg" width="1280" height="720" alt="Documentary Ethics: Filming Vulnerable People three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Explain in plain language who will see the…; State in writing that they can withdraw at…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -115,6 +122,14 @@ Conditions: Ask three things: does he know the consequence
 <a href="../../../assets/templates/documentary-ethics-record.en.md" download>Download the Documentary Ethics: Filming Vulnerable People work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage", with "Explain in plain language who will see the film after release" as the first action and "[ ] Release scope and consequences are explained in plain language" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Release scope and consequences are explained in plain language" and note the date, conditions and observed result while running "Explain in plain language who will see the film after release.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

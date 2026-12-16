@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.frame-rate, shoot.movement.handheld, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S53
 - S25
 ---
+<!-- DEEP_DIVE_START -->
 <p>False color maps luminance into color blocks, so overexposed skin or a dead sky is obvious. Check skin first, then highlights.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Put the face in the skin-tone zone with" and "Keep the sky out of red so highlight"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-false-color-deep-check">
+  <img src="/images/diagrams/en/shoot-false-color-check-en.svg" width="1280" height="720" alt="False Color: Find the Clip at a Glance three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Put the face in the skin-tone zone with no…; Keep the sky out of red so highlight detail…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -105,6 +112,14 @@ Recompute: put the face in the skin zone, keep highlights out of the red warning
 <a href="../../assets/templates/false-color-record.en.md" download>Download the False Color: Find the Clip at a Glance work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The face reads fine but the window is already pure white", with "Put the face in the skin-tone zone with no red warning" as the first action and "The face sits in the skin-tone band with no red patch" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Put the face in the skin-tone zone with no red warning.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

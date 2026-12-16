@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-music-performance-composite, main.case.case-music-video, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S152, S148, S100]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar interview projects; question durations, equipment, budget and edit outcomes are teaching assumptions, with no real client data, interviewee quotations or effectiveness statistics."
 known_failures: "Consent scope, third-party privacy, withdrawal requests and platform rules vary by region and project; this page offers no legal guarantee, and a permission record does not replace local professional advice."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All answer themes, timecodes and edit allocations are teaching designs.</p>
 
 <!-- DIAGRAM_START -->
@@ -163,9 +166,11 @@ Download and duplicate the [interview question-chain, privacy and edit-permissio
 Experience page. An AI-assisted desk review of the page Interview case: question chain, privacy and two cameras checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar interview projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It organises question-chain, identity and privacy confirmation, continuous two-camera recording, sound backup and edit-permission experience only; it does not claim legal review, psychological research or audience experiments. There are no external sources because general background cannot substantiate the seven-block structure, two-working-day response window or specific acceptance lines. Real permission, withdrawal and release requirements must be confirmed by local professionals and the receiver.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-budget-trim/">预算削减工具：砍 10% 时先动哪 3 项</a> · <a href="../tool-location-scout-sheet/">勘景记录工具：1 个场地 6 项 30 分钟查完</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 3 天拍摄、1 台相机、2 支镜头（确认方式：租金、年使用天数和维护费 3 项） |
+| 设备与环境 | 先列 3 天租金报价和器材售价 |
+| 观测结果 | 列出 3 天租金、售价、12 个月使用天数和年维护费 |
+| 失效条件 | 症状：租金报价漏算保险；原因：只比了机身租金；修复：把保险和损坏免赔加进 3 天总租金。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

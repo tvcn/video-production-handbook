@@ -27,6 +27,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.lens-distance, shoot.lighting.lighting-style, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S52
 - S52
 ---
+<!-- DEEP_DIVE_START -->
 <p>LED volume work starts with tracking, then light. If tracking drifts, a beautiful background will not stick.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Shoot a pan and a push-in to check" and "Match the on-set light direction to the background"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-led-volume-deep-check">
+  <img src="/images/diagrams/en/shoot-led-volume-check-en.svg" width="1280" height="720" alt="LED Volume: Track First, Light Second three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Shoot a pan and a push-in to check background…; Match the on-set light direction to the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Recompute: shoot a 10-second pan and a 10-second push with 0 frames of backgroun
 <ol><li>Tracking drift: the background looks like a sticker and slips when the actor moves. Recalibrate; do not fix it with post tracking.</li><li>Scan lines or moiré: shutter and refresh disagree. Change shutter or shooting distance.</li><li>Wall bounce: the face turns green. Lower wall brightness; add negative fill or a black flag.</li><li>Wrong perspective: horizon and floor do not meet. Adjust camera height and lens; do not stretch the background.</li></ol>
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The background does not lag or drift during the pan and push-in"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Light direction on the subject matches the source inside the background"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the pretty background first; if tracking drifts, all of it is wasted.</li></ul>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "LED Volume: Track First, Light Second"; use the matching page when the problem belongs elsewhere.", with "Shoot a pan and a push-in to check background tracking and latency" as the first action and "Ten-second pan and push-in: no lag, drift or frame jump at the background edge" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Shoot a pan and a push-in to check background tracking and latency.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

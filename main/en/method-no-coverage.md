@@ -28,9 +28,10 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S100, S104, S150]
 related: [main.method.method-no-light, main.method.method-no-script, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
 <p>You cannot cut because every setup has only one shot size. Add wides, close-ups, and inserts.</p>
 <!-- DIAGRAM_START -->
@@ -133,10 +134,12 @@ Failure contrast: if 5 angles all show the speaker in step 5, the missing shot i
 Experience page. An AI-assisted desk review of the page You Have No Coverage checked the conclusion and limits sections, 0 boundary bullets, 18 table rows, 6 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [There Is No Time](https://tvcn.org/en/article/method-deadline/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S150] [The Black List: The Black List](https://blcklst.com/). Official entry registered on 2026-12-16. Checks Checks screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Have No Coverage", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

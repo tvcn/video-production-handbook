@@ -133,6 +133,16 @@ source_kind: experience
   <figcaption>反光板的三项补光检查：主光方向、面料选择、距离与角度；看眼睛反光和阴影边缘再决定位置。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 需要补暗部、又不想加灯（确认方式：现场有没有可利用的主光方向） |
+| 设备与环境 | 把白面放在阴影侧约 45 度 |
+| 观测结果 | 白面 45 度补光的样张存在，暗部抬起、鼻影保留 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 

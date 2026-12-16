@@ -25,12 +25,15 @@ diagram_caption: "以镜头光轴与眼睛的高度差判断，不以摄影机�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.camera-move, shoot.camera.composition, post.color.color]
 sources:
 - S31
 - S52
 - S53
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -39,6 +42,10 @@ sources:
   <figcaption>图中以镜头光轴和眼睛水平线为比较基准。高度差的正负只说明视角方向，不代表人物必然变大、变小或产生某种情绪；构图、距离、镜头和上下文共同决定结果。图中为 TVCN 原创示意，不是现场图。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-camera-height-deep-check">
+  <img src="/images/diagrams/zh/shoot-camera-height-check-zh.svg" width="1280" height="720" alt="机位高度记录：先量眼高，再决定偏移 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：让人物保持实际姿态；标出镜头光轴。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

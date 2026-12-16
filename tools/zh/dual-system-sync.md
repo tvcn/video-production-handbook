@@ -24,6 +24,8 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.guide.export-fail-fix, tools.tutorial.export-h264, shoot.sound.dual-system-sound]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S67
 - S67
 ---
+<!-- DEEP_DIVE_START -->
 <p>别只拍一次手；一次没对上，就没有第二次可查。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“拍手 3 次，录机也录”和“后期先对波形，再对时间码”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-dual-system-sync-deep-check">
+  <img src="/images/diagrams/zh/tools-dual-system-sync-check-zh.svg" width="1280" height="720" alt="双系统合板：拍手与时间码 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：拍手 3 次；后期先对波形。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -99,8 +106,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「双系统合板：拍手与时间码」这一个问题”，优先动作是“拍手 3 次，录机也录。”，验证时看“现场拍了 3 次手，录机和摄影机都录到。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“拍手 3 次，录机也录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>拍手</td><td>每条有共同标记</td><td>素材检查</td></tr><tr><td>时码</td><td>起止误差在 1 帧内</td><td>时码器读数</td></tr><tr><td>采样率</td><td>全部 48kHz/24-bit</td><td>MediaInfo</td></tr><tr><td>全长</td><td>最后一段仍同步</td><td>回放结尾</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 现场拍了 3 次手，录机和摄影机都录到。</li><li><strong>2.</strong> 后期波形对齐和时间码对齐都做过。</li><li><strong>3.</strong> 两条素材偏差小于 1 帧。</li></ul>

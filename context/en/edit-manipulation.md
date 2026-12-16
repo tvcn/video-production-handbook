@@ -29,9 +29,12 @@ sources:
 - S17
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.insurance-equipment, context.law.invoice-tax-cross-border, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Look for three cuts first: picture jump, sound break, lip mismatch. Watch two seconds before and after each and ask what is missing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-edit-manipulation-deep-check">
+  <img src="/images/diagrams/en/context-edit-manipulation-check-en.svg" width="1280" height="720" alt="Edit Manipulation: Which Sentence Was Cut? three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Find the unedited footage or full interview…; Mark the removed premise. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -115,6 +122,14 @@ Conditions: Editing manipulation often removes one sentence;
 <a href="../../../assets/templates/edit-manipulation-record.en.md" download>Download the Edit Manipulation: Which Sentence Was Cut? work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A cut is not automatically deception.", with "Find the unedited footage or full interview and watch ten seconds on each side" as the first action and "[ ] The unedited footage or full interview was found and ten seconds on each side watched" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The unedited footage or full interview was found and ten seconds on each side watched" and note the date, conditions and observed result while running "Find the unedited footage or full interview and watch ten seconds on each side.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

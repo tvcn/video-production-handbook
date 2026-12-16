@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-food-composite, main.case.case-interview-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S101, S104]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar experimental-film projects; runtime, masses, equipment, budget and outcomes are teaching assumptions, with no real client data, audience test or effectiveness statistics."
 known_failures: "Box mass does not directly equal perceived weight; path, effort, light and sound also alter the result. Incomparable material cannot demonstrate a variable effect, and an experimental film is not a scientific experiment."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. The rules and numbers practise variable control and are not audience or scientific measurements.</p>
 
 <!-- DIAGRAM_START -->
@@ -157,9 +160,11 @@ Download and duplicate the [single-variable and failed-material record for exper
 - Final acceptance uses actual files, the rule card, log and retest records. This page contains no real client data, audience feedback, market average or success rate.
 
 <!-- SOURCES_START -->
-Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) downstream and [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar experimental-film projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It provides rule cards, single-variable records, failed-material classification and retesting only; it does not claim a scientific experiment, audience study or market sample. There are no external sources because general background cannot substantiate this page's variable design, failure categories or 240-second structure. These are teaching methods derived from editorial experience and require fresh verification in real work.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.stop-motion.stop-motion-set, animation.principles.weight, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S12
 - S50
 ---
+<!-- DEEP_DIVE_START -->
 <p>定格不是真实快门连续曝光，运动模糊要靠后期或多次曝光模拟。先决定哪些帧需要模糊：快速挥手、转头、掉落；静态帧不要加，否则会糊。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“每个姿势拍两遍”和“第二遍把可动部分挪 2 到 3 毫米”两处，核对本页“定格运动模糊靠两次曝光或后期合成，不是把帧率调低”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-stop-motion-motion-blur-deep-check">
+  <img src="/images/diagrams/zh/animation-stop-motion-motion-blur-check-zh.svg" width="1280" height="720" alt="定格运动模糊：拍两遍 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：每个姿势拍两遍；第二遍把可动部分挪 2 到 3 。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -99,8 +106,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“不是所有定格都需要模糊。逐帧清晰的“定格感”也是一种风格”，优先动作是“每个姿势拍两遍。”，验证时看“每个动作姿势都有两遍曝光，第二遍有 2 到 3 毫米位移”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“每个姿势拍两遍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每个动作姿势都有两遍曝光，第二遍有 2 到 3 毫米位移。</li><li><strong>2.</strong> 叠帧后模糊有方向，和运动方向一致。</li><li><strong>3.</strong> 没有靠降低帧率制造假模糊。</li></ul>
 
 <ul><li>每个动作姿势都有两遍曝光，第二遍有 2 到 3 毫米位移。</li><li>叠帧后模糊有方向，和运动方向一致。</li><li>没有靠降低帧率制造假模糊。</li></ul>

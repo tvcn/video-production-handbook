@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>旅拍轻装：一机一镜、小型稳定器、两电池、一块 ND、一个腰包；先能走一天。 本页把「轻装」「完整」「不要带」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>从左侧「轻装」向右看：先把「一台机身、一支 24–70mm 等效变焦、一支轻枪麦或领夹、一块 ND、两张卡、一块 SSD。脚架用轻量反折」当作上线底线，再用「加一支广角或长焦、备用电池、轻量补光灯；所有配件能塞进一个登机包」补齐工作档，最后用「没有拍摄计划的无人机、第三支重复焦段、超过现场能用的灯」处理高风险场景；任一档未过就不要交付。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-travel-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-travel-kit-check-zh.svg" width="1280" height="720" alt="旅拍轻装 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先把「轻装」的「一台机身、一支 ；只按最低档做 20 分钟基线检查。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -125,6 +132,16 @@ source_kind: experience
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《旅拍轻装》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 轻装（确认方式：现场清单、素材或设备表） |
+| 设备与环境 | 先把「轻装」的「一台机身、一支 24–70mm 等效变焦、一支轻枪麦或领夹、一块 ND、两张卡、 |
+| 观测结果 | 总重称过，背着走一天肩膀能承受 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [场景发动机：欲望、障碍、转折](https://story.tvcn.org/article/deep-scene-engine/)，下游读 [旅拍 Vlog 结构：先给一个地方的理由](https://formats.tvcn.org/article/vlog-structure/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。

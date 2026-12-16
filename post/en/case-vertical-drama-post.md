@@ -78,6 +78,16 @@ Conditions: 2 minutes or 120 seconds, 25fps, five deliverables. Recalc: 120 x 25
 ## Same-site next reads
 <a href="../tool-sound-deliver-check/">Sound delivery check tool: 3 tracks and 3 metrics</a> · <a href="../tool-proxy-workflow-check/">Proxy workflow check tool: 5 items to keep media linked</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 2-minute vertical short drama, 5 deliverables (confirm by: Platform spec sheet and QC checklist) |
+| Equipment and setting | Check the timeline is 3 |
+| Observed result | Master and vertical both 3,000 frames at 25fps, 120 seconds |
+| Failure condition | Symptom: Head is cut off in vertical; Cause: Crop center is off; Fix: Recompose so eyes sit on the upper third. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

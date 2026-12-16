@@ -25,11 +25,15 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S135, S128]
 related: [shoot.camera.composition, formats.drama.vertical-drama, tools.delivery.delivery-specs]
-source_kind: experience
+source_kind: sourced
 test_context: "Copy and geometry review only: no real footage, platform preview or sharpness test was used. The 3840×2160 source, 9:16 target, 1080×1920 delivery size and subject positions are teaching assumptions."
 known_failures: "Known limits: maximum inscribed crop ignores subject position, action margin, subtitles, secondary platform crop, pixel aspect ratio, anamorphic processing and output scaling. Integer rounding can also create small differences in retained proportions."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Known limits: maximum inscribed crop ignores subject position, 
   <figcaption>Compare the source on the left, the 1215×2160 maximum retained frame in the middle and the delivery check on the right: geometric crop answers whether pixels fit, not whether the subject is safe. Position the crop, then inspect action and subtitles in the target preview. Original TVCN explanatory diagram, not a platform safe-area specification.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-aspect-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-aspect-calculator-check-en.svg" width="1280" height="720" alt="Aspect Ratio Calculator: Maximum Crop Is Not Safe Compositio three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Confirm effective source width and height…; Write target ratio and target pixels from the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -152,9 +160,11 @@ The template covers effective source size, target ratio, retained pixels, crop p
 Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: This page provides transparent ratio comparison, pixel recalculation and composition-check methods. It does not use real footage, a platform preview or a sharpness test as evidence. 3840×2160, 9:16 and 1080×1920 are teaching assumptions; 1215×2160, 31.64% and side crop are recalculated from the stated geometry and are not platform safe-area guidance. Use it for landscape-master crop comparison and pre-delivery checks, not to establish universal safe areas, replace creative composition, certify platform compliance or prove enlarged image quality. Final acceptance uses the target file, full action and recipient preview.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

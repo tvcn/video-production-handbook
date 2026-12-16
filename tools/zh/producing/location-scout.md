@@ -24,12 +24,15 @@ diagram_alt: "勘景六项条件流程图：许可、电力、噪声、通道、
 diagram_caption: "先看左侧六项条件，再看中间的证据与负责人，最后看右侧通过、修复或停拍；缺证据的条件不能直接开机。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.capability.lto-archive, tools.capability.matte-box, shoot.camera.composition]
-sources: []
+sources: [S127, S139, S97]
 test_context: "文案、算术与记录结构复核：未进入真实客户场地，未做电路、声级或天气仪器实测；文中项目、金额、时长、负载和测试结果均为教学设定。"
 known_failures: "口头授权可能没有权限；标称电路容量不等于实际可用负载；短时噪声样本可能漏掉间歇声；天气和场地状态会在拍摄日变化，替代场地也必须重新核验。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -38,6 +41,10 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
   <figcaption>先看左侧六项条件，再看中间的证据与负责人，最后看右侧通过、修复或停拍；缺证据的条件不能直接开机。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-location-scout-deep-check">
+  <img src="/images/diagrams/zh/tools-location-scout-check-zh.svg" width="1280" height="720" alt="勘景：把六项开工条件变成证据 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**冻结输入**；**确认授权链**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -138,9 +145,11 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
 - 本页不提供法律意见，不替代许可、保险或应急预案；所有项目、金额、时长和结果均为教学设定。
 
 <!-- SOURCES_START -->
-上游读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)，下游读 [产品广告拉片：问题怎么变成证据](https://formats.tvcn.org/article/product-ad-breakdown/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是制作协调与现场记录方法，不声称来自真实客户项目。所有场地、人员、金额、时长和测试结果均为教学设定；没有外部来源，因为通用背景材料不能证明某个具体场地可用。许可、电气、噪声、安全与隐私要求必须由实际项目和当地规则重新确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

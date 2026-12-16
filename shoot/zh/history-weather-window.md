@@ -77,6 +77,16 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ## 同站延伸
 <a href="../literacy-lens-focal/">焦段语言：广角、标准、长焦各给观众的 3 种信息</a> · <a href="../article-exposure-swap/">曝光换算：ISO 翻倍等于 1 档快门怎么换</a>
 <p>延伸阅读：<a href="https://shoot.tvcn.org/article/exposure/">曝光</a> · <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 安排外景拍摄的创作者和制片（确认方式：3 阶段对比表与 1 个时间算例） |
+| 设备与环境 | 看天阶段：只有 1 个判断人 |
+| 观测结果 | 页面并排比较 3 个阶段的准备时间与决策方式 |
+| 失效条件 | 症状：日出时间查错；原因：用了另一城市数据；修复：按拍摄地经纬度查当天日出日落。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

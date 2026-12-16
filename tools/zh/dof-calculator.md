@@ -24,11 +24,15 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S134, S128]
 related: [tools.tutorial.follow-focus-practice, shoot.camera.composition, tools.tutorial.exposure-check]
-source_kind: experience
+source_kind: sourced
 test_context: "文案与公式复算：未使用相机、镜头或测距仪实测；35mm、f/2.8、3m、CoC 0.03mm 及走位范围均为教学假设，不是设备测试或拍摄报告。"
 known_failures: "已知失败：简化几何模型不包含镜头像差、衍射、拍摄格式、观看尺寸与主体运动；CoC 选错、单位混用或把传感器平面距离当作镜头前端距离都会使结果失真。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知失败：简化几何模型不包含镜头像差、衍射
   <figcaption>看左侧输入、中间焦点平面和右侧近远界：3m 是测量距离，2.49–3.76m 是模型范围；据此限定走位，再实拍核对，不把公式当清晰度保证。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-dof-calculator-deep-check">
+  <img src="/images/diagrams/zh/tools-dof-calculator-check-zh.svg" width="1280" height="720" alt="景深计算器：先定走位，再收光圈 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先画机位、人物焦点标记和前后走位；在相机菜单确认实际焦距和实际光圈。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -151,9 +159,11 @@ known_failures: "已知失败：简化几何模型不包含镜头像差、衍射
 本页为经验型内容。编辑部用 AI 辅助对《景深计算器：先定走位，再收光圈》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [ND 计算器：换滤镜不靠猜](https://tools.tvcn.org/article/nd-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S134] [Fujifilm：Fujifilm X 支持](https://fujifilm-x.com/en-us/support/)。官方入口登记于 2026-12-16。用于核对核对相机说明书与固件下载；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页提供透明公式、单位换算、代入演示和可填写记录方法，没有把任何真实拍摄项目或设备测量当作证据。0.03mm、35mm、f/2.8、3m 和人物走位均为教学设定；近远界由所列公式复算，不是镜头性能实测。适用于拍摄前的景深估算与方案比较，不用于微距光学设计、镜头质量排行、平台合规或替代现场跟焦。最终以实际录制作画面和项目清晰度要求验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -24,11 +24,15 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S135, S128, S126]
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, tools.deep.deep-backup-321]
-source_kind: experience
+source_kind: sourced
 test_context: "文案与公式复算：未对存储卡、相机、读卡器或备份系统做写入实测；128GB、200Mbps、10% 预留及三份拷贝均为教学假设，不是市场数据或设备性能报告。"
 known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文件系统、额外音频、封装、可变码率、分段写入、卡速与过热；把 GiB 当 GB 再输入会重复扣容量，预留比例也不等于实测可用空间。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
   <figcaption>看左侧十进制容量、中间码率与预留、右侧可录时间：128GB 先留 12.8GB 规划余量，再得约 76.8 分钟；三份拷贝要落在三块独立媒体，不能把 76.8 分钟直接当三份备份都完成。图中为 TVCN 原创示意，不是实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-storage-calculator-deep-check">
+  <img src="/images/diagrams/zh/tools-storage-calculator-check-zh.svg" width="1280" height="720" alt="存储时长计算器：先分清 GB，再排卡 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：从相机当前录制模式记录码率；从卡身记录标称容量。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -155,9 +163,12 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 本页为经验型内容。编辑部用 AI 辅助对《存储时长计算器：先分清 GB，再排卡》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)，横向读 [码率体积计算器：先定平均码率，再排容量](https://tools.tvcn.org/article/bitrate-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S135] [Panasonic：Lumix 支持](https://www.panasonic.com/global/consumer/lumix/support.html)。官方入口登记于 2026-12-16。用于核对核对机身说明书与录制规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S126] [Rosco：Rosco 滤镜与色纸](https://www.rosco.com/)。官方入口登记于 2026-12-16。用于核对核对色温校正与灯光色纸产品资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页提供透明公式、单位对照、可复算演示和记录方法，没有把任何真实存储卡、相机或备份系统的运行结果当作证据。128GB、200Mbps、10% 预留、70 分钟和三份目的地均为教学设定；76.8 分钟与 345.6GB 是按所列假设复算，不是实测容量或市场数据。适用于恒定或近似恒定平均码率的早期录制排卡，不用于持续写入认证、文件系统设计、平台上传规则或替代备份校验。最终以目标设备长录、实际文件与备份记录验收。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

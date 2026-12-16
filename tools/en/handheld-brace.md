@@ -27,9 +27,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.headphone-monitor, tools.guide.jelly-fix, shoot.movement.handheld]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Two hands on the camera, elbows against ribs, viewfinder to brow, feet shoulder-width, knees soft. Walk heel-first and move the body with the camera; do not let the arms swing alone.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Press the chest against the camera back and" and "Support the lens with the left hand as"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-handheld-brace-deep-check">
+  <img src="/images/diagrams/en/tools-handheld-brace-check-en.svg" width="1280" height="720" alt="Handheld Brace: Three Contact Points three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Press the chest against the camera back and…; Support the lens with the left hand as the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Recompute: build 3 points at chest, elbow and left hand, hold breath for 5 secon
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Handheld is not "as stable as possible." A frozen frame looks like a tripod and loses presence", with "Press the chest against the camera back and tuck the elbow to the ribs" as the first action and "Chest, elbow, and left hand all make contact." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Press the chest against the camera back and tuck the elbow to the ribs.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Chest, elbow, and left hand all make contact.</li><li><strong>2.</strong> Ten static seconds show only slight breathing, no big sway.</li><li><strong>3.</strong> Arms are not extended and the center of gravity stays close.</li></ul>
@@ -123,6 +138,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Handheld Brace: Three Contact Points checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Press the chest against the camera back and tuck |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.

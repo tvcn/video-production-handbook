@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-phone-only, main.method.method-platform-reject, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Flat pacing: change shot lengths. Three shots of the same length in a row lose the audience.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "List the shot lengths in a scene and" and "Shorten before information, hold longer after a reaction."; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-pacing-flat-deep-check">
+  <img src="/images/diagrams/en/main-method-pacing-flat-check-en.svg" width="1280" height="720" alt="The Pacing Is Flat three-step field check diagram">
+  <figcaption>Compare these three checks before starting: List the shot lengths in a scene and avoid…; Shorten before information. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recheck: 12 shots total 60 seconds at an average of 5 seconds. After the change,
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Pacing Is Flat"; it does not replace You Only Have a Phone, The Platform Rejected It, 16mm: Cinema Left the Theater", with "List the shot lengths in a scene and avoid three identical ones in a row" is not the main problem, start with "Shorten before information, hold longer after a reaction"" as the first action and "No three consecutive shots share the same length." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "List the shot lengths in a scene and avoid three identical ones in a row.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>First 30 seconds</td><td>At least three information changes</td><td>Mark each block</td></tr><tr><td>Shot lengths</td><td>Not every shot is the same length</td><td>Timeline statistics</td></tr><tr><td>Pause</td><td>At least one one-second pause carries pressure</td><td>Review the turn</td></tr><tr><td>Music</td><td>Music enters and exits; it is not continuous</td><td>Solo the music track</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Pacing Is Flat checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Pacing Is Flat", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

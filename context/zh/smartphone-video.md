@@ -28,9 +28,12 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.sound-era, context.literacy.source-check, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>手机把摄影机、剪辑、上传和观看放进同一个设备。拍摄门槛降低的同时，竖屏、近距离和即时分享成为新的语法，专业制作也不得不回应这种观看方式。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>从左侧旧问题向右看：先确认条件，再按步骤复现，最后用验收清单判断能否借用。图中为 TVCN 原创教学示意，不是档案照片。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-smartphone-video-deep-check">
+  <img src="/images/diagrams/zh/context-smartphone-video-check-zh.svg" width="1280" height="720" alt="手机影像：人人都有摄影机 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：同一场景用手机和大画幅各拍一条；看 HDR、防抖和夜景的算法痕迹。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -119,8 +126,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“拿手机直接比大画幅，却没有同场景对照”，优先动作是“同一场景用手机和大画幅各拍一条。”，验证时看“[ ] 同一场景有手机和大画幅两条可比素材”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“同一场景有手机和大画幅两条可比素材”作为第一项，配合“同一场景用手机和大画幅各拍一条。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 同一场景有手机和大画幅两条可比素材
 - [ ] 能指出 HDR、防抖或夜景的具体算法痕迹
 - [ ] 手机布光没有照搬大画幅，反差控制在它能力内

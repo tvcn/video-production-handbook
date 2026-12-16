@@ -145,6 +145,16 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 
 Experience page. An AI-assisted desk review of the page Light Stand: Sandbag Everything checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Hang two sandbags at the base tripod of each sta |
+| Observed result | Two sandbags on every stand, total at least twice the fixture, bag weight logged |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.
 

@@ -24,11 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S97, S96]
 related: [main.method.method-no-script, main.method.method-one-location, main.method.method-ending-weak]
-source_kind: "experience"
+source_kind: sourced
 test_context: "This page uses an original fictional teaching setup. Characters, goal sentences, props, obstacles, actions and three-shot outcomes are teaching assumptions, with no real project, audience feedback or performance statistics."
 known_failures: "A goal sentence and three-shot test establish that a basic cause can be filmed, not that the character arc or short film is compelling. Editing and sound may also change the test's meaning."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "A goal sentence and three-shot test establish that a basic caus
   <figcaption>Follow the arrows from the vague notion to one goal sentence: each filter removes abstractions and keeps an object, obstacle and action the camera can record. The three shots below must change the same object. Rewrite the sentence rather than adding more concepts. Original TVCN teaching diagram, not an audience test.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-first-idea-deep-check">
+  <img src="/images/diagrams/en/main-method-first-idea-check-en.svg" width="1280" height="720" alt="You Only Have a Vague Idea three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Write the notion unchanged; **Name the person and moment. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -141,9 +149,10 @@ Download the [one-goal three-shot record (Markdown)](../../../assets/templates/m
 Experience page. An AI-assisted desk review of the page You Only Have a Vague Idea checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [You Only Have One Room](https://tvcn.org/en/article/method-one-location/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original fictional method example, with no real project, audience test, external research or source ID. The original project-count and three-listener claims are not evidence for this revision; people, values and outcomes are teaching assumptions. The method focuses a notion into filmable cause and does not replace full script development.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

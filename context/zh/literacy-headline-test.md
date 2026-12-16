@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../literacy-synthetic-voice/">合成声音识别：3 个线索与 1 次求证</a> · <a href="../case-news-verify-video/">案例拆解：60 秒新闻短片的 3 信源核实流程</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 刷到强情绪标题和缩略图的普通用户（确认方式：3 步核查表） |
+| 设备与环境 | 看缩略图：用反向图搜确认原图出处和拍摄时间 |
+| 观测结果 | 缩略图有反向图搜记录和原图日期 |
+| 失效条件 | 症状：反向图搜找不到；原因：图片是二次裁剪；修复：用原始页面截图再搜 1 次。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

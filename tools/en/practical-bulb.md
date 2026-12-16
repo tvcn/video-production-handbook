@@ -140,6 +140,16 @@ Experience page. An AI-assisted desk review of the page Practical Bulb: Color Te
   <figcaption>Three practical-bulb checks: voltage and socket, controlled colour temperature, and flicker with heat under camera shutter.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Fit a colour-tunable bulb |
+| Observed result | The bulb reaches 3200K and a dimmer takes it to 30% |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 

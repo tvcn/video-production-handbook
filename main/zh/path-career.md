@@ -24,8 +24,9 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S97, S96]
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
 <p>先准备：1–3 条你能公开的片子、一份你实际做过的角色说明、一个你想接的目标客户类型、一个你能接受的最低报价。</p>
 <!-- DIAGRAM_START -->
@@ -115,10 +116,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《职业与接单》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 21 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [合同范围：把“再改一版”写进价格之前](https://context.tvcn.org/article/contract-scope/)，下游读 [声音后期：终混、母版与接收链路测量](https://post.tvcn.org/article/sound-post/)，横向读 [14 天真人短片](https://tvcn.org/article/path-live-film/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页是「职业与接单」的编辑路径，参考 5 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

@@ -78,6 +78,16 @@ Conditions: 3 subtext lines, one action each, one read-aloud. Recalc: 3 lines x 
 ## Same-site next reads
 <a href="../article-scene-economy/">Low-budget scene economy: 3 conditions for shooting 6 scenes in one space</a> · <a href="../tool-read-through-check/">Table-read check tool: 90 minutes and 3 categories of notes</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Dialogue scene under two pages with 3 subtext lines (confirm by: Rewrite log and read-aloud check) |
+| Equipment and setting | Beside each line write what the character really |
+| Observed result | Three subtext lines each have one concrete goal |
+| Failure condition | Symptom: Action is abstract; Cause: It says he is conflicted; Fix: Replace with a visible action such as repeatedly touching a pocket. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

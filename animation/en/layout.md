@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.lighting-3d, animation.2d.loop-cycle, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>3D layout is not pretty placement. Draw the ground line, camera height and focal length first, then the character. With those three, space exists. Wrong scale makes later animation look pasted on.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Lock three things: camera, character scale, asset version." and "Write the version number in the file header."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-layout-deep-check">
+  <img src="/images/diagrams/en/animation-layout-check-en.svg" width="1280" height="720" alt="Layout: Camera and Asset Handoff three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock three things; Write the version number in the file header. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -115,6 +122,14 @@ Worked example: a 1920 by 1080 frame with 40 pixels margin leaves 1840 by 1000 p
 <a href="../../assets/templates/layout-record.en.md" download>Download the Layout: Camera and Asset Handoff work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Layout is not the final shot.", with "Lock three things: camera, character scale, asset version." as the first action and "Camera, character scale, and asset version are locked and versioned." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Lock three things: camera, character scale, asset version.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

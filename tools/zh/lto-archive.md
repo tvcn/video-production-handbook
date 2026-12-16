@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S118, S128]
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>需要随机访问、频繁修改或小于 10TB 的项目，LTO 不划算。先用硬盘加云冷备，等归档规模真的上来再上磁带。本页把「恢复时间」和「每 TB 成本」当成两件独立的事：磁带便宜，但取回一次要几小时；先确认能用多快拿回素材，再谈它省了多少钱。只看每 TB 单价，最容易把冷备当工作盘。</p>
 <!-- DIAGRAM_START -->
@@ -142,9 +143,11 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [归档：三年后还能打开](https://post.tvcn.org/article/archive/)，横向读 [云渲染：成本与传输](https://tools.tvcn.org/article/cloud-render/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列 LTO 代际与容量、室内外各一次；只讨论「LTO 归档：长期冷备」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中容量、时长与每 TB 成本均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

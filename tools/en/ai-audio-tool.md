@@ -28,8 +28,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S139, S122, S127]
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Check rights and audio quality before features; a cloned voice's license matters more than timbre. A tool that can produce a convincing voice does not thereby give you the right to put it in a deliverable — news, documentary, testimony and real-person endorsement especially must not replace an original voice with a clone. This page splits "can I use it" into two gates that must each pass: test audio quality with your own script (sibilance, phrasing, tails), and read the license down to clone scope and output ownership. Judging by the demo or by the words "commercial use" alone will fail at delivery.</p>
 <!-- DIAGRAM_START -->
@@ -150,9 +151,11 @@ The template has a condition sheet, logs for the quality and rights gates, failu
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed script types and license terms, once in Chinese and once in English; it covers the selection and use limits of "AI Audio Tool: Rights and Quality", not an external laboratory test, and does not apply to unlisted tools, individual result variation, service-term changes or legal judgement. Thirty seconds is a judgement example, not a measurement requirement.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

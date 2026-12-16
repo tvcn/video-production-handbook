@@ -25,6 +25,8 @@ diagram_caption: "先看波形上的闭唇标记是否与嘴部闭合及释放�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.timing.animation-timing, formats.brand.brand-film]
 sources:
 - S63
@@ -43,6 +45,10 @@ verified: 2026-11-22
   <figcaption>先看波形上的闭唇标记是否与嘴部闭合及释放对齐，再看表情是否晚于嘴部到达。台词或音频版本改变后必须重排口型，不能只挪动表情。图中为 TVCN 原创时序示意，不是语音识别或动作捕捉结果。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-animation-lip-sync-deep-check">
+  <img src="/images/diagrams/zh/animation-animation-lip-sync-check-zh.svg" width="1280" height="720" alt="口型：先对辅音，再画表情 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：确认声音文件、采样率、镜头起点、；先听闭唇音和爆破音的释放。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 

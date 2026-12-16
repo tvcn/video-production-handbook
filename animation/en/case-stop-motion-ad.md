@@ -78,6 +78,16 @@ Conditions: 15-second film, 5 shots, 12fps capture. Recalc: 3 seconds x 12fps = 
 ## Same-site next reads
 <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a> · <a href="../case-3d-arch-walkthrough/">Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 15-second film shot at 12fps (confirm by: Timeline check for 180 frames) |
+| Equipment and setting | Split 15 seconds into five 3-second shots |
+| Observed result | The film runs 15 seconds with five 36-frame shots totaling 180 frames |
+| Failure condition | Symptom: Fingerprints appear on the clay edge; Cause: Fingers touched the surface; Fix: Re-seat with a silicone tool and reshoot the frame. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -25,6 +25,8 @@ diagram_caption: 高光先爆就加 ND 或改变灯光反差；运动拖影先�
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.exposure.false-color, shoot.camera.frame-rate, post.color.color]
 sources:
 - S53
@@ -32,6 +34,7 @@ test_context: "编辑复核：公开机身资料、菜单说明与曝光算术�
 known_failures: "已知失败：不同机型与固件菜单不同；未校准监视器、LUT 位置错误、灯光频闪和错误测光方式都会造成误判。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -40,6 +43,10 @@ verified: 2026-11-28
   <figcaption>沿流程先排除运动问题，再确认重要高光有余量；光圈、ND 和 ISO 的分工不同。若回放仍爆、拖影或出现噪声，按底部症状回到对应环节。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-exposure-deep-check">
+  <img src="/images/diagrams/zh/shoot-exposure-check-zh.svg" width="1280" height="720" alt="曝光三角：先把高光保住 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：写下一帧率、希望保留的运动感和灯；先拍一段有人物转身、挥手或走动的。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 

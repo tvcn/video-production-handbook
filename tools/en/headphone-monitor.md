@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the "clean" you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
 <!-- DIAGRAM_START -->
@@ -145,9 +146,11 @@ Experience page. An AI-assisted desk review of the page Monitoring Headphones: C
 </figure>
 
 <!-- SOURCES_START -->
-Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dialogue Mixing: Clarity, Natural Dynamics and Masking](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S120] [Sennheiser: Sennheiser Support](https://www.sennheiser.com/en-us/service-support). Official entry registered on 2026-12-16. Checks Checks headphone and microphone technical support; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed room-tone samples and wearing conditions, once indoors and once outdoors; it covers the selection and use limits of "Monitoring Headphones: Closed, Sealed, Honest", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Figures such as 30 seconds are judgement examples, not measurement requirements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

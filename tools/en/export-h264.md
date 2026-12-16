@@ -26,6 +26,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.export-prores, tools.tutorial.exposure-check, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -34,6 +36,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>H.264 export fixes platform and bitrate first, then two-pass encoding; low bitrate destroys motion first.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -99,6 +102,14 @@ Recompute: encode 1080p at 10 to 16 Mbps, export a sample of 20 seconds and a ch
 <a href="../../assets/templates/export-h264-record.en.md" download>Download the H.264 Export: Bitrate and Compatibility work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Exporting 1080p for a platform with no bitrate floor", with "Use 10–16 Mbps for 1080p and 35 Mbps or more for 4K" as the first action and "MediaInfo shows the bitrate in the recommended range" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

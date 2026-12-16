@@ -77,6 +77,16 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-location-scout-sheet/">勘景记录工具：1 个场地 6 项 30 分钟查完</a> · <a href="../tool-shoot-day-timer/">拍摄日时间块工具：8 小时拍 6 场的 30 分钟块</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 10 万元以内短片预算、砍 10%（确认方式：预算表与 3 类削减项） |
+| 设备与环境 | 先在预算表标出 4 类保护项：安全、保险、后期、应急 |
+| 观测结果 | 目标削减额 10,000 元、新预算 90,000 元 |
+| 失效条件 | 症状：削减额算错；原因：3 项相加写成 9,500；修复：逐项重加并核对到 10,000 元。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

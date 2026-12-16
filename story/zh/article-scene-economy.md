@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../tool-read-through-check/">剧本围读检查工具：90 分钟读完并记 3 类问题</a> · <a href="../case-short-drama-pilot/">案例拆解：2 分钟竖屏短剧首集的 3 次钩子</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 1 个室内空间、6 场戏、2 天（确认方式：区角表和拍摄顺序表） |
+| 设备与环境 | 在平面图上划出 3 个区角：窗边区、桌边区、门边区 |
+| 观测结果 | 6 场戏分配到 3 个区角、每区角 2 场 |
+| 失效条件 | 症状：窗外光线变化太大；原因：没有记录拍摄时刻；修复：按同一时段拍完窗边区 2 场。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

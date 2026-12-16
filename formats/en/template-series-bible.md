@@ -78,6 +78,16 @@ Conditions: 5 episodes, 180 seconds each, 3 deliverables each. Recalc: 5 x 180 =
 ## Same-site next reads
 <a href="../template-vlog-shot-list/">Vlog shot list template: 8 shots for a one-day shoot</a> · <a href="../article-hybrid-format/">Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Five-episode series at 3 minutes each (confirm by: One-page bible and per-episode delivery) |
+| Equipment and setting | Part 1: write series name |
+| Observed result | One-page bible has 3 parts: premise, visual rules, delivery |
+| Failure condition | Symptom: Open durations differ; Cause: Template was edited by hand; Fix: Lock the open project and re-export. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

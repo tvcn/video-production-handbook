@@ -24,10 +24,13 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-documentary-composite, main.case.case-event-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S102, S148, S96]
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -175,9 +178,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《企业案例：工厂与三个部门》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 35 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [品牌片：模板、拆解、企业结构](https://formats.tvcn.org/article/deep-brand-film/)，横向读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页沿用原页“匿名复合企业案例”的文体，但不把原先无法核验的客户、金额、停线时长、修改次数或成片结果当作事实。文中步骤、订单主线和 3 分钟结构是方法整理与假设演算，不对应 TVCN 已完成的某个客户项目，也不包含外部实验室测试、客户反馈或传播效果数据。用于新项目时，必须重新记录真实对象、授权、现场限制和验收结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

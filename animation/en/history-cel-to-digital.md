@@ -78,6 +78,16 @@ Conditions: one 3-layer character shot, 2.5 seconds, 24fps. Recalc: 2.5 seconds 
 ## Same-site next reads
 <a href="../history-stop-motion-evolution/">Stop-motion evolution: from frame-by-frame posing to digital compositing</a> · <a href="../literacy-animation-claim/">Spotting exaggeration in animation demos: 3 questions for visual claims</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Readers learning how animation workflow evolved (confirm by: Three-era timeline on this page) |
+| Equipment and setting | Start with the 1930s-1980s cel era: transparent  |
+| Observed result | Page orders 3 eras and includes 1 comparison table |
+| Failure condition | Symptom: Era dates are wrong; Cause: Digital paint listed as the 1970s; Fix: Correct to the 1990s and check the milestone table. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

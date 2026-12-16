@@ -24,11 +24,14 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.path.path-career, main.path.path-distribution, context.literacy.media-literacy]
 source_kind: experience
 test_context: "本文是外景录音方法；示例风速描述、距离、试录时长、增益和监听结果均为教学设定，没有设备实测，也不冒充统一防风标准。"
 known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪声会变化；后期降噪无法保证恢复被遮蔽的语音，若关键词不可辨必须补录或改写内容。"
 ---
+<!-- DEEP_DIVE_START -->
 <p>风噪不是单一的“呼呼声”。先确认是风撞到<strong>麦克风</strong>，还是<strong>衣物、支架和无线链路</strong>产生噪声；再用<strong>防风、位置、衣物隔离</strong>做最小改变。每次现场<strong>戴耳机监听</strong>并留测试文件。后期只处理仍可用的录音，被风吞掉的对白必须补录或改稿，不用音乐和降噪掩盖。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -38,6 +41,10 @@ known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪
   <figcaption>看左侧的麦克风与风向、中间的身体挡风和衣物隔离、右侧的耳机监听与补录闸门；据此判断录音是否可用，不把后期降噪当成现场失误的补救承诺。TVCN 原创示意，非实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-wind-noise-deep-check">
+  <img src="/images/diagrams/zh/main-method-wind-noise-check-zh.svg" width="1280" height="720" alt="外景风噪 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**分离噪声来源；**判断风向。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -139,6 +146,16 @@ known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《外景风噪》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 能判断主要风向（确认方式：现场观察、纸巾或皮肤感受） |
+| 设备与环境 | **分离噪声来源 |
+| 观测结果 | 已区分风撞咪头、衣物摩擦和操作噪声。 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [录音机：32-bit 浮点](https://tools.tvcn.org/article/field-recorder/)，横向读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)。

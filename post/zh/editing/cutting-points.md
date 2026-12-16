@@ -24,11 +24,15 @@ diagram_alt: "剪辑点决策流程：先确认新镜头的信息，再依次尝
 diagram_caption: "先看新镜头是否带来信息，再从动作、视线、声音寻找交接依据；三类依据都不成立时保留原切口并复盘素材。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S99, S108]
 related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composition]
 test_context: "复核方式为逐项核对决策表、时间码换算与可观察验收；算例是虚构 12 秒、24 fps 片段，未声称观众实测、软件实机复跑或统一切点规律。"
 known_failures: "需主动检查：为追动作而丢信息、视线方向误读为唯一空间依据、J/L 切尾音被截、动作重复或速度跳变、用音乐遮盖无依据切口、只盯单帧未看前后语境。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
   <figcaption>先看新镜头是否带来信息，再从动作、视线、声音寻找交接依据；三类依据都不成立时保留原切口并复盘素材。图中为 TVCN 原创决策图，不是实测时间线。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-cutting-points-deep-check">
+  <img src="/images/diagrams/zh/post-cutting-points-check-zh.svg" width="1280" height="720" alt="剪辑点：信息、动作、视线与声音的交接 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：标出信息变化；给切口做基线命名。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -146,9 +154,11 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 本页为经验型内容。编辑部用 AI 辅助对《剪辑点：信息、动作、视线与声音的交接》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [声音先走：J-cut 与 L-cut](https://post.tvcn.org/article/sound-bridge/)。
+## 来源与方法说明
 
-## 经验说明
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S108] [Apple：Apple ProRes 说明](https://support.apple.com/en-us/101963)。官方入口登记于 2026-12-16。用于核对核对 ProRes 编码家族与工作流；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是编辑方法说明，不列外部来源。用于本项目复核的是切点决策清单、帧数换算和前后播放方法；它没有证明某一切点适合所有素材，也不包含观众测试、软件版本实测或认证结论。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.3d-pipeline, animation.pipeline.animatic-pipeline, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S59
 
 ---
+<!-- DEEP_DIVE_START -->
 <p>二维合成最容易露馅的是线宽和颜色不一致。先统一线稿粗细、抗锯齿和色阶，再谈光影；每个图层单独调，不要全局加滤镜。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，核对本页“二维合成把背景、人物、光效分层”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-2d-compositing-deep-check">
+  <img src="/images/diagrams/zh/animation-2d-compositing-check-zh.svg" width="1280" height="720" alt="二维合成：背景、前景、光 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：背景、角色、前景、光效分四层；每层单独调色。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -104,8 +111,15 @@ sources:
 
 <p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“背景、角色、前景、光效四层分开，文件结构清楚”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“影子在独立层，没有画死在角色身上”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把所有东西画在一层；改一笔就要重画全图。</li></ul>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“合成不是加特效。特效再多，线和对不齐仍然假”，优先动作是“背景、角色、前景、光效分四层。”，验证时看“背景、角色、前景、光效四层分开，文件结构清楚。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“背景、角色、前景、光效分四层。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 背景、角色、前景、光效四层分开，文件结构清楚。</li><li><strong>2.</strong> 影子在独立层，没有画死在角色身上。</li><li><strong>3.</strong> 改角色动作时只动角色层，背景和光效不用重画。</li></ul>
 
 <ul><li>背景、角色、前景、光效四层分开，文件结构清楚。</li><li>影子在独立层，没有画死在角色身上。</li><li>改角色动作时只动角色层，背景和光效不用重画。</li></ul>

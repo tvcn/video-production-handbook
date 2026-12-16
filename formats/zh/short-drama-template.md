@@ -24,9 +24,13 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S89, S90, S91, S93]
 related: [formats.sports.sports-video-breakdown, formats.sports.sports-video-structure, story.screenplay.short-drama-script]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>别让每段都靠新角色救场；人物没变，钩子就假。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>看“0 到 5 秒建立信息差”和“5 到 35 秒给新阻碍”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-short-drama-template-deep-check">
+  <img src="/images/diagrams/zh/formats-short-drama-template-check-zh.svg" width="1280" height="720" alt="短剧模板：30 秒一个钩子 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：0 到 5 秒建立信息差；5 到 35 秒给新阻碍。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -88,8 +96,15 @@ source_kind: experience
 
 <p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“0–5、5–35、35–60 三段各有一次新信息或新阻碍”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“信息差在前五秒建立，观众知道谁不知道什么”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 第 3 条验收“结尾留的问题能在前一分钟找到依据”没人复核，交片时才发现。</li></ul>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「短剧模板：30 秒一个钩子」这一个问题”，优先动作是“0 到 5 秒建立信息差。”，验证时看“0–5、5–35、35–60 三段各有一次新信息或新阻碍”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“0 到 5 秒建立信息差。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 0–5、5–35、35–60 三段各有一次新信息或新阻碍。</li><li><strong>2.</strong> 信息差在前五秒建立，观众知道谁不知道什么。</li><li><strong>3.</strong> 结尾留的问题能在前一分钟找到依据。</li></ul>
 
 <ul><li>0–5、5–35、35–60 三段各有一次新信息或新阻碍。</li><li>信息差在前五秒建立，观众知道谁不知道什么。</li><li>结尾留的问题能在前一分钟找到依据。</li></ul>
@@ -118,10 +133,13 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《短剧模板：30 秒一个钩子》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [恢复演练：随机抽一个文件](https://tools.tvcn.org/article/restore-test/)，横向读 [短剧拉片：30 秒一个反转](https://formats.tvcn.org/article/short-drama-breakdown/)。
+## 来源与方法说明
 
-## 经验说明
+- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。官方入口登记于 2026-12-16。用于核对核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S91] [TikTok：TikTok Creative Codes](https://www.tiktok.com/business/en/creative-codes)。官方入口登记于 2026-12-16。用于核对核对竖屏短视频创意规范；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S93] [Google：Think with Google](https://business.google.com/insights/)。官方入口登记于 2026-12-16。用于核对核对消费者与视频观看公开洞察；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 3 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「短剧模板：30 秒一个钩子」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

@@ -24,6 +24,8 @@ authors:
 - TVCN 拍摄组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.lighting.mixed-light, shoot.multicam.multicam-live, post.color.color]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S53
 - S50
 ---
+<!-- DEEP_DIVE_START -->
 <p>Log 不是“越亮越好”。曝光时让高光留 1–1.5 档余量，中间调落在波形中段；暗部可以欠，但不要死黑。用假色或斑马确认，不要靠监视器 LUT 判断。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“让人脸曝光略高于中灰，用波形确认”和“把高光压在顶棚以下，不要为了亮把天空打爆”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-log-footage-deep-check">
+  <img src="/images/diagrams/zh/shoot-log-footage-check-zh.svg" width="1280" height="720" alt="Log 素材：拍的时候想后期 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：让人脸曝光略高于中灰；把高光压在顶棚以下。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -99,8 +106,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“Log 不是免费宽容度。高 ISO 下暗部噪声照样存在”，优先动作是“让人脸曝光略高于中灰，用波形确认。”，验证时看“人脸略高于中灰，暗部没有死黑，高光没有贴顶。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“让人脸曝光略高于中灰，用波形确认。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 人脸略高于中灰，暗部没有死黑，高光没有贴顶。</li><li><strong>2.</strong> 每个场景都拍了色卡，后期能按同一 Transform 还原。</li><li><strong>3.</strong> 回放时能说出这张 Log 素材的曝光意图，而不是“先拍了再说”。</li></ul>
 
 <ul><li>人脸略高于中灰，暗部没有死黑，高光没有贴顶。</li><li>每个场景都拍了色卡，后期能按同一 Transform 还原。</li><li>回放时能说出这张 Log 素材的曝光意图，而不是“先拍了再说”。</li></ul>

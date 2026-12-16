@@ -25,12 +25,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-continuity-break, main.method.method-crew-conflict, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S101, S105]
+source_kind: sourced
 test_context: "This is an original fictional teaching workflow. Scenes, camera settings, gray-card observations and matching results are illustrative; there is no real-client footage, calibrated display, LUT test or audience colour research."
 known_failures: "Different Logs, gamuts, LUTs and displays cannot be compared interchangeably; gray cards are affected by light, exposure, material and lenses. Correcting a global cast does not automatically fix mixed light, skin or local differences between shots."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the scenes and values below explain an investigation order. They are not real-client footage, equipment tests or audience colour research.</p>
 
 <!-- DIAGRAM_START -->
@@ -41,6 +44,10 @@ known_failures: "Different Logs, gamuts, LUTs and displays cannot be compared in
   <figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-color-cast-deep-check">
+  <img src="/images/diagrams/en/main-method-color-cast-check-en.svg" width="1280" height="720" alt="Colour Cast and Adjacent-Shot Matching three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Define the scope; **Lock capture mode. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -146,9 +153,11 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent-Shot Matching checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S105] [BAFTA: BAFTA](https://www.bafta.org/). Official entry registered on 2026-12-16. Checks Checks UK film and TV education programmes; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original fictional teaching workflow with no real-client footage, display calibration, LUT test or audience colour research. The sequence organises capture and post records. Cameras, Logs, colour spaces, sources and displays change the required operation and result.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

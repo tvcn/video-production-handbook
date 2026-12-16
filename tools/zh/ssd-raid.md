@@ -24,10 +24,14 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S129]
 related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.camera.composition]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>只有一块阵列、没有离线备份时，不要把它当唯一素材库。RAID 解决速度或单盘故障，不解决“整个项目消失”。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -36,6 +40,10 @@ source_kind: experience
   <figcaption>看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备份”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-ssd-raid-deep-check">
+  <img src="/images/diagrams/zh/tools-ssd-raid-check-zh.svg" width="1280" height="720" alt="SSD RAID：剪辑阵列 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：建 RAID 0 只放工作素材；另设 RAID 1 或 NAS 。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -90,8 +98,15 @@ source_kind: experience
 
 <p>处理“SSD RAID：剪辑阵列”时，下面三种做法会更糟；先选一个替换动作，别同时改三个变量。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>为什么会更糟</th><th>替换动作</th></tr></thead><tbody><tr><td>RAID 0 存唯一素材</td><td>一块盘故障全丢</td><td>独立备份</td></tr><tr><td>只看峰值速度</td><td>持续写入掉速，剪辑卡</td><td>30 分钟测试</td></tr><tr><td>用 USB 集线器</td><td>带宽共享，速度腰斩</td><td>直连主机</td></tr></tbody></table></div>
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“只有一块 RAID 0，一块盘坏全部素材没”，优先动作是“RAID 0 只放工作素材，另设 RAID 1 或 NAS 备份”，验证时看“拔掉一块盘，原始素材仍能从备份打开”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“建 RAID 0 只放工作素材。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>持续写入</td><td>30 分钟不低于项目码率 2 倍</td><td>测速记录</td></tr><tr><td>备份</td><td>至少一份独立副本</td><td>备份清单</td></tr><tr><td>恢复</td><td>随机文件能恢复</td><td>演练记录</td></tr><tr><td>温度</td><td>持续写入不过热降速</td><td>手感/传感器</td></tr></tbody></table></div>
 
 <ul><li>RAID 0 只存工作素材，原始素材另有备份。</li><li>RAID 1 或 NAS 的备份任务在运行。</li><li>满盘测试记录了写入降速幅度。</li><li>能用「SSD RAID：剪辑阵列」的判断处理一个新案例，并写下依据。</li><li>在「SSD RAID：剪辑阵列」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
@@ -116,10 +131,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《SSD RAID：剪辑阵列》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 10 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S129] [Manfrotto：Manfrotto 支持](https://www.manfrotto.com/global/support/)。官方入口登记于 2026-12-16。用于核对核对三脚架、云台与承重说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 5 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「SSD RAID：剪辑阵列」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

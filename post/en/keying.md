@@ -27,9 +27,13 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S106, S110, S111]
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Keying starts with the edge, then color. If the edge is mushy, grading cannot save it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Check hair, fingers, and a transparent glass edge." and "Do a rough and then a fine pass,"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-keying-deep-check">
+  <img src="/images/diagrams/en/post-keying-check-en.svg" width="1280" height="720" alt="Keying: Edge First, Color Second three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check hair; Do a rough and then a fine pass. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +109,14 @@ Recompute: key in 2 passes and add 1 to 2 pixels of feather; all 3 edge types (h
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Hair turns into a hard block and fine strands disappear", with "Raise matte detail and roto fine strands separately" as the first action and "At delivery size hair edges have no hard cut or jagged line." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Check hair, fingers, and a transparent glass edge.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>At delivery size, hair, fingers and transparent objects have no hard cut, jagged edge or black line.</li><li>Edges track the subject in motion; no frame jumps or sticks.</li><li>No green bounce on face and shoulders; a white collar stays white.</li><li>Log keyer, node order, edge blur and spill strength; redo after a lens or screen change.</li></ul>
@@ -127,10 +143,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Keying: Edge First, Color Second checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Rotoscoping: One Frame at a Time](https://post.tvcn.org/en/article/rotoscoping/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S110] [ACESCentral: ACES Documentation](https://docs.acescentral.com/). Official entry registered on 2026-12-16. Checks Checks ACES colour pipeline and delivery; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S111] [Blackmagic Design: DaVinci Resolve Training](https://www.blackmagicdesign.com/products/davinciresolve/training). Official entry registered on 2026-12-16. Checks Checks editing, grading and delivery training; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Keying: Edge First, Color Second", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

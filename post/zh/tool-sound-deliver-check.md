@@ -77,6 +77,16 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../tool-proxy-workflow-check/">代理流程检查工具：5 项确认不掉素材</a> · <a href="../article-edit-rhythm-beat/">剪辑节奏：按 3 秒与 6 秒呼吸点排镜头</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 成片 3 分钟以内、3 条音轨（确认方式：导出前 10 分钟检查） |
+| 设备与环境 | 在工程里确认对白、音效、音乐各自独立成轨 |
+| 观测结果 | 对白、音效、音乐 3 条音轨独立存在 |
+| 失效条件 | 症状：对白有齿音；原因：高频过亮；修复：加 1 个轻度齿音处理再听。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

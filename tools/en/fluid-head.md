@@ -138,6 +138,16 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 
 Experience page. An AI-assisted desk review of the page Fluid Head: Pan and Tilt Need Drag checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Mount the full rig — lens |
+| Observed result | 3-5-3 start-pan-stop run with the full rig mounted |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
 

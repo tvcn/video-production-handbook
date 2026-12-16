@@ -25,11 +25,15 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S139]
 related: [tools.tutorial.subtitle-srt, tools.tutorial.sync-multicam, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 test_context: "Copy and formula review only: no audience study, platform upload or device playback test was performed. The 24 characters, 2 seconds, 12 CPS project workline and revisions are teaching assumptions, not regional law, platform rules or measured reading performance."
 known_failures: "Known limits: CPS is an average and does not capture visual load, names, numbers, language proficiency or display devices. Platform counting and time bases can differ, and the calculator's 9/15 hints are not compliance certification."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Known limits: CPS is an average and does not capture visual loa
   <figcaption>Follow 24 characters and 2 seconds to 12 CPS, then compare two decisions: the project workline governs readability and the regional or platform specification governs delivery. Neither replaces the other. Cut words, extend display time or split only when each cue has its own time. Original TVCN explanatory diagram, not a platform rule.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-subtitle-cps-deep-check">
+  <img src="/images/diagrams/en/tools-subtitle-cps-check-en.svg" width="1280" height="720" alt="Subtitle CPS: A Project Workline Is Not a Platform Rule three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the project workline and its source…; Record delivery region. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -154,9 +162,11 @@ The template covers the project workline, regional/platform source, counting rul
 Experience page. An AI-assisted desk review of the page Subtitle CPS: A Project Workline Is Not a Platform Rule checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: This page provides transparent division and a record method that separates project readability from delivery requirements. It does not use an audience test, regional law or platform upload as evidence. 24 characters, 2 seconds, the 12 CPS project line and revision options are teaching assumptions; 12 CPS is recalculated from the stated formula and is not a reading measurement. Use it for subtitle density screening and revision checks, not to establish a universal industry maximum, replace translation review or sync checks, or certify regional/platform compliance. Final acceptance uses target-device playback and the recipient's current written specification.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

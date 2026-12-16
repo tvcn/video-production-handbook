@@ -78,6 +78,16 @@ Conditions: 90 minutes of footage, 12 timecodes, five segments near 60 seconds. 
 ## Same-site next reads
 <a href="../case-vertical-drama-post/">Case breakdown: post-delivery pack for a 2-minute vertical short drama</a> · <a href="../tool-sound-deliver-check/">Sound delivery check tool: 3 tracks and 3 metrics</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | 90 minutes of footage, 5-minute rough cut, one day (confirm by: Timecode log and rough version v1) |
+| Equipment and setting | Screen 90 minutes and log at least one timecode  |
+| Observed result | 90 minutes logged into 12 timecodes |
+| Failure condition | Symptom: Timecodes do not match footage; Cause: Used an unsynced transcript; Fix: Recheck all 12 timecodes on the timeline. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

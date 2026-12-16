@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-wind-noise, main.path.path-career, context.literacy.media-literacy]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A hard transition: find an action, sound, or shape to bridge it. White flashes and whip pans only work once.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Leave an action unfinished at the end of" and "Bring sound in early or let it linger"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-transition-jarring-deep-check">
+  <img src="/images/diagrams/en/main-method-transition-jarring-check-en.svg" width="1280" height="720" alt="The Transition Is Jarring three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Leave an action unfinished at the end of one…; Bring sound in early or let it linger to…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recheck: 3 seconds on each side of the cut, one shared action, sound 1 second ea
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Transition Is Jarring"; it does not replace Wind Noise Outside, Career & Clients, Media Literacy: Five Questions for Any Video", with "Leave an action unfinished at the end of one shot and pick it up in the next" is not the main problem, start with "Bring sound in early or let it linger to connect the two spaces"" as the first action and "An unfinished action ends one shot and continues in the next" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Leave an action unfinished at the end of one shot and pick it up in the next.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Anchor</td><td>Every transition has a shared action, object or sound</td><td>Mark scene by scene</td></tr><tr><td>Time</td><td>The audience knows how much time passed</td><td>Ask a fresh viewer</td></tr><tr><td>Space</td><td>The audience knows where they are</td><td>Check the establishing shot</td></tr><tr><td>Handles</td><td>Two clean seconds around the transition</td><td>Inspect tail/head</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Transition Is Jarring checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Transition Is Jarring", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

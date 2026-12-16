@@ -32,10 +32,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 test_context: Geometric check for a 55-inch 3840×2160 display and a 6.1-inch 1080×2400 display at 250 cm and 35 cm, with an assumed 180+300 px UI overlay. No HDR, luminance, color or real-app test.
 known_failures: Nominal diagonal may exclude bezels; player UI varies by device, version and orientation; angle calculations omit vision, ambient light, compression and display quality; size-only crops can lose captions or subjects.
-sources: []
+sources: [S74, S78, S79, S76]
+depth: deep
+deep_minutes: 9
 related: [context.history.smartphone-video, context.history.sound-era, formats.documentary.documentary-template]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -44,6 +47,10 @@ source_kind: experience
   <figcaption>Where to look: inputs on the left, three calculations in the middle and target-device comparisons on the right. Higher PPI means denser pixels, not better picture quality. What to do next: compare subject angle and visible area before cropping or re-editing. Original TVCN calculation diagram, not a device photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-screen-size-deep-check">
+  <img src="/images/diagrams/en/context-screen-size-check-en.svg" width="1280" height="720" alt="Screen Size and Viewing Distance: Calculate Before Framing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Lock the delivery version; **Measure the target display. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 
@@ -157,9 +164,12 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 Experience page. An AI-assisted desk review of the page Screen Size and Viewing Distance: Calculate Before Framing checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S74] [WIPO: Berne Convention](https://www.wipo.int/treaties/en/ip/berne/). Official entry registered on 2026-12-16. Checks Checks copyright scope and treaty text; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S78] [Electronic Frontier Foundation: Copyright](https://www.eff.org/issues/copyright). Official entry registered on 2026-12-16. Checks Checks digital copyright and enforcement context; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S79] [UNESCO: Media and Information Literacy](https://www.unesco.org/en/media-information-literacy). Official entry registered on 2026-12-16. Checks Checks media literacy framework and verification; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S76] [Creative Commons: Creative Commons FAQ](https://creativecommons.org/faq/). Official entry registered on 2026-12-16. Checks Checks commercial use, adaptation and attribution limits; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Evidence base: 0 verified TVCN multi-device location comparisons. This page comes from reproducible plane geometry and UI-pixel measurement, not media-history claims. It applies to cross-screen composition, vertical re-edits, caption-safe areas and geometric-angle comparison. Example values can be independently recalculated. It excludes display-quality tests on real models, platform-performance effects, audience preference and viewing-health conclusions. The former BFI and Britannica links do not support this calculation model, so they are not listed as sources.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

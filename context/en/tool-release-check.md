@@ -78,6 +78,16 @@ Conditions: one 120-second video, 12 checks, 10-minute limit. Recalc: 12 items /
 ## Same-site next reads
 <a href="../history-newsreel/">News short-form evolution: from cinema newsreels to vertical briefs</a> · <a href="../history-subtitle-culture/">Subtitle technology evolution: from cinema titles to automatic captions</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Any video checked in 10 minutes against 12 items (confirm by: Each row needs an evidence link) |
+| Equipment and setting | Group the 12 items into people |
+| Observed result | 12 items in 4 groups each carry evidence type and check date |
+| Failure condition | Symptom: Evidence link fails to open; Cause: Screenshot expired or needs login; Fix: Store a dated local screenshot. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

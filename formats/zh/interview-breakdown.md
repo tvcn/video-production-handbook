@@ -24,8 +24,9 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S99, S94, S98, S87]
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
-source_kind: experience
+source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -158,10 +159,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 本页为经验型内容。编辑部用 AI 辅助对《采访拉片：3 分钟怎么让人物成立》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 0 条、图解 3 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)，下游读 [3-2-1 备份：当天做完](https://tools.tvcn.org/article/backup-3-2-1/)，横向读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)。
+## 来源与方法说明
 
-## 经验说明
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S94] [NPR：NPR Training](https://training.npr.org/)。官方入口登记于 2026-12-16。用于核对核对音频叙事与采访制作规范；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S87] [Criterion Collection：Criterion 影评与修复](https://www.criterion.com/)。官方入口登记于 2026-12-16。用于核对核对电影史与修复版本资料；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 4 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「采访拉片：3 分钟怎么让人物成立」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

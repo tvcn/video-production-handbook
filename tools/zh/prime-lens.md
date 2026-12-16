@@ -143,6 +143,16 @@ source_kind: experience
   <figcaption>定焦镜头的三项使用检查：景别与机位、靠走位完成运动、最近对焦距离与对焦呼吸，换焦段前先重走一遍。</figcaption>
 </figure>
 
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 机位到人物的距离（确认方式：量实际可站的位置，按距离选焦段） |
+| 设备与环境 | 装一枚 35mm（或手上的定焦） |
+| 观测结果 | 同一人有至少三个走位版本，焦段没变 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
+
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。
 

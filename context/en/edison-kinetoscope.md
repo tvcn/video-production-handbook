@@ -29,9 +29,12 @@ sources:
 - S50
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.edit-manipulation, context.law.insurance-equipment, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-edison-kinetoscope-deep-check">
+  <img src="/images/diagrams/en/context-edison-kinetoscope-check-en.svg" width="1280" height="720" alt="Edison&#x27;s Kinetoscope: Cinema for One three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build a box model with a peephole; Keep the film around twenty seconds and loop…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -116,6 +123,14 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 <a href="../../../assets/templates/edison-kinetoscope-record.en.md" download>Download the Edison's Kinetoscope: Cinema for One work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not force a modern short into a loop cabinet for "retro" effect", with "Build a box model with a peephole." as the first action and "[ ] The model has a peephole and admits one viewer at a time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The model has a peephole and admits one viewer at a time" and note the date, conditions and observed result while running "Build a box model with a peephole.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

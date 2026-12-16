@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.wedding.wedding-breakdown, formats.wedding.wedding-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S29
 - S14
 ---
+<!-- DEEP_DIVE_START -->
 <p>别让改变只发生在旁白里；画面没有变化，观众不信。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -40,6 +43,10 @@ sources:
   <figcaption>看“用出发理由开场，交代为什么来”和“拍遇到的人或事，让意外进来”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-vlog-template-deep-check">
+  <img src="/images/diagrams/zh/formats-vlog-template-check-zh.svg" width="1280" height="720" alt="Vlog 模板：出发、遇到、改变 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用出发理由开场；拍遇到的人或事。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -97,8 +104,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“Vlog 先放风景，没有交代出发理由”，优先动作是“用出发理由开场，交代为什么是这里、这个时间”，验证时看“开头一句话说清为什么来”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“用出发理由开场，交代为什么来。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 开头交代了出发理由，不是先放风景。</li><li><strong>2.</strong> 中段有一个计划外的人或事。</li><li><strong>3.</strong> 结尾有一个可看见的小改变，旁白没有替它说完。</li></ul>
 
 <ul><li>开头交代了出发理由，不是先放风景。</li><li>中段有一个计划外的人或事。</li><li>结尾有一个可看见的小改变，旁白没有替它说完。</li></ul>

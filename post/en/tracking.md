@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.editing.transitions, post.editing.versioning, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S59
 - S59
 ---
+<!-- DEEP_DIVE_START -->
 <p>Tracking points belong on real, textured, unobstructed surfaces; a flat wall will drift.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Place three points: a textured corner, a high-contrast" and "Switch to manual keys when a point is"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-tracking-deep-check">
+  <img src="/images/diagrams/en/post-tracking-check-en.svg" width="1280" height="720" alt="Tracking: Put the Point on Something Real three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Place three points; Switch to manual keys when a point is occluded. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -108,6 +115,14 @@ Recompute: place 3 points on a textured corner, a high-contrast mark and a spare
 <a href="../../assets/templates/tracking-record.en.md" download>Download the Tracking: Put the Point on Something Real work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Tracking: Put the Point on Something Real"", with "Place three points: a textured corner, a high-contrast mark, and a backup" as the first action and "Reprojection error at delivery size is 1–2px or less; no slide at 200%" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place three points: a textured corner, a high-contrast mark, and a backup.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

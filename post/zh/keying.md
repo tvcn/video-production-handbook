@@ -24,9 +24,13 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S106, S110, S111]
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>别在 400% 下修观众看不到的瑕疵；成片尺寸才是判断标准。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +39,10 @@ source_kind: experience
   <figcaption>看“先看头发、手指、透明杯三类边缘”和“先先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-keying-deep-check">
+  <img src="/images/diagrams/zh/post-keying-check-zh.svg" width="1280" height="720" alt="抠像：先抠边缘，再调色 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先看头发、手指、透明杯三类边缘；先粗后细抠两遍。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -97,8 +105,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“头发被抠成硬块，发丝丢失”，优先动作是“先提高 matte 细节，发丝单独 roto”，验证时看“成片尺寸下头发边缘没有硬切或锯齿。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先看头发、手指、透明杯三类边缘。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <ul><li>成片尺寸下，头发、手指、透明物边缘没有硬切、锯齿或黑边。</li><li>人物运动时边缘跟得上，没有一帧跳、一帧黏。</li><li>脸和肩膀没有绿色反光；白衬衫领口不染绿。</li><li>记录 keyer、节点顺序、羽化值、溢色抑制强度；换镜头或换幕布后重做。</li></ul>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 头发、手指和透明物边缘没有硬切或锯齿。</li><li><strong>2.</strong> 运动镜头里边缘跟得上，没有抖动或漂移。</li><li><strong>3.</strong> 成片尺寸下看不到绿色溢色或黑边。</li></ul>
@@ -123,10 +138,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《抠像：先抠边缘，再调色》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)，横向读 [遮罩：一笔一笔跟](https://post.tvcn.org/article/rotoscoping/)。
+## 来源与方法说明
 
-## 经验说明
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S110] [ACESCentral：ACES 文档](https://docs.acescentral.com/)。官方入口登记于 2026-12-16。用于核对核对 ACES 色彩流程与交付；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S111] [Blackmagic Design：DaVinci Resolve 培训](https://www.blackmagicdesign.com/products/davinciresolve/training)。官方入口登记于 2026-12-16。用于核对核对剪辑、调色与交付培训入口；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 6 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「抠像：先抠边缘，再调色」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

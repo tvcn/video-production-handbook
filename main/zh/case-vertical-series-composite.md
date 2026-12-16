@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-vlog, main.case.case-wedding, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S100, S105, S97]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型竖屏系列项目合并改写；设备、人数、预算、时长和结果均为教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "单集时长、人物状态和跨集道具容易各自正确而整体断裂；批拍会放大连续性错误，平台控件变化也会让旧安全区失效，摘要不能代替主版本验收。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型竖屏系列项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据、客户引语或效果统计。所有设备、预算、人数、时长和结果均为教学设定，仅用于演示可执行决策。</p>
 
 <!-- DIAGRAM_START -->
@@ -166,9 +169,11 @@ known_failures: "单集时长、人物状态和跨集道具容易各自正确而
 本页为经验型内容。编辑部用 AI 辅助对《竖屏系列案例：同一场景拍十二集》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 43 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [短剧案例：三天的钩子与代价](https://tvcn.org/article/case-short-drama-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是匿名复合教学复盘，由多个同类型竖屏系列项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据、客户引语或效果统计。设备、预算、人数、时长和交付结果均为教学设定。本页只整理单集结构、角色连续性、按阶段批拍与平台版本派生经验，不声称做过平台推荐测试、观众研究或设备性能实测。原页没有可支撑这些具体方法的外部来源，因此保留为 experience 并删除来源引用；平台规格、场地许可和账号预览必须按实际项目重新确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

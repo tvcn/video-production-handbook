@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../literacy-ai-animation-rights/">AI 动画风格与授权边界：交付前要查的 3 层证据</a> · <a href="../article-animation-sound-sync/">动画口型与音效同步：把 24fps 误差压到 1 帧</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 刷到 15–60 秒动画演示的普通观众（确认方式：3 问清单与 1 张检查表） |
+| 设备与环境 | 问画面来源：演示是原始输出、后期加工还是剪接多个片段？记录 1 个能核对的来源说明 |
+| 观测结果 | 3 个问题都写下答案和证据 |
+| 失效条件 | 症状：被演示节奏带走；原因：把剪辑当实时生成；修复：按 30 秒成片 720 帧复算再判断。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

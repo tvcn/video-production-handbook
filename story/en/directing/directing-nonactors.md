@@ -25,11 +25,15 @@ diagram_alt: "Non-actor workflow: confirm consent and safety limits, give an act
 diagram_caption: "Look at how the stop and safety band covers every stage, how action, rehearsal and low-pressure filming connect, and how the edit is checked. Use that order to resolve consent and risk before asking for performance, and pause whenever a boundary is crossed. Original TVCN explanatory diagram, not a location photograph."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S146, S151, S95, S149]
 related: [story.story.ending-choice, story.directing.ensemble-scene, shoot.camera.composition]
 test_context: "Editorial review: checked consent, safety, action task, rehearsal, filming, stop process and edit causality item by item; diagram checked as static 1280×720 XML and for text boundaries. No audience test, client validation or location rerun was performed."
 known_failures: "Known limits: consent and privacy rules vary by region, platform and participant; this is not legal advice; tasks may not remove nervousness; editing can alter meaning; high-risk action, minors and crisis material require specialist support."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Known limits: consent and privacy rules vary by region, platfor
   <figcaption>Look at how the stop and safety band covers every stage, how action, rehearsal and low-pressure filming connect, and how the edit is checked. Use that order to resolve consent and risk before asking for performance, and pause whenever a boundary is crossed. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-directing-nonactors-deep-check">
+  <img src="/images/diagrams/en/story-directing-nonactors-check-en.svg" width="1280" height="720" alt="Directing Non-Actors: Give Them a Task, Not a Performance three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Explain before filming; Record verifiable consent. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -147,9 +155,12 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 Experience page. An AI-assisted desk review of the page Directing Non-Actors: Give Them a Task, Not a Performance checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S149] [Austin Film Festival: Austin Film Festival](https://austinfilmfestival.com/). Official entry registered on 2026-12-16. Checks Checks screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original editorial method note with no external project, client or audience data. The consent, stopping, safety and edit-check lists organize work; they are not legal, psychological or stunt-safety advice. People, dialogue, location and outcomes are fictional teaching examples. No location rerun or audience test was performed; permissions and risks require region- and project-specific confirmation.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

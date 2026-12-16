@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../case-short-drama-pilot/">案例拆解：2 分钟竖屏短剧首集的 3 次钩子</a> · <a href="../case-documentary-interview/">案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 30 页剧本、6–10 人、90 分钟（确认方式：围读记录表与计时器） |
+| 设备与环境 | 会前把 30 页剧本按 10 页分 3 段 |
+| 观测结果 | 30 页分 3 段、每段读 20 分钟加讨论 10 分钟 |
+| 失效条件 | 症状：记录表页码错位；原因：打印稿与电子稿版本不同；修复：统一页码版本并重新打印。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

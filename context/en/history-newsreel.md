@@ -78,6 +78,16 @@ Conditions: 60-second vertical brief, 90-second TV package, 24fps. Recalc: 60 se
 ## Same-site next reads
 <a href="../history-subtitle-culture/">Subtitle technology evolution: from cinema titles to automatic captions</a> · <a href="../literacy-headline-test/">Headline and thumbnail evidence check: 3 steps to spot exaggeration</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Readers interested in news short-form evolution (confirm by: Three-era table and duration math) |
+| Equipment and setting | Cinema newsreel era: 5-10 minute items relying o |
+| Observed result | Page compares 3 eras on length, sound and verification |
+| Failure condition | Symptom: Captions cover faces; Cause: Subtitles placed mid-frame; Fix: Move to lower safe area within 2 lines. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 ## 同站延伸
 <a href="../history-newsreel/">新闻短片形态演变：从影院新闻片到竖屏快讯</a> · <a href="../history-subtitle-culture/">字幕技术演变：从影院字幕到自动字幕的 3 个阶段</a>
 <p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 10 分钟内完成 12 项检查的视频（确认方式：清单逐项填证据链接） |
+| 设备与环境 | 把 12 项分成人、地、声音、素材 4 组 |
+| 观测结果 | 12 项分 4 组且每项都有证据类型与核对日期 |
+| 失效条件 | 症状：证据链接打不开；原因：截图过期或需要登录；修复：补存带日期的本地截图。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

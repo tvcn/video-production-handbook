@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.vfx.tracking, post.editing.transitions, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S30
 - S30
 ---
+<!-- DEEP_DIVE_START -->
 <p>A good title tells the right viewer in half a second what the film is and what it does for them. Write one "content title" and one "hook title," then merge. Do not start with trending words.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Keep two or three characters per line and" and "Start with white type on black; add font,"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-title-design-deep-check">
+  <img src="/images/diagrams/en/post-title-design-check-en.svg" width="1280" height="720" alt="Title Design: Readable Before Cool three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Keep two or three characters per line and…; Start with white type on black. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Worked example: a 28 pixels title on a 1080 pixels frame is 2.6% of frame height
 <a href="../../assets/templates/title-design-record.en.md" download>Download the Title Design: Readable Before Cool work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not replace content with bait.", with "Keep two or three characters per line and measure the longest line at phone width" as the first action and "The title reads on a phone without zoom and the longest line stays in frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Keep two or three characters per line and measure the longest line at phone width.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

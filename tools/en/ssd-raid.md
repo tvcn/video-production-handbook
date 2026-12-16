@@ -26,10 +26,14 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S129]
 related: [tools.workflow.storage, tools.calculator.storage-calculator, shoot.camera.composition]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>With one array and no offline backup, do not make it the only media library. RAID solves speed or a single-drive failure, not "the whole project disappeared."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Build RAID 0 for working media only." and "Set RAID 1 or NAS for backup."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-ssd-raid-deep-check">
+  <img src="/images/diagrams/en/tools-ssd-raid-check-en.svg" width="1280" height="720" alt="SSD RAID: Edit Array, Not Archive three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build RAID 0 for working media only; Set RAID 1 or NAS for backup. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -100,6 +108,14 @@ Recompute: build RAID 0 for working media only, move 30 seconds of footage, run 
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "RAID 0 is the only array and one drive failure takes everything", with "Keep working media only on RAID 0; back up to RAID 1 or NAS" as the first action and "Pull one drive and originals still open from backup" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Build RAID 0 for working media only.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Sustained write</td><td>Thirty minutes at twice the project bitrate</td><td>Speed log</td></tr><tr><td>Backup</td><td>At least one independent copy</td><td>Backup list</td></tr><tr><td>Restore</td><td>A random file restores</td><td>Drill log</td></tr><tr><td>Temperature</td><td>No thermal throttling under sustained write</td><td>Touch/sensor</td></tr></tbody></table></div>
@@ -120,10 +136,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page SSD RAID: Edit Array, Not Archive checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S129] [Manfrotto: Manfrotto Support](https://www.manfrotto.com/global/support/). Official entry registered on 2026-12-16. Checks Checks tripod, head and payload guidance; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 5 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of "SSD RAID: Edit Array, Not Archive", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

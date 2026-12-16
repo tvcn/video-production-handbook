@@ -28,10 +28,13 @@ sources:
 - S17
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [context.literacy.sponsorship-disclosure, context.literacy.statistics-video, formats.documentary.documentary-template]
 deep_minutes: 8
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>先保存并拆出待核说法，再追首发和独立佐证；证据足够才采用，证据不足就限制说法或披露无法确认。反向搜索失败只改变路径，不等于证明素材为假。图中为 TVCN 原创示意，不是真实案件记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-source-check-deep-check">
+  <img src="/images/diagrams/zh/context-source-check-check-zh.svg" width="1280" height="720" alt="来源核查：这条视频最初是谁发的 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：冻结待核命题；保存发现现场。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 

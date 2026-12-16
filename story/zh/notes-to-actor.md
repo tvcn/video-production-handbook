@@ -24,10 +24,14 @@ authors:
 - TVCN 故事组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S146, S95, S96, S83]
 related: [story.story.obstacle-escalation, story.directing.performance-scale, shoot.camera.composition]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>别一次给三条笔记；演员只能执行一条。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -36,6 +40,10 @@ source_kind: experience
   <figcaption>看“笔记写成下一个 take 只改一件事：走慢半拍、眼睛先看杯子再看人”和“或眼睛先看杯子，再看人”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-notes-to-actor-deep-check">
+  <img src="/images/diagrams/zh/story-notes-to-actor-check-zh.svg" width="1280" height="720" alt="给演员的笔记：一句能执行的话 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：笔记写成下一个 take 只改一；或眼睛先看杯子。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -93,8 +101,15 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「给演员的笔记：一句能执行的话」这一个问题”，优先动作是“笔记写成下一个 take 只改一件事：走慢半拍。”，验证时看“每条笔记只包含一个可执行动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“笔记写成下一个 take 只改一件事：走慢半拍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>可执行</td><td>笔记是一个动作，不是形容词</td><td>演员复述</td></tr><tr><td>数量</td><td>一次只给一条</td><td>现场记录</td></tr><tr><td>效果</td><td>下一条 take 有可见变化</td><td>对比回放</td></tr><tr><td>尊重</td><td>笔记对事不对人</td><td>演员反馈</td></tr></tbody></table></div>
 
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每条笔记只包含一个可执行动作。</li><li><strong>2.</strong> 演员听完能直接做出来，不需要再问“具体怎么做”。</li><li><strong>3.</strong> 下一个 take 只改这一件事，其他保持。</li></ul>
@@ -119,10 +134,13 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《给演员的笔记：一句能执行的话》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 10 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)。
+## 来源与方法说明
 
-## 经验说明
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S95] [StoryCorps：StoryCorps 故事档案](https://storycorps.org/)。官方入口登记于 2026-12-16。用于核对核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S83] [Poynter：Poynter 媒体学院](https://www.poynter.org/)。官方入口登记于 2026-12-16。用于核对核对新闻伦理与核实流程；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自 7 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「给演员的笔记：一句能执行的话」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

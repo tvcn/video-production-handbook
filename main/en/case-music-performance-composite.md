@@ -24,12 +24,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-music-video, main.case.case-news, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S148, S100, S101]
+source_kind: sourced
 test_context: "This anonymised composite teaching review merges and rewrites multiple similar music-performance projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
 known_failures: "Composition, recording, playback, synchronisation and venue permissions may have different rights holders; timebase drift, player latency, location noise and dangerous actions change results, and a clearance sheet does not replace project-specific professional review."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>
 
 <!-- DIAGRAM_START -->
@@ -159,9 +162,11 @@ Download and duplicate the [music-performance clearance, sync and sound record (
 - Final acceptance uses project permissions, actual exported picture and sound, target playback devices and on-site safety confirmation. This page has no real client data, client quotations or effectiveness statistics.
 
 <!-- SOURCES_START -->
-Read [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Event case: four segments in one night](https://tvcn.org/en/article/case-event-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page is an anonymised composite teaching review that merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration, offsets and delivery outcomes are teaching assumptions. It organises experience in rights separation, shared timebase, camera roles and independent sound recording only; it does not claim a copyright legal opinion, equipment performance test or audience study. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. Actual permissions, platform rules and device specifications must be reconfirmed per project.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

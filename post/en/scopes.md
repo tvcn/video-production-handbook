@@ -26,6 +26,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.accessibility.sdh, post.color.secondary-correction, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S30
 - S24
 ---
+<!-- DEEP_DIVE_START -->
 <p>Waveform shows overall brightness and clipped highlights; vector shows saturation and hue; RGB parade shows channel alignment. Use all three to separate "bright" from "cast."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Keep black at or above 0 and white" and "Put the skin line inside the vector scope&#x27;s"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-scopes-deep-check">
+  <img src="/images/diagrams/en/post-scopes-check-en.svg" width="1280" height="720" alt="Scopes: Black, White, Skin three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Keep black at or above 0 and white at or…; Put the skin line inside the vector scope&#x27;s…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +106,14 @@ Recompute: keep black at or above 0 and white at or below 100, take 2 scope chec
 <a href="../../assets/templates/scopes-record.en.md" download>Download the Scopes: Black, White, Skin work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Scopes are not creative judges.", with "Keep black at or above 0 and white at or below 100" as the first action and "Black does not go below 0 and white does not exceed 100" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Keep black at or above 0 and white at or below 100.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

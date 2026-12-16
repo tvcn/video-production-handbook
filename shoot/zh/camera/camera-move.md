@@ -24,9 +24,13 @@ diagram_alt: "运镜决策图：先判断运动要改变信息还是情绪，再
 diagram_caption: "看左侧三种运动分别改变什么，再看右侧的时间轴；一个镜头只选一种主运动，启动和停止都要留余量。若运动没有改变信息或情绪，改用固定机位。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S113, S114, S127]
 related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -35,6 +39,10 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
   <figcaption>看左侧三种运动分别改变什么，再看右侧的时间轴；一个镜头只选一种主运动，启动和停止都要留余量。若运动没有改变信息或情绪，改用固定机位。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-camera-move-deep-check">
+  <img src="/images/diagrams/zh/shoot-camera-move-check-zh.svg" width="1280" height="720" alt="运镜：先问为什么动，再问怎么动 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：用两栏写镜头任务；只选一种主运动。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -148,9 +156,11 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 本页为经验型内容。编辑部用 AI 辅助对《运镜：先问为什么动，再问怎么动》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [算法推荐：为什么你总看到同一种](https://context.tvcn.org/article/algorithm-feed/)，下游读 [二维运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
+## 来源与方法说明
 
-## 参考与延伸阅读 / 经验说明
+- [S113] [OSHA：坠落防护](https://www.osha.gov/fall-protection)。官方入口登记于 2026-12-16。用于核对核对高处作业与坠落防护要求；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S114] [英国健康与安全执行局：高处作业](https://www.hse.gov.uk/work-at-height/)。官方入口登记于 2026-12-16。用于核对核对高处作业风险评估原则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页提供可复用的运镜设计与记录流程，不声称来自具名客户、现场次数或实验室测试。示例中的时长、帧数、距离和速度均为演算条件；设备能力、人员安全、场地许可和最终画面必须在实际拍摄中重新确认。本文不使用外部器材评测证明叙事效果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -78,6 +78,16 @@ Conditions: one two-page scene, six beats, under 70 characters each. Recalc: 6 x
 ## Same-site next reads
 <a href="../template-dialogue-pass/">Dialogue polish log: 3 passes from 400 to 280 characters</a> · <a href="../article-subtext-action/">Turning subtext into action: 3 rewrite steps</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One two-page scene, six beats (confirm by: Six-row beat sheet) |
+| Equipment and setting | Fill the header with scene number |
+| Observed result | Header lists scene, characters, location and one change |
+| Failure condition | Symptom: Beat order jumps; Cause: Beat 3 jumps to the result; Fix: Add one transition action and renumber. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

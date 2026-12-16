@@ -27,10 +27,13 @@ last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
 sources: [S27, S35]
+depth: deep
+deep_minutes: 9
 related: [post.sound.sound, post.sound.loudness, post.delivery.mastering]
 test_context: "Checked through delivery-brief fields, BS.1770 terminology, fictional arithmetic and receiving-chain fault isolation. No client-file measurement, specific software rerun, platform-transcode pass or broadcast certification is claimed."
 known_failures: "Check deliberately for final mixing before premix lock, duplicated bus gain, compliant loudness with excessive true peak, stereo cancellation or swapped channels, master/encode confusion, clipping after platform transcoding, receiver decoding or routing faults, and listening values substituted for written targets."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +42,10 @@ known_failures: "Check deliberately for final mixing before premix lock, duplica
   <figcaption>First check that the premix is locked and routing/channels meet the brief, then inspect master measurements and encoded files. For silent or distorted receivers, isolate file, decoding, device and playback path. Original TVCN flow diagram, not a measured interface.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-sound-post-deep-check">
+  <img src="/images/diagrams/en/post-sound-post-check-en.svg" width="1280" height="720" alt="Sound Post: Final Mix, Masters and the Receiving Chain three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Build a delivery card; Lock the input. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

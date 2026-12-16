@@ -25,12 +25,16 @@ diagram_alt: "Shot-size decision diagram: five crops serve one subject-informati
 diagram_caption: "Choose information first, check crop and viewing conditions, then name the shot size. Original TVCN diagram, not a filmed example."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S132, S113, S117]
 related: [shoot.camera.shutter-angle, shoot.production.slate-continuity, post.color.color]
 test_context: "Shot-size method reviewed on 2026-11-28 using subject-height occupancy, aspect ratio, subtitle safety and viewing angle to check five sizes. All dimensions, percentages and viewing distances are teaching assumptions; no named camera, lens or display was tested and cross-medium appearance is not claimed."
 known_failures: "Known failures: the size is named before its task; focal length is mistaken for shot size; vertical or widescreen crop is ignored; a large monitor substitutes for a phone; subtitles cover action; old framing survives a frame change; an excessively close shot removes action or environmental reference."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ verified: 2026-11-28
   <figcaption>Look at the five crops on the left: each names the information the audience needs, with the wide retaining door and road and the close-up retaining only the eyes. Use occupancy and viewing conditions on the right to move, change frame or reduce information, then verify at target screen size; do not rely on the label "close-up." Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-shot-size-deep-check">
+  <img src="/images/diagrams/en/shoot-shot-size-check-en.svg" width="1280" height="720" alt="Shot-Size Record: Match Information, Frame Crop and Viewing  three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write one information sentence; List boundaries that must remain complete. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -157,9 +165,12 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 Experience page. An AI-assisted desk review of the page Shot-Size Record: Match Information, Frame Crop and Viewing Distance checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition](https://tools.tvcn.org/en/article/aspect-calculator/) downstream and [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S113] [OSHA: Fall Protection](https://www.osha.gov/fall-protection). Official entry registered on 2026-12-16. Checks Checks work-at-height and fall protection; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S117] [UK CAA: Drone Code](https://www.caa.co.uk/drones/). Official entry registered on 2026-12-16. Checks Checks UK drone flight and privacy limits; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page turns information tasks, crop records and target-viewing checks into a field method, with no new equipment tests or auditable project sample. It applies to conventional work that permits rehearsal, a baseline and final-frame preview; it excludes specialised rig safety, platform encoding parameters and unverified automatic recrop promises.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

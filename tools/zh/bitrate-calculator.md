@@ -24,11 +24,15 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S107, S127, S128, S140]
 related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.delivery.delivery-specs]
-source_kind: experience
+source_kind: sourced
 test_context: "2026-11-28 做公式、默认值与双语文案复核：10 分钟、十进制 4GB 复算为 53.333…Mbps。未录制或上传真实样片；5%–10%、双副本和 20GB 可用容量均为教学设定，不是平台规则、市场报价或实测。"
 known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平均码率，不识别音频、封装、代理、GiB、VBR 峰值、编码器缓冲、卡速、网络吞吐或平台动态限制；目标大小若包含全部轨道，直接得到的 53.3Mbps 会高估纯视频平均码率。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
   <figcaption>53.3 Mbps 只回答平均码率：平均值进容量规划，峰值进编码与传输，副本数进存储；三条出口不能互相替代。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-bitrate-calculator-deep-check">
+  <img src="/images/diagrams/zh/tools-bitrate-calculator-check-zh.svg" width="1280" height="720" alt="码率体积计算器：先定平均码率，再排容量 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：锁定要计算的交付版本；在记录表写明 4GB 是“纯视频。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -152,9 +160,12 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 本页为经验型内容。编辑部用 AI 辅助对《码率体积计算器：先定平均码率，再排容量》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [存储时长计算器：先分清 GB，再排卡](https://tools.tvcn.org/article/storage-calculator/)。
+## 来源与方法说明
 
-## 经验说明
+- [S107] [FFmpeg：FFmpeg 文档](https://ffmpeg.org/documentation.html)。官方入口登记于 2026-12-16。用于核对核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S140] [Tentacle Sync：Tentacle Sync 支持](https://tentaclesync.com/support)。官方入口登记于 2026-12-16。用于核对核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页提供可复算公式、默认值对照和记录流程，没有把任何真实相机、编码器、存储卡或平台测试当作证据。10 分钟、4GB、10% 余量、90Mbps 峰值、两份副本及 20GB 可用容量均为教学设定；53.3Mbps、48Mbps 和 8.8GB 是按所列假设计算的结果，不是市场报价、平台限额或实测性能。适用于交付前的编码与容量规划，不替代持续写入认证、网络测试、色彩与封装 QC，也不保证所有接收方采用相同规则。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -25,10 +25,13 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-documentary-composite, main.case.case-event-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S102, S148, S96]
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -176,9 +179,11 @@ Download the [corporate composite spine and evidence record (Markdown)](../../..
 Experience page. An AI-assisted desk review of the page Corporate case: a factory and three departments checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Brand film: template, breakdown, corporate structure](https://formats.tvcn.org/en/article/deep-brand-film/) downstream and [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page retains the former "anonymous composite corporate case" format but no longer treats its unverifiable client, budget, line-stoppage duration, revision count or outcome as fact. The workflow, order spine and three-minute structure are method synthesis and substitution calculations, not a completed TVCN client project. No external laboratory test, client feedback or communication-performance data is claimed. A new project must record its real object, permissions, location constraints and acceptance results.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

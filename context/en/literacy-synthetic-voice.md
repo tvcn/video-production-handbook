@@ -78,6 +78,16 @@ Conditions: 30-second clip, 3 clues, 1 verification. Recalc: 30 seconds / 5 seco
 ## Same-site next reads
 <a href="../case-news-verify-video/">Case breakdown: a 3-source verification flow for a 60-second news short</a> · <a href="../case-crowdfunded-doc/">Case breakdown: budget and rights ledger for a crowdfunded documentary short</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | General users hearing a 30-second suspicious voice clip (confirm by: Three clues plus one verification) |
+| Equipment and setting | Listen to prosody: natural speech speeds up and  |
+| Observed result | Six pauses checked across 30 seconds |
+| Failure condition | Symptom: Accent treated as proof of synthesis; Cause: Dialect pauses misread; Fix: Rely on the 3 clues plus verification. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

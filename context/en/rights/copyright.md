@@ -36,10 +36,13 @@ sources:
 - S02
 - S03
 - S22
+depth: deep
+deep_minutes: 9
 related: [context.law.data-security, context.deep.deep-ai-regulation, formats.documentary.documentary-template]
 deep_minutes: 9
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -48,6 +51,10 @@ source_kind: sourced
   <figcaption>Read territory, check date and use at the top; compare evidence across the six asset rows; then read the three release decisions. Missing territory or effective dates mean pause, not an invented perpetual term. Original TVCN workflow diagram, not legal advice.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-copyright-deep-check">
+  <img src="/images/diagrams/en/context-copyright-check-en.svg" width="1280" height="720" alt="Rights Check: Put Territory, Dates and Evidence into the Rel three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write publication conditions first; Build an asset list by timecode. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

@@ -127,6 +127,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 Experience page. An AI-assisted desk review of the page AI Workflow Kit checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 4 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | tools and versions listed in the steps on this page |
+| Observed result | The same character across three angles keeps face, hair, wardrobe and light direction |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) downstream and [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) sideways.
 

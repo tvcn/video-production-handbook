@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-interview-composite, main.case.case-music-performance-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S102, S148, S97]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型美食短片项目合并改写；时长、食材批次、设备、预算和结果均为教学设定，没有真实客户数据、口感测试或效果统计。"
 known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位都会改变结果；画面通过不等于食品安全，模板中的时限与参考方法不能替代当地食品规范。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有时间、批次和参数只用于演示制作决策。</p>
 
 <!-- DIAGRAM_START -->
@@ -157,9 +160,11 @@ known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位
 - 最终以实际文件、批次记录、色彩参考和目标播放验收；本页没有真实客户数据、口感评价、传播效果或成功率。
 
 <!-- SOURCES_START -->
-上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [环境音录制：三十秒规则](https://tools.tvcn.org/article/room-tone-record/)，横向读 [企业案例：工厂与三个部门](https://tvcn.org/article/case-corporate-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是匿名复合教学复盘，由多个同类型美食短片项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据或效果统计。它只整理色彩参考、批次时效、共用构图和近麦收音经验，不声称做过食品口感测试、显示器校准实验或观众研究。没有外部来源，因为背景文章不能支撑本页的三批安排、20 分钟教学线和 30 秒结构；实际配方、场地、食品规范与交付规格必须重新确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

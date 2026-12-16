@@ -27,6 +27,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.delivery.platform-deliverables, post.color.primary-correction, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S30
 - S60
 ---
+<!-- DEEP_DIVE_START -->
 <p>Two lines intercut because they share a question: the same time, the same money, the same person. Every return must tighten the question, not just change location.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Give each line a countdown: A has ten" and "Cross when the audience starts calculating, not every"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-parallel-editing-deep-check">
+  <img src="/images/diagrams/en/post-parallel-editing-check-en.svg" width="1280" height="720" alt="Parallel Editing: When Do Two Lines Meet? three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Give each line a countdown; Cross when the audience starts calculating. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Worked example: splitting a 10 minute cut between 2 editors saves 3 hours; each 
 <a href="../../assets/templates/parallel-editing-record.en.md" download>Download the Parallel Editing: When Do Two Lines Meet? work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "More intercutting is not more tension.", with "Give each line a countdown: A has ten minutes, B has three" as the first action and "Each line has a readable countdown so the audience can calculate who arrives first" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Give each line a countdown: A has ten minutes, B has three.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

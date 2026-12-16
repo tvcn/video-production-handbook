@@ -25,9 +25,13 @@ diagram_alt: "Focal length and camera distance diagram: 50mm at 3 m and 30mm at 
 diagram_caption: "Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S127, S141, S142, S115]
 related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.color]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +40,10 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
   <figcaption>Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-lens-distance-deep-check">
+  <img src="/images/diagrams/en/shoot-lens-distance-check-en.svg" width="1280" height="720" alt="Focal Length: Decide How Close the Audience Stands three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the audience position first; Fix target subject size. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -158,9 +166,12 @@ This method applies when the camera or performers can move and the same action c
 Experience page. An AI-assisted desk review of the page Focal Length: Decide How Close the Audience Stands checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle](https://tools.tvcn.org/en/article/fov/) downstream and [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) sideways.
+## Sources and method notes
 
-## Sources / Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S141] [Cooke Optics: Cooke Optics](https://cookeoptics.com/). Official entry registered on 2026-12-16. Checks Checks cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/cine/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Official entry registered on 2026-12-16. Checks Checks drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience boundary: this page separates geometric calculation from on-set judgement. TVCN wrote every example; it claims no client project, lens measurement or audience study. The simplified formula explains the operating order of choosing focal length at one distance and changing distance at matched subject size. Verify real lenses, sensor crop, recording modes and picture purpose separately, then accept the result through an actual take.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

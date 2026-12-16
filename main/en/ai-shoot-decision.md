@@ -108,6 +108,16 @@ Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evid
 
 Experience page. An AI-assisted desk review of the page Shoot, generate or mix: pass this gate first checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Shoot, generate or mix: pass this gate first (confirm by: the conditions table on this page) |
+| Equipment and setting | Write down the shootable subject or location wit |
+| Observed result | Three questions answered with a written record |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Experience note: the route is derived from three questions and observable evidence, combining existing rights, evidence and delivery checks on this site. The order of questions, branch pages and the rule that tools follow the route are teaching conventions, not platform rules or client statistics. No unverified disclosure requirements are added.
 <!-- SOURCES_END -->

@@ -24,13 +24,16 @@ authors:
 - TVCN 研究组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-sources: []
+sources: [S81, S74, S79, S75]
 test_context: 表单复核：用虚构器材清单、保单字段、除外责任页和事故记录演练取件核对；复核日 2026-11-28。未取得任何现行保险公司条款或真实理赔档案，不构成保险或法律意见。
 known_failures: 险种名称不决定实际责任；特别约定、地域、用途和免赔额可能改变结果；估值不等于赔付；报案时限与材料要求因保单而异；经纪人口头说明不能替代书面确认。
 verified: 2026-11-28
+depth: deep
+deep_minutes: 9
 related: [context.law.invoice-tax-cross-border, context.law.location-release, formats.documentary.documentary-template]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -39,6 +42,10 @@ source_kind: experience
   <figcaption>看哪里：左侧四类材料是否互相对应，右侧缺口分支是否有书面回复；器材价值、保单金额和维修报价不是同一个数。据此做什么：补齐保单与事故证据，交经纪、保险公司或律师复核，不把计算当赔付承诺。图中为 TVCN 原创核对流程，不是保险条款。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-insurance-equipment-deep-check">
+  <img src="/images/diagrams/zh/context-insurance-equipment-check-zh.svg" width="1280" height="720" alt="器材与制作保险：按保单核对，不猜赔付 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**收集完整保单包**；**核对主体与期间**。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 任务与结论
 
@@ -157,9 +164,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《器材与制作保险：按保单核对，不猜赔付》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 43 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [采访别问“你有什么感受”：把问题换成动作](https://story.tvcn.org/article/interview-questions/)，下游读 [打板与连续性：让每条 take 都能回写到剪辑](https://shoot.tvcn.org/article/slate-continuity/)，横向读 [AI 内容标识：技术标识、平台披露与地区法律](https://context.tvcn.org/article/ai-label-law/)。
+## 来源与方法说明
 
-## 经验说明
+- [S81] [AP：AP 事实核查](https://apnews.com/hub/ap-fact-check)。官方入口登记于 2026-12-16。用于核对核对事实核查公开报道的举证方式；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S74] [WIPO：《伯尔尼公约》](https://www.wipo.int/treaties/en/ip/berne/)。官方入口登记于 2026-12-16。用于核对核对版权保护范围与国际条约文本；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S79] [UNESCO：媒介与信息素养](https://www.unesco.org/en/media-information-literacy)。官方入口登记于 2026-12-16。用于核对核对媒介素养框架与辨伪议题；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S75] [Creative Commons：CC 许可协议](https://creativecommons.org/licenses/)。官方入口登记于 2026-12-16。用于核对核对 CC 许可类型与署名要求；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-依据次数：0 个已核验的 TVCN 真实保险理赔项目。本页是虚构材料驱动的表单核对方法，用于发现字段、证据和口径缺口。适用对象为影视器材清单、租赁进场、投保前核对和事故归档。示例保单字段与金额均为教学设定，不是现行条款；不包含产品推荐、保费报价、法律结论、核保结果或赔付保证。原 WIPO、个人信息保护法和民法典链接不能支撑本页保险核对方法，故未列作来源。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

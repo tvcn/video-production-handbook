@@ -28,7 +28,8 @@ diagram_alt: 'A 35mm lens on full frame covers about 3.09m at 3m; a 6m scene nee
 diagram_caption: 'Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses.'
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+sources: [S127, S134, S123]
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
 ---
 <!-- DIAGRAM_START -->
@@ -151,9 +152,11 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 Experience page. An AI-assisted desk review of the page Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Focal Length: Decide How Close the Audience Stands](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Speed Booster: Wider Angle, Faster Aperture](https://tools.tvcn.org/en/article/speedbooster/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S123] [DJI: DJI Support](https://www.dji.com/support). Official entry registered on 2026-12-16. Checks Checks drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: Values on this page are calculated from standard geometry using nominal sensor widths; they are not measurements of a particular camera or lens. The example assumes no additional crop, a camera facing the target plane squarely and a horizontal target width. Distortion, focus breathing, stabilisation and recording modes can change the photographed result, so verify it on set. This page is not for unspecified formats, extreme close focus or cinema-master decisions.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

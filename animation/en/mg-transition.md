@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.motion-graphics.mg-typography, animation.3d.modeling, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S62
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>Motion-graphics transitions are not decorative wipes. They carry meaning: a circle becomes a chart, a line becomes a timeline, a word splits into a new word. After the transition, the viewer knows one more thing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Choose a shape pair: circle to square, line" and "Complete the morph in eight to twelve frames."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-mg-transition-deep-check">
+  <img src="/images/diagrams/en/animation-mg-transition-check-en.svg" width="1280" height="720" alt="Motion Graphics Transition: Shape to Shape three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Choose a shape pair; Complete the morph in eight to twelve frames. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Worked example: a 1 second transition at 25 fps uses 25 frames; hold 5 frames in
 <a href="../../assets/templates/mg-transition-record.en.md" download>Download the Motion Graphics Transition: Shape to Shape work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A transition cannot hide a structural problem.", with "Choose a shape pair: circle to square, line to arrow." as the first action and "The same shape morphs across the transition instead of hard-cutting." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Choose a shape pair: circle to square, line to arrow.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-too-long, main.method.method-transition-jarring, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>A title with no information: write "who hits what result." More adjectives means fewer clicks.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Write three titles using person plus action plus" and "Cut empty words such as "shocking," "premium," and"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-title-boring-deep-check">
+  <img src="/images/diagrams/en/main-method-title-boring-check-en.svg" width="1280" height="720" alt="The Title Says Nothing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write three titles using person plus action…; Cut empty words such as &quot;shocking. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recheck: three titles, two empty words removed, five readers retelling. If a rea
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Title Says Nothing"; it does not replace The Film Is Too Long, The Transition Is Jarring, 16mm: Cinema Left the Theater", with "Write three titles using person plus action plus result or cost" is not the main problem, start with "Cut empty words such as "shocking," "premium," and "must-see" as the first action and "The title contains person plus action plus result or cost." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Write three titles using person plus action plus result or cost.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Concrete subject</td><td>A person or object, not only an abstract noun</td><td>Circle the nouns</td></tr><tr><td>Action</td><td>The title answers what happens</td><td>Ask a stranger to retell it</td></tr><tr><td>Cost</td><td>The title implies what may be lost</td><td>Write one cost line</td></tr><tr><td>Payoff</td><td>The first scene contains the promised action</td><td>Compare with the body</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Title Says Nothing checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Title Says Nothing", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

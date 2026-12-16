@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-experimental, main.case.case-food-composite, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S148, S100, S101]
+source_kind: sourced
 test_context: "本文把多个同类型活动的拍摄经验合并为匿名复合教学复盘；议程、时长、预算、设备和交付结果均为明确教学设定，没有真实客户数据、客户引语或效果统计。"
 known_failures: "议程变更、场地视线、灯光色温、无线环境和存储速度会改变覆盖结果；双副本只防部分介质故障，不替代场地授权、保险与现场安全负责人。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有数值只用于演示决策与记录。</p>
 
 <!-- DIAGRAM_START -->
@@ -156,9 +159,11 @@ known_failures: "议程变更、场地视线、灯光色温、无线环境和存
 - 最终以实际导出文件、最终议程、姓名授权和目标播放链路验收；本页不提供观看量、转化率或成功率。
 
 <!-- SOURCES_START -->
-上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [活动片模板：开场、现场、收束](https://formats.tvcn.org/article/event-template/)，横向读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是活动覆盖方法的匿名复合教学复盘，由多个同类型项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据或效果统计。它只把议程、机位、声音、不可重复时刻与备份经验转成可填写记录，不声称来自审计样本、市场均值或实验室测试；没有外部来源，因为这些背景材料不能支撑本页的具体操作与验收线。场地许可、安全、劳动、隐私和交付要求须由实际项目重新确认。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

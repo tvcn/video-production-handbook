@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.stop-motion.armature, animation.pipeline.asset-handoff, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S62
 - S62
 ---
+<!-- DEEP_DIVE_START -->
 <p>Before an action, play a small opposite move: crouch before a jump, pull the hand back before a punch, lean back before a run. The reverse frame lets the audience anticipate force.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Add four to six frames of reverse anticipation" and "Move the body back five centimeters, then forward."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-anticipation-deep-check">
+  <img src="/images/diagrams/en/animation-anticipation-check-en.svg" width="1280" height="720" alt="Anticipation: Show the Next Move three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Add four to six frames of reverse…; Move the body back five centimeters. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -105,6 +112,14 @@ Conditions: Anticipation tells the audience what is coming;
 <a href="../../assets/templates/anticipation-record.en.md" download>Download the Anticipation: Show the Next Move work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Not every action needs anticipation.", with "Add four to six frames of reverse anticipation before the move" as the first action and "Four to six frames of reverse action precede the main move" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Add four to six frames of reverse anticipation before the move.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

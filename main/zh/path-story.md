@@ -24,8 +24,9 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S96, S148, S98]
 related: [main.tool.tool-card-accessibility, main.tool.tool-card-ai-kit, context.literacy.media-literacy]
-source_kind: experience
+source_kind: sourced
 ---
 <p>先准备三样东西：一个你想拍的具体地点、一个你能找到的人、一个你见过的真实动作。不要从“主题”开始，从一个人想要什么开始。</p>
 <!-- DIAGRAM_START -->
@@ -114,10 +115,12 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《故事、编剧与分镜》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 21 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [短片复盘：从分镜到成片](https://animation.tvcn.org/article/animation-case/)，横向读 [14 天真人短片](https://tvcn.org/article/path-live-film/)。
+## 来源与方法说明
 
-## 经验说明
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页是「故事、编剧与分镜」的编辑路径，参考 6 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->
 

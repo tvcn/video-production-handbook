@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../history-cel-to-digital/">从赛璐珞到数码上色：动画制作流程的 3 次迁移</a> · <a href="../history-stop-motion-evolution/">定格动画技术演进：从逐帧摆拍到数字合成</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 30 秒、3 场景、4 图层（确认方式：分镜表 3 行×4 层） |
+| 设备与环境 | 在表头填片名、30 秒、3 场景与 25fps |
+| 观测结果 | 表头含 30 秒、3 场景、25fps |
+| 失效条件 | 症状：表格秒数与时间线不符；原因：秒数按 30fps 估算；修复：统一按 25fps 重算并改表。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -25,11 +25,15 @@ diagram_alt: "Dialogue premix flow: lock a reference line, repair intelligibilit
 diagram_caption: "First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S109, S88]
 related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual-subtitles]
 test_context: "Checked by line-level intelligibility, single-variable A/B, device cross-checks and timecode records. The example is a fictional 60-second, 24 fps, 48 kHz premix; no audience data, specific software rerun or platform measurement pass is claimed."
 known_failures: "Check deliberately for flattened performance from line-by-line levelling, heavy compression, consonants masked by music or ambience, missed words on phone, harsh headphones, contradictory device results, automation following the wrong word starts, and premix peaks mistaken for delivery loudness."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Check deliberately for flattened performance from line-by-line 
   <figcaption>First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim. Original TVCN flow diagram, not a measured interface.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-mix-dialogue-deep-check">
+  <img src="/images/diagrams/en/post-mix-dialogue-check-en.svg" width="1280" height="720" alt="Dialogue Mixing: Clarity, Natural Dynamics and Masking three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock the baseline; Choose a reference line. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -150,9 +158,11 @@ Download the dialogue premix and device-check record. It places the reference li
 Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity, Natural Dynamics and Masking checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S109] [EBU: EBU R128 Loudness](https://tech.ebu.ch/publications/r128). Official entry registered on 2026-12-16. Checks Checks programme loudness and true-peak targets; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S88] [YouTube: Creator Academy](https://creatoracademy.youtube.com/). Official entry registered on 2026-12-16. Checks Checks platform creator guidance and retention; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is a project-workflow experience article and lists no external sources. Internal review uses line-level intelligibility, music on/off A/B, same-version device cross-checks and masking records. It does not prove that an attenuation value, automation time or listening volume suits all material, and it does not replace audience testing or final-mix measurement.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

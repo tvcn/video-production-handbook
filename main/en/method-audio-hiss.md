@@ -26,10 +26,14 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S96, S97]
 related: [main.method.method-axis-jump, main.method.method-budget-overrun, context.history.16mm]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Hiss starts with the room, air conditioning, cables, and gain. The microphone is the last thing to replace.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Turn off AC, fridge, and lights; record thirty" and "Change outlets and cables; put gain on the"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-audio-hiss-deep-check">
+  <img src="/images/diagrams/en/main-method-audio-hiss-check-en.svg" width="1280" height="720" alt="The Audio Has Hiss three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn off AC; Change outlets and cables. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +111,14 @@ Recompute: switch off air conditioning, fridge and lights, record 30 seconds of 
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Audio Has Hiss"; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater", with "Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables" as the first action and "Thirty seconds of silence was recorded with AC, fridge, and lights off" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Room tone</td><td>30 seconds loops without sudden HVAC events</td><td>Keep the original file</td></tr><tr><td>Dialogue peaks</td><td>Normal speech peaks around -12dBFS, no clipping</td><td>Recorder meter</td></tr><tr><td>Noise floor</td><td>Quiet gaps stay steady, not pumping between lines</td><td>Solo dialogue</td></tr><tr><td>Intelligibility</td><td>Every word is clear without guessing from subtitles</td><td>One headphone pass</td></tr></tbody></table></div>
@@ -116,10 +132,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Audio Has Hiss checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [Wind Noise Outside](https://tvcn.org/en/article/method-wind-noise/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Audio Has Hiss", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

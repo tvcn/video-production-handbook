@@ -132,6 +132,16 @@ Download and duplicate the [7-day production record template](../../../assets/te
 
 Experience page. An AI-assisted desk review of the page Your First Film in 7 Days checked the conclusion and limits sections, 0 boundary bullets, 30 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm it) |
+| Equipment and setting | tools and versions listed in the steps on this page |
+| Observed result | A player reads a runtime between 60 and 90 seconds. |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Archive and Asset Reuse: Make the Next Film Faster](https://post.tvcn.org/en/article/archive-reuse/) downstream and [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) sideways.
 

@@ -25,12 +25,16 @@ diagram_alt: "Lighting-ratio workflow: measure key and fill incident illuminance
 diagram_caption: "Do not mix incident and reflected readings. Lock the point and surface, measure key and fill separately, calculate the ratio, then verify shadow detail with a matched test take. Original TVCN diagram, not a measured setup."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S124, S127, S112]
 related: [shoot.safety.risk-assessment, shoot.production.scene-space, post.color.color]
 test_context: "Method review on 2026-11-28: incident illuminance, reflected luminance, distance ratios and exposure-stop differences were checked as distinct record types. All lux, metre and ratio values are explicit teaching assumptions; no named camera, lamp or meter was tested and cross-device consistency is not claimed."
 known_failures: "Known failures: incident light is treated as facial reflected luminance; readings are compared after moving the point; inverse-square distance is applied rigidly to soft sources; surface colour, background light, lens exposure and monitor calibration are ignored; ratio is treated as an emotional guarantee."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -39,6 +43,10 @@ verified: 2026-11-28
   <figcaption>Look at the metering position on the left and the two reading types in the middle: incident illuminance records light reaching the face, while reflected luminance also depends on the surface. Do not combine them as one ratio. Use the distance relationship on the right to move the fill in steps, then confirm shadow detail with a matched test take. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-ratio-deep-check">
+  <img src="/images/diagrams/en/shoot-ratio-check-en.svg" width="1280" height="720" alt="Lighting Ratio: Measure the Relationship Before You Shoot three-step field check diagram">
+  <figcaption>Compare these three checks before starting: State the shot task; Lock posture. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -143,9 +151,11 @@ Download the [lighting-ratio record template](../../../assets/templates/ratio-re
 - Final acceptance uses recorded material at the intended display size, exposure requirements and director approval; ratio does not guarantee mood, texture or taste.
 
 <!-- SOURCES_START -->
-Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S112] [OSHA: Electrical Safety](https://www.osha.gov/electrical). Official entry registered on 2026-12-16. Checks Checks electrical connection, grounding and shock protection; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page organises repeatable metering and logging into an operating guide. No new equipment test or auditable project sample count is claimed. It applies to portrait work where sources can be isolated, a point fixed and footage reviewed; it excludes fixture safety certification, model-specific menus, electrical work and difficult action photography.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

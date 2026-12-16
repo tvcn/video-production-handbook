@@ -27,6 +27,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.lighting.mixed-light, shoot.multicam.multicam-live, post.color.color]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S53
 - S50
 ---
+<!-- DEEP_DIVE_START -->
 <p>Log is not "brighter is better." Expose with one to one-and-a-half stops of highlight headroom, midtones in the middle of the waveform; shadows may underexpose but must not crush. Use false color or zebra, not the monitor LUT.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -43,6 +46,10 @@ sources:
   <figcaption>Watch "Expose the face slightly above middle gray and" and "Keep highlights below the ceiling; do not blow"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-log-footage-deep-check">
+  <img src="/images/diagrams/en/shoot-log-footage-check-en.svg" width="1280" height="720" alt="Log Footage: Shoot for the Grade three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Expose the face slightly above middle gray…; Keep highlights below the ceiling. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -103,6 +110,14 @@ Worked example: 10 bit S-Log exposed at 2 stops keeps 2 additional stops of high
 <a href="../../assets/templates/log-footage-record.en.md" download>Download the Log Footage: Shoot for the Grade work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Log is not free latitude.", with "Expose the face slightly above middle gray and confirm on the waveform" as the first action and "Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Expose the face slightly above middle gray and confirm on the waveform.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

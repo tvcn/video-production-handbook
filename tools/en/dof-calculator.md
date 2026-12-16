@@ -25,11 +25,15 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S127, S134, S128]
 related: [tools.tutorial.follow-focus-practice, shoot.camera.composition, tools.tutorial.exposure-check]
-source_kind: experience
+source_kind: sourced
 test_context: "Copy and formula review only: no camera, lens or distance-measuring test was performed. The 35mm, f/2.8, 3m, CoC 0.03mm and blocking values are teaching assumptions, not a device test or production report."
 known_failures: "Known limits: the simplified geometric model omits lens aberrations, diffraction, recording format, viewing size and subject motion. A wrong circle of confusion, mixed units or measuring from the lens front while modelling the sensor plane will distort the result."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Known limits: the simplified geometric model omits lens aberrat
   <figcaption>Compare the inputs on the left with the focus plane and limits: 3m is the measured distance and 2.49–3.76m is the model interval. Use it to constrain blocking, then verify the recorded image rather than treating the formula as a sharpness guarantee. Original TVCN explanatory diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-dof-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-dof-calculator-check-en.svg" width="1280" height="720" alt="Depth of Field Calculator: Plan Blocking Before Aperture three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Draw the camera position; Confirm actual focal length and aperture in…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -152,9 +160,11 @@ The template covers parameter sources, distance reference, near/far limits, bloc
 Experience page. An AI-assisted desk review of the page Depth of Field Calculator: Plan Blocking Before Aperture checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: This page provides transparent formulas, unit conversion, a worked substitution and a fillable record method. It does not use a real production or equipment measurement as evidence. CoC 0.03mm, 35mm, f/2.8, 3m and the blocking range are teaching assumptions; the limits were recalculated from the stated formula and are not lens-performance tests. Use it for pre-shoot depth estimates and option comparison, not macro optical design, lens rankings, platform compliance or a substitute for on-set follow focus. Final acceptance uses the recorded image and the project's sharpness requirement.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

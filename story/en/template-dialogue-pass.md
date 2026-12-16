@@ -78,6 +78,16 @@ Conditions: 400-character draft, 3 passes, about 40 characters cut each. Recalc:
 ## Same-site next reads
 <a href="../article-subtext-action/">Turning subtext into action: 3 rewrite steps</a> · <a href="../article-scene-economy/">Low-budget scene economy: 3 conditions for shooting 6 scenes in one space</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | One scene, 400 characters, 3 passes (confirm by: Three-row polish log) |
+| Equipment and setting | Pass 1: read twice |
+| Observed result | Log records 3 passes with before-after counts |
+| Failure condition | Symptom: Key information cut; Cause: A prop clue was treated as filler; Fix: Restore the line and cut another explanation. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

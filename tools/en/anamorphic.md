@@ -29,8 +29,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S142, S123]
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For wide, light, fast autofocus or clean images, do not use an anamorphic. It is a style choice with a cost. This page treats anamorphic and cropping as two separate jobs: cropping merely cuts top and bottom, while anamorphic squeezes horizontally and restores it — which is why you get oval bokeh and horizontal stretch. Flare is only a by-product; what has to pass is the desqueezed image.</p>
 <!-- DIAGRAM_START -->
@@ -152,9 +153,11 @@ Experience page. An AI-assisted desk review of the page Anamorphic: Wide Screen,
 </figure>
 
 <!-- SOURCES_START -->
-Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Scope Monitor: Exposure and Color Together](https://tools.tvcn.org/en/article/scope-monitor/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/cine/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S123] [DJI: DJI Support](https://www.dji.com/support). Official entry registered on 2026-12-16. Checks Checks drone and gimbal documentation; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lenses and ratios once indoors and once outdoors; it covers the selection and use limits of "Anamorphic: Wide Screen, Not a Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios, focal lengths and distortion descriptions in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

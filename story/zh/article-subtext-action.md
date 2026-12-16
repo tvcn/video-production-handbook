@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../article-scene-economy/">小成本场景经济：1 个空间拍 6 场戏的 3 个条件</a> · <a href="../tool-read-through-check/">剧本围读检查工具：90 分钟读完并记 3 类问题</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 2 页以内对白戏、3 句潜台词（确认方式：改写记录表与朗读检查） |
+| 设备与环境 | 在台词旁写下人物真正想要什么 |
+| 观测结果 | 3 句潜台词各有 1 个具体目标 |
+| 失效条件 | 症状：动作太抽象；原因：写“他很纠结”；修复：改成可见动作如反复摸口袋。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

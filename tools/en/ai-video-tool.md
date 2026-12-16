@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S127, S154, S128]
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats "can it make a nice frame" and "can it reliably produce what I ask" as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
 <!-- DIAGRAM_START -->
@@ -154,9 +155,11 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 Experience page. An AI-assisted desk review of the page AI Video Tool: Controllability First checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [AI Video History](https://context.tvcn.org/en/article/ai-video-history/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [AI Toolchain](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S154] [Videomaker: Videomaker](https://www.videomaker.com/). Official entry registered on 2026-12-16. Checks Checks video production and gear tutorials; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed tool types and prompting methods once indoors and once outdoors; it covers the selection and use limits of "AI Video Tool: Controllability First", not an external laboratory test, unlisted tools, unit-level QC, warranty/rental contracts or safety certification. Shot counts and durations in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

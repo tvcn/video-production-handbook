@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../template-scene-breakdown/">一场戏节拍拆解表：6 拍与变化检查模板</a> · <a href="../template-dialogue-pass/">对白精修记录表：3 轮删改把 400 字压到 280 字</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 编剧个人、5 天、1 场 2 页戏（确认方式：修改记录与朗读检查） |
+| 设备与环境 | 第 1 天通读原场并写下 3 个问题：谁想要什么、冲突在哪、结尾有没有变化 |
+| 观测结果 | 5 天按 1/1/2/1 推进并留 v1–v4 四版 |
+| 失效条件 | 症状：人物说话都一样；原因：每句都是完整陈述；修复：给其中 1 人加入打断和答非所问。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

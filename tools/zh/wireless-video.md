@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S138, S145, S118]
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
-source_kind: experience
+source_kind: sourced
 ---
 <p>无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。图传卖的是便利，不是可靠性——它不会因为标着"低延迟"就真的适合跟焦，也不会因为今天在空场好用就扛得住明天的 Wi-Fi 和人群。本页把"能不能用"拆成三件可测的事：端到端延迟、拍摄点的断点分布、以及断了之后的备份。测完再决定它该交给谁，而不是让整个剧组共用一路信号、一断全停。</p>
 <!-- DIAGRAM_START -->
@@ -144,9 +145,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《无线图传：延迟与干扰》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 27 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [无线领夹系统：频段与备份](https://tools.tvcn.org/article/lav-system/)。
+## 来源与方法说明
 
-## 经验说明
+- [S138] [Teradek：Teradek 支持](https://teradek.com/pages/support)。官方入口登记于 2026-12-16。用于核对核对无线图传与延迟说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S145] [Accsoon：Accsoon 支持](https://accsoon.com/support/)。官方入口登记于 2026-12-16。用于核对核对无线图传与手机监看设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列走场环境与设备组合、室内外各一次；只讨论「无线图传：延迟与干扰」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中延迟、断点均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

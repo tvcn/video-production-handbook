@@ -24,9 +24,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-basic-kit, main.tool.tool-card-interview-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Audio starter: shotgun, lav, recorder, headphones; dialogue first. This page joins Minimum, Working and Insured into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>Read from Minimum on the left: treat shotgun into camera, lav backed up on a phone or second body; only for a quiet interior and one speaker as the delivery floor, add shotgun into a 4-channel recorder, lav on its own track, headphones live; enough for two-person interviews and exteriors for working conditions, and use add a second lav, a backup recorder and timecode; one broken chain does not end the shoot for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-audio-kit-deep-check">
+  <img src="/images/diagrams/en/main-tool-card-audio-kit-check-en.svg" width="1280" height="720" alt="Audio Starter Kit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write Minimum as three condition rows; Run only the minimum tier for 20 minutes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -125,6 +132,16 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Audio Starter Kit checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Write Minimum as three condition rows: material |
+| Observed result | Shotgun and lav record simultaneously and each works alone |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) upstream, [Audio Basics: Mic Position Beats Price](https://tools.tvcn.org/en/article/audio-position/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.

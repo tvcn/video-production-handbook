@@ -26,6 +26,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.sync-multicam, tools.test.test-protocols, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -34,6 +36,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <p>SRT subtitles protect UTF-8 encoding, timing, and punctuation; wrong encoding shows garbage on platforms.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Save as UTF-8." and "Time to the millisecond."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-subtitle-srt-deep-check">
+  <img src="/images/diagrams/en/tools-subtitle-srt-check-en.svg" width="1280" height="720" alt="SRT Subtitles: Encoding, Timing, Punctuation three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Save as UTF-8; Time to the millisecond. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Recompute: save as UTF-8, align captions to 1 frame, check timecodes on 3 lines,
 <a href="../../assets/templates/subtitle-srt-record.en.md" download>Download the SRT Subtitles: Encoding, Timing, Punctuation work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "SRT Subtitles: Encoding, Timing, Punctuation"; it does not replace Multicam Sync: Timecode and Clap, Test Protocol Library: Ten Reproducible On-Set Tests, Composition: Tell the Eye Where to Look", with "Save as UTF-8." as the first action and "The file is UTF-8 and Chinese renders correctly." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Save as UTF-8.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

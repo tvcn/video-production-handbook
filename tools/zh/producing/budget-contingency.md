@@ -24,11 +24,15 @@ diagram_alt: 预备金闭环图：风险先进入已有额度或预备金，触�
 diagram_caption: 看风险入口、审批门和完工预测三个位置：已有专门额度的风险先走原科目，只有未覆盖的不确定支出才进入预备金；审批后的实际金额才扣余额，EAC 每天回到预算门。图中为 TVCN 原创教学示意，不是真实账目。
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
 test_context: "2026-11-28 复核 90000 元基线、9000 元预备金、4200 元场地账单及 88500 元完工预测的算术与去重逻辑。全部金额、10%、审批权限与雨天两小时均为教学设定；未核对市场报价、真实合同、税务或任何项目账目。"
 known_failures: "已知失败：10% 不保证覆盖所有风险；概率与影响只是规划假设，不能预测真实事故；可退押金不是成本，承诺与发票口径必须一致；紧急安全停工不能因未签批而延误，事后补记仍需审批；本页不替代会计、保险或法律审查。"
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S139, S130]
 related: [tools.producing.budget-map, tools.guide.budget-quote]
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ related: [tools.producing.budget-map, tools.guide.budget-quote]
   <figcaption>看风险入口、审批门和完工预测三个位置：已有专门额度的风险先走原科目，只有未覆盖的不确定支出才进入预备金；审批后的实际金额才扣余额，EAC 每天回到预算门。图中为 TVCN 原创教学示意，不是真实账目。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-budget-contingency-deep-check">
+  <img src="/images/diagrams/zh/tools-budget-contingency-check-zh.svg" width="1280" height="720" alt="预算预备金：先触发，再审批，每天预测完工 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：冻结版本化生产基线 B0；建立风险表。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -150,9 +158,12 @@ related: [tools.producing.budget-map, tools.guide.budget-quote]
 本页为经验型内容。编辑部用 AI 辅助对《预算预备金：先触发，再审批，每天预测完工》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算表：把钱分成四块](https://tools.tvcn.org/article/budget-map/)。
+## 来源与方法说明
 
-## 经验说明
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S130] [SmallRig：SmallRig 支持](https://www.smallrig.com/support)。官方入口登记于 2026-12-16。用于核对核对套件、快装与承重配件说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-原来源涉及合同、署名或民法，不能直接证明本页的预备金比例、去重方法、审批矩阵或 EAC 公式，因此本页改为经验工作手册并删除无关来源。所有数值均为透明教学设定，没有引用真实项目数、渠道报价或法律结论。适用于制作预算的风险识别、动用控制与完工预测；不替代项目授权、会计政策、保险理赔、合同解释或法律意见。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../article-animation-sound-sync/">动画口型与音效同步：把 24fps 误差压到 1 帧</a> · <a href="../case-stop-motion-ad/">案例拆解：15 秒黏土定格广告的 24fps 交接</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 15 秒商业短片、1 套 AI 工具（确认方式：3 层证据表逐层核对） |
+| 设备与环境 | 列输入素材清单 |
+| 观测结果 | 输入素材清单齐全，每项有来源与授权范围 |
+| 失效条件 | 症状：条款截图没有日期；原因：存图时未标日期；修复：补拍带系统日期截图并写明核验人。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

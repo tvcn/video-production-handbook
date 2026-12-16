@@ -27,12 +27,15 @@ sources:
 - S39
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.law.ai-label-law, context.history.ai-video-history, formats.documentary.documentary-template]
 test_context: 复核环境：Windows 11 + Chrome；按公开影片、剧本与平台页面复核；不声称逐帧实测。
 known_failures: 已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>无障碍字幕要高对比、位置避开主体、速度可读。白字加黑边或半透明底，不要用细字体和低对比灰；移动端每行不超过两行，停留时间按每秒 12–15 字估算。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -41,6 +44,10 @@ source_kind: sourced
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-accessibility-caption-deep-check">
+  <img src="/images/diagrams/zh/context-accessibility-caption-check-zh.svg" width="1280" height="720" alt="无障碍字幕：让听不见的人也跟上 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：标说话人；重要音效写成 [门响]、[脚步靠。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -116,8 +123,15 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“自动字幕不能直接上线。专有名词、数字、否定句最容易错”，优先动作是“标说话人，换人时写名字。”，验证时看“[ ] 换人说话时有说话人标签”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“换人说话时有说话人标签”作为第一项，配合“标说话人，换人时写名字。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 - [ ] 换人说话时有说话人标签
 - [ ] 至少三个关键音效用方括号写出
 - [ ] 语速不超过每秒 9 字，语气有文字标注

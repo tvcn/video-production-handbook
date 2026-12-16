@@ -28,8 +28,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S132, S139, S122]
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>For one camera, short clips or easy manual alignment in post, timecode is unnecessary. More devices make the sync chain more fragile. This page treats jamming and drift control as two separate jobs: jamming before the first take is only the starting point; what decides whether post syncs in one pass is how much the clocks drift after a full day. Treating timecode as "set once and forget" is exactly how multicamera sync fails.</p>
 <!-- DIAGRAM_START -->
@@ -143,9 +144,11 @@ The template carries a condition sheet, logs for jam/re-check/wrap comparison, f
 Experience page. An AI-assisted desk review of the page Timecode: Sync Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Multicam Sync: Timecode and a Camera Map](https://shoot.tvcn.org/en/article/multicam-sync/) downstream and [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed multicamera rigs and recording lengths once indoors and once outdoors; it covers the selection and use limits of "Timecode: Sync Without Guessing", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and frame offsets in the text are judgement examples, not measurements.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

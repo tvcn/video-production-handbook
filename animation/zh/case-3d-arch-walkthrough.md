@@ -77,6 +77,16 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 ## 同站延伸
 <a href="../case-2d-explainer-60s/">案例拆解：60 秒 2D 科普动画的 8 图层拆解</a> · <a href="../case-loop-game-asset/">案例拆解：8 帧循环游戏道具的 24fps 交付</a>
 <p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 成片 45 秒、1 台虚拟相机（确认方式：时间线核对 3 段路径） |
+| 设备与环境 | 把 45 秒路径分成入口 10 秒、中庭 20 秒、屋顶 15 秒 |
+| 观测结果 | 成片 45 秒、24fps、共 1080 帧 |
+| 失效条件 | 症状：地板反射像镜子；原因：粗糙度误设为 0；修复：把粗糙度调到 0.25 并重渲该段。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

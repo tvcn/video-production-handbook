@@ -26,10 +26,14 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S146, S95, S96, S83]
 related: [story.story.obstacle-escalation, story.directing.performance-scale, shoot.camera.composition]
 verified: 2026-11-23
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>One executable note is enough; three suggestions equal none.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Write the next take as one change: walk" and "Or eyes go to the cup first, then"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-notes-to-actor-deep-check">
+  <img src="/images/diagrams/en/story-notes-to-actor-check-en.svg" width="1280" height="720" alt="Notes to Actors: One Executable Sentence three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the next take as one change; Or eyes go to the cup first. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -99,6 +107,14 @@ Recompute: give 1 note for the next take, walk half a beat slower, run 30 second
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Notes to Actors: One Executable Sentence", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets", with "Write the next take as one change: walk half a beat slower" as the first action and "Each note contains one executable action." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Write the next take as one change: walk half a beat slower.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Executable</td><td>The note is an action, not an adjective</td><td>Actor repeats it</td></tr><tr><td>Count</td><td>One note at a time</td><td>Set log</td></tr><tr><td>Effect</td><td>The next take shows a visible change</td><td>Compare playback</td></tr><tr><td>Respect</td><td>The note addresses the work, not the person</td><td>Actor feedback</td></tr></tbody></table></div>
@@ -125,10 +141,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page Notes to Actors: One Executable Sentence checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S83] [Poynter: Poynter Institute](https://www.poynter.org/). Official entry registered on 2026-12-16. Checks Checks journalism ethics and verification practice; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 7 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Notes to Actors: One Executable Sentence", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

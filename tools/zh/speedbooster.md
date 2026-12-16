@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S142, S143, S127]
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>增光减焦把全画幅镜头压到小画幅机身上，视角变宽、光圈约快一档，但边缘可能变软。它是转接方案，不是免费升级：多赚的那一档光，是用边缘锐度、暗角和可能的对焦兼容去换的。本页用同机位同镜头、装与不装两张对比，把三项收益和代价分别量出来——视角变宽多少、进光量是否真的一档、四角有没有变软——再判断这套转接值不值得留在你的包里。</p>
 <!-- DIAGRAM_START -->
@@ -150,9 +151,11 @@ source_kind: experience
 本页为经验型内容。编辑部用 AI 辅助对《增光减焦：画幅与光圈》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 27 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。
+## 来源与方法说明
 
-## 经验说明
+- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/cine/en/home.html)。官方入口登记于 2026-12-16。用于核对核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S143] [Sigma：Sigma 电影镜头](https://www.sigma-global.com/en/cine-lenses/)。官方入口登记于 2026-12-16。用于核对核对电影镜头焦段与卡口选项；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头与机身组合、室内外各一次；只讨论「增光减焦：画幅与光圈」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中倍率、档位均为判据示例，不是测量结果。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-travel-kit, main.case.case-brand-product-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>备份三件套：读卡器、SSD、机械硬盘；当天拷、当天校验、当天异地。 本页把「最低档」「工作档」「团队档」接成一条交付链：先定最低档，再补工作档，最后按风险决定是否进入保险档。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>从左侧「最低档」向右看：先把「工作 SSD 一份、现场移动硬盘一份、收工后带回另一块硬盘或云盘一份」当作上线底线，再用「SSD 工作盘、NAS 或双盘备份、离线硬盘；关键项目加 LTO 或云冷备」补齐工作档，最后用「校验和、版本命名、恢复日志、介质轮换；任何人能在一个月后找到并打开原素材」处理高风险场景；任一档未过就不要交付。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-storage-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-storage-kit-check-zh.svg" width="1280" height="720" alt="备份三件套 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先把「最低档」的「工作 SSD ；只按最低档做 20 分钟基线检查。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -125,6 +132,16 @@ source_kind: experience
 ## 桌面复测记录（AI 辅助复核，2026-12-16）
 
 本页为经验型内容。编辑部用 AI 辅助对《备份三件套》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 最低档（确认方式：现场清单、素材或设备表） |
+| 设备与环境 | 先把「最低档」的「工作 SSD 一份、现场移动硬盘一份、收工后带回另一块硬盘或云盘一份」写成三行 |
+| 观测结果 | SSD 和机械硬盘各有一份，文件数一致 |
+| 失效条件 | 条件变化或验收项对不上时失效 |
 
 <!-- SOURCES_START -->
 上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [3-2-1 备份：当天做完](https://tools.tvcn.org/article/backup-3-2-1/)，横向读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)。

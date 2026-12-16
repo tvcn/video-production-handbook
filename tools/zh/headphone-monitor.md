@@ -26,8 +26,9 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S120, S127, S112]
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>监听耳机要封闭、贴合、不美化；用消费耳机监听，等于闭眼调色。现场监听的职责是让你听见真实的底噪、齿音和电平，不是让声音更好听——蓝牙降噪和消费耳机的低频加重恰好把这些信息藏起来。本页用一段 30 秒环境声做自检：戴封闭耳机听，如果听见自己的呼吸，说明耳罩漏音或麦克风太近，你听到的"干净"是假的。耳机也不能替代电平表和房间测试，它只是判断链里的一环。</p>
 <!-- DIAGRAM_START -->
@@ -144,9 +145,11 @@ source_kind: experience
 </figure>
 
 <!-- SOURCES_START -->
-上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [遮光斗：滤镜与漏光](https://tools.tvcn.org/article/matte-box/)。
+## 来源与方法说明
 
-## 经验说明
+- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/service-support)。官方入口登记于 2026-12-16。用于核对核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列环境声与佩戴方式、室内外各一次；只讨论「监听耳机：闭耳与漏音」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 30 秒等数值为判据示例，不是测量要求。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -26,6 +26,8 @@ diagram_caption: "Check whether waveform closure marks align with lip closure an
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.timing.animation-timing, formats.brand.brand-film]
 sources:
 - S63
@@ -44,6 +46,10 @@ verified: 2026-11-22
   <figcaption>Check whether waveform closure marks align with lip closure and release, then verify that expression arrives after the mouth. Any dialogue or audio revision requires new mouth timing, not only an expression move. Original TVCN timing diagram, not speech-recognition or motion-capture data.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-animation-lip-sync-deep-check">
+  <img src="/images/diagrams/en/animation-animation-lip-sync-check-en.svg" width="1280" height="720" alt="Lip Sync: Close on Consonants, Open on Vowels three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Record the sound file; Listen first for closures and plosive releases. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Task and answer
 

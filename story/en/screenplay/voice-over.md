@@ -26,10 +26,13 @@ diagram_caption: "Start with the silent picture on the left. Delete what it alre
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.want-stakes, story.directing.actor-adjustment, shoot.camera.composition]
 sources:
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +41,10 @@ sources:
   <figcaption>Start with the silent picture on the left. Delete what it already shows, add only necessary missing facts and retain judgments tied to a speaker. Then check who speaks, when and which recording version to use. Do not narrate what can be filmed. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-voice-over-deep-check">
+  <img src="/images/diagrams/en/story-voice-over-check-en.svg" width="1280" height="720" alt="Voice-Over: Do Not Summarize What the Picture Already Says three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Number every voice-over line and write what…; Label each line as visible repetition. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

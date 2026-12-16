@@ -26,12 +26,15 @@ diagram_caption: "Check whether master and reverse share a side of the subject l
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.production.b-roll, shoot.blocking.blocking, post.color.color]
 sources:
 - S31
 - S52
 - S53
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -40,6 +43,10 @@ sources:
   <figcaption>The solid line represents established screen direction; the dashed line represents an unbridged crossing. The decision is not whether the opposite side is allowed, but whether the audience sees the relationship change. Without that process, stay on the same side or add a bridge. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-axis-line-deep-check">
+  <img src="/images/diagrams/en/shoot-axis-line-check-en.svg" width="1280" height="720" alt="The Axis Record: Lock Left and Right Before Crossing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set the positions of A and B with removable…; Shoot a master wide and write down A on frame…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 

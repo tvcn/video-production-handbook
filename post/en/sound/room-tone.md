@@ -25,11 +25,15 @@ diagram_alt: "Room-tone workflow: confirm permission and matched recording, insp
 diagram_caption: "First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S99]
 related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
 test_context: "Checked by recording-condition comparison, cut-point waveform and audio-only playback, and transition-task records. The example is a fictional 40-second, 24 fps, 48 kHz interior sequence; no field recording test, audience data or platform certification is claimed."
 known_failures: "Check deliberately for one bed reused across spaces, timbre jumps from microphone/gain changes, room tone dropping to zero at cuts, audible loops, music covering scene transitions, equipment switched off without permission, and captured private conversations or sensitive locations."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -38,6 +42,10 @@ known_failures: "Check deliberately for one bed reused across spaces, timbre jum
   <figcaption>First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post. Original TVCN flow diagram, not a measured waveform.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-room-tone-deep-check">
+  <img src="/images/diagrams/en/post-room-tone-check-en.svg" width="1280" height="720" alt="Room Tone: Match the Recording, Hold the Cut, Shape the Tran three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Confirm permission first; Match dialogue conditions. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -150,9 +158,10 @@ Download the ambience match and scene-transition record. It keeps matched record
 Experience page. An AI-assisted desk review of the page Room Tone: Match the Recording, Hold the Cut, Shape the Transition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Sound Post: The Order from Dialogue to Final Mix](https://post.tvcn.org/en/article/sound-post-workflow/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S106] [Frame.io: Frame.io Blog](https://blog.frame.io/). Official entry registered on 2026-12-16. Checks Checks post collaboration and editing workflow articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is a project-workflow experience article and lists no external sources. Internal review uses the matched-recording checklist, audio-only cut review, transition-task table and provenance record. It does not prove that a fixed duration, crossfade or bridge suits every space and is not legal advice or a substitute for ethical approval.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

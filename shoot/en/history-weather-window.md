@@ -78,6 +78,16 @@ Conditions: sunrise 6:00, sunset 18:00, two 3-hour windows. Recalc: post-sunrise
 ## Same-site next reads
 <a href="../literacy-lens-focal/">Focal length language: what wide, normal and telephoto each tell the viewer</a> · <a href="../article-exposure-swap/">Exposure swaps: doubling ISO equals one stop of shutter</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Creators and producers scheduling exteriors (confirm by: Three-stage table and one time example) |
+| Equipment and setting | Sky-reading stage: one decision maker checks clo |
+| Observed result | Page compares prep time and decisions across 3 stages |
+| Failure condition | Symptom: Sunrise time wrong; Cause: Data came from another city; Fix: Check local sunrise and sunset for the shoot date. |
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

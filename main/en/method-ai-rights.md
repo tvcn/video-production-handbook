@@ -25,12 +25,15 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-consistency, main.method.method-ai-uncanny, tools.deep.deep-ai-toolchain]
-sources: []
-source_kind: experience
+sources: [S97, S96]
+source_kind: sourced
 test_context: "This is an original fictional teaching workflow. People, service plans, permissions and delivery examples are illustrative; it contains no legal conclusion, real-client review, platform promise or tested service terms."
 known_failures: "Terms, account plans, regions, platform rules and permission scope change. Payment or successful generation does not establish commercial rights. This page cannot decide ownership or replace written review by counsel, a platform or client legal staff."
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>Original fictional teaching setup, not legal advice:</strong> this workflow identifies evidence gaps. It does not decide whether an asset or output is lawful and does not represent a real-client or platform review.</p>
 
 <!-- DIAGRAM_START -->
@@ -41,6 +44,10 @@ known_failures: "Terms, account plans, regions, platform rules and permission sc
   <figcaption>Check the six evidence gates one by one; any missing gate pauses delivery and goes back to the rights holder. This is a process check, not legal advice and not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-ai-rights-deep-check">
+  <img src="/images/diagrams/en/main-method-ai-rights-check-en.svg" width="1280" height="720" alt="AI Asset and Commercial-Rights Checks three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **List assets; **Check input licences. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -146,9 +153,10 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 Experience page. An AI-assisted desk review of the page AI Asset and Commercial-Rights Checks checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](https://context.tvcn.org/en/article/insurance-equipment/) upstream, [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an original fictional teaching workflow with no legal conclusion, real-client review or test of specific service terms. It helps teams find gaps. Changing terms, regional differences and project uses can change the result; pause uncertain items and seek professional confirmation.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

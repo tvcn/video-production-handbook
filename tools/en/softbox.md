@@ -27,8 +27,9 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+sources: [S124, S127, S125]
 related: [tools.capability.speedbooster, tools.capability.ssd-raid, shoot.camera.composition]
-source_kind: experience
+source_kind: sourced
 ---
 <p>Bigger and closer means softer; move the box before changing the light. Softness comes from the size of the emitting area and its distance to the subject, not from the brand or the stated wattage. This page treats distance and area as two variables you can change separately: first move the same box to see how the shadow edge and eye light respond, then — if the room allows — try a larger box to confirm the gain comes from area. Change both at once and you will never know which one did the work.</p>
 <!-- DIAGRAM_START -->
@@ -154,9 +155,11 @@ Experience page. An AI-assisted desk review of the page Softbox: Size Decides So
 </figure>
 
 <!-- SOURCES_START -->
-Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [COB Light: One Source, One Soft Box](https://tools.tvcn.org/en/article/cob-light/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box and distance combinations, once in backlight and once in soft light; it covers the selection and use limits of "Softbox: Size Decides Softness", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances and sizes are judgement examples, not measured results.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

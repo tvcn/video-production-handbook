@@ -77,6 +77,16 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 ## 同站延伸
 <a href="../template-live-run-sheet/">直播流程单模板：60 分钟 12 段逐段检查</a> · <a href="../template-series-bible/">系列片圣经模板：5 集统一设定与交付表</a>
 <p>延伸阅读：<a href="https://formats.tvcn.org/article/talking-head/">口播</a> · <a href="https://formats.tvcn.org/article/documentary/">纪录片</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 个人、7 天、60 秒、3 选 1（确认方式：片型判断表与 7 天日程） |
+| 设备与环境 | 第 1 天用 3 个判断条件给口播、产品展示、活动快剪各打 1 次分 |
+| 观测结果 | 第 1 天完成 3 片型评分并选定 1 个 |
+| 失效条件 | 症状：片型分数相同；原因：3 个条件都没写具体；修复：给每个条件写下 1 个可验证事实再评分。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

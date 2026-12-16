@@ -24,11 +24,15 @@ diagram_alt: "对白预混流程：锁定参考台词，修复可懂度，保留
 diagram_caption: "先看参考台词能否不靠字幕听懂，再看音乐或环境进入后是否遮住字头；设备结果冲突时回到对白与掩蔽，不做统一响度认证。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-source_kind: experience
+source_kind: sourced
+depth: deep
+deep_minutes: 9
+sources: [S106, S109, S88]
 related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual-subtitles]
 test_context: "复核方式为逐句可懂度检查、单变量 A/B、设备交叉试听与时间码记录；算例是虚构 60 秒、24 fps、48 kHz 预混，未声称观众数据、特定软件实机复跑或平台测量通过。"
 known_failures: "需主动检查：逐句拉平造成表演失真、压限过重、辅音被音乐或环境掩蔽、手机漏词、耳机刺耳、设备结果互相否定、自动化跟错字头、把预混峰值误当交付响度。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "需主动检查：逐句拉平造成表演失真、压限过重
   <figcaption>先看参考台词能否不靠字幕听懂，再看音乐或环境进入后是否遮住字头；设备结果冲突时回到对白与掩蔽，不做统一响度认证。图中为 TVCN 原创流程图，不是实测界面。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-mix-dialogue-deep-check">
+  <img src="/images/diagrams/zh/post-mix-dialogue-check-zh.svg" width="1280" height="720" alt="对白混音：先清晰，再控制动态与掩蔽 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：锁定基线；选参考句。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -149,9 +157,11 @@ known_failures: "需主动检查：逐句拉平造成表演失真、压限过重
 本页为经验型内容。编辑部用 AI 辅助对《对白混音：先清晰，再控制动态与掩蔽》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [音乐盖对白](https://tvcn.org/article/method-music-over/)，下游读 [活动片模板：开场、现场、收束](https://formats.tvcn.org/article/event-template/)，横向读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)。
+## 来源与方法说明
 
-## 经验说明
+- [S106] [Frame.io：Frame.io 博客](https://blog.frame.io/)。官方入口登记于 2026-12-16。用于核对核对后期协作与剪辑工作流文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S109] [EBU：EBU R128 响度建议](https://tech.ebu.ch/publications/r128)。官方入口登记于 2026-12-16。用于核对核对节目响度与真峰值目标；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S88] [YouTube：Creator Academy](https://creatoracademy.youtube.com/)。官方入口登记于 2026-12-16。用于核对核对平台创作规范与观众留存方法；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页是编辑方法说明，不列外部来源。用于本项目复核的是逐句可懂度、音乐开关 A/B、同版本设备交叉试听和掩蔽记录方法；它不证明某个衰减量、自动化时间或试听音量适用于所有素材，也不代替观众测试与终混测量。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

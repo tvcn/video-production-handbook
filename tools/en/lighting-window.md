@@ -26,9 +26,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.producing.location-scout, tools.capability.lto-archive, shoot.lighting.lighting-style]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Window light is not a fixed source; it cools, dims and moves. Lock the shooting window, then use sheer curtains, blinds or bounce to control hardness and direction. Do not mix morning and afternoon light in one scene.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +40,10 @@ source_kind: experience
   <figcaption>Watch "Place the reflector on the shadow side, one" and "Angle it at 45 degrees."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-lighting-window-deep-check">
+  <img src="/images/diagrams/en/tools-lighting-window-check-en.svg" width="1280" height="720" alt="Window Light Fill: Reflector Placement three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Place the reflector on the shadow side; Angle it at 45 degrees. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Conditions: Place the reflector on the shadow side
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Window light is beautiful and unstable.", with "Place the reflector on the shadow side, one meter from the face" as the first action and "The reflector sits on the shadow side, one meter away at about 45 degrees" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place the reflector on the shadow side, one meter from the face.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The reflector sits on the shadow side, one meter away at about 45 degrees.</li><li><strong>2.</strong> Shadows lift without highlight clipping.</li><li><strong>3.</strong> Before-and-after shows more shadow detail.</li></ul>
@@ -123,6 +138,16 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Window Light Fill: Reflector Placement checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Place the reflector on the shadow side |
+| Observed result | log each item in the acceptance checklist |
+| Failure condition | the page no longer applies when conditions change or checks fail |
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.

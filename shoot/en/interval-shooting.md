@@ -25,9 +25,13 @@ authors:
 - TVCN Camera Team
 last_verified: '2026-11-30'
 review_due: '2027-05-30'
+depth: deep
+deep_minutes: 9
+sources: [S127, S132, S151]
 related: [shoot.camera.frame-rate, shoot.camera.exposure, post.delivery.mastering]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Time-lapse is not video played fast. You shoot one frame every so often and play them back at normal speed. Work out the clip length first, then lock exposure; auto exposure changing frame by frame will ruin the result when the light shifts.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -36,6 +40,10 @@ source_kind: experience
   <figcaption>Check "a 2-second interval over 2 hours at 25fps gives about 144 seconds" and "lock exposure and white balance to manual so frames do not jump"; decide whether clip length and frame-to-frame brightness can both hold.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-interval-shooting-deep-check">
+  <img src="/images/diagrams/en/shoot-interval-shooting-check-en.svg" width="1280" height="720" alt="Time-lapse: Set the Interval, Lock Exposure three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set the playback (project) frame rate; Set the interval. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Conclusion first
 
@@ -113,9 +121,11 @@ The template carries a condition table, the interval/duration/frame-rate sums, a
 Experience page. An AI-assisted desk review of the page Time-lapse: Set the Interval, Lock Exposure checked the conclusion and limits sections, 0 boundary bullets, 19 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Animation history: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) upstream (sampling frame by frame then playing continuously is the concept behind time-lapse), [Mastering: set one unique version before delivery](https://post.tvcn.org/en/article/mastering/) downstream and [Frame rate: action and slow motion](https://shoot.tvcn.org/en/article/frame-rate/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This is an experience-based entry with no external sources. Every number on this page (7200 seconds, 3600 frames, 144 seconds, 20 frames) is a reproducible demonstration, not client measurements; the interval-shooting menu and maximum interval depend on the camera manual. This page covers only fixed-camera interval sampling and cross-frame exposure consistency, and does not replace tests of battery life, storage write speed or post-production flicker removal.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

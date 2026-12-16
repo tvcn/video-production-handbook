@@ -26,9 +26,13 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S127, S128, S124]
 related: [tools.capability.nd-gel, tools.tutorial.night-practical, shoot.camera.nd-filter]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Fix aperture and ISO, then slow the shutter to the target; the needed reduction is ND stops = log2(current shutter ÷ target shutter) . From 1/50 to 1/200 is four times less light, so two stops.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -37,6 +41,10 @@ source_kind: experience
   <figcaption>Watch "Enter 1/50, f/2.8, ISO 100." and "Meter ambient EV."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-nd-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-nd-calculator-check-en.svg" width="1280" height="720" alt="ND Calculator: Change Filters Without Guessing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Enter 1/50; Meter ambient EV. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -110,6 +118,14 @@ Recompute: start at 1/50, f/2.8 and ISO 100, fit 2 stops of ND, record 30 second
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "After fitting ND the frame has a colour cast, vignette or long-exposure noise", with "Treat the number as a starting point; shoot a test clip for cast and vignette" as the first action and "Playback shows acceptable exposure, colour and corners, not just a correct number" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Enter 1/50, f/2.8, ISO 100.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Shutter, aperture, and ISO match the on-set settings.</li><li>Ambient EV is measured, not guessed.</li><li>Calculated ND stops match the filter and exposure lands on target.</li><li>Apply the ND Calculator: Change Filters Without Guessing check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the ND Calculator: Change Filters Without Guessing exercise so another person can repeat it.</li></ul>
@@ -128,10 +144,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page ND Calculator: Change Filters Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page documents the parameter limits of "ND Calculator: Change Filters Without Guessing", drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

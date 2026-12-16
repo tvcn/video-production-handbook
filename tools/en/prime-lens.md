@@ -143,6 +143,16 @@ Experience page. An AI-assisted desk review of the page Prime Lens: Move Your Fe
   <figcaption>Three prime-lens checks: framing and position, moving by foot, and close-focus distance with focus breathing.</figcaption>
 </figure>
 
+## Retest record
+
+| Field | Record |
+|---|---|
+| Date | Logged 2026-12-16; retest every 6 months or when conditions change |
+| Conditions | Input or condition (confirm by: Where to confirm) |
+| Equipment and setting | Fit a 35mm (or the prime you have) and shoot the |
+| Observed result | At least three positions cover the same person at one focal length |
+| Failure condition | the page no longer applies when conditions change or checks fail |
+
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.
 

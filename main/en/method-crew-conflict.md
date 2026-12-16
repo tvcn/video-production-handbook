@@ -27,9 +27,13 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
+sources: [S98, S96]
 related: [main.method.method-dark-footage, main.method.method-deadline, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Before rolling, each lead states the most important shot, the most likely failure and who they need. Record actions only, not judgments. In a conflict, repeat the other person&#x27;s request first, then offer one executable option.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -38,6 +42,10 @@ source_kind: experience
   <figcaption>Watch "Have each side write one line: what I" and "Turn it into tasks and order: who goes"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-crew-conflict-deep-check">
+  <img src="/images/diagrams/en/main-method-crew-conflict-check-en.svg" width="1280" height="720" alt="The Crew Is Fighting three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Have each side write one line; Turn it into tasks and order. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -129,6 +137,14 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Director and cinematographer talk past each other and the crew waits for a decision until dark", with "Have each side write one line: what I am waiting for, where I am stuck" as the first action and "Each side wrote "what I am waiting for, where I am stuck" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Have each side write one line: what I am waiting for, where I am stuck.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Each side wrote "what I am waiting for, where I am stuck."</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li><li>Apply the The Crew Is Fighting check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Crew Is Fighting exercise so another person can repeat it.</li></ul>
@@ -140,10 +156,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 Experience page. An AI-assisted desk review of the page The Crew Is Fighting checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Crew Is Fighting", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->
 

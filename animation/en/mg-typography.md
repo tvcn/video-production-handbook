@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.modeling, animation.3d.render, formats.documentary.documentary-template]
 sources:
 - S59
@@ -38,6 +40,7 @@ known_failures: 'Known failures: plugin/version gaps break rigs or renders; font
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>The usual mistake is every letter flying, spinning and morphing while nobody finishes reading. Give the line enough hold time, then animate the entrance: under 0.3 seconds in, at least 1.5 seconds hold.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -46,6 +49,10 @@ source_kind: sourced
   <figcaption>Watch "Make a static version and check it at" and "Animate a six-frame entrance using only position and"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-mg-typography-deep-check">
+  <img src="/images/diagrams/en/animation-mg-typography-check-en.svg" width="1280" height="720" alt="Motion Typography: Read, Then Move three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Make a static version and check it at phone…; Animate a six-frame entrance using only…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -116,6 +123,14 @@ Recompute: make a still version readable at phone width, then add 6 frames of en
 <a href="../../assets/templates/mg-typography-record.en.md" download>Download the Motion Typography: Read, Then Move work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Type is not decoration.", with "Make a static version and check it at phone width." as the first action and "The static version reads at phone width and the longest line stays in frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Make a static version and check it at phone width.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

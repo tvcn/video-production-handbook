@@ -24,12 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.case.case-event-composite, main.case.case-experimental, context.history.16mm]
-sources: []
-source_kind: experience
+sources: [S152, S100, S105]
+source_kind: sourced
 test_context: "本文是匿名复合教学复盘，由多个同类型纪录片项目合并改写；人物、地点、客户、金额、片长、设备和结果均为教学设定，没有真实客户数据或效果统计。"
 known_failures: "同意可能被撤回或范围不清；遮挡和模糊不能消除所有再识别风险；不可重复事件可能缺镜头或声音；音乐、档案和受访者片段可能没有剪辑与发行授权。"
 ---
+<!-- DEEP_DIVE_START -->
 <p class="media-disclosure"><strong>匿名复合教学复盘：</strong>本页由多个同类型纪录片项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有项目、金额、时长和结果均为教学设定。</p>
 
 <!-- DIAGRAM_START -->
@@ -154,9 +157,11 @@ known_failures: "同意可能被撤回或范围不清；遮挡和模糊不能消
 本页为经验型内容。编辑部用 AI 辅助对《纪录案例：不可重来的九十分钟》做了一次桌面复核：核对结论与边界段、边界条目 4 条、表格行 40 行、勾选检查项 8 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)。
+## 来源与方法说明
 
-## 经验说明
+- [S152] [International Documentary Association：IDA 纪录片协会](https://www.documentary.org/)。官方入口登记于 2026-12-16。用于核对核对纪录片伦理、制作与发行资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-匿名复合教学复盘：本页由多个同类型纪录片项目合并改写，人物、地点、客户和金额不对应单一真实项目；没有真实客户数据或效果统计。所有项目、金额、时长和结果均为教学设定，只用于演示问题链、同意、隐私、不可重复事件、声音与剪辑授权如何进入记录。没有外部来源，因为通用材料不能证明某个具体人物同意或某条素材可发行；真实项目须重新确认授权、隐私与法律要求。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

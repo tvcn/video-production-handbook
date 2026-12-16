@@ -28,9 +28,12 @@ sources:
 - S22
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [context.history.lumiere, context.literacy.media-literacy, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>One page: address and exact area, dates and hours, crew size and gear, commercial use, permission to edit and publish, damage and restoration, contact.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-location-release-deep-check">
+  <img src="/images/diagrams/en/context-location-release-check-en.svg" width="1280" height="720" alt="Location Release: What the Paper Says three-step field check diagram">
+  <figcaption>Compare these three checks before starting: State dates; State allowed disruption. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -114,6 +121,14 @@ Conditions: A location release states hours
 <a href="../../../assets/templates/location-release-record.en.md" download>Download the Location Release: What the Paper Says work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Verbal yes is not a permit.", with "State dates, hours, and exact areas." as the first action and "[ ] The release states dates, hours, and exact areas" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The release states dates, hours, and exact areas" and note the date, conditions and observed result while running "State dates, hours, and exact areas.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

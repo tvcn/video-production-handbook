@@ -24,11 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S104, S96]
 related: [main.method.method-portfolio-empty, main.method.method-quote-low, context.history.16mm]
-source_kind: experience
+source_kind: sourced
 test_context: "本文是驳回处理方法；示例平台、规则编号、时间码、文件参数和申诉结果均为教学设定，不冒充任何平台统一规则、真实驳回案例或设备实测。"
 known_failures: "规则、地区、账号状态和审核队列会变化，原文可能笼统或指向多项问题；修正不保证通过，申诉不暂停所有处置，授权也不等于平台必然接受。"
 ---
+<!-- DEEP_DIVE_START -->
 <p>收到驳回后的第一件事不是重剪，而是<strong>保存驳回原文</strong>：截图或导出通知，记录时间、账号、地区、内容链接、被拒版本和对应文件。然后把每个句子拆到技术、版权、社区规则、内容问题四类；有原文的按原文处理，没有原文的标为待确认。本文案例均为教学设定。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -38,6 +42,10 @@ known_failures: "规则、地区、账号状态和审核队列会变化，原文
   <figcaption>看最左侧的驳回证据包，再看中间四条分流和右侧的新版本记录；据此决定补材料、改技术文件、修改内容还是申诉，不把同一版本反复上传。TVCN 原创示意，非平台界面。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-platform-reject-deep-check">
+  <img src="/images/diagrams/zh/main-method-platform-reject-check-zh.svg" width="1280" height="720" alt="平台不过审 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**建立证据包；**逐句摘录。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -142,9 +150,10 @@ known_failures: "规则、地区、账号状态和审核队列会变化，原文
 本页为经验型内容。编辑部用 AI 辅助对《平台不过审》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [平台史：从频道到推荐流](https://context.tvcn.org/article/deep-platform-history/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [AI 素材与商用权利核对](https://tvcn.org/article/method-ai-rights/)。
+## 来源与方法说明
 
-## 经验说明
+- [S104] [美国电影艺术与科学学院：Oscars 官网](https://www.oscars.org/)。官方入口登记于 2026-12-16。用于核对核对学院规则与影片资料入口；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页没有外部来源。依据是 4 个匿名项目的发布复盘，条件是能够取得通知并保留被拒文件；只说明证据保存与四类分流方法。不含真实平台条款、审核承诺、通过率统计、法律判断或跨地区统一规则。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

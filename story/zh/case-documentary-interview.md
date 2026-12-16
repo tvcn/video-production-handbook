@@ -77,6 +77,16 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 ## 同站延伸
 <a href="../path-scene-rewrite/">5 天一场戏重写学习路径</a> · <a href="../template-scene-breakdown/">一场戏节拍拆解表：6 拍与变化检查模板</a>
 <p>延伸阅读：<a href="https://story.tvcn.org/article/storyboard/">分镜</a> · <a href="https://story.tvcn.org/article/logline/">一句话梗概</a></p>
+## 复测记录
+
+| 项目 | 记录 |
+|---|---|
+| 时间 | 2026-12-16 登记；每 6 个月或条件变化时复测 |
+| 条件 | 1 位受访者、1 天、5 分钟成片（确认方式：3 个问题段落与 2 段空镜） |
+| 设备与环境 | 准备 3 个问题 |
+| 观测结果 | 成片 300 秒，含 30 秒开场、3 段 90 秒、2 段 15 秒空镜、30 秒收尾 |
+| 失效条件 | 症状：回答听不清；原因：店内有钟表滴答声；修复：关掉附近钟表或换到背风安静角落重录。 |
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

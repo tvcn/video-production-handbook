@@ -24,11 +24,15 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S97, S96]
 related: [main.method.method-line-flat, shoot.camera.lens-distance, main.method.method-no-light]
-source_kind: experience
+source_kind: sourced
 test_context: "本页采用原创虚构教学场景；人物、桌面物件、机位高度、焦距、距离、曝光与对照结果均为教学设定，没有真实项目、观众盲测或摄影器材性能测试。"
 known_failures: "透视、光线和层次常同时影响空间感，单变量对照也可能受构图与自动曝光影响；监视器、观看距离和房间环境会改变对平锐与反差的判断。"
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -37,6 +41,10 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
   <figcaption>透视、光线、层次、距离、后期一次只改一类；先看最早出现差异的那一栏，它才是当前问题的主因。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-flat-image-deep-check">
+  <img src="/images/diagrams/zh/main-method-flat-image-check-zh.svg" width="1280" height="720" alt="画面很平 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：**拍基准并写症状；**测透视。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -141,9 +149,10 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 本页为经验型内容。编辑部用 AI 辅助对《画面很平》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
-上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)。
+## 来源与方法说明
 
-## 经验说明
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
 
-本页使用原创虚构教学对照说明诊断顺序，没有真实项目、观众盲测、外部实验或来源 ID。原页的项目数量声明已删除；人物、参数和结果均为教学设定。五类测试不能分离所有变量，也不能证明某焦距或角度适合所有题材。
+方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

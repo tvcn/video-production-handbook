@@ -27,6 +27,8 @@ authors:
 - TVCN Animation Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.3d.render, animation.3d.rigging, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S59
 - S63
 ---
+<!-- DEEP_DIVE_START -->
 <p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -42,6 +45,10 @@ sources:
   <figcaption>Watch "Render the model black and check the silhouette." and "Subdivide only after the outline identifies the character."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-modeling-deep-check">
+  <img src="/images/diagrams/en/animation-modeling-check-en.svg" width="1280" height="720" alt="Modeling: Silhouette Before Polygons three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Render the model black and check the…; Subdivide only after the outline identifies…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -112,6 +119,14 @@ Recompute: build 3 primary forms at 24 fps, rotate 1 full turn to check the silh
 <a href="../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Polygon count is not precision.", with "Render the model black and check the silhouette." as the first action and "The black silhouette identifies the character without color or texture." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Render the model black and check the silhouette.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

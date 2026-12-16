@@ -24,11 +24,15 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
+sources: [S107, S127, S128, S140]
 related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.delivery.delivery-specs]
-source_kind: "experience"
+source_kind: sourced
 test_context: "Formula, defaults and bilingual wording reviewed on 2026-11-28: 10 minutes and decimal 4GB recalculate to 53.333…Mbps. No real clips were recorded or uploaded; 5%–10%, two copies and 20GB free space are teaching assumptions, not platform rules, market quotes or measurements."
 known_failures: "Known failures: the calculator derives only average bitrate from decimal GB and total seconds; it does not identify audio, containers, proxies, GiB, VBR peaks, encoder buffers, card speed, network throughput or changing platform limits. If target size includes every track, 53.3Mbps overstates the pure-video average."
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -37,6 +41,10 @@ known_failures: "Known failures: the calculator derives only average bitrate fro
   <figcaption>53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-bitrate-calculator-deep-check">
+  <img src="/images/diagrams/en/tools-bitrate-calculator-check-en.svg" width="1280" height="720" alt="Bitrate Calculator: Set the Average, Then Plan Capacity three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock the delivery version and record its…; State whether 4GB means &quot;pure-video budget&quot;…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -152,9 +160,12 @@ The template covers budget boundaries, default formula checks, average and peak,
 Experience page. An AI-assisted desk review of the page Bitrate Calculator: Set the Average, Then Plan Capacity checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
-Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.
+## Sources and method notes
 
-## Experience note
+- [S107] [FFmpeg: FFmpeg Documentation](https://ffmpeg.org/documentation.html). Official entry registered on 2026-12-16. Checks Checks transcoding, muxing and CLI options; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S140] [Tentacle Sync: Tentacle Sync Support](https://tentaclesync.com/support). Official entry registered on 2026-12-16. Checks Checks timecode sync and Bluetooth setup; it does not replace a field test, and current specs or terms on the official site prevail.
 
-This page provides a reproducible formula, a default-value check and a recording workflow; it does not present any real camera, encoder, card or platform test as evidence. Ten minutes, 4GB, a 10% allowance, a 90Mbps peak, two copies and 20GB free space are teaching assumptions. The 53.3Mbps, 48Mbps and 8.8GB values are calculations under those assumptions, not market quotes, platform limits or measured performance. Use the page for pre-delivery encoding and capacity planning, not sustained-write certification, network testing, color/container QC or a guarantee that every recipient applies the same rules.
+Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

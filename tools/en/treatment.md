@@ -26,6 +26,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.tripod, tools.guide.used-gear-check, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S22
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director&#x27;s statement; those belong to later steps.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -41,6 +44,10 @@ sources:
   <figcaption>Watch "Use twelve pages: one sentence, three reference frames," and "One idea per page."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-treatment-deep-check">
+  <img src="/images/diagrams/en/tools-treatment-check-en.svg" width="1280" height="720" alt="Treatment: Make the Film Visible on Paper three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Use twelve pages; One idea per page. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ Worked example: a 3 pages treatment with 1 page of references fits a 90 second f
 <a href="../../assets/templates/treatment-record.en.md" download>Download the Treatment: Make the Film Visible on Paper work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A treatment is not literature.", with "Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary" as the first action and "Each of twelve pages carries one topic without text piles." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 
