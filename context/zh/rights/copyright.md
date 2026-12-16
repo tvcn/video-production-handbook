@@ -230,13 +230,27 @@ source_kind: sourced
 - 示例项目、日期和许可状态均为假设，不是客户案例、真实授权或平台检测结果。
 - 最终验收以适用法律、书面许可、项目合同、目标平台政策和证据文件为准；平台是否放行只是其中一项。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-102" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-102-640.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-102-960.webp 960w, /assets/media/derived/photo-context-cinema-museum-london-object-102-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-102-960.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Edwardx · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-huntley-film-archive-at-old-king-street-farm-geograp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-640.webp 640w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-960.webp 960w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-960.webp" alt="版权核查：把地区、期限和证据写进发布决定 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：版权核查：把地区、期限和证据写进发布决定。 <span class="media-credit">摄影：Roger Davies · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)，横向读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。用于核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。用于核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对个人信息处理、敏感信息与告知同意的法律文本；该法于2021年11月1日施行，但它不是内容版权许可。 · 无公开快照（2026-12-16 查询）
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源登记访问日期2026-11-26；本页于2026-11-28复核流程。用于核对肖像、隐私、合同和场地相关权利的法律文本；该法于2021年1月1日施行，具体争议仍须结合事实判断。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - 本页的核查顺序、表格和45秒示例是制作工作模型，不是律师意见或TVCN客户复盘；没有真实授权、客户、投诉或检测数据。
 <!-- SOURCES_END -->

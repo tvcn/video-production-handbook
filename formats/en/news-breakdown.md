@@ -133,12 +133,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>The first five seconds are a verified fact.</li><li>The place has three geographic details, not staging.</li><li>Witness is in sync, not concluded for.</li><li>Every archive shot has date and source.</li><li>Context is a timeline, not long narration.</li><li>Known/unknown two-column card appears.</li><li>The end names what is unknown and the next step.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-film-screen-in-the-jeu-de-paume" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-640.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-960.webp 960w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-960.webp" alt="Licensed stock context photo related to News Breakdown: Keep the Unknown in Ninety Seconds (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: News Breakdown: Keep the Unknown in Ninety Seconds. <span class="media-credit">Photo: DiscoA340 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [How to Use One Window as Your Key Light](https://shoot.tvcn.org/en/article/window-light/) downstream and [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) sideways.
 
 ## References and further reading
 
-- [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

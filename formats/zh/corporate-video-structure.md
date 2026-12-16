@@ -111,6 +111,20 @@ source_kind: sourced
 
 <ul><li>六拍每一拍都能用一句话说清。</li><li>第一拍是问题/动作，不是 logo。</li><li>每拍至少一个主镜头。</li><li>结果有前后对比或第三方。</li><li>至少拍到一个不可替代的动作。</li><li>粗剪后六拍仍完整。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-2026-world-club-challenge-sky-sports-broadcasting" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-640.webp 640w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-960.webp 960w, /assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-2026-world-club-challenge-sky-sports-broadcasting-960.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Hullian111 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-entrance-to-lime-pictures" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-entrance-to-lime-pictures-640.webp 640w, /assets/media/derived/photo-formats-entrance-to-lime-pictures-960.webp 960w, /assets/media/derived/photo-formats-entrance-to-lime-pictures-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-entrance-to-lime-pictures-960.webp" alt="企业宣传结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="571" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传结构：六个拍点。 <span class="media-credit">摄影：Rodhullandemu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [房产空间结构：六个拍点](https://formats.tvcn.org/article/real-estate-video-structure/)。
 
@@ -133,7 +147,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「六拍结构：每一拍只做一件事」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

@@ -139,12 +139,19 @@ sources:
 
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-susana-crew-at-the-2025-sundance-film-festival" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-640.webp 640w, /assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-960.webp 960w, /assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-susana-crew-at-the-2025-sundance-film-festival-960.webp" alt="导出失败排查：编码、磁盘、权限 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：导出失败排查：编码、磁盘、权限。 <span class="media-credit">摄影：Everwest · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)。
 
 ## 参考与延伸阅读
 
-- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「导出失败先看“哪一步”，不要重装软件」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「导出失败先看“哪一步”，不要重装软件」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261119000642/https://www.itu.int/rec/T-REC-H.264/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

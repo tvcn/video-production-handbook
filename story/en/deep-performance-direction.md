@@ -154,11 +154,18 @@ The template contains an objective table, silent blocking marks, a one-note log,
 - A 180-degree shutter, smaller close-up action and a two-beat pause are starting points under the stated conditions, not universal laws.
 - Final acceptance uses playback on the target device and full-scene continuity, not "it felt right" at the monitor.
 
+
+
+<figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-640.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-960.webp 960w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-960.webp" alt="Licensed stock context photo related to Performance direction: rehearsal, notes, scale (not a test of this page)" width="960" height="629" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Performance direction: rehearsal, notes, scale. <span class="media-credit">Photo: Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Composition](https://shoot.tvcn.org/en/article/composition/) downstream and [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
 
 ## Sources / Experience note
 
-- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Used to check the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging. It is not treated as a film-set standard and does not verify the composite scenes, note formula or acceptance thresholds on this page.
+- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Used to check the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging. It is not treated as a film-set standard and does not verify the composite scenes, note formula or acceptance thresholds on this page. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page discloses no named projects or measured samples. The scenes, actions and playback criteria demonstrate a working method and must be retested with the reader's own actors, script, camera positions and safety conditions.
 <!-- SOURCES_END -->

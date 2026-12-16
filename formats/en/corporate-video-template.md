@@ -67,12 +67,26 @@ source_kind: sourced
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-tv-camera-at-oslo-2011" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-640.webp 640w, /assets/media/derived/photo-formats-tv-camera-at-oslo-2011-960.webp 960w, /assets/media/derived/photo-formats-tv-camera-at-oslo-2011-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-960.webp" alt="Licensed stock context photo related to Corporate Video Template: One Sheet to Shoot (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Corporate Video Template: One Sheet to Shoot. <span class="media-credit">Photo: oskar karlin from stockholm, sweden · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-960.webp" alt="Licensed stock context photo related to Corporate Video Template: One Sheet to Shoot (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Corporate Video Template: One Sheet to Shoot. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Likeness, Location, and Minors: What a Release Must Say](https://context.tvcn.org/en/article/portrait-rights/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Fashion & Beauty Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/fashion-beauty-video-template/) sideways.
 
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "When to use this sheet" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The sheet: five columns plus a pass line" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

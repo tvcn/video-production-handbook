@@ -147,6 +147,13 @@ The template has a condition sheet, brightness/waveform/LUT calibration log, fai
 | Observed result | At 800 nits outdoors the screen is readable and 5%/10% black are distinct |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-vintage-little-wonder-radio-microphone-attach-it-to" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-640.webp 640w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-960.webp 960w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-960.webp" alt="Licensed stock context photo related to Field Monitor: Brightness, Scopes, LUT (not a test of this page)" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Field Monitor: Brightness, Scopes, LUT. <span class="media-credit">Photo: Joe Haupt from USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Waveform: Exposure You Can Measure](https://shoot.tvcn.org/en/article/waveform/) downstream and [LED Panel: CRI and Brightness](https://tools.tvcn.org/en/article/led-panel/) sideways.
 

@@ -154,6 +154,13 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 <h3>Deep dive: turn preference questions into information questions</h3>
 <p>Do not ask which design feels more sophisticated. Ask who or what the viewer saw, what was happening and what they expected next. Record the nouns, actions and expectation words, then locate the issue in subject, crop or type. Aesthetic preference becomes useful only when the viewer's promise matches the film.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-640.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp 960w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp" alt="Licensed stock context photo related to Does the Cover Still Read at 200 Pixels? (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Does the Cover Still Read at 200 Pixels?. <span class="media-credit">Photo: Dispe · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Platform Deliverables: One Master, Many Safe Areas](https://post.tvcn.org/en/article/platform-deliverables/) downstream and [Fashion & Beauty Structure: Six Beats](https://formats.tvcn.org/en/article/fashion-beauty-video-structure/) sideways.
 

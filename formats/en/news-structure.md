@@ -137,12 +137,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Time, place, people within ten seconds</li><li>One verifiable detail</li><li>First-hand material first</li><li>Second-hand images labeled</li><li>Screenshots keep publish time</li><li>At least two independent sources</li><li>Anonymous source explained</li><li>Fact separated from judgment</li><li>No sentimental music judging</li><li>Correction path before publishing</li></ul><p>News is not about who shoots harder; it is about who puts what they can verify first.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-640.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-960.webp 960w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-960.webp" alt="Licensed stock context photo related to News Structure: Scene First, Verification Second (not a test of this page)" width="960" height="644" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: News Structure: Scene First, Verification Second. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) sideways.
 
 ## References and further reading
 
-- [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scene, verification, impact: one question per section" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scene, verification, impact: one question per section" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

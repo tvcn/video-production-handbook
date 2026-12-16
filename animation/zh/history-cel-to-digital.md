@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：想理解传统动画流程为何影响今天分工的读者，需要在 10 分钟内看清赛璐珞、扫描上色、全数码 3 个阶段各自的分层方式与交接文件。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,14 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 - 症状：图层数量算错；原因：把背景层漏算；修复：补上背景层后重算总层数。
 - 症状：交付规格缺帧率；原因：只写分辨率；修复：补上 24fps 后再交接。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“赛璐珞到数码上色流程里某层命名混乱”，优先动作是“按层号与镜头号重命名”，验证时看“3 层文件能在 1 分钟内对齐”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“症状：阶段表时间写错；原因：把数码上色写成 1970 年代；修复：改为 1990 年代后与里程碑表核对。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“页面按 3 个阶段排列且有 1 张对比表”作为第一项，配合“先看 1930–1980 年代赛璐珞阶段：每层透明片叠在背景上，1 镜常需多层同时拍摄。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 页面按 3 个阶段排列且有 1 张对比表
 - [ ] 每个阶段都说明分层方式与交接文件
@@ -86,6 +97,13 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 | 设备与环境 | 先看 1930–1980 年代赛璐珞阶段：每层透明片叠在背景上 |
 | 观测结果 | 页面按 3 个阶段排列且有 1 张对比表 |
 | 失效条件 | 症状：阶段表时间写错；原因：把数码上色写成 1970 年代；修复：改为 1990 年代后与里程碑表核对。 |
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-640.webp 640w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp 960w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp" alt="从赛璐珞到数码上色：动画制作流程的 3 次迁移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="497" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：从赛璐珞到数码上色：动画制作流程的 3 次迁移。 <span class="media-credit">摄影：Martin Pettitt · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。

@@ -122,12 +122,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一个圆和一个方块。动作：先写一句从圆变到方，再用一个形状补间实现。通过信号：转场过程能看出圆如何变成方，带出信息。失败现象：用白闪或预设推拉遮过去，转场不说明任何关系。下一步：删掉白闪，重写从什么变到什么，再做补间。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-13" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-960.webp" alt="图形转场：形状接形状 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：图形转场：形状接形状。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [转场很硬](https://tvcn.org/article/method-transition-jarring/)，下游读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)，横向读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)。
 
 ## 参考与延伸阅读
 
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「转场要“带信息”，不是遮丑」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「转场要“带信息”，不是遮丑」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->
 

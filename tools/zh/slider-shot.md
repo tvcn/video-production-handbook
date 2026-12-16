@@ -146,6 +146,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-640.webp 640w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-960.webp 960w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-960.webp" alt="滑轨起停：让运动有头尾 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：滑轨起停：让运动有头尾。 <span class="media-credit">摄影：Teardown Central · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [H.264 导出：码率与兼容](https://tools.tvcn.org/article/export-h264/)。
 

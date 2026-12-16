@@ -151,13 +151,20 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 - 文件标签、信号传输、显示变换和校准是不同环节，任一环节正确都不自动证明其他环节正确。
 - 最终以接收方书面规格、同一信号链上的实际文件、目标模式校准报告和可控环境联合验收。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-640.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp 960w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="960" height="592" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。官方入口登记于 2026-12-16。用于核对核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S137] [SmallHD：SmallHD 支持](https://smallhd.com/pages/support)。官方入口登记于 2026-12-16。用于核对核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/page/education)。官方入口登记于 2026-12-16。用于核对核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S136] [Atomos：Atomos 支持](https://www.atomos.com/support/)。官方入口登记于 2026-12-16。用于核对核对监视记录仪与时间码说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [SmallHD：SmallHD 支持](https://smallhd.com/)。官方入口登记于 2026-12-16。用于核对核对现场监视器设置与供电；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S133] [Kodak：Kodak 运动影像教育](https://www.kodak.com/en/motion/products/)。官方入口登记于 2026-12-16。用于核对核对胶片规格、曝光与扫描资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

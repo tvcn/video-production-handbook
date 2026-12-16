@@ -144,6 +144,13 @@ Experience page. An AI-assisted desk review of the page Rotoscoping: One Frame a
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-youth-conservation-corps-editing-videos-35797798654" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-640.webp 640w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-960.webp 960w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-960.webp" alt="Licensed stock context photo related to Rotoscoping: One Frame at a Time (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rotoscoping: One Frame at a Time. <span class="media-credit">Photo: Joshua Tree National Park · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Keying: Edge First, Color Second](https://post.tvcn.org/en/article/keying/) sideways.
 

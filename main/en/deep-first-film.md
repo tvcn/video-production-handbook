@@ -128,12 +128,19 @@ Failure contrast: if the 3 shots lose causality when muted in step 2, return to 
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-main-camera-large-studio-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-camera-large-studio-camera-640.webp 640w, /assets/media/derived/photo-main-camera-large-studio-camera-960.webp 960w, /assets/media/derived/photo-main-camera-large-studio-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-camera-large-studio-camera-960.webp" alt="Licensed stock context photo related to First film: first film, first idea, career (not a test of this page)" width="960" height="722" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: First film: first film, first idea, career. <span class="media-credit">Photo: Rakesh.5suthar · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Six Things to Write Down Before Your First Shoot Day](https://tools.tvcn.org/en/article/first-shoot-day/) downstream and [Client career: career, first client, quote](https://tvcn.org/en/article/deep-client-career/) sideways.
 
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 <!-- SOURCES_END -->

@@ -87,6 +87,13 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 | 观测结果 | 成片 300 秒，含 30 秒开场、3 段 90 秒、2 段 15 秒空镜、30 秒收尾 |
 | 失效条件 | 症状：回答听不清；原因：店内有钟表滴答声；修复：关掉附近钟表或换到背风安静角落重录。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-640.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp 960w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp" alt="案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

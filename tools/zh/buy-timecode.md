@@ -93,12 +93,19 @@ source_kind: sourced
 <h2>决策表：按预算和用途直接选</h2>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>你的情况</th><th>选哪档</th><th>先别买/注意</th></tr></thead><tbody><tr><td>预算落在 300–800，用途需要单台基础时码器</td><td>选入门档，按本页测试口径逐项验机</td><td>漂移/接口有限</td></tr><tr><td>预算落在 800–2,000，用途需要双台/三台套装 + 线材</td><td>选主力档，按本页测试口径逐项验机</td><td>电池与支架</td></tr><tr><td>预算落在 2,000–6,000，用途需要多机同步、专业时码</td><td>选进阶档，按本页测试口径逐项验机</td><td>频率/元数据</td></tr><tr><td>只拍一次或需求还不确定</td><td>先租或借，用本页检查表验机</td><td>不要为单次项目直接买进阶档</td></tr></tbody></table></div>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08-640.webp 640w, /assets/media/derived/photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08-960.webp 960w, /assets/media/derived/photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08-960.webp" alt="购买时码器：漂移、同步与电池 相关场景与器材的图库示意照片（非本页实测）" width="960" height="415" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买时码器：漂移、同步与电池。 <span class="media-credit">摄影：Fotografie und Bildbearbeitung von PantheraLeo1359531 😺 (talk) / Konsolenhardware von Nintendo · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [音乐表演案例：先过授权门，再同步声音与画面](https://tvcn.org/article/case-music-performance-composite/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [购买电池：容量、通信与安全](https://tools.tvcn.org/article/buy-batteries/)。
 
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 <!-- SOURCES_END -->
 

@@ -144,12 +144,19 @@ sources:
 <ul><li>先录房间声</li><li>脚步分鞋底、地面、节奏</li><li>衣服摩擦单独录</li><li>录的时候看画面</li><li>动作起点对齐</li><li>混音前 solo 检查</li></ul><p>Foley 不是音效库，是演员不在场时，身体留下的那点重量。先让脚步落在地上，再让声音变好听。脚步先落地。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-640.webp 640w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp 960w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp" alt="Foley：脚步、衣服、门把手 相关场景与器材的图库示意照片（非本页实测）" width="960" height="419" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Foley：脚步、衣服、门把手。 <span class="media-credit">摄影：File:Panasonic HDD and DVD video recorder DMR-EH56.jpg: Pittigrilli derivative work: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)，下游读 [手持：让呼吸进画面](https://shoot.tvcn.org/article/handheld/)，横向读 [配乐剪辑：让音乐跟着动作](https://post.tvcn.org/article/music-editing/)。
 
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先对动作，再谈创意」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「Foley 三件套：脚、衣、物」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先对动作，再谈创意」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「Foley 三件套：脚、衣、物」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->
 

@@ -172,6 +172,20 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can 
 <h3>Case: an 8-minute documentary that waited for a change</h3>
 <p>This heading preserves the legacy navigation label. The paragraph provides method only: it does not present the fictional vendor as an anonymous client review or reuse budget, client outcomes or platform performance. Waiting for a real decision and checking each claim are reusable; the person, runtime and consent conditions are not.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-surveyor-television-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-640.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-960.webp 960w, /assets/media/derived/photo-formats-surveyor-television-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-960.webp" alt="Licensed stock context photo related to Documentary Short: Capture a Change (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Short: Capture a Change. <span class="media-credit">Photo: Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-960.webp" alt="Licensed stock context photo related to Documentary Short: Capture a Change (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Short: Capture a Change. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Interview Structure](https://formats.tvcn.org/en/article/interview-structure/) sideways.
 

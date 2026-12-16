@@ -132,12 +132,19 @@ sources:
 <ul><li>每行只有一个主要动作</li><li>镜号、景别、动作、机位、时长五列齐全</li><li>每组都有全景、中景、近景、插入</li><li>按机位分组，不按剧情顺序</li><li>换机位处画横线并写预计耗时</li><li>补拍用字母编号，不插回原号</li><li>每个镜头写清需要什么道具</li><li>标出演员站位和视线方向</li><li>留一列给现场实际条数</li><li>收工前拍照发给场记和剪辑</li></ul><p>镜头表不是给别人看的，是给明天的自己看的。明天的你不会记得今天为什么少拍一条。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-bronze-tripod-ding" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bronze-tripod-ding-640.webp 640w, /assets/media/derived/photo-story-bronze-tripod-ding-960.webp 960w, /assets/media/derived/photo-story-bronze-tripod-ding-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bronze-tripod-ding-960.webp" alt="镜头表：镜号、景别、动作、时长 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：镜头表：镜号、景别、动作、时长。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「一张镜头表要能在现场直接执行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「一张镜头表要能在现场直接执行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 <!-- SOURCES_END -->
 

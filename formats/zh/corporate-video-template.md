@@ -122,12 +122,26 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-tv-camera-at-oslo-2011" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-640.webp 640w, /assets/media/derived/photo-formats-tv-camera-at-oslo-2011-960.webp 960w, /assets/media/derived/photo-formats-tv-camera-at-oslo-2011-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-camera-at-oslo-2011-960.webp" alt="企业宣传模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传模板：一张表拍完。 <span class="media-credit">摄影：oskar karlin from stockholm, sweden · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-960.webp" alt="企业宣传模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传模板：一张表拍完。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [肖像、场地与未成年人授权：一张 Release 要写什么](https://context.tvcn.org/article/portrait-rights/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [时尚美妆模板：一张表拍完](https://formats.tvcn.org/article/fashion-beauty-video-template/)。
 
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

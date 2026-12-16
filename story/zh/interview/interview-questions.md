@@ -187,12 +187,19 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-t-te-t-te-production" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-640.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-960.webp 960w, /assets/media/derived/photo-story-t-te-t-te-production-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-960.webp" alt="采访别问“你有什么感受”：把问题换成动作 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：采访别问“你有什么感受”：把问题换成动作。 <span class="media-credit">摄影：Tête à Tête · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [采访双机](https://tvcn.org/article/tool-card-interview-kit/)，下游读 [访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对同意、公平、准确、隐私与伤害原则；不规定本页的问题句式、三秒停顿、30 分钟预算或具体采访结果。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对同意、公平、准确、隐私与伤害原则；不规定本页的问题句式、三秒停顿、30 分钟预算或具体采访结果。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 - 经验边界：本页没有可披露的具名项目、真实受访者或实测样本。问题、回答、时长和候选结构用于演示可执行方法，不代表某一客户的采访结果。
 - 采用前应结合预访、被访者语言、现场声音、当地法律和制作方的同意流程重新设计；涉及敏感经历时，优先保护被访者的停止与复核权利。
 <!-- SOURCES_END -->

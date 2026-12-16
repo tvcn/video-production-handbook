@@ -179,6 +179,14 @@ source_kind: sourced
 </ul>
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-960.webp" alt="访谈结构：问题比机位重要 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：访谈结构：问题比机位重要。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/)。
 

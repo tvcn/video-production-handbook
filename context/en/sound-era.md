@@ -143,13 +143,21 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p>If you do not have primary archives, do not make absolute claims such as "the first sound film." Write a conditions note instead: technology, industry and audience, each with known facts and open questions. A history page explains change; it does not race for a record.</p>
 </section>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-context-kaohsiung-film-archive-interior-2015" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-640.webp 640w, /assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-960.webp 960w, /assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-kaohsiung-film-archive-interior-2015-960.webp" alt="Licensed stock context photo related to Sound Era: The Voice Arrived (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sound Era: The Voice Arrived. <span class="media-credit">Photo: Wpcpey · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Six Things to Write Down Before Your First Shoot Day](https://tools.tvcn.org/en/article/first-shoot-day/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
 
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 <!-- SOURCES_END -->
 

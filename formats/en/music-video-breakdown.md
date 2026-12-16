@@ -143,12 +143,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>A repeatable motif in the first ten seconds.</li><li>Verse gives space, not a new location per line.</li><li>Pre-chorus narrows framing/space.</li><li>First chorus escalates through action.</li><li>Bridge holds one long take/still.</li><li>Final chorus puts three motifs in one frame.</li><li>Outro returns to the first motif, changed.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-640.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp 960w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp" alt="Licensed stock context photo related to Music Video Breakdown: Map Song Structure to Image (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Video Breakdown: Map Song Structure to Image. <span class="media-credit">Photo: Shixart1985 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Music Video Structure: The Song Is the Timeline](https://formats.tvcn.org/en/article/music-video-structure/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

@@ -142,12 +142,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Tape every cable</li><li>Keep the walkway clear</li><li>No chairs as stands</li><li>Do not overload power strips</li><li>Someone holds the ladder</li><li>Tether tools</li><li>Sandbag the tripods</li><li>Look up before lifting a light</li><li>High-vis and cones at the road</li><li>Post emergency contacts</li></ul><p>Safety is not shooting slower; it is making sure everyone can shoot the next take.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-gaffer-project-177369245" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-640.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp 960w, /assets/media/derived/photo-shoot-gaffer-project-177369245-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp" alt="Licensed stock context photo related to Set Safety: Cables, Heights, Roads (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Set Safety: Cables, Heights, Roads. <span class="media-credit">Photo: Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Set safety: risk, permit, wrap](https://shoot.tvcn.org/en/article/deep-set-safety/) sideways.
 
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "People before the shot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "People before the shot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

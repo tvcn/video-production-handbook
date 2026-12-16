@@ -184,12 +184,20 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 公开文档用于核对关键帧、绘制、图层和输出术语；它们不规定某个动作必须使用多少张画。逐段用途、访问记录和不适用结论见下方来源与方法说明。
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-640.webp 640w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-960.webp 960w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-960.webp" alt="2D 动画：关键帧、Breakdown、循环 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：2D 动画：关键帧、Breakdown、循环。 <span class="media-credit">摄影：Kurt Kaiser · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S63] [Toon Boom 官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维绘制、关键帧、时间线和图层术语；不把文档当作关键姿势数量、循环长度或表演审美标准，具体菜单以项目锁定版本为准。
-- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、插值和图像序列相关概念；不证明本文帧表的艺术效果，也不代表所有软件采用相同工作流。
-- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对数字关键帧、图层时序与下游输出检查；不支撑手绘 breakdown 的绘制规则或本文的延迟帧数。
+- [S63] [Toon Boom 官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维绘制、关键帧、时间线和图层术语；不把文档当作关键姿势数量、循环长度或表演审美标准，具体菜单以项目锁定版本为准。 · 无公开快照（2026-12-16 查询）
+- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、插值和图像序列相关概念；不证明本文帧表的艺术效果，也不代表所有软件采用相同工作流。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对数字关键帧、图层时序与下游输出检查；不支撑手绘 breakdown 的绘制规则或本文的延迟帧数。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：本文的五姿势流程、分层延迟和记录字段是 TVCN 的可复用构造演练，未统计客户项目或拍摄次数，不声称来自某一真实镜头。帧数、坐标和验收步骤应按实际项目重新计算和审查。
 <!-- SOURCES_END -->

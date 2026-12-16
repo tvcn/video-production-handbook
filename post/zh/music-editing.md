@@ -139,12 +139,19 @@ sources:
 <ul><li>先标出音乐重音</li><li>对白进来音乐降</li><li>转场留一个气口</li><li>结尾留两秒</li><li>该静就静</li><li>手机外放听一遍</li></ul><p>音乐进来是为了推一把，出去是为了让观众自己走一步。音乐不是填满空白，是决定哪里该有空白。留白也是配乐的一部分，让最后那一拍落在画面上，再走。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-tom-at-desk" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tom-at-desk-640.webp 640w, /assets/media/derived/photo-post-tom-at-desk-960.webp 960w, /assets/media/derived/photo-post-tom-at-desk-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tom-at-desk-960.webp" alt="配乐剪辑：让音乐跟着动作 相关场景与器材的图库示意照片（非本页实测）" width="960" height="613" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：配乐剪辑：让音乐跟着动作。 <span class="media-credit">摄影：Tom Harpel from Seattle, Washington, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [音乐盖对白](https://tvcn.org/article/method-music-over/)，下游读 [吊杆操作：跟着动作走](https://shoot.tvcn.org/article/boom-operator/)，横向读 [Foley：脚步、衣服、门把手](https://post.tvcn.org/article/foley/)。
 
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先剪故事，再对音乐」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先剪故事，再对音乐」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->
 

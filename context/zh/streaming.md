@@ -142,6 +142,13 @@ source_kind: sourced
 
 <ul><li>能说出同类型在流媒体与电视的片长差异。</li><li>片头 30 秒有明确钩子，不是演职员表。</li><li>能指出列表推荐对开头结构的一个具体影响。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-5-tokyo-shaking-filmmaking-2020" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-5-tokyo-shaking-filmmaking-2020-640.webp 640w, /assets/media/derived/photo-context-5-tokyo-shaking-filmmaking-2020-960.webp 960w, /assets/media/derived/photo-context-5-tokyo-shaking-filmmaking-2020-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-5-tokyo-shaking-filmmaking-2020-960.webp" alt="流媒体：观看从频道变成列表 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：流媒体：观看从频道变成列表。 <span class="media-credit">摄影：Roussels · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [MV 拉片：歌的结构怎么变成画面](https://formats.tvcn.org/article/music-video-breakdown/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
 
@@ -150,8 +157,8 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「流媒体不是“把片子上传”，是码率、缓存和版权的重新分配」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「流媒体不是“把片子上传”，是码率、缓存和版权的重新分配」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 <!-- SOURCES_END -->
 

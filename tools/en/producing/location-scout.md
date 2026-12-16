@@ -145,12 +145,19 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 - A short recording cannot represent all-day noise and a forecast cannot represent site weather; shooting-day measurements and venue requirements control.
 - This page gives no legal advice and replaces no permit, insurance or emergency plan. Every project, amount, duration and result is a teaching assumption.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-camera-long-life-battery-52276161454" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-640.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp 960w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp" alt="Licensed stock context photo related to Location scouting: turn six conditions into evidence (not a test of this page)" width="960" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Location scouting: turn six conditions into evidence. <span class="media-credit">Photo: Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

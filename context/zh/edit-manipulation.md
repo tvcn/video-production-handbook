@@ -136,6 +136,20 @@ source_kind: sourced
 
 <ul><li>找到未剪辑原片或完整采访，前后各看十秒。</li><li>标出被删的前提、反对意见和时间跨度。</li><li>能说出删掉那句后结论变了没有。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-640.webp 640w, /assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-960.webp 960w, /assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-960.webp" alt="剪辑操控：删掉哪一句改变了意思 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：剪辑操控：删掉哪一句改变了意思。 <span class="media-credit">摄影：Bagolina · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-national-film-archive-of-india-building-in-pune" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-640.webp 640w, /assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-960.webp 960w, /assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-960.webp" alt="剪辑操控：删掉哪一句改变了意思 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：剪辑操控：删掉哪一句改变了意思。 <span class="media-credit">摄影：DesiBoy101 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)，横向读 [标题党：标题承诺了什么，正文给了什么](https://context.tvcn.org/article/clickbait/)。
 
@@ -144,8 +158,8 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先找“剪切点”，再判断删了什么」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先找“剪切点”，再判断删了什么」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-26 访问。用于核对「来源边界」一节的术语/方法/规则（路透社信任原则，不是一般创作建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 <!-- SOURCES_END -->
 

@@ -120,13 +120,27 @@ source_kind: sourced
 
 <ul><li>EDL/XML 的时码、帧率、reel 能对上。</li><li>每个剪辑点至少 12 帧 handles。</li><li>逐镜检查源文件、入出点、速度、变换。</li><li>VFX 版本与母版分开。</li><li>母版唯一，平台版可追溯。</li><li>交付前完整看一遍母版。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-post-production-studio-4038854593" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-640.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-960.webp 960w, /assets/media/derived/photo-post-production-studio-4038854593-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-960.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Conform / Online：套底、回批与母版。 <span class="media-credit">摄影：Atomic Taco from Seattle, WA, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-640.webp 640w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp 960w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="960" height="700" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Conform / Online：套底、回批与母版。 <span class="media-credit">摄影：Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)，下游读 [多机位与直播：先把时间码、返送和录制锁死](https://shoot.tvcn.org/article/multicam-live/)，横向读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)。
 
 ## 参考与延伸阅读
 
-- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「母版与版本：命名比软件重要」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「先判断：什么时候需要 Online」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「回批：EDL/XML 只是地址，不是素材」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「母版与版本：命名比软件重要」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「先判断：什么时候需要 Online」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「回批：EDL/XML 只是地址，不是素材」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 <!-- SOURCES_END -->
 

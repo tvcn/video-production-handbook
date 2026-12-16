@@ -88,6 +88,13 @@ Conditions: 60-second vertical brief, 90-second TV package, 24fps. Recalc: 60 se
 | Observed result | Page compares 3 eras on length, sound and verification |
 | Failure condition | Symptom: Captions cover faces; Cause: Subtitles placed mid-frame; Fix: Move to lower safe area within 2 lines. |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp" alt="Licensed stock context photo related to News short-form evolution: from cinema newsreels to vertical briefs (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: News short-form evolution: from cinema newsreels to vertical briefs. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

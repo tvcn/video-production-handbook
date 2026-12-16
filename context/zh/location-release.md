@@ -137,6 +137,20 @@ source_kind: sourced
 
 <ul><li>许可写清日期、时段和具体区域。</li><li>干扰范围有数字，比如封几条通道。</li><li>损坏责任、成片使用权和现场联系人齐全。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51-640.webp 640w, /assets/media/derived/photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51-960.webp 960w, /assets/media/derived/photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51-960.webp" alt="场地许可：纸要写什么 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场地许可：纸要写什么。 <span class="media-credit">摄影：Paul Hermans · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-film-set-of-old-village-street-langley-park-geograph" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-set-of-old-village-street-langley-park-geograph-640.webp 640w, /assets/media/derived/photo-context-film-set-of-old-village-street-langley-park-geograph-960.webp 960w, /assets/media/derived/photo-context-film-set-of-old-village-street-langley-park-geograph-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-set-of-old-village-street-langley-park-geograph-960.webp" alt="场地许可：纸要写什么 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场地许可：纸要写什么。 <span class="media-credit">摄影：David Hawgood · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)。
 
@@ -145,8 +159,8 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「场地许可要写清“拍什么、拍多久、谁能进”」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「场地许可要写清“拍什么、拍多久、谁能进”」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

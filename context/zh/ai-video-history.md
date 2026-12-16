@@ -178,12 +178,19 @@ source_kind: sourced
 - 版权、隐私、肖像和AI披露取决于发布地区、用途与平台；本文不代替当地法律意见。
 - 最终验收以项目原始素材、可追溯项目文件、目标屏幕回放和适用交付标准为准，不以一张精选输出代替全片。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-israel-film-archive-7" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-640.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-960.webp 960w, /assets/media/derived/photo-context-israel-film-archive-7-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-960.webp" alt="AI 影像前史：从自动处理走到可追溯生成 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 影像前史：从自动处理走到可追溯生成。 <span class="media-credit">摄影：Daryag · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 把这条谱系接到可拍的判断上，读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。用于核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。
-- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-28 访问。用于核对时间线中的2020年节点、加噪与去噪路径；它不证明某款现代视频模型的全部能力。
+- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。用于核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-28 访问。用于核对时间线中的2020年节点、加噪与去噪路径；它不证明某款现代视频模型的全部能力。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - 方法分支、迁移表和24秒计划是TVCN提供的可复用工作模型，不是项目复盘；未申报客户、生成次数、成功率或效果数据。
 <!-- SOURCES_END -->

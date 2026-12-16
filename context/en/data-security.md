@@ -140,6 +140,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>Portable drives are encrypted and cloud access is project-scoped.</li><li>Raw files are not forwarded in chat; controlled links are used.</li><li>Rushes and backups follow the same privacy rules as the final cut.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-opening-of-the-new-nitrate-film-preservation-centre" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-640.webp 640w, /assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-960.webp" alt="Licensed stock context photo related to Data Security: Client Privacy and Leaks (not a test of this page)" width="960" height="654" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Data Security: Client Privacy and Leaks. <span class="media-credit">Photo: Library and Archives/Bibliothèque et Archives Canada from Canada · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.tvcn.org/en/article/directing-nonactors/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
 
@@ -147,8 +154,8 @@ Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.t
 
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Classify project data before encrypting it" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Classify project data before encrypting it" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

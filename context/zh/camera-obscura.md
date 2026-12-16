@@ -143,6 +143,13 @@ source_kind: sourced
 
 <ul><li>鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米。</li><li>能量出倒像的大小，并说清它与孔距的关系。</li><li>针孔扩大后画面变亮但变糊，这个交换被记录。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-periodical-shelves-1983-84-7133891349" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-640.webp 640w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-960.webp 960w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-960.webp" alt="暗箱：图像先学会倒过来 相关场景与器材的图库示意照片（非本页实测）" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：暗箱：图像先学会倒过来。 <span class="media-credit">摄影：Mennonite Church USA Archives · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [职业与接单](https://tvcn.org/article/path-career/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
 
@@ -150,6 +157,6 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「暗箱不是“古代相机”，是投影几何」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「暗箱不是“古代相机”，是投影几何」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 <!-- SOURCES_END -->
 

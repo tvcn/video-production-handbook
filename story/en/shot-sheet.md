@@ -133,12 +133,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>One main action per row</li><li>Five columns: number, size, action, position, duration</li><li>Every group has wide, medium, close, and insert</li><li>Group by setup, not story order</li><li>Draw a line and estimate time at every setup change</li><li>Letter pickups instead of reusing old numbers</li><li>Note props needed for each shot</li><li>Mark blocking and eyeline</li><li>Leave a column for actual takes</li><li>Photograph it at wrap and send to script and edit</li></ul><p>The sheet is not for other people; it is for tomorrow's you, who will not remember why one shot was skipped.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-bronze-tripod-ding" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bronze-tripod-ding-640.webp 640w, /assets/media/derived/photo-story-bronze-tripod-ding-960.webp 960w, /assets/media/derived/photo-story-bronze-tripod-ding-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bronze-tripod-ding-960.webp" alt="Licensed stock context photo related to Shot Sheet: Number, Framing, Action, Duration (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shot Sheet: Number, Framing, Action, Duration. <span class="media-credit">Photo: Gary Todd · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A shot sheet must be executable on set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A shot sheet must be executable on set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 <!-- SOURCES_END -->
 

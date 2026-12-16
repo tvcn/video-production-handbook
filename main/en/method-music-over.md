@@ -158,9 +158,9 @@ Experience page. An AI-assisted desk review of the page Music Covers the Dialogu
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S152] [International Documentary Association: IDA](https://www.documentary.org/). Official entry registered on 2026-12-16. Checks Checks documentary ethics, production and distribution; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214070520/https://www.documentary.org/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

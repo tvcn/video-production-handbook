@@ -153,6 +153,13 @@ source_kind: experience
 | 观测结果 | 全开光圈拍了逆光窗和栏杆，边缘表现有记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2-640.webp 640w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2-960.webp 960w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2-960.webp" alt="变焦镜头：方便与画质 相关场景与器材的图库示意照片（非本页实测）" width="960" height="693" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：变焦镜头：方便与画质。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [定焦镜头：先走动，再变焦](https://tools.tvcn.org/article/prime-lens/)。
 

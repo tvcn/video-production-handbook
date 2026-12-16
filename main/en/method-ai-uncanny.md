@@ -150,11 +150,18 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 > Intent split: this page diagnoses observable face, hand, movement, voice and rhythm problems, not tool selection or rights release. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge the chain, then return here to locate shot problems; handle rights gaps on the rights page.
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-13" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-13-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-960.webp" alt="Licensed stock context photo related to Diagnosing Unnatural AI Shots (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Diagnosing Unnatural AI Shots. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -150,6 +150,13 @@ source_kind: experience
 | 观测结果 | 杯水测试慢起、匀走、缓停，水不洒、画面不抖 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-aphrodisias-theatre-stage-edge-057" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-640.webp 640w, /assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-960.webp 960w, /assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-960.webp" alt="滑轨：起停与声音 相关场景与器材的图库示意照片（非本页实测）" width="960" height="649" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：滑轨：起停与声音。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 

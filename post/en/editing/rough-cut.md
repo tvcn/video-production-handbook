@@ -143,6 +143,13 @@ verified: 2026-11-28
 <p>For the cluster-level fine-cut judgement, read <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a>, then return here for structure.</p>
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-640.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp 960w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) sideways.
 

@@ -105,12 +105,26 @@ source_kind: sourced
 
 <!-- INTENT_SCOPE -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-adapted-lens-on-mirrorless-camera-side-view" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-640.webp 640w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp 960w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="960" height="710" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：现场录音机：通道、32 位浮点与时码。 <span class="media-credit">摄影：Hallo3800 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-640.webp 640w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp 960w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：现场录音机：通道、32 位浮点与时码。 <span class="media-credit">摄影：Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [先买录音：麦克风、底噪与增益](https://tools.tvcn.org/article/buy-audio-first/)。
 
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

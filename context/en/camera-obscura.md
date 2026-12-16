@@ -148,6 +148,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The shoebox projects an inverted image with a 0.5 mm pinhole and 15 cm screen distance.</li><li>Image size is measured and related to hole distance.</li><li>Doubling the hole brightens but softens the image, and the trade is recorded.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-periodical-shelves-1983-84-7133891349" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-640.webp 640w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-960.webp 960w, /assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-periodical-shelves-1983-84-7133891349-960.webp" alt="Licensed stock context photo related to Camera Obscura: The Image Learned to Stand Upside Down (not a test of this page)" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Camera Obscura: The Image Learned to Stand Upside Down. <span class="media-credit">Photo: Mennonite Church USA Archives · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
 
@@ -155,6 +162,6 @@ Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Cou
 
 ## References and further reading
 
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The camera obscura is not an ancient camera; it is projection geometry" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The camera obscura is not an ancient camera; it is projection geometry" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 <!-- SOURCES_END -->
 

@@ -134,12 +134,26 @@ source_kind: sourced
 
 <ul><li>合同主体与服务地写清。</li><li>发票类型/税率已确认。</li><li>含税/不含税与代扣承担写明。</li><li>跨境收款与汇款费算进报价。</li><li>免税/零税率有证据链。</li><li>常设机构/签证/ATA 已评估。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-nitrate-film-restoration-18000576702" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-640.webp 640w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp 960w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：跨境制作发票与税务：合同、发票、代扣代缴。 <span class="media-credit">摄影：Erwin Verbruggen from Amsterdam, The Netherlands · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-history-of-photography" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-history-of-photography-640.webp 640w, /assets/media/derived/photo-context-history-of-photography-960.webp 960w, /assets/media/derived/photo-context-history-of-photography-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-history-of-photography-960.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="610" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：跨境制作发票与税务：合同、发票、代扣代缴。 <span class="media-credit">摄影：Petar Milošević · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [器材与制作保险：按保单核对，不猜赔付](https://context.tvcn.org/article/insurance-equipment/)。
 
 ## 参考与延伸阅读
 
-- [S38] [国家税务总局：官网](https://www.chinatax.gov.cn/) — 2026-11-26 访问。用于核对「执行流程：报价前先问财税」一节的术语/方法/规则（税务官网，不是具体报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「模板要点：跨境合同六条」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S38] [国家税务总局：官网](https://www.chinatax.gov.cn/) — 2026-11-26 访问。用于核对「执行流程：报价前先问财税」一节的术语/方法/规则（税务官网，不是具体报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213084331/https://www.chinatax.gov.cn/)
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「模板要点：跨境合同六条」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

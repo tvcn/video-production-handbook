@@ -131,11 +131,18 @@ Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-pcm-7030-of-dr-20111102a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-640.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-960.webp 960w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-960.webp" alt="Licensed stock context photo related to One-light kit: softbox, reflector, colour (not a test of this page)" width="960" height="596" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: One-light kit: softbox, reflector, colour. <span class="media-credit">Photo: DRs Kulturarvsprojekt from Copenhagen, Danmark · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Mixed Light: Keep the Two Temperatures](https://shoot.tvcn.org/en/article/mixed-light/) downstream and [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->

@@ -165,13 +165,27 @@ This method applies when the camera or performers can move and the same action c
 
 Experience page. An AI-assisted desk review of the page Focal Length: Decide How Close the Audience Stands checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-640.webp 640w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-960.webp 960w, /assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891-960.webp" alt="Licensed stock context photo related to Focal Length: Decide How Close the Audience Stands (not a test of this page)" width="960" height="685" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Focal Length: Decide How Close the Audience Stands. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-the-sting-film-on-location-in-pasadena" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-640.webp 640w, /assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-960.webp 960w, /assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-the-sting-film-on-location-in-pasadena-960.webp" alt="Licensed stock context photo related to Focal Length: Decide How Close the Audience Stands (not a test of this page)" width="960" height="623" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Focal Length: Decide How Close the Audience Stands. <span class="media-credit">Photo: A. T. Service · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S141] [Cooke Optics: Cooke Optics](https://cookeoptics.com/). Official entry registered on 2026-12-16. Checks Checks cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/cine/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Official entry registered on 2026-12-16. Checks Checks drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S141] [Cooke Optics: Cooke Optics](https://cookeoptics.com/). Official entry registered on 2026-12-16. Checks Checks cine prime lens series and specs; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261126040026/https://cookeoptics.com/)
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S115] [FAA: Unmanned Aircraft Systems](https://www.faa.gov/uas/). Official entry registered on 2026-12-16. Checks Checks drone registration and airspace rules; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206065734/https://www.faa.gov/uas)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -194,6 +194,13 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 
 "Drawable" does not mean "shootable." Any shot requiring movement, waiting, coordination or prop changes must be walked with the actual people and equipment on location.
 
+
+
+<figure class="article-photo" data-media-id="photo-story-yashica-j-film-camera-1961" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-640.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp 960w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp" alt="Licensed stock context photo related to The Shot Sheet: Turn One Line into Eight Shootable Shots (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Shot Sheet: Turn One Line into Eight Shootable Shots. <span class="media-credit">Photo: Dillan Payne · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
 
@@ -201,7 +208,7 @@ Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand
 
 ### References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for moving-image and narrative context, not to verify on-set equipment, action outcomes or coverage thresholds here.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for storyboard and narrative terminology, not as a set-production standard, and not to verify the eight-shot structure or duration here. · No public snapshot (checked 2026-12-16)
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Recorded source-page access date 2026-11-26; not revisited for this revision. Used for moving-image and narrative context, not to verify on-set equipment, action outcomes or coverage thresholds here. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - Example boundary: the characters, location, eight shots, 38 seconds and coverage decisions were written by TVCN to demonstrate the method and do not represent one real project.
 <!-- SOURCES_END -->

@@ -157,6 +157,13 @@ source_kind: experience
 | 观测结果 | 1 米、2 米、3 米各有一条同台词录音 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-lightingconsole-innovator600" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lightingconsole-innovator600-640.webp 640w, /assets/media/derived/photo-tools-lightingconsole-innovator600-960.webp 960w, /assets/media/derived/photo-tools-lightingconsole-innovator600-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lightingconsole-innovator600-960.webp" alt="枪麦：指向性与离轴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：枪麦：指向性与离轴。 <span class="media-credit">摄影：Atropos235 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
 

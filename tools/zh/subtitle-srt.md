@@ -123,12 +123,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“存 UTF-8”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-compulite-animator" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-compulite-animator-640.webp 640w, /assets/media/derived/photo-tools-compulite-animator-960.webp 960w, /assets/media/derived/photo-tools-compulite-animator-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-compulite-animator-960.webp" alt="SRT 字幕：编码、时间轴、标点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：SRT 字幕：编码、时间轴、标点。 <span class="media-credit">摄影：Stage Lighting Museum/Dan Redler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [字幕难读](https://tvcn.org/article/method-subtitle-bad/)，下游读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
 
 ## 参考与延伸阅读
 
-- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

@@ -122,12 +122,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“一页纸填四格：谁可能受伤、什么会掉、谁负责、最近医院在哪”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-2002-path" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2002-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2002-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2002-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2002-path-960.webp" alt="风险评估：开机前填一张表 相关场景与器材的图库示意照片（非本页实测）" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：风险评估：开机前填一张表。 <span class="media-credit">摄影：2003 LN6 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)，下游读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)，横向读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)。
 
 ## 参考与延伸阅读
 
-- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先写“会停拍的那一项”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先写“会停拍的那一项”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

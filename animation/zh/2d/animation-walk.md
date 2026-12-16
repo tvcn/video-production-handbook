@@ -198,14 +198,22 @@ verified: 2026-11-22
 把循环记录与动作预备和角色骨架一起交接。需要让观众预判方向时读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)；需要先验证人偶或绑定能否站立与承重时读 [人偶骨架：能站住才能演](https://animation.tvcn.org/article/armature/)；需要让走路服务于人物、事件和变化时读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-of-lumbosacral-plaxus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-960.webp" alt="走路循环：脚落地那一下 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：走路循环：脚落地那一下。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 要理解循环为何要按时间分配而不是按张数分配，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制和图层术语；不规定走路必须使用多少张画，也不证明本文循环的表演结果。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、插值、绑定和图像序列概念；不把软件操作当作步态审美或人体测量标准。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、图像序列和下游输出检查；不支撑本文的延迟帧数或脚底坐标，也不替代目标播放器测试。
+- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制和图层术语；不规定走路必须使用多少张画，也不证明本文循环的表演结果。 · 无公开快照（2026-12-16 查询）
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、插值、绑定和图像序列概念；不把软件操作当作步态审美或人体测量标准。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、图像序列和下游输出检查；不支撑本文的延迟帧数或脚底坐标，也不替代目标播放器测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：四组姿势、32 帧循环和记录字段是 TVCN 的可复用构造演练，未统计客户镜头或演员测试次数。坐标与帧号仅用于说明方法，实际角色必须重新测试支撑、节奏与接缝。
 <!-- SOURCES_END -->

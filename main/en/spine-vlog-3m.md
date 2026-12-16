@@ -239,9 +239,9 @@ This is an experience-based page. The editors used AI to recheck Project spine: 
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S102] [Filmmaker Magazine: Filmmaker Magazine](https://filmmakermagazine.com/). Official entry registered on 2026-12-16. Checks Checks indie production and distribution reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

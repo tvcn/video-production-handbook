@@ -129,12 +129,19 @@ sources:
 - 最不可复制的光，在开机后两小时内拍完。
 - 收工前，素材在另一块盘上能打开。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8614" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-640.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-960.webp 960w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-960.webp" alt="第一次开机，先把这 6 件事写下来 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：第一次开机，先把这 6 件事写下来。 <span class="media-credit">摄影：Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [灯架与沙袋：安全第一](https://tools.tvcn.org/article/light-stand/)。
 
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先拍光，再拍戏」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先拍光，再拍戏」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
 <!-- SOURCES_END -->
 

@@ -152,12 +152,19 @@ The template has a condition sheet, a with/without comparison log, failure attri
 
 Experience page. An AI-assisted desk review of the page Speed Booster: Wider Angle, Faster Aperture checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-640.webp 640w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-960.webp 960w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-960.webp" alt="Licensed stock context photo related to Speed Booster: Wider Angle, Faster Aperture (not a test of this page)" width="960" height="616" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Speed Booster: Wider Angle, Faster Aperture. <span class="media-credit">Photo: U.S. Navy photo by Chief Journalist Rick Chernitzer · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/cine/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Official entry registered on 2026-12-16. Checks Checks cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S142] [ZEISS: ZEISS Cine Lenses](https://www.zeiss.com/corporate/en/home.html). Official entry registered on 2026-12-16. Checks Checks cine lens coverage, mounts and specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S143] [Sigma: Sigma Cine Lenses](https://www.sigma-global.com/en/cine-lenses/). Official entry registered on 2026-12-16. Checks Checks cine lens focal lengths and mount options; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261202231613/https://www.sigma-global.com/en/cine-lenses/)
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

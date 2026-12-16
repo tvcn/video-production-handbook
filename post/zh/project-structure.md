@@ -134,13 +134,20 @@ sources:
 <p><strong>根目录 → 四目录 → README → 锁版。</strong> 根目录让项目独立，四目录让文件有家，README 让交接有说明，锁版让批准有答案。四步都在，项目才不会跟着人走。</p><p>每季度做一次“陌生人测试”：让一个没参与的人只靠目录和 README 找到母版、代理和交付文件。找不到，结构还要改。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-640.webp 640w, /assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-960.webp 960w, /assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-960.webp" alt="项目结构：文件夹比软件重要 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：项目结构：文件夹比软件重要。 <span class="media-credit">摄影：Daniel Aragay from Vacarisses, Catalunya · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)，横向读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)。
 
 ## 参考与延伸阅读
 
-- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「先建三层文件夹，再谈命名」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「先建三层文件夹，再谈命名」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Avid 资源中心，不是独立评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

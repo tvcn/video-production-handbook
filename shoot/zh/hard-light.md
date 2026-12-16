@@ -24,6 +24,8 @@ authors:
 - TVCN 拍摄组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.virtual-production.led-virtual-production, shoot.virtual-production.led-volume, post.color.color]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S23
 - S25
 ---
+<!-- DEEP_DIVE_START -->
 <p>硬光的特征是影子边缘清楚、反差高。用小块光源、裸灯或远距离太阳光；想要硬但不想过曝，就降输出或加 ND，不要用大柔光箱。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -97,8 +100,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“硬光不是“不打光”。它需要更精确的位置和控制”，优先动作是“把硬光放在侧面，让影子落在背景或墙上。”，验证时看“影子落在背景或墙面上，成为构图的一部分。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“把硬光放在侧面，让影子落在背景或墙上。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 影子落在背景或墙面上，成为构图的一部分。</li><li><strong>2.</strong> 眼睛和嘴没有被影子切断，五官仍读得清。</li><li><strong>3.</strong> 调整只动了灯或演员十厘米，不是换柔光箱把硬光毁掉。</li></ul>
 
 <ul><li>影子落在背景或墙面上，成为构图的一部分。</li><li>眼睛和嘴没有被影子切断，五官仍读得清。</li><li>调整只动了灯或演员十厘米，不是换柔光箱把硬光毁掉。</li></ul>
@@ -107,12 +117,26 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“把硬光放在侧面，让影子落在背景或墙上”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-aline-juliet-camera-assistant-26351220135" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-640.webp 640w, /assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-960.webp 960w, /assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-960.webp" alt="硬光：影子也是构图 相关场景与器材的图库示意照片（非本页实测）" width="960" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：硬光：影子也是构图。 <span class="media-credit">摄影：Carlos Ebert from São Paulo, BrazilGRU · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-640.webp 640w, /assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-960.webp 960w, /assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-960.webp" alt="硬光：影子也是构图 相关场景与器材的图库示意照片（非本页实测）" width="960" height="457" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：硬光：影子也是构图。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [访谈布光：窗光、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「硬光先看“影子边缘”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「硬光先看“影子边缘”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

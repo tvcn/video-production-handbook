@@ -149,6 +149,13 @@ source_kind: experience
 | 观测结果 | 用自己的镜头和卡录满 5 分钟 4K 60p，文件能回放 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-editathon-at-bmcc-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-editathon-at-bmcc-02-640.webp 640w, /assets/media/derived/photo-tools-editathon-at-bmcc-02-960.webp 960w, /assets/media/derived/photo-tools-editathon-at-bmcc-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-editathon-at-bmcc-02-960.webp" alt="电影机：传感器、卡口、录制 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：电影机：传感器、卡口、录制。 <span class="media-credit">摄影：Heathart · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
 

@@ -88,6 +88,13 @@ Conditions: 60 seconds, 7 days, 1 format, 2 takes per shot. Recalc: 7 days = 1 c
 | Observed result | Day 1 scores all 3 formats and picks one |
 | Failure condition | Symptom: Format scores tie; Cause: None of the three tests has specifics; Fix: Write one verifiable fact per test and rescore. |
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-640.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp 960w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp" alt="Licensed stock context photo related to 7-day path to choose a format and shoot your first film (not a test of this page)" width="960" height="760" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 7-day path to choose a format and shoot your first film. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

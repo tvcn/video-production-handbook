@@ -116,13 +116,20 @@ source_kind: sourced
 <h2>补：失败案例</h2>
 <p>下面三种买法最常见，也都是把预算花在错误的轴上。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>后果</th><th>替换动作</th></tr></thead><tbody><tr><td>为了 4K120 买机身，灯和镜头没预算</td><td>高帧率拍出来没有光，片子仍不能用</td><td>先租机身，把钱留给灯和镜头</td></tr><tr><td>只看样片，不查固件/保修</td><td>量产机对焦或过热表现不同</td><td>带自己的卡试 30 分钟</td></tr><tr><td>先买冷门卡口</td><td>镜头群小，转接牺牲自动对焦</td><td>按已有镜头选卡口</td></tr></tbody></table></div>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-microphone-in-spnn-podcast-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-640.webp 640w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-960.webp 960w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-960.webp" alt="购买相机：先定预算，再定机身 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买相机：先定预算，再定机身。 <span class="media-credit">摄影：Myotus · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [预算超了](https://tvcn.org/article/method-budget-overrun/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [购买电影机：别把“能拍”当成“能交”](https://tools.tvcn.org/article/buy-camera-cine/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：相机与镜头中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：相机与镜头中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

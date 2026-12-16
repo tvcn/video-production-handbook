@@ -130,11 +130,25 @@ Failure contrast: if the chorus only raises volume in step 3, return to a repeat
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-640.webp 640w, /assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-960.webp 960w, /assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c-960.webp" alt="Licensed stock context photo related to Music video: template, structure, breakdown (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music video: template, structure, breakdown. <span class="media-credit">Photo: Mbroky95 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-shamshad-tv-studio-in-2010" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-shamshad-tv-studio-in-2010-640.webp 640w, /assets/media/derived/photo-formats-shamshad-tv-studio-in-2010-960.webp 960w, /assets/media/derived/photo-formats-shamshad-tv-studio-in-2010-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-shamshad-tv-studio-in-2010-960.webp" alt="Licensed stock context photo related to Music video: template, structure, breakdown (not a test of this page)" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music video: template, structure, breakdown. <span class="media-credit">Photo: Daniel Wilkinson · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Food tabletop: template, structure, breakdown](https://formats.tvcn.org/en/article/deep-food-tabletop/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->

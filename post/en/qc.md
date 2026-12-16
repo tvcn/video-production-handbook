@@ -138,13 +138,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+<figure class="article-photo" data-media-id="photo-post-bikram-sikhar-roy-during-obhyesh-dubbing" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-640.webp 640w, /assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-960.webp 960w, /assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing-960.webp" alt="Licensed stock context photo related to QC: Black Frames, Frozen Frames, Dead Audio (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: QC: Black Frames, Frozen Frames, Dead Audio. <span class="media-credit">Photo: The contributer77 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) upstream, [Tutorial Breakdown: Teach in Five Minutes](https://formats.tvcn.org/en/article/tutorial-breakdown/) downstream and [Archive: Open It in Three Years](https://post.tvcn.org/en/article/archive/) sideways.
 
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Delivery log" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Delivery log" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 <!-- SOURCES_END -->
 

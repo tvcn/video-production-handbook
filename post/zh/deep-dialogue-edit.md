@@ -124,11 +124,26 @@ sources:
 ### 可复用模型
 <p><strong>信息 → 反应 → 呼吸 → 重叠。</strong> 先确保每句给新信息，再确保听的人有反应，再决定呼吸放在哪，最后才允许抢话。四步顺序不能倒：先设计重叠，会盖住信息；先加音乐，会盖住反应。</p><p>粗剪完成后关掉声音看一遍：如果只看脸也能知道谁占上风，剪辑就成立了；如果必须听台词才知道，回去补反应镜头。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-640.webp 640w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-960.webp 960w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-960.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片（非本页实测）" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Department of Labor. 1913 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-photo-three-female-technicians-at-editing-tables-wor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-640.webp 640w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-960.webp 960w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-960.webp" alt="对白剪辑：让停顿说话 相关场景与器材的图库示意照片（非本页实测）" width="960" height="721" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：对白剪辑：让停顿说话。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [走位：让人用身体说话](https://shoot.tvcn.org/article/blocking/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
 
 ## 参考与延伸阅读
 
-- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S34] [Adobe Premiere Pro 用户指南：Adobe Premiere Pro 用户指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S34] [Adobe Premiere Pro 用户指南：Adobe Premiere Pro 用户指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 <!-- SOURCES_END -->

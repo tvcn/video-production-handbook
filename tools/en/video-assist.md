@@ -145,6 +145,13 @@ Experience page. An AI-assisted desk review of the page Video Assist: Playback o
 | Observed result | Director names a random scene and take; it plays within thirty seconds |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-640.webp 640w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-960.webp 960w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-960.webp" alt="Licensed stock context photo related to Video Assist: Playback on Set (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Video Assist: Playback on Set. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Mirrorless for Video: Heat, Rolling Shutter, Crop](https://tools.tvcn.org/en/article/mirrorless-video/) sideways.
 

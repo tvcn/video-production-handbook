@@ -145,13 +145,20 @@ The template has a condition sheet, step log, failure attribution and acceptance
 - You can explain why "photographs are evidence" was unstable from the start.
 - You know phones changed not only gear but publishing speed.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-camera-and-film" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-camera-and-film-640.webp 640w, /assets/media/derived/photo-context-camera-and-film-960.webp 960w, /assets/media/derived/photo-context-camera-and-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-camera-and-film-960.webp" alt="Licensed stock context photo related to From Daguerreotype to Phone: Five Turns in Photography (not a test of this page)" width="960" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: From Daguerreotype to Phone: Five Turns in Photography. <span class="media-credit">Photo: Sidheeq · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [1839: Photography Becomes a Reproducible Image](https://context.tvcn.org/en/article/1839/) sideways.
 
 ## References and further reading
 
-- [S07] [Library of Congress: Daguerreotypes](https://www.loc.gov/pictures/collection/dag/background.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1839: Make people believe the photograph" section against Library of Congress daguerreotype history, not a shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S08] [The Met: Daguerre and the Invention of Photography](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1888: The camera leaves the studio" section against Met museum photography history, not current camera settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1925: A small camera that moves with people" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S07] [Library of Congress: Daguerreotypes](https://www.loc.gov/pictures/collection/dag/background.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1839: Make people believe the photograph" section against Library of Congress daguerreotype history, not a shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250808144835/https://www.loc.gov/pictures/collection/dag/background.html)
+- [S08] [The Met: Daguerre and the Invention of Photography](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1888: The camera leaves the studio" section against Met museum photography history, not current camera settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250221213129/https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm)
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1925: A small camera that moves with people" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 <!-- SOURCES_END -->
 

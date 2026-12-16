@@ -176,13 +176,20 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 - 最终以目标手机上的画面、耳机中的人声和项目批准的发布规格验收。
 - 平台上传与社区规则只约束发布行为，不证明本页的创意结构有效。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-640.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-960.webp 960w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-960.webp" alt="口播：把60秒做成可验收的单观点视频 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：口播：把60秒做成可验收的单观点视频。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 复核用途。用于提醒发布前核对平台规则；不是口播创作、试读或完播标准。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-28 复核用途。用于交付前核对上传要求；不是收音、构图或观众测试规范。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于提醒发布前核对平台规则；不是口播创作、试读或完播标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对发布限制；不证明句子长度、镜头频率或时间分配的效果。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不是收音、构图或观众测试规范。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - 本页流程与60秒例子是方法示例，不是TVCN客户复盘；没有实拍、预算、样本量或效果数据。
 <!-- SOURCES_END -->

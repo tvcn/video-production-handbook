@@ -120,13 +120,20 @@ source_kind: sourced
 
 <ul><li>交付平台和 HDR 标准已写清。</li><li>拍摄保留高光，灰卡/白卡每场景都有。</li><li>HDR 调色先定白点，再做高光滚降。</li><li>HDR 母版锁定后才做 SDR trim。</li><li>HDR 与 SDR 字幕分别检查。</li><li>三种监视器各看一遍 QC。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-640.webp 640w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-960.webp 960w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-960.webp" alt="HDR 全流程：从监看到交付，不要只在最后加亮 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：HDR 全流程：从监看到交付，不要只在最后加亮。 <span class="media-credit">摄影：Marco Raaphorst from The Hague, The Netherlands · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [合同范围：把“再改一版”写进价格之前](https://context.tvcn.org/article/contract-scope/)，下游读 [多机位与直播：先把时间码、返送和录制锁死](https://shoot.tvcn.org/article/multicam-live/)，横向读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)。
 
 ## 参考与延伸阅读
 
-- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「调色：先做 HDR，再做 SDR trim」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「先判断：这条片子真的需要 HDR 吗」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「交付：平台、母版、字幕与 QC」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「调色：先做 HDR，再做 SDR trim」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210132759/https://acescentral.com/)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「先判断：这条片子真的需要 HDR 吗」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「交付：平台、母版、字幕与 QC」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 <!-- SOURCES_END -->
 

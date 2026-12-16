@@ -141,6 +141,13 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 | Observed result | Three distances clearly marked on the floor |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-holo-camera-rig-nara-17475300" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-640.webp 640w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-960.webp 960w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-960.webp" alt="Licensed stock context photo related to Follow Focus: One Hand Can Follow (not a test of this page)" width="960" height="751" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Follow Focus: One Hand Can Follow. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
 

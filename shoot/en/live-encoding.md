@@ -125,13 +125,27 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Measure upload speed; 1.5 times the target bitrate". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-tv-crane" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-tv-crane-640.webp 640w, /assets/media/derived/photo-shoot-tv-crane-960.webp 960w, /assets/media/derived/photo-shoot-tv-crane-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-tv-crane-960.webp" alt="Licensed stock context photo related to Live Encoding: Bitrate, Uplink, Backup (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Live Encoding: Bitrate, Uplink, Backup. <span class="media-credit">Photo: Runner1616 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-1954-path" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1954-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1954-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1954-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1954-path-960.webp" alt="Licensed stock context photo related to Live Encoding: Bitrate, Uplink, Backup (not a test of this page)" width="960" height="648" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Live Encoding: Bitrate, Uplink, Backup. <span class="media-credit">Photo: Hurricane Noah · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/video-tape/) upstream, [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) downstream and [Multicam and Live: Lock Timecode, Return, and Recording First](https://shoot.tvcn.org/en/article/multicam-live/) sideways.
 
 ## References and further reading
 
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Live starts with staying up, then looking good" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Live starts with staying up, then looking good" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

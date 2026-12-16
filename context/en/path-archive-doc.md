@@ -88,6 +88,13 @@ Conditions: 3-minute film, 24fps, 400-character narration, 8-12 assets. Recalc: 
 | Observed result | Ten days split 2 per stage with daily notes |
 | Failure condition | Symptom: Asset source is unknown; Cause: Link was not saved on download; Fix: Return to the original site for a link or delete it. |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-old-cameras-from-berlin-museum-6082060868" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-640.webp 640w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-960.webp 960w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-960.webp" alt="Licensed stock context photo related to 10-day archive documentary learning path (not a test of this page)" width="960" height="625" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 10-day archive documentary learning path. <span class="media-credit">Photo: Berit from Redhill/Surrey, UK · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

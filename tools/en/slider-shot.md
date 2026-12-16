@@ -149,6 +149,13 @@ Experience page. An AI-assisted desk review of the page Slider Shot: Head, Body,
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-640.webp 640w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-960.webp 960w, /assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo-960.webp" alt="Licensed stock context photo related to Slider Shot: Head, Body, Tail (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Slider Shot: Head, Body, Tail. <span class="media-credit">Photo: Teardown Central · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [H.264 Export: Bitrate and Compatibility](https://tools.tvcn.org/en/article/export-h264/) sideways.
 

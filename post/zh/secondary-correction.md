@@ -123,13 +123,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“只选一个区域：脸或天空”；记下一个时间码和一处差异，再决定是否保留。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-chronicles-from-the-siege-film-crew-at-algiers-film" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-640.webp 640w, /assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp 960w, /assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp" alt="二级校正：只改一块颜色 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：二级校正：只改一块颜色。 <span class="media-credit">摄影：Dzkouslavia · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)，下游读 [3D 灯光与材质：一次只改一个变量](https://animation.tvcn.org/article/deep-3d-light-material/)，横向读 [一级校正：曝光与白平衡](https://post.tvcn.org/article/primary-correction/)。
 
 ## 参考与延伸阅读
 
-- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「二级只改“选中的区域”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「二级只改“选中的区域”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210132759/https://acescentral.com/)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 <!-- SOURCES_END -->
 

@@ -128,11 +128,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Goal → demonstrate → practice → check.</strong> The goal is one action; the demo shows the result first; practice does it now; the check lets the learner judge. When all four are in the video, it is a course, not a lecture.</p><p>Keep one action per lesson; move everything else to "next lesson" or an appendix. What you cut is not wasted; it lets the learner actually learn this one. Confidence from one action brings them back for the second.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-640.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp 960w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp" alt="Licensed stock context photo related to Course Video: Make Them Learn, Not Just Finish (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Course Video: Make Them Learn, Not Just Finish. <span class="media-credit">Photo: Sigma Software Labs · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [Live & Podcast Structure: Six Beats](https://formats.tvcn.org/en/article/live-podcast-structure/) sideways.
 
 ## Further reading
 
-- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->

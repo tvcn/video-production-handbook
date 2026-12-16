@@ -140,12 +140,19 @@ This page only covers "Sports Film Breakdown: Six Beats in Practice"
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-640.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp 960w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp" alt="Licensed stock context photo related to Sports Film Breakdown: Six Beats in Practice (not a test of this page)" width="960" height="480" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sports Film Breakdown: Six Beats in Practice. <span class="media-credit">Photo: T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) sideways.
 
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

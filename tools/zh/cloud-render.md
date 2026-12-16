@@ -155,6 +155,13 @@ source_kind: experience
 | 观测结果 | 上传 10 GB 有实测计时，得出真实上行速度 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296-960.webp" alt="云渲染：成本与传输 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：云渲染：成本与传输。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：命名、版本与回执](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)。
 

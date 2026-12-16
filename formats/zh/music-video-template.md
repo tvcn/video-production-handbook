@@ -122,12 +122,19 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-wset-tv-studios" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wset-tv-studios-640.webp 640w, /assets/media/derived/photo-formats-wset-tv-studios-960.webp 960w, /assets/media/derived/photo-formats-wset-tv-studios-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wset-tv-studios-960.webp" alt="MV 模板：主歌、副歌、记忆点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：MV 模板：主歌、副歌、记忆点。 <span class="media-credit">摄影：Nyttend · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [MV 案例：三个母题撑一首歌](https://tvcn.org/article/case-music-video/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

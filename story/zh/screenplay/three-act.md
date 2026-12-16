@@ -152,6 +152,6 @@ known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比
 
 ## 参考与经验说明
 
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的三幕功能卡和因为所以链是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只展示结构因果。
 <!-- SOURCES_END -->

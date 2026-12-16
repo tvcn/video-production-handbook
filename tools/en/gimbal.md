@@ -152,6 +152,13 @@ Experience page. An AI-assisted desk review of the page Gimbal: Balance Before P
 | Observed result | Three axes balanced; no continuous motor hum at power-on |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo-640.webp 640w, /assets/media/derived/photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo-960.webp 960w, /assets/media/derived/photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo-960.webp" alt="Licensed stock context photo related to Gimbal: Balance Before Power (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Gimbal: Balance Before Power. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
 

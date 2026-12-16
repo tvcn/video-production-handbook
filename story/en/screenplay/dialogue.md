@@ -204,12 +204,19 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-easyhdr-preset-selective-color-blue" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-640.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-960.webp 960w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-960.webp" alt="Licensed stock context photo related to Dialogue: Let Them Fight with Words, Not Explain (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue: Let Them Fight with Words, Not Explain. <span class="media-credit">Photo: Acabashi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways and [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream.
 
 ## Sources / Experience note
 
-- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results.
+- [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page offers a reusable writing and rehearsal method and does not claim named clients, real interview subjects or laboratory tests. The office, people, lines, durations and responses are composite demonstrations written by TVCN.
 - Retest the method with the reader's own script, actors and duration. Use specialist material for theatre training, vocal performance or a specific dramatic tradition.
 <!-- SOURCES_END -->

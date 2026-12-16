@@ -88,6 +88,13 @@ Conditions: 100 GB of 4K originals, proxies at about one quarter, five checks. R
 | Observed result | Two backups of originals exist before proxies |
 | Failure condition | Symptom: Proxies stutter; Cause: Bitrate set too low; Fix: Raise proxy bitrate to one quarter of source. |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-a-fabulous-birthday-23491654620" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-640.webp 640w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-960.webp 960w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-960.webp" alt="Licensed stock context photo related to Proxy workflow check tool: 5 items to keep media linked (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Proxy workflow check tool: 5 items to keep media linked. <span class="media-credit">Photo: Fabrice Florin from Mill Valley, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

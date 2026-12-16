@@ -137,13 +137,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a 1:6 paper mock-up set. Action: confirm camera, lights and a hand all fit before building the full set. Pass signal: you can reach in and adjust the puppet without moving the set. Failure: a wrong proportion makes any lighting look fake. Next: dismantle the full set and re-derive proportions from the paper model.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-nickelodeon-animation-studio-olive-burbank" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-640.webp 640w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp 960w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp" alt="Licensed stock context photo related to Stop-Motion Set: Scale and Perspective (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stop-Motion Set: Scale and Perspective. <span class="media-credit">Photo: Junkyardsparkle · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Performance direction: rehearsal, notes, scale](https://story.tvcn.org/en/article/deep-performance-direction/) upstream, [Animation Software: 2D, 3D, Stop Motion](https://tools.tvcn.org/en/article/animation-software/) downstream and [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/en/article/stop-motion-motion-blur/) sideways.
 
 ## References and further reading
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A stop-motion set must fit a hand" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop-motion sets: scale first, light second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A stop-motion set must fit a hand" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop-motion sets: scale first, light second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 <!-- SOURCES_END -->
 

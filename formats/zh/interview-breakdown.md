@@ -158,13 +158,20 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 
 本页为经验型内容。编辑部用 AI 辅助对《采访拉片：3 分钟怎么让人物成立》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 29 行、勾选检查项 0 条、图解 3 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-640.webp 640w, /assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp" alt="采访拉片：3 分钟怎么让人物成立 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：采访拉片：3 分钟怎么让人物成立。 <span class="media-credit">摄影：Paulo Guereta from São Paulo · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S94] [NPR：NPR Training](https://training.npr.org/)。官方入口登记于 2026-12-16。用于核对核对音频叙事与采访制作规范；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S87] [Criterion Collection：Criterion 影评与修复](https://www.criterion.com/)。官方入口登记于 2026-12-16。用于核对核对电影史与修复版本资料；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S94] [NPR：NPR Training](https://training.npr.org/)。官方入口登记于 2026-12-16。用于核对核对音频叙事与采访制作规范；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20250505171844/https://training.npr.org/)
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S87] [Criterion Collection：Criterion 影评与修复](https://www.criterion.com/)。官方入口登记于 2026-12-16。用于核对核对电影史与修复版本资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214010249/https://www.criterion.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

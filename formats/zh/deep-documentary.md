@@ -127,11 +127,25 @@ source_kind: sourced
 - 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf-640.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf-960.webp 960w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf-960.webp" alt="纪录片：模板、拆解、伦理 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录片：模板、拆解、伦理。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-hyland-cinema-s-projection-booth" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-hyland-cinema-s-projection-booth-640.webp 640w, /assets/media/derived/photo-formats-hyland-cinema-s-projection-booth-960.webp 960w, /assets/media/derived/photo-formats-hyland-cinema-s-projection-booth-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-hyland-cinema-s-projection-booth-960.webp" alt="纪录片：模板、拆解、伦理 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录片：模板、拆解、伦理。 <span class="media-credit">摄影：Stephanuniverse · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)。
 
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->

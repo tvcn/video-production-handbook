@@ -137,6 +137,13 @@ source_kind: sourced
 
 <ul><li>移动硬盘加密，云盘按项目分级授权。</li><li>聊天里没有直接转发原片，只用受控链接。</li><li>废片和备份与正片执行同一套隐私规则。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-opening-of-the-new-nitrate-film-preservation-centre" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-640.webp 640w, /assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-opening-of-the-new-nitrate-film-preservation-centre-960.webp" alt="素材安全：客户隐私与泄露 相关场景与器材的图库示意照片（非本页实测）" width="960" height="654" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：素材安全：客户隐私与泄露。 <span class="media-credit">摄影：Library and Archives/Bibliothèque et Archives Canada from Canada · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [拍不演戏的人：别让他演，给他一件事做](https://story.tvcn.org/article/directing-nonactors/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
 
@@ -145,8 +152,8 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「项目数据先分级，再谈加密」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「项目数据先分级，再谈加密」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

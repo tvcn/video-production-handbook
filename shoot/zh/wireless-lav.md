@@ -135,12 +135,19 @@ sources:
 <ul><li>先看衣服材质，再决定麦的位置</li><li>领口硬就把麦放到下方一掌</li><li>毛衣用毛发罩，避免直接贴皮肤</li><li>丝绸不要贴皮肤，会滑也会磨</li><li>胶带先贴衣服，再贴皮肤</li><li>留一个缓冲折，别把线绷直</li><li>让演员坐下试一次</li><li>让演员转身试一次</li><li>让演员抱臂试一次</li><li>发射器开录，相机和手机各留一条</li></ul><p>领夹麦最贵的不是设备，是演员已经演完、你才发现那条音轨全是摩擦声。收工前把三条音轨各听十秒，把不能用的那条写在场记单上，别等后期才发现。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-newton-stabilized-camera-head-on-a-technocrane" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-640.webp 640w, /assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-960.webp 960w, /assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-960.webp" alt="无线领夹：藏麦与备份 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：无线领夹：藏麦与备份。 <span class="media-credit">摄影：Testosterossa · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [1895：把电影史变成可执行的制作检查](https://context.tvcn.org/article/1895/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [双系统录音：合板不靠猜](https://shoot.tvcn.org/article/dual-system-sound/)。
 
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「无线麦先扫频率，再谈距离」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「无线麦先扫频率，再谈距离」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

@@ -117,9 +117,9 @@ source_kind: sourced
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S148] [Film Independent：Film Independent](https://www.filmindependent.org/)。官方入口登记于 2026-12-16。用于核对核对独立电影人项目与资源入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

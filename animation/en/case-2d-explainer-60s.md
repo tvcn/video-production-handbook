@@ -88,6 +88,13 @@ Conditions: 60 seconds, 4 sections, 24fps, 8 layers max. Recalc: 4 sections x 15
 | Observed result | Film runs 60 seconds in four 15-second sections, 1440 frames total |
 | Failure condition | Symptom: Arrow points at the wrong prop; Cause: Keyframes are off by 3 frames; Fix: Shift the arrow in-point 3 frames later and recheck. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-5-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-5-960.webp" alt="Licensed stock context photo related to Case breakdown: 8-layer structure of a 60-second 2D explainer animation (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 8-layer structure of a 60-second 2D explainer animation. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

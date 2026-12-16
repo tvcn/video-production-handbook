@@ -123,13 +123,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“两条线各写一个倒计时：A 还剩十分钟，B 还剩三分钟”；记下一个时间码和一处差异，再决定是否保留。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-cinelab-mixing-theater" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cinelab-mixing-theater-640.webp 640w, /assets/media/derived/photo-post-cinelab-mixing-theater-960.webp 960w, /assets/media/derived/photo-post-cinelab-mixing-theater-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cinelab-mixing-theater-960.webp" alt="平行剪辑：两条线什么时候交叉 相关场景与器材的图库示意照片（非本页实测）" width="960" height="413" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：平行剪辑：两条线什么时候交叉。 <span class="media-credit">摄影：Dirrtyjerm · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)，下游读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
 
 ## 参考与延伸阅读
 
-- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「平行剪辑靠“共同问题”，不靠来回切」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「平行剪辑靠“共同问题”，不靠来回切」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 <!-- SOURCES_END -->
 

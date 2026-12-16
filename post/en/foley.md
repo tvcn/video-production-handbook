@@ -146,12 +146,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Record room tone first</li><li>Footsteps split into sole, surface, cadence</li><li>Record cloth separately</li><li>Watch the picture while recording</li><li>Match the action start</li><li>Solo before mixing</li></ul><p>Foley is not a library; it is the weight a body leaves when the actor is no longer there. Land the foot first, then make it sound good. The foot lands first.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-640.webp 640w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp 960w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp" alt="Licensed stock context photo related to Foley: Steps, Cloth, Doors (not a test of this page)" width="960" height="419" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Foley: Steps, Cloth, Doors. <span class="media-credit">Photo: File:Panasonic HDD and DVD video recorder DMR-EH56.jpg: Pittigrilli derivative work: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Music Editing: Let the Music Follow the Action](https://post.tvcn.org/en/article/music-editing/) sideways.
 
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->
 

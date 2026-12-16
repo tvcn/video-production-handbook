@@ -166,12 +166,19 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-main-video-camera-microphone" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-640.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-960.webp 960w, /assets/media/derived/photo-main-video-camera-microphone-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-960.webp" alt="短剧案例：三天的钩子与代价 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：短剧案例：三天的钩子与代价。 <span class="media-credit">摄影：Panelxf · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S105] [BAFTA：BAFTA 官网](https://www.bafta.org/)。官方入口登记于 2026-12-16。用于核对核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213174135/https://www.bafta.org/)
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -139,6 +139,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Vows recorded complete</li><li>Ring exchange covered</li><li>Parents' reactions captured</li><li>Camera not blocking the aisle</li><li>One lav per partner</li><li>Independent recorder at the front</li><li>One quiet moment found</li><li>That moment has action and relationship</li><li>Preparation under one third</li><li>Music never covers vows</li></ul><p>A wedding film does not prove how much you covered; it proves you saw how two people care for each other.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-bbc-radio-outside-broadcasts-4979728292" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-640.webp 640w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-960.webp 960w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-960.webp" alt="Licensed stock context photo related to Wedding Film Structure: Ceremony Before Style (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wedding Film Structure: Ceremony Before Style. <span class="media-credit">Photo: Amanda Slater from Coventry, West Midlands, UK · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Wedding Case: Vows Cannot Be Reshot](https://tvcn.org/en/article/case-wedding/) upstream, [Title Design: Readable Before Cool](https://post.tvcn.org/en/article/title-design/) downstream and [Wedding Template: Opening, Ceremony, Blessing](https://formats.tvcn.org/en/article/wedding-template/) sideways.
 
@@ -161,7 +168,7 @@ AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be gener
 
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use the actions of the day, not dress still lifes" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use the actions of the day, not dress still lifes" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

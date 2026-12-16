@@ -116,13 +116,20 @@ source_kind: sourced
 
 <ul><li>每个段落一行，问题与反例不合并。</li><li>画面写谁在说、说到哪一句，不写「干货」。</li><li>声音写两人收音与停顿，含独立备份。</li><li>通过线可判断，例如「这段单独截出能听懂」。</li><li>需要两位嘉宾同时在场的行先录。</li><li>收工前表、单元素材与收音备份一起归档。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-studio-fonologia-musicale-rai" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-640.webp 640w, /assets/media/derived/photo-formats-studio-fonologia-musicale-rai-960.webp 960w, /assets/media/derived/photo-formats-studio-fonologia-musicale-rai-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-fonologia-musicale-rai-960.webp" alt="直播播客模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：直播播客模板：一张表拍完。 <span class="media-credit">摄影：pensierarte · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [直播推流](https://tvcn.org/article/tool-card-live-kit/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
 
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「填表示例：先填最难的」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「表格：五列加通过线」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「填表示例：先填最难的」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

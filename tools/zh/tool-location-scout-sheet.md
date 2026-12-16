@@ -87,6 +87,13 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 30 分钟内完成 6 项检查 |
 | 失效条件 | 症状：手机噪声读数差别大；原因：只读了 1 秒；修复：连续读 30 秒取平均值再记。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-640.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp 960w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp" alt="勘景记录工具：1 个场地 6 项 30 分钟查完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：勘景记录工具：1 个场地 6 项 30 分钟查完。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

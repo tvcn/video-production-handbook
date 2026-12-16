@@ -149,6 +149,13 @@ Experience page. An AI-assisted desk review of the page Handheld Brace: Three Co
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-field-production-lighting-and-camera-rig-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-640.webp 640w, /assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-960.webp 960w, /assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-field-production-lighting-and-camera-rig-2-960.webp" alt="Licensed stock context photo related to Handheld Brace: Three Contact Points (not a test of this page)" width="960" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Handheld Brace: Three Contact Points. <span class="media-credit">Photo: Tessa Bury · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.
 

@@ -189,11 +189,19 @@ verified: 2026-11-22
 Blender 文档用于核对关键帧、插值和曲线术语；Britannica 用于核对动画技术与历史的背景。它们不提供本文物体的真实重量，也不证明构造时间表已经通过观众测试。逐段用途见下方来源与方法说明。
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-still-shot-cystic-artery" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-still-shot-cystic-artery-960.webp" alt="动画的时间感：两张原画之间，决定重量 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：动画的时间感：两张原画之间，决定重量。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对动画作为逐帧制作技术的背景和概念；不支撑本文的重量判断、停顿帧数或任何物理参数。
-- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对关键帧、插值、曲线和时间线术语；不把软件默认曲线当作材质模型，也不证明本文构造动作的审美结果。
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对动画作为逐帧制作技术的背景和概念；不支撑本文的重量判断、停顿帧数或任何物理参数。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S62] [Blender 官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对关键帧、插值、曲线和时间线术语；不把软件默认曲线当作材质模型，也不证明本文构造动作的审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 
 方法说明：本文的时间表与验收顺序是 TVCN 的可复用构造演练，未统计客户项目、观众人数或测试次数。所有位移用于展示帧间隔与局部速度的关系，实际动作必须按镜头条件重算。
 <!-- SOURCES_END -->

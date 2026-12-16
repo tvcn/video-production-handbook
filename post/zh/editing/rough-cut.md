@@ -144,6 +144,13 @@ verified: 2026-11-28
 <p>同集群可先读<a href="https://post.tvcn.org/article/fine-cut/">细剪：把粗剪的毛边修掉</a>建立精修判断，再回到本页处理结构。</p>
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-640.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp 960w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)。
 

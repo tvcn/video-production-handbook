@@ -87,6 +87,13 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 | 观测结果 | 对白、音效、音乐 3 条音轨独立存在 |
 | 失效条件 | 症状：对白有齿音；原因：高频过亮；修复：加 1 个轻度齿音处理再听。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-640.webp 640w, /assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-960.webp 960w, /assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-960.webp" alt="声音交付检查工具：3 条音轨与 3 个指标 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音交付检查工具：3 条音轨与 3 个指标。 <span class="media-credit">摄影：Katie Chan · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

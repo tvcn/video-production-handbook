@@ -133,12 +133,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Clap three times while the recorder runs.". Record two numbers: what you need and what the gear actually gives.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-640.webp 640w, /assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-960.webp 960w, /assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-960.webp" alt="Licensed stock context photo related to Dual-System Sync: Clap and Timecode (not a test of this page)" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dual-System Sync: Clap and Timecode. <span class="media-credit">Photo: John Winder · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) downstream and [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) sideways.
 
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 <!-- SOURCES_END -->
 

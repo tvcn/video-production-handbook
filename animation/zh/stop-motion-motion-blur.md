@@ -123,13 +123,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一段快速横摇的定格素材。动作：逐帧决定模糊，让方向沿运动方向、长度匹配速度。通过信号：模糊方向与摇镜一致，主体仍可辨。失败现象：全画面统一加模糊，看起来像起雾。下一步：删掉统一模糊，按每帧速度重加方向模糊。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-origami-animation-designed-on-apple-mac-pro-rendered" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-640.webp 640w, /assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-960.webp 960w, /assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered-960.webp" alt="定格运动模糊：拍两遍 相关场景与器材的图库示意照片（非本页实测）" width="960" height="497" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：定格运动模糊：拍两遍。 <span class="media-credit">摄影：Intel Free Press · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [定格动画：一张一张拍](https://animation.tvcn.org/article/stop-motion/)。
 
 ## 参考与延伸阅读
 
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格的运动模糊要“每帧决定”」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格的运动模糊要“每帧决定”」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 <!-- SOURCES_END -->
 

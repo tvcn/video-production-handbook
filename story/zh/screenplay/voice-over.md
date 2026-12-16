@@ -158,11 +158,19 @@ sources:
 > 意图分工：本页负责旁白的信息差、视角和录音版本；同集群先读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/) 建立人物目标，再回到本页。
 
 <!-- INTENT_SCOPE -->
+
+
+
+<figure class="article-photo" data-media-id="photo-story-students-from-christ-university-acting-for-a-short-t" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-640.webp 640w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-960.webp 960w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-960.webp" alt="旁白：别替观众总结 相关场景与器材的图库示意照片（非本页实测）" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：旁白：别替观众总结。 <span class="media-credit">摄影：Subhashish Panigrahi · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [卢米埃尔：火车进站吓到观众](https://context.tvcn.org/article/lumiere/)，下游读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)，横向读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S42] [Khan Academy / Pixar：Pixar in a Box 叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于核对视觉叙事、角色和故事语境，作为判断画面能否承担信息的背景；它不是旁白写作规范，不验证本文例句、时长或录音效果。
+- [S42] [Khan Academy / Pixar：Pixar in a Box 叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于核对视觉叙事、角色和故事语境，作为判断画面能否承担信息的背景；它不是旁白写作规范，不验证本文例句、时长或录音效果。 · 无公开快照（2026-12-16 查询）
 - 经验边界：本文给出可复用的删改与录音流程，没有声称客户案例、演员试音、观众研究或实验室测试。示例结果均为预期验收信号，须用实际剧本、画面、演员和目标设备重测。
 <!-- SOURCES_END -->

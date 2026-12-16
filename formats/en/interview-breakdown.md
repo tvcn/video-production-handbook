@@ -156,13 +156,20 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 Experience page. An AI-assisted desk review of the page Interview Breakdown: Make a Person Land in Three Minutes checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 3 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-640.webp 640w, /assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp" alt="Licensed stock context photo related to Interview Breakdown: Make a Person Land in Three Minutes (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Breakdown: Make a Person Land in Three Minutes. <span class="media-credit">Photo: Paulo Guereta from São Paulo · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S94] [NPR: NPR Training](https://training.npr.org/). Official entry registered on 2026-12-16. Checks Checks audio storytelling and interview practice; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S87] [Criterion Collection: Criterion Essays](https://www.criterion.com/). Official entry registered on 2026-12-16. Checks Checks film history and restoration notes; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S99] [PremiumBeat: PremiumBeat Blog](https://www.premiumbeat.com/blog/). Official entry registered on 2026-12-16. Checks Checks editing and music licensing practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
+- [S94] [NPR: NPR Training](https://training.npr.org/). Official entry registered on 2026-12-16. Checks Checks audio storytelling and interview practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20250505171844/https://training.npr.org/)
+- [S98] [StudioBinder: StudioBinder Blog](https://www.studiobinder.com/blog/). Official entry registered on 2026-12-16. Checks Checks storyboard, continuity and production terms; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S87] [Criterion Collection: Criterion Essays](https://www.criterion.com/). Official entry registered on 2026-12-16. Checks Checks film history and restoration notes; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214010249/https://www.criterion.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

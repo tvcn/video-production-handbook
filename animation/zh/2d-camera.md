@@ -132,13 +132,20 @@ source_kind: sourced
 
 <p><strong>10 分钟练习：</strong>条件：三层图层做 2 秒推近，前景树叶、人物、背景墙。动作：A 版移动摄影机推近，B 版直接放大图层。通过信号：A 版三层以不同速度移动，边缘始终清晰。失败现象：B 版放大后边缘发软，看不出纵深。下一步：删掉 B 版，按 A 版重做 2 秒。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-ever-glory-publishing-booth-information-desk-and-exi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-640.webp 640w, /assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-960.webp 960w, /assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-ever-glory-publishing-booth-information-desk-and-exi-960.webp" alt="二维运镜：pan 与 multiplane 相关场景与器材的图库示意照片（非本页实测）" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：二维运镜：pan 与 multiplane。 <span class="media-credit">摄影：玄史生 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)，横向读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)。
 
 ## 参考与延伸阅读
 
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「2D 摄影机是“舞台”，不是 3D 场景」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「2D 摄影机不是“放大”，是分层视差」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「2D 摄影机是“舞台”，不是 3D 场景」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「2D 摄影机不是“放大”，是分层视差」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

@@ -87,6 +87,13 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 | 观测结果 | 30 秒语音逐句检查 6 处停顿并记录 |
 | 失效条件 | 症状：把口音当合成证据；原因：带方言的停顿被误判；修复：只看 3 个线索并补求证。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-640.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp 960w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp" alt="合成声音识别：3 个线索与 1 次求证 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：合成声音识别：3 个线索与 1 次求证。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

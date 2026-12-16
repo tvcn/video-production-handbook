@@ -142,6 +142,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>Projection resolution is identified as DCI 2K or 4K.</li><li>P3 gamut and key validity are recorded.</li><li>One new digital failure point is named, such as key or compression.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-bangladesh-film-archive-theatre-lobby-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-640.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-960.webp 960w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-960.webp" alt="Licensed stock context photo related to Digital Cinema: Film Left the Projector (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Digital Cinema: Film Left the Projector. <span class="media-credit">Photo: Tausheef Hassan Auntu · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-the-film-museum-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-film-museum-4-640.webp 640w, /assets/media/derived/photo-context-the-film-museum-4-960.webp 960w, /assets/media/derived/photo-context-the-film-museum-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-film-museum-4-960.webp" alt="Licensed stock context photo related to Digital Cinema: Film Left the Projector (not a test of this page)" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Digital Cinema: Film Left the Projector. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) downstream and [Montage: Shots Learned to Mean](https://context.tvcn.org/en/article/montage/) sideways.
 
@@ -149,6 +163,6 @@ Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/ar
 
 ## References and further reading
 
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 <!-- SOURCES_END -->
 

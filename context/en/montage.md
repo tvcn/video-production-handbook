@@ -149,6 +149,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>Each shot's duration and direction are logged, not just the total count.</li><li>A pair of opposing directions is identified and causality explained.</li><li>Analysis focuses on edit organization, not just violence.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-library-of-tibetan-works-and-archives" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-library-of-tibetan-works-and-archives-640.webp 640w, /assets/media/derived/photo-context-library-of-tibetan-works-and-archives-960.webp 960w, /assets/media/derived/photo-context-library-of-tibetan-works-and-archives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-library-of-tibetan-works-and-archives-960.webp" alt="Licensed stock context photo related to Montage: Shots Learned to Mean (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Montage: Shots Learned to Mean. <span class="media-credit">Photo: Bernard Gagnon · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-library-and-archives-canada-building-in-october-2026" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-library-and-archives-canada-building-in-october-2026-640.webp 640w, /assets/media/derived/photo-context-library-and-archives-canada-building-in-october-2026-960.webp 960w, /assets/media/derived/photo-context-library-and-archives-canada-building-in-october-2026-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-library-and-archives-canada-building-in-october-2026-960.webp" alt="Licensed stock context photo related to Montage: Shots Learned to Mean (not a test of this page)" width="960" height="541" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Montage: Shots Learned to Mean. <span class="media-credit">Photo: HighlandFacts · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [Digital Cinema: Film Left the Projector](https://context.tvcn.org/en/article/digital-cinema/) sideways.
 
@@ -156,8 +170,8 @@ Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/a
 
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Montage is not fast cutting; it is a third meaning born between two shots" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Montage is not fast cutting; it is a third meaning born between two shots" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 <!-- SOURCES_END -->
 

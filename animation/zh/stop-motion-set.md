@@ -134,13 +134,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一个 1:6 的纸模布景。动作：先确认摄影机、灯和手都能进去，再放大到正式布景。通过信号：手能伸进去调整人偶而不碰动布景。失败现象：比例错了，怎么打光都假。下一步：拆掉正式布景，回纸模重定比例再做。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-nickelodeon-animation-studio-olive-burbank" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-640.webp 640w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp 960w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp" alt="定格布景：尺度与透视线 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：定格布景：尺度与透视线。 <span class="media-credit">摄影：Junkyardsparkle · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [表演指导：排练、给笔记、尺度](https://story.tvcn.org/article/deep-performance-direction/)，下游读 [动画软件：2D、3D、定格](https://tools.tvcn.org/article/animation-software/)，横向读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)。
 
 ## 参考与延伸阅读
 
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格场景：先定比例，再定光」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「布景先保“手能进去”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格场景：先定比例，再定光」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「布景先保“手能进去”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 <!-- SOURCES_END -->
 

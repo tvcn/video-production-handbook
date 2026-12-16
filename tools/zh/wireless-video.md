@@ -144,12 +144,19 @@ source_kind: sourced
 
 本页为经验型内容。编辑部用 AI 辅助对《无线图传：延迟与干扰》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 27 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-boat-crane-near-savudrija" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-boat-crane-near-savudrija-640.webp 640w, /assets/media/derived/photo-tools-boat-crane-near-savudrija-960.webp 960w, /assets/media/derived/photo-tools-boat-crane-near-savudrija-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-boat-crane-near-savudrija-960.webp" alt="无线图传：延迟与干扰 相关场景与器材的图库示意照片（非本页实测）" width="960" height="635" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：无线图传：延迟与干扰。 <span class="media-credit">摄影：This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.li... · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S138] [Teradek：Teradek 支持](https://teradek.com/pages/support)。官方入口登记于 2026-12-16。用于核对核对无线图传与延迟说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S145] [Accsoon：Accsoon 支持](https://accsoon.com/support/)。官方入口登记于 2026-12-16。用于核对核对无线图传与手机监看设置；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S138] [Teradek：Teradek 支持](https://teradek.com/)。官方入口登记于 2026-12-16。用于核对核对无线图传与延迟说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S145] [Accsoon：Accsoon 支持](https://accsoon.com/)。官方入口登记于 2026-12-16。用于核对核对无线图传与手机监看设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20230925033918/https://accsoon.com/support/)
+- [S118] [美国联邦通信委员会：无线麦克风](https://www.fcc.gov/wireless-microphones)。官方入口登记于 2026-12-16。用于核对核对无线音频频谱与发射功率规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

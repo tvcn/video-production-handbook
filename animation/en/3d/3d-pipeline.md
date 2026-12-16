@@ -220,13 +220,21 @@ Final decision: mark SH014 v004 deliverable only after rig, action, lighting tes
 Carry the shot record into production with the animatic and retrospective. Read [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/article/animatic-pipeline/) when voice, timing or shot changes come first, [Animation Case: From Board to Final](https://animation.tvcn.org/article/animation-case/) to trace a shot from boards to final, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) to constrain character, event and change.
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-animation-filming-machine-desk-top-2023-09-14" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-640.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp 960w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp" alt="Licensed stock context photo related to The 3D Pipeline: Blockout to Render (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The 3D Pipeline: Blockout to Render. <span class="media-credit">Photo: Asanagi · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 To see why the pipeline is split into these gates, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result.
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks output module, render queue, image sequences and downstream output checks. It does not support rig, animation or lighting judgements and does not replace target-path testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the five gates, handoffs and record fields are a reusable TVCN constructed exercise. No client-project or render count is claimed. Frame counts come from arithmetic; settings and filenames are examples. Record actual versions, dependencies, problems and retests for each project.
 <!-- SOURCES_END -->

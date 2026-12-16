@@ -134,12 +134,19 @@ source_kind: sourced
 <ul><li>十秒内给时间地点人物</li><li>有一个可验证细节</li><li>一手素材优先</li><li>二手画面标来源</li><li>截图保留发布时间</li><li>至少两个独立信源</li><li>匿名信源说明原因</li><li>事实与判断分开</li><li>没有煽情音乐代判</li><li>发布前有更正入口</li></ul><p>新闻现场不是比谁拍得狠，是比谁敢把自己能核实的东西放到最前面。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-640.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-960.webp 960w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01-960.webp" alt="新闻结构：先给现场，再给核实 相关场景与器材的图库示意照片（非本页实测）" width="960" height="644" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：新闻结构：先给现场，再给核实。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)。
 
 ## 参考与延伸阅读
 
-- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「现场、核实、影响，一段回答一个问题」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「现场、核实、影响，一段回答一个问题」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

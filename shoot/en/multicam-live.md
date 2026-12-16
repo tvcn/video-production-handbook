@@ -113,13 +113,27 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Every camera has one role, and at least one holds the wide.</li><li>All cameras share frame rate, shutter, and white balance.</li><li>Timecode or clap sync is proven in rehearsal.</li><li>Program and ISO record separately, with two cards or recorders.</li><li>Tally, return, and comms are rehearsed at least once.</li><li>Failure plan names people and replacement cables.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-hugo-jaeggi-film-crew-bw" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-640.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp 960w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Multicam and Live: Lock Timecode, Return, and Recording First. <span class="media-credit">Photo: Jérôme Depierre · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-640.webp 640w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp 960w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="960" height="573" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Multicam and Live: Lock Timecode, Return, and Recording First. <span class="media-credit">Photo: Mblegacy · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) downstream and [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) sideways.
 
 ## References and further reading
 
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when multicam is worth it" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Signal chain: draw the interfaces before the frames" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode and sync: put three cameras on one timeline" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when multicam is worth it" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Signal chain: draw the interfaces before the frames" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode and sync: put three cameras on one timeline" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

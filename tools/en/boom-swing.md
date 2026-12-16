@@ -25,6 +25,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.calculator.budget-calculator, tools.producing.budget-contingency, shoot.sound.boom-operator]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S23
 - S35
 ---
+<!-- DEEP_DIVE_START -->
 <p>The operator must know where the actor goes next: watch rehearsal, listen for cues, track feet. Keep the tip 40–60 cm above and ahead, out of the shadow; move around outside frame, never across the head.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -104,6 +107,14 @@ Conditions: Follow the chest
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Closer is not better.", with "Track the boom head to the chest." as the first action and "The boom follows the chest, not the mouth." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Track the boom head to the chest.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The boom follows the chest, not the mouth.</li><li><strong>2.</strong> Distance stays between forty and sixty centimeters.</li><li><strong>3.</strong> On a turn, the boom head stays out of frame.</li></ul>
@@ -114,12 +125,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Track the boom head to the chest.". Record two numbers: what you need and what the gear actually gives.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-640.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp 960w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp" alt="Licensed stock context photo related to Boom Swing: Follow the Chest (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Boom Swing: Follow the Chest. <span class="media-credit">Photo: Sarah K Joyce · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Boom Operator: Follow the Action, Not the Line](https://shoot.tvcn.org/en/article/boom-operator/) downstream and [Follow Focus Practice: Mark, Watch, Breathe](https://tools.tvcn.org/en/article/follow-focus-practice/) sideways.
 
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The boom follows action without crossing frame" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The boom follows action without crossing frame" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

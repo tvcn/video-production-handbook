@@ -88,6 +88,13 @@ Conditions: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 
 | Observed result | Seven days follow 2/2/2/1 with daily notes |
 | Failure condition | Symptom: Release lacks a date; Cause: Date field left blank; Fix: Fill the date and re-sign. |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-boite-film-8-mm-kodak-verso" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-640.webp 640w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp 960w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp" alt="Licensed stock context photo related to 7-day compliance path for a campus media project (not a test of this page)" width="960" height="671" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 7-day compliance path for a campus media project. <span class="media-credit">Photo: Lionel Allorge · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

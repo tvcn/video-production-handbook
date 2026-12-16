@@ -88,6 +88,13 @@ Conditions: four people, 12 duties, three each. Recalc: 4 x 3 = 12 duties; one o
 | Observed result | All 12 duties listed covering key parts of six scenes |
 | Failure condition | Symptom: Signature cell blank; Cause: Someone absent before call; Fix: Close signatures before roll and reassign open duties. |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-640.webp 640w, /assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-960.webp 960w, /assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-960.webp" alt="Licensed stock context photo related to Small-crew role check tool: 4 people, 3 duties each for one day (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Small-crew role check tool: 4 people, 3 duties each for one day. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

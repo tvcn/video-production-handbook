@@ -125,12 +125,19 @@ source_kind: sourced
 <h2>边界：灯不是越亮越好</h2>
 <p>亮度过高会压掉环境层次，也会让被摄者眯眼。先让脸有方向，再用功率匹配光圈和距离；能小功率解决的问题，不要用大功率压。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-portes-affiches-lumineux-leds-lille-03" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-640.webp 640w, /assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-960.webp 960w, /assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-portes-affiches-lumineux-leds-lille-03-960.webp" alt="购买灯光套装：先买柔，再买亮 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买灯光套装：先买柔，再买亮。 <span class="media-credit">摄影：Lamiot · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [跨境制作发票与税务：合同、发票、代扣代缴](https://context.tvcn.org/article/invoice-tax-cross-border/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [先买镜头：焦段、光圈与呼吸](https://tools.tvcn.org/article/buy-lens-first/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：灯光中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：灯光中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

@@ -145,13 +145,20 @@ iPhone 之后，相机不再是一个目的地，而是说话的一部分。计�
 - 能解释“照片是证据”为什么从一开始就不稳。
 - 知道手机改变的不只是器材，还有发布速度。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-camera-and-film" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-camera-and-film-640.webp 640w, /assets/media/derived/photo-context-camera-and-film-960.webp 960w, /assets/media/derived/photo-context-camera-and-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-camera-and-film-960.webp" alt="从银版到手机：摄影的五次转身 相关场景与器材的图库示意照片（非本页实测）" width="960" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：从银版到手机：摄影的五次转身。 <span class="media-credit">摄影：Sidheeq · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [只有手机](https://tvcn.org/article/method-phone-only/)，下游读 [手持：让呼吸进画面](https://shoot.tvcn.org/article/handheld/)，横向读 [1839：摄影第一次变成可复制的图像](https://context.tvcn.org/article/1839/)。
 
 ## 参考与延伸阅读
 
-- [S07] [美国国会图书馆：银版摄影资料](https://www.loc.gov/pictures/collection/dag/background.html) — 2026-11-26 访问。用于核对「1839：先让人相信照片」一节的术语/方法/规则（国会图书馆银版摄影史料，不是拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S08] [大都会博物馆：达盖尔与摄影发明](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — 2026-11-26 访问。用于核对「1888：相机从工作室走到街上」一节的术语/方法/规则（大都会博物馆摄影史资料，不是当代参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「1925：小相机跟着人走」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S07] [美国国会图书馆：银版摄影资料](https://www.loc.gov/pictures/collection/dag/background.html) — 2026-11-26 访问。用于核对「1839：先让人相信照片」一节的术语/方法/规则（国会图书馆银版摄影史料，不是拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250808144835/https://www.loc.gov/pictures/collection/dag/background.html)
+- [S08] [大都会博物馆：达盖尔与摄影发明](https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm) — 2026-11-26 访问。用于核对「1888：相机从工作室走到街上」一节的术语/方法/规则（大都会博物馆摄影史资料，不是当代参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250221213129/https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm)
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「1925：小相机跟着人走」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
 <!-- SOURCES_END -->
 

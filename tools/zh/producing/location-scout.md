@@ -144,12 +144,19 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
 - 短时录音不能代表全天噪声，预报不能代表现场天气；最终以拍摄日实测和场地方要求为准。
 - 本页不提供法律意见，不替代许可、保险或应急预案；所有项目、金额、时长和结果均为教学设定。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-camera-long-life-battery-52276161454" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-640.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp 960w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp" alt="勘景：把六项开工条件变成证据 相关场景与器材的图库示意照片（非本页实测）" width="960" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：勘景：把六项开工条件变成证据。 <span class="media-credit">摄影：Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S139] [Sound Devices：Sound Devices 支持](https://www.sounddevices.com/support/)。官方入口登记于 2026-12-16。用于核对核对录音机、时码与输入设置；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

@@ -165,11 +165,19 @@ This method applies to narration that can be revised against a stable picture. L
 > Intent split: this page covers voice-over information gaps, perspective and recording versions. Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) first for the character's objective, then return here.
 
 <!-- INTENT_SCOPE -->
+
+
+
+<figure class="article-photo" data-media-id="photo-story-students-from-christ-university-acting-for-a-short-t" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-640.webp 640w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-960.webp 960w, /assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-from-christ-university-acting-for-a-short-t-960.webp" alt="Licensed stock context photo related to Voice-Over: Do Not Summarize What the Picture Already Says (not a test of this page)" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Voice-Over: Do Not Summarize What the Picture Already Says. <span class="media-credit">Photo: Subhashish Panigrahi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
 
 ## Sources / Experience note
 
-- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect.
+- [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect. · No public snapshot (checked 2026-12-16)
 - Experience boundary: this page offers a reusable revision and recording process. It claims no client case, actor audition, audience study or laboratory test. Every example result is an expected acceptance signal. Retest with the actual script, picture, performer and target device.
 <!-- SOURCES_END -->

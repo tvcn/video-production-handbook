@@ -139,6 +139,20 @@ source_kind: sourced
 
 <ul><li>换人说话时有说话人标签。</li><li>至少三个关键音效用方括号写出。</li><li>语速不超过每秒 9 字，语气有文字标注。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-640.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-960.webp 960w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-01-960.webp" alt="无障碍字幕：让听不见的人也跟上 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：无障碍字幕：让听不见的人也跟上。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil-640.webp 640w, /assets/media/derived/photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil-960.webp 960w, /assets/media/derived/photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil-960.webp" alt="无障碍字幕：让听不见的人也跟上 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：无障碍字幕：让听不见的人也跟上。 <span class="media-credit">摄影：Alexkom000 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [听障字幕：不只写对白](https://post.tvcn.org/article/sdh/)，横向读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)。
 
@@ -147,7 +161,7 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「字幕先保“能读”，再谈好看」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S39] [W3C：WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WCAG 无障碍标准，不是平台审核清单）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「字幕先保“能读”，再谈好看」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+- [S39] [W3C：WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WCAG 无障碍标准，不是平台审核清单）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230119/https://www.w3.org/WAI/standards-guidelines/wcag/)
 <!-- SOURCES_END -->
 

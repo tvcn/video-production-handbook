@@ -123,13 +123,27 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“让人脸曝光略高于中灰，用波形确认”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-640.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-960.webp 960w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-960.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Log 素材：拍的时候想后期。 <span class="media-credit">摄影：Bernd Schwabe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-wilfredlucasonset" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-wilfredlucasonset-640.webp 640w, /assets/media/derived/photo-shoot-wilfredlucasonset-960.webp 960w, /assets/media/derived/photo-shoot-wilfredlucasonset-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-wilfredlucasonset-960.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="960" height="766" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Log 素材：拍的时候想后期。 <span class="media-credit">摄影：Unknown authorUnknown author · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [节奏不是快，是观众什么时候想听下一句](https://post.tvcn.org/article/edit-pacing/)，横向读 [波形图：看曝光，不靠感觉](https://shoot.tvcn.org/article/waveform/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「Log 先保高光，再保中间调」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「Log 先保高光，再保中间调」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

@@ -112,13 +112,20 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Every source has a named input transform.</li><li>Working, display, and delivery spaces are written separately.</li><li>One creative LUT sits on the correct node.</li><li>Monitor is calibrated; grey ramp and color chart pass.</li><li>References are marked light or color.</li><li>Handoff includes LUTs, node tree, and limits.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-lrt-broadcast-museum" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-640.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-960.webp 960w, /assets/media/derived/photo-post-lrt-broadcast-museum-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-960.webp" alt="Licensed stock context photo related to Color Management: Put the LUT in the Right Place (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Color Management: Put the LUT in the Right Place. <span class="media-credit">Photo: Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) downstream and [LUT: A Starting Point, Not a Finish](https://post.tvcn.org/en/article/lut/) sideways.
 
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Separate the four spaces" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Where the LUT goes: three nodes, no stacking" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Handoff: deliver LUT, node tree, and references together" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Separate the four spaces" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210132759/https://acescentral.com/)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Where the LUT goes: three nodes, no stacking" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Handoff: deliver LUT, node tree, and references together" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 <!-- SOURCES_END -->
 

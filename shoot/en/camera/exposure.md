@@ -181,11 +181,25 @@ The template includes the viewing chain, three metering points, scene settings, 
 
 <!-- INTENT_SCOPE -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-960.webp" alt="Licensed stock context photo related to The Exposure Triangle: Protect the Highlights First (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Exposure Triangle: Protect the Highlights First. <span class="media-credit">Photo: IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-960.webp" alt="Licensed stock context photo related to The Exposure Triangle: Protect the Highlights First (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Exposure Triangle: Protect the Highlights First. <span class="media-credit">Photo: IgorCalzone1 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [False Color: Find the Clip at a Glance](https://shoot.tvcn.org/en/article/false-color/) sideways.
 
 ## References and further reading
 
-- [S53] [Sony: FX6 product specifications](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Reviewed 2026-11-28. Used to check public body controls, built-in ND and sensitivity specifications. Follow the supplied manual for firmware-specific menu paths. The page does not verify the assumed meter values, project threshold, noise behavior or arithmetic example on this page.
+- [S53] [Sony: FX6 product specifications](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Reviewed 2026-11-28. Used to check public body controls, built-in ND and sensitivity specifications. Follow the supplied manual for firmware-specific menu paths. The page does not verify the assumed meter values, project threshold, noise behavior or arithmetic example on this page. · No public snapshot (checked 2026-12-16)
 - Parameter boundary: the scene parameter table contains starting recipes, not manufacturer recommendations or TVCN measurements. Retest with the actual lens, lights, recording mode and target viewing chain.
 <!-- SOURCES_END -->

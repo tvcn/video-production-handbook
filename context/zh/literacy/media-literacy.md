@@ -149,12 +149,19 @@ source_kind: sourced
 - 教学例子为虚构；TVCN 未用真实案件验证十个以上账号的传播模型。
 - 最终采用以项目编辑规范、可复核证据和第二人审批为准；法律、医疗与安全指控需专业复核。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-music-studio-music-studio-sound-edited-2020-taken-on" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-640.webp 640w, /assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-960.webp 960w, /assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-960.webp" alt="媒介素养：一条视频的五个问题 相关场景与器材的图库示意照片（非本页实测）" width="960" height="581" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：媒介素养：一条视频的五个问题。 <span class="media-credit">摄影：Mic JohnsonLP · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [媒介素养](https://tvcn.org/article/path-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
 
 ## 参考与延伸阅读
 
-- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”中区分来源、信息与批判性提问的素养框架；它不证明本页任何具体视频、账号或事件的真实性，也不要求本页固定的八步流程。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对“怎么做”第 6–8 步对准确性、语境和编辑复核的强调；该准则不提供本页的情绪时间点记法，也不替代具体平台的社区规则。
-- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于核对“决策表”和“验收清单”对独立、准确与不带偏见的判断原则；它不能为某个来源的真实性背书，不能保证按表操作就得到完整事实，也不替代具体事件核查。
+- [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”中区分来源、信息与批判性提问的素养框架；它不证明本页任何具体视频、账号或事件的真实性，也不要求本页固定的八步流程。 · [存档快照](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 尝试访问时抓取失败，沿用 2026-11-26 来源登记，不声称当天完成复核。用于核对“怎么做”第 6–8 步对准确性、语境和编辑复核的强调；该准则不提供本页的情绪时间点记法，也不替代具体平台的社区规则。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [路透社：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于核对“决策表”和“验收清单”对独立、准确与不带偏见的判断原则；它不能为某个来源的真实性背书，不能保证按表操作就得到完整事实，也不替代具体事件核查。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 <!-- SOURCES_END -->

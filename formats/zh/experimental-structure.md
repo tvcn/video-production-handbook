@@ -144,12 +144,26 @@ source_kind: sourced
 <ul><li>规则能用一句话说清</li><li>规则简单可重复</li><li>整片只破一次规则</li><li>破的时候声音或剪辑改变</li><li>不靠特效堆</li><li>声音承担结构</li><li>不是从头铺满音乐</li><li>时长一到五分钟</li><li>结尾有停止理由</li><li>可以没有故事但有结束</li></ul><p>实验影像的自由不在“想拍什么拍什么”，在“定一条规则，然后敢只破一次”。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-lighting-designer-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-lighting-designer-6-640.webp 640w, /assets/media/derived/photo-formats-lighting-designer-6-960.webp 960w, /assets/media/derived/photo-formats-lighting-designer-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-lighting-designer-6-960.webp" alt="实验影像结构：规则先于效果 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：实验影像结构：规则先于效果。 <span class="media-credit">摄影：Christopher Snape · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-960.webp" alt="实验影像结构：规则先于效果 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：实验影像结构：规则先于效果。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [实验影像案例：一条规则，三次重复](https://tvcn.org/article/case-experimental/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)。
 
 ## 参考与延伸阅读
 
-- [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「实验可以怪，但必须有一条可追踪的规则」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对「实验影像模板：一条规则，重复三次，再打破一次」一节的术语/方法/规则（奥斯卡档案与修复资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「实验可以怪，但必须有一条可追踪的规则」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
+- [S44] [奥斯卡电影档案馆](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对「实验影像模板：一条规则，重复三次，再打破一次」一节的术语/方法/规则（奥斯卡档案与修复资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 <!-- SOURCES_END -->
 

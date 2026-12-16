@@ -136,13 +136,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: one character layer with a shadow and one background layer. Action: align line and colour, move the shadow from the character layer to the background. Pass signal: blacks match across layers and the seam shows no colour jump. Failure: the shadow stays on the character layer and one action change forces a full redraw. Next: grade each layer separately and re-check the black level.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-corona-virus-fa" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-fa-960.webp" alt="Licensed stock context photo related to 2D Compositing: Separate Background, Character, Light (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 2D Compositing: Separate Background, Character, Light. <span class="media-credit">Photo: File:3D medical animation corona virus.jpg: https://www.scientificanimations.com derivative work: 4nn1l2 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Opening Is Too Slow](https://tvcn.org/en/article/method-story-slow/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [2D Camera: Pan and Multiplane](https://animation.tvcn.org/en/article/2d-camera/) sideways.
 
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing aligns line and color first" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing: fix edges, then color, then light" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing aligns line and color first" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing: fix edges, then color, then light" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

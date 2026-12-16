@@ -145,6 +145,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-dj-rupture-lecture-demo-in-chattanooga" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-640.webp 640w, /assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-960.webp 960w, /assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-960.webp" alt="开机曝光检查：波形、斑马、假色 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：开机曝光检查：波形、斑马、假色。 <span class="media-credit">摄影：Michael Miller · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [Log 与曝光：波形、假色、ND](https://shoot.tvcn.org/article/deep-log-exposure/)，横向读 [稳定器调平：开机前五分钟](https://tools.tvcn.org/article/gimbal-balance/)。
 

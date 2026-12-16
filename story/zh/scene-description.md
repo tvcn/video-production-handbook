@@ -137,12 +137,19 @@ sources:
 <ul><li>每段只写一个动作</li><li>没有心理形容词</li><li>没有“气氛”这类空词</li><li>每个动作镜头拍得到</li><li>道具第一次出现就有用</li><li>空间关系写清楚</li><li>光线和声音能看见或听见</li><li>动作之间留空行</li><li>人名第一次出现写全</li><li>读一遍，演员知道手放哪</li></ul><p>场景描述不是散文，是给镜头和演员的施工图。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-640.webp 640w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-960.webp 960w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-960.webp" alt="场景描述：只写镜头拍得到的 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [改稿：先删解释，再补动作](https://story.tvcn.org/article/rewrite-pass/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「只写摄影机能看到和听到的」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「只写摄影机能看到和听到的」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

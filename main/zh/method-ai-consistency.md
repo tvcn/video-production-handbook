@@ -148,11 +148,18 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 > 意图分工：本页只解决角色、场景、道具、光线和镜头的参考锁定与回归检查。先在 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断工具链是否可追溯，再回本页处理单镜与连续镜头的一致性。
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-17" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-17-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-17-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-17-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-17-960.webp" alt="AI 角色与镜头一致性 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 角色与镜头一致性。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

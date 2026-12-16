@@ -131,12 +131,19 @@ Failure contrast: if exposure breaks when the LUT is off in step 5, the LUT repl
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio-640.webp 640w, /assets/media/derived/photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio-960.webp 960w, /assets/media/derived/photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio-960.webp" alt="Licensed stock context photo related to Colour pipeline: management, primary, LUT (not a test of this page)" width="960" height="776" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Colour pipeline: management, primary, LUT. <span class="media-credit">Photo: Kevin Payravi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [The 3D Pipeline: Blockout to Render](https://animation.tvcn.org/en/article/3d-pipeline/) downstream and [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) sideways.
 
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210132759/https://acescentral.com/)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
 <!-- SOURCES_END -->

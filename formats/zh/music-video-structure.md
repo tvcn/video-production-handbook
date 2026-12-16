@@ -135,12 +135,19 @@ source_kind: sourced
 <ul><li>歌被拆成明确段落</li><li>每段只有一个情绪任务</li><li>有一个记忆点</li><li>三个视觉母题</li><li>副歌抬升同一母题</li><li>主歌和副歌景别不同</li><li>桥段允许安静</li><li>表演逐句对口型</li><li>插入镜头能独立成立</li><li>不逐句图解歌词</li></ul><p>MV 的记忆点不是最贵的镜头，是副歌响起时观众会想起的那个动作。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-640.webp 640w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-960.webp 960w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-960.webp" alt="MV 结构：歌是时间轴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：MV 结构：歌是时间轴。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [MV 模板：主歌、副歌、记忆点](https://formats.tvcn.org/article/music-video-template/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

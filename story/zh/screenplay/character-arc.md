@@ -147,11 +147,19 @@ known_failures: "已知限制：没有观众理解数据；并非所有人物都
 
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责同一压力下的选择变化、代价和首尾状态；同集群先读 <a href="https://story.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立人物欲望与全片赌注，再回到本页设计三次选择。对白潜台词、儿童表演与构图分别到对应页面。</p></section>
+
+
+
+<figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-640.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp 960w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp" alt="人物弧光：不是变好，是选择变了 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：人物弧光：不是变好，是选择变了。 <span class="media-credit">摄影：玄史生 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [剪辑操控：删掉哪一句改变了意思](https://context.tvcn.org/article/edit-manipulation/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [三幕片的骨架：把人物往墙上逼](https://story.tvcn.org/article/three-act/)。
 
 ## 参考与经验说明
 
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的“默认反应—旧收益—失败回退—最终付账”是原创教学检查顺序，不是外部研究结论；未声称项目数量或观众数据，示例只展示可观察因果。
 <!-- SOURCES_END -->

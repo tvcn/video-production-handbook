@@ -189,6 +189,14 @@ source_kind: sourced
 </ul>
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-28" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-28-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-28-960.webp" alt="Licensed stock context photo related to Animation QC: from shot to asset (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation QC: from shot to asset. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 For the upstream view, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/); compare [From Blockout to Animatic](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways; then read [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream.
 

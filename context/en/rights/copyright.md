@@ -231,13 +231,27 @@ Download the [copyright and related-rights release checklist](../../../assets/te
 - The example project, dates and licence states are hypothetical, not a client case, real permission or platform detection.
 - Final acceptance rests on applicable law, written permission, project contract, target platform policy and evidence. Platform acceptance is only one input.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-102" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-102-640.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-102-960.webp 960w, /assets/media/derived/photo-context-cinema-museum-london-object-102-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-102-960.webp" alt="Licensed stock context photo related to Rights Check: Put Territory, Dates and Evidence into the Release Decision (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rights Check: Put Territory, Dates and Evidence into the Release Decision. <span class="media-credit">Photo: Edwardx · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-huntley-film-archive-at-old-king-street-farm-geograp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-640.webp 640w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-960.webp 960w, /assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-huntley-film-archive-at-old-king-street-farm-geograp-960.webp" alt="Licensed stock context photo related to Rights Check: Put Territory, Dates and Evidence into the Release Decision (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rights Check: Put Territory, Dates and Evidence into the Release Decision. <span class="media-credit">Photo: Roger Davies · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) downstream and [Archive Ethics: Restoration, Alteration, Credit](https://context.tvcn.org/en/article/deep-archive-ethics/) sideways.
 
 ## Sources / Experience note
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-28. Used for general concepts of protected subject matter, economic rights and moral rights. It is not Chinese statute and does not decide the example's exception.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for personal-data processing, sensitive data, notice and consent. Effective 1 November 2021; it is not a content copyright licence.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for likeness, privacy, contract and location-related rights. Effective 1 January 2021; specific disputes still depend on facts.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-28. Used for general concepts of protected subject matter, economic rights and moral rights. It is not Chinese statute and does not decide the example's exception. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for personal-data processing, sensitive data, notice and consent. Effective 1 November 2021; it is not a content copyright licence. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Registry access date 2026-11-26; workflow reviewed 2026-11-28. Used for likeness, privacy, contract and location-related rights. Effective 1 January 2021; specific disputes still depend on facts. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - The audit sequence, tables and 45-second example are production working models, not legal advice or a TVCN client retrospective. No real permission, client, complaint or detection data is claimed.
 <!-- SOURCES_END -->

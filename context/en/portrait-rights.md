@@ -135,13 +135,20 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Likeness media/territory/term are written.</li><li>Location is signed by owner/manager.</li><li>Minor has written guardian consent.</li><li>AI synthesis is separately cleared.</li><li>Paid media/recut are separately ticked.</li><li>Release archived in project legal folder.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-archives-library-information-center-alic-at-archives" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-640.webp 640w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-960.webp 960w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-960.webp" alt="Licensed stock context photo related to Likeness, Location, and Minors: What a Release Must Say (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Likeness, Location, and Minors: What a Release Must Say. <span class="media-credit">Photo: National Archives and Records Administration. 4/1/1985 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
 
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four releases" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: collect before rolling" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four releases" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: collect before rolling" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

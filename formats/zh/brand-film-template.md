@@ -129,12 +129,26 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-nbc-color-camera-at-the-early-television-museum-june" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-640.webp 640w, /assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-960.webp 960w, /assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-960.webp" alt="品牌片模板：主张、证据、落点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：品牌片模板：主张、证据、落点。 <span class="media-credit">摄影：DogsRNice · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-640.webp 640w, /assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-960.webp 960w, /assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-960.webp" alt="品牌片模板：主张、证据、落点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="400" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：品牌片模板：主张、证据、落点。 <span class="media-credit">摄影：DiscoA340 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [相机怎么选：先看约束，不看品牌](https://tools.tvcn.org/article/camera-choice/)，横向读 [品牌片拉片：90 秒怎么建立世界](https://formats.tvcn.org/article/brand-film-breakdown/)。
 
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「可套用的 45 秒分段表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「可套用的 45 秒分段表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

@@ -199,12 +199,20 @@ Final decision: proceed to final paint and output only when all five closures re
 Carry the mouth chart into production with performance principles, action timing and shot purpose. Read [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/article/animation-principles/) when choosing the principles a line should emphasise, [Timing in Animation: The Weight Lives Between Two Keys](https://animation.tvcn.org/article/animation-timing/) when shaping weight between poses, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when dialogue must serve one message and one change.
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-corona-virus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-960.webp" alt="Licensed stock context photo related to Lip Sync: Close on Consonants, Open on Vowels (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Lip Sync: Close on Consonants, Open on Vowels. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing, layer and audio-preview terminology. Software features are not phoneme-mapping or performance-aesthetic standards.
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, deformation, animation and image-sequence concepts. It does not prove this line's sync result or represent speech-recognition capability.
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, audio preview and downstream output. It does not support this article's closure frames, expression offsets or language judgements.
+- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing, layer and audio-preview terminology. Software features are not phoneme-mapping or performance-aesthetic standards. · No public snapshot (checked 2026-12-16)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, deformation, animation and image-sequence concepts. It does not prove this line's sync result or represent speech-recognition capability. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, audio preview and downstream output. It does not support this article's closure frames, expression offsets or language judgements. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the four mouth groups, sound-event chart and expression offsets are a reusable TVCN constructed exercise. No client-line, performer-count or recognition-accuracy claim is made. Frame numbers explain the sequence; actual projects require locked sound and native-language review.
 <!-- SOURCES_END -->

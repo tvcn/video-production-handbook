@@ -240,9 +240,9 @@ related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.musi
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S98] [StudioBinder：StudioBinder 影视制作博客](https://www.studiobinder.com/blog/)。官方入口登记于 2026-12-16。用于核对核对分镜、场记与制片流程术语；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209072949/https://www.studiobinder.com/blog/)
+- [S101] [BFI：BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy)。官方入口登记于 2026-12-16。用于核对核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S102] [Filmmaker Magazine：Filmmaker Magazine](https://filmmakermagazine.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作与发行公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213123238/https://filmmakermagazine.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

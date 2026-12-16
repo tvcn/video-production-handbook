@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：任何 1 条准备发布的视频都要在 10 分钟内完成 12 项版权与授权自检，每项留 1 条可打开的链接、截图或签字页，再决定能否发布。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,14 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 - 症状：签字页没有日期；原因：重签时漏填；修复：补日期后再归档。
 - 症状：版本号对不上；原因：修改后未更新清单；修复：把清单版本号与成片文件名统一。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“发布前版权与授权自检表第 5 项场地授权缺证据”，优先动作是“场地许可只有口头同意”，验证时看“补签字页或换已许可场地再发布”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“症状：证据链接打不开；原因：截图过期或需要登录；修复：补存带日期的本地截图。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“12 项分 4 组且每项都有证据类型与核对日期”作为第一项，配合“把 12 项分成人、地、声音、素材 4 组，每组 3 项，逐项打开证据检查是否在有效期内。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 12 项分 4 组且每项都有证据类型与核对日期
 - [ ] 肖像、监事、未成年人、群演 4 项逐一有签字或说明
@@ -86,6 +97,13 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 | 设备与环境 | 把 12 项分成人、地、声音、素材 4 组 |
 | 观测结果 | 12 项分 4 组且每项都有证据类型与核对日期 |
 | 失效条件 | 症状：证据链接打不开；原因：截图过期或需要登录；修复：补存带日期的本地截图。 |
+
+
+
+<figure class="article-photo" data-media-id="photo-context-film-shipping-and-receiving-department-at-lubinville" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-shipping-and-receiving-department-at-lubinville-640.webp 640w, /assets/media/derived/photo-context-film-shipping-and-receiving-department-at-lubinville-960.webp 960w, /assets/media/derived/photo-context-film-shipping-and-receiving-department-at-lubinville-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-shipping-and-receiving-department-at-lubinville-960.webp" alt="发布前版权与授权自检表：12 项逐条过 相关场景与器材的图库示意照片（非本页实测）" width="960" height="731" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：发布前版权与授权自检表：12 项逐条过。 <span class="media-credit">摄影：Unidentified photographer for either Motography or employee of the Lubin Manufacturing Company, 1911 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。

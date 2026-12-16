@@ -159,13 +159,20 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 
 本页为经验型内容。编辑部用 AI 辅助对《码率体积计算器：先定平均码率，再排容量》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-640.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-960.webp 960w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-960.webp" alt="码率体积计算器：先定平均码率，再排容量 相关场景与器材的图库示意照片（非本页实测）" width="960" height="727" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：码率体积计算器：先定平均码率，再排容量。 <span class="media-credit">摄影：FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S107] [FFmpeg：FFmpeg 文档](https://ffmpeg.org/documentation.html)。官方入口登记于 2026-12-16。用于核对核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S140] [Tentacle Sync：Tentacle Sync 支持](https://tentaclesync.com/support)。官方入口登记于 2026-12-16。用于核对核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S107] [FFmpeg：FFmpeg 文档](https://ffmpeg.org/documentation.html)。官方入口登记于 2026-12-16。用于核对核对转码、封装与命令行参数；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S128] [LEE Filters：LEE Filters](https://www.leefilters.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜与照明色纸资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
+- [S140] [Tentacle Sync：Tentacle Sync 支持](https://tentaclesync.com/)。官方入口登记于 2026-12-16。用于核对核对时码同步与蓝牙设置说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260211130518/https://tentaclesync.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

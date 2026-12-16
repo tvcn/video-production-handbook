@@ -159,6 +159,13 @@ Experience page. An AI-assisted desk review of the page Shotgun Mic: Point It, G
 | Observed result | One take of the same line at one, two and three meters |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-lightingconsole-innovator600" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lightingconsole-innovator600-640.webp 640w, /assets/media/derived/photo-tools-lightingconsole-innovator600-960.webp 960w, /assets/media/derived/photo-tools-lightingconsole-innovator600-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lightingconsole-innovator600-960.webp" alt="Licensed stock context photo related to Shotgun Mic: Point It, Get Close (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shotgun Mic: Point It, Get Close. <span class="media-credit">Photo: Atropos235 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
 

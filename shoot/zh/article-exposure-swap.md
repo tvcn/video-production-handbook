@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：在室内 1/50 秒、ISO 100 曝光正常时，想把快门提到 1/100 秒减少运动模糊，需要算出 ISO 应调到多少并确认画面亮度不变。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,14 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 - 症状：噪点太多；原因：连换 2 档 ISO；修复：改补 1 盏灯或降 1 档快门。
 - 症状：直方图看不准；原因：用了自动曝光；修复：改手动曝光锁定后再拍对照。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“曝光换算中快门改 1/100 后画面变暗”，优先动作是“ISO 仍留在 100”，验证时看“把 ISO 翻倍到 200 补 1 档”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“基准曝光为 1/50 秒、ISO 100、光圈固定”作为第一项，配合“先拍 1 张 1/50 秒、ISO 100 的基准图，确认亮度正常、直方图不过曝。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 基准曝光为 1/50 秒、ISO 100、光圈固定
 - [ ] 快门 1/50→1/100 说明为 1 档减光
@@ -86,6 +97,20 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 | 设备与环境 | 先拍 1 张 1/50 秒、ISO 100 的基准图 |
 | 观测结果 | 基准曝光为 1/50 秒、ISO 100、光圈固定 |
 | 失效条件 | 症状：两要素同时改导致过亮；原因：又调了光圈；修复：锁定光圈，只留快门与 ISO 互换。 |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-640.webp 640w, /assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-960.webp 960w, /assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor-960.webp" alt="曝光换算：ISO 翻倍等于 1 档快门怎么换 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：曝光换算：ISO 翻倍等于 1 档快门怎么换。 <span class="media-credit">摄影：U.S. Air Force photo by Airman 1st Class Gretchen McCarty · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-640.webp 640w, /assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-960.webp 960w, /assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643-960.webp" alt="曝光换算：ISO 翻倍等于 1 档快门怎么换 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：曝光换算：ISO 翻倍等于 1 档快门怎么换。 <span class="media-credit">摄影：Bill Boaden · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。

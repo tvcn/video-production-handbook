@@ -127,13 +127,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a one-second walk cycle. Action: match the first and last frames, then add a small hand change on the second loop. Pass signal: three loops play without a seam jump and the second loop shows a readable variation. Failure: mismatched end frames cause a jump each loop and an exact repeat gets boring in three seconds. Next: align the end frames first, then layer in the small variation.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-kmos-tv-studio-sedalia-missouri" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-640.webp 640w, /assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-960.webp 960w, /assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kmos-tv-studio-sedalia-missouri-960.webp" alt="Licensed stock context photo related to Loop Cycle: Match the First and Last Frame (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Loop Cycle: Match the First and Last Frame. <span class="media-credit">Photo: KOMUnews · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [How to Get the First Client](https://tvcn.org/en/article/method-first-client/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Run Cycle: Feet and Center of Gravity](https://animation.tvcn.org/en/article/run-cycle/) sideways.
 
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Loops live or die at the seam" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Loops live or die at the seam" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

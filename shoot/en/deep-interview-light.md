@@ -131,11 +131,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Direction → ratio → fill → background.</strong> Direction gives the face dimension; ratio separates the person from the wall; fill keeps shadow detail; background keeps attention on the subject. Do them in order and do not start by buying a lamp.</p><p>Change one variable at a time and review ten seconds. Direction first, then ratio, then fill. Change three at once and the review cannot tell which one worked. The goal is not a beautiful frame; it is a subject who keeps talking.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-640.webp 640w, /assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-960.webp 960w, /assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-960.webp" alt="Licensed stock context photo related to Interview Lighting: Window, Single Lamp, Mixed Light (not a test of this page)" width="960" height="686" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Lighting: Window, Single Lamp, Mixed Light. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3220-edit" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-640.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-960.webp 960w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-960.webp" alt="Licensed stock context photo related to Interview Lighting: Window, Single Lamp, Mixed Light (not a test of this page)" width="960" height="677" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Lighting: Window, Single Lamp, Mixed Light. <span class="media-credit">Photo: Christoph Braun · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Hard Light: The Shadow Is the Shape](https://shoot.tvcn.org/en/article/hard-light/) sideways.
 
 ## Further reading
 
-- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 <!-- SOURCES_END -->

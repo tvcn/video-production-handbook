@@ -157,13 +157,20 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-640.webp 640w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-960.webp 960w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-960.webp" alt="Licensed stock context photo related to Storage Calculator: Separate GB Before Scheduling Cards (not a test of this page)" width="960" height="699" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Storage Calculator: Separate GB Before Scheduling Cards. <span class="media-credit">Photo: Matson Collection · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S126] [Rosco: Rosco](https://www.rosco.com/). Official entry registered on 2026-12-16. Checks Checks colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S135] [Panasonic: Lumix Support](https://www.panasonic.com/global/consumer/lumix/support.html). Official entry registered on 2026-12-16. Checks Checks camera manuals and recording specs; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S128] [LEE Filters: LEE Filters](https://www.leefilters.com/). Official entry registered on 2026-12-16. Checks Checks photographic and lighting filter data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206133608/https://www.leefilters.com/)
+- [S126] [Rosco: Rosco](https://www.rosco.com/). Official entry registered on 2026-12-16. Checks Checks colour-temperature and lighting gel data; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20120506085914/http://rosco.com:80/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

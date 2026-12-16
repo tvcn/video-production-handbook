@@ -122,11 +122,19 @@ sources:
 ### 可复用模型
 <p><strong>层级 → 路径 → 时间 → 停顿。</strong> 层级决定观众先看什么；路径决定运动是否可信；时间决定动作多快；停顿决定信息是否被读完。四层都定好，再谈风格；风格是第四层之后的事。</p><p>做一套 5 页的动效规范：主色、辅色、线宽、圆角、三种缓动、两种停顿。下一张图直接套规范，不重新调；规范越简单，系统越稳。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-the-last-of-us-part-ii-motion-capture-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-640.webp 640w, /assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-960.webp 960w, /assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-the-last-of-us-part-ii-motion-capture-1-960.webp" alt="动效系统：从一条线到一套语法 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：动效系统：从一条线到一套语法。 <span class="media-credit">摄影：Sam White · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [7 天第一条片](https://tvcn.org/article/first-film/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)。
 
 ## 参考与延伸阅读
 
-- [S59] [Adobe：After Effects 用户指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S59] [Adobe：After Effects 用户指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->

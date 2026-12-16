@@ -151,6 +151,13 @@ Experience page. An AI-assisted desk review of the page Slider: Start and Stop Q
 | Observed result | Cup test: ease in, travel evenly, ease out with no spill and no shake |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-aphrodisias-theatre-stage-edge-057" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-640.webp 640w, /assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-960.webp 960w, /assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-aphrodisias-theatre-stage-edge-057-960.webp" alt="Licensed stock context photo related to Slider: Start and Stop Quietly (not a test of this page)" width="960" height="649" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Slider: Start and Stop Quietly. <span class="media-credit">Photo: Dosseman · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 

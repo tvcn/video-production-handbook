@@ -126,12 +126,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“每 20 到 30 秒留一个空，不要盖对白”；记下一个时间码和一处差异，再决定是否保留。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-brian-tetsuro-ivie-and-christian-schultz" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-640.webp 640w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-960.webp 960w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-960.webp" alt="口述影像：把画面说给人听 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：口述影像：把画面说给人听。 <span class="media-credit">摄影：Moments in Between · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [影像史](https://tvcn.org/article/path-history/)，下游读 [实验影像结构：规则先于效果](https://formats.tvcn.org/article/experimental-structure/)，横向读 [多语言字幕：别一行塞两种语言](https://post.tvcn.org/article/multilingual-subtitles/)。
 
 ## 参考与延伸阅读
 
-- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「描述“看不见但必须知道”的信息」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「口述影像：先说“谁在哪”，再说“发生了什么”」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「描述“看不见但必须知道”的信息」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「口述影像：先说“谁在哪”，再说“发生了什么”」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 <!-- SOURCES_END -->
 

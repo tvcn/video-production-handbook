@@ -127,12 +127,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-2012-blackmagic-cinema-camera-back-2013-cp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-640.webp 640w, /assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-960.webp 960w, /assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp-960.webp" alt="代理生成：剪辑不卡 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：代理生成：剪辑不卡。 <span class="media-credit">摄影：Morio · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [代理流程：先能剪，再谈画质](https://post.tvcn.org/article/proxy-workflow/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
 
 ## 参考与延伸阅读
 
-- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「代理要保留原名、时间码和卷名」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「代理规格：能剪、能回套、不丢原片」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「代理要保留原名、时间码和卷名」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
+- [S60] [Apple：Final Cut Pro 官方指南](https://support.apple.com/guide/final-cut-pro/welcome/mac) — 2026-11-26 访问。用于核对「代理规格：能剪、能回套、不丢原片」一节的术语/方法/规则（Final Cut Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261013053118/https://support.apple.com/guide/final-cut-pro/welcome/mac)
 <!-- SOURCES_END -->
 

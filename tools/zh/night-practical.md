@@ -134,12 +134,19 @@ sources:
 <p><strong>实用光 → 基准 → 补光 → 分离。</strong> 先找现场的光，再定曝光基准，再补脸/动作，最后分离轮廓。四步按顺序，不要先架大灯。</p><p>每场夜戏拍一张“光位图”：实用光在哪、人物在哪、补光在哪、背景分离在哪。图比记忆可靠，换机位时不会丢方向。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-filming-at-the-caff-florian-venice-231397094" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-640.webp 640w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-960.webp 960w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-960.webp" alt="夜景实用光：曝光平衡 相关场景与器材的图库示意照片（非本页实测）" width="960" height="751" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：夜景实用光：曝光平衡。 <span class="media-credit">摄影：KlipschFan · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [偏色诊断与相邻镜头匹配](https://tvcn.org/article/method-color-cast/)，下游读 [夜景内景：一盏 practical 怎么撑](https://shoot.tvcn.org/article/night-interior/)，横向读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)。
 
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「夜景先保高光，再提暗部」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「夜景先保高光，再提暗部」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

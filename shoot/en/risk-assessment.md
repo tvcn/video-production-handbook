@@ -128,12 +128,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Fill four boxes: who can be hurt, what". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-2002-path" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2002-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2002-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2002-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2002-path-960.webp" alt="Licensed stock context photo related to Risk Assessment: Fill One Page Before You Roll (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Risk Assessment: Fill One Page Before You Roll. <span class="media-credit">Photo: 2003 LN6 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) downstream and [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) sideways.
 
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Name the item that would stop the shoot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Name the item that would stop the shoot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

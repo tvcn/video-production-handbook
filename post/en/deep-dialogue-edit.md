@@ -128,11 +128,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Information → reaction → breath → overlap.</strong> First make sure each line gives new information, then that the listener reacts, then decide where breath sits, and only then allow interruption. The order cannot reverse: designing overlap first hides information; adding music first hides reaction.</p><p>After the rough cut, watch with sound off: if the faces alone tell who has the upper hand, the cut works. If you need the lines to know, go back and shoot or find reactions.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-640.webp 640w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-960.webp 960w, /assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1-960.webp" alt="Licensed stock context photo related to Dialogue Editing: Let the Pause Speak (not a test of this page)" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue Editing: Let the Pause Speak. <span class="media-credit">Photo: Department of Labor. 1913 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-photo-three-female-technicians-at-editing-tables-wor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-640.webp 640w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-960.webp 960w, /assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-three-female-technicians-at-editing-tables-wor-960.webp" alt="Licensed stock context photo related to Dialogue Editing: Let the Pause Speak (not a test of this page)" width="960" height="721" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue Editing: Let the Pause Speak. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Blocking: Let the Body Tell the Story](https://shoot.tvcn.org/en/article/blocking/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
 
 ## Further reading
 
-- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20250821095308/https://helpx.adobe.com/premiere-pro/user-guide.html)
 <!-- SOURCES_END -->

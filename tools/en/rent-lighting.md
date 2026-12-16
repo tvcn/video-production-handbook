@@ -27,6 +27,8 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.tutorial.restore-test, tools.tutorial.room-tone-record, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S23
 - S32
 ---
+<!-- DEEP_DIVE_START -->
 <p>Draw the positions: key, fill, rim, background. For each, decide size, color temperature and diffusion. Rent by position, not "more is better."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -103,6 +106,14 @@ Worked example: renting 2 lights at 300 yuan per day for 4 days costs 2400 yuan;
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "More lamps is not better light.", with "List lights, softboxes, stands, sandbags, cables, and gels." as the first action and "The list covers lights, softboxes, stands, sandbags, cables, and gels." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "List lights, softboxes, stands, sandbags, cables, and gels.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The list covers lights, softboxes, stands, sandbags, cables, and gels.</li><li><strong>2.</strong> Every unit was powered up and tested for color temperature and output.</li><li><strong>3.</strong> Condition and accessories are videoed and checked before return.</li></ul>
@@ -113,12 +124,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "List lights, softboxes, stands, sandbags, cables, and gels.". Record two numbers: what you need and what the gear actually gives.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-evolutionsideview" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-evolutionsideview-640.webp 640w, /assets/media/derived/photo-tools-evolutionsideview-960.webp 960w, /assets/media/derived/photo-tools-evolutionsideview-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-evolutionsideview-960.webp" alt="Licensed stock context photo related to Renting Lighting: List and Damage (not a test of this page)" width="960" height="477" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Renting Lighting: List and Damage. <span class="media-credit">Photo: Stephen Brett · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by lighting roles, not lamp count" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by lighting roles, not lamp count" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

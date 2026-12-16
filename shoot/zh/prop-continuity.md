@@ -24,6 +24,8 @@ authors:
 - TVCN 拍摄组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.lighting.ratio, shoot.safety.risk-assessment, post.color.color]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S23
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>每个场景开拍前拍一张道具全景，记录位置、数量、状态：杯子里的水、烟灰、纸张、伤口。换镜头前对照照片复位；不要凭演员或场记的记忆。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -98,8 +101,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“连续性不是洁癖。观众不会数杯子里的水”，优先动作是“开机前拍桌面、手部和服装，记下杯柄朝向。”，验证时看“杯柄、衣领和桌面物件在前后镜头里朝向一致。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“开机前拍桌面、手部和服装，记下杯柄朝向。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 杯柄、衣领和桌面物件在前后镜头里朝向一致。</li><li><strong>2.</strong> 每场都有开机前和收工后的对比照。</li><li><strong>3.</strong> 发现穿帮后有复位或插入镜头，不是假装没看见。</li></ul>
 
 <ul><li>杯柄、衣领和桌面物件在前后镜头里朝向一致。</li><li>每场都有开机前和收工后的对比照。</li><li>发现穿帮后有复位或插入镜头，不是假装没看见。</li></ul>
@@ -108,12 +118,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“开机前拍桌面、手部和服装，记下杯柄朝向”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-1996-path" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1996-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-960.webp" alt="道具连贯：杯子放在哪 相关场景与器材的图库示意照片（非本页实测）" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：道具连贯：杯子放在哪。 <span class="media-credit">摄影：JasonHo1222 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)，下游读 [色彩管理：把 LUT 放在正确的位置](https://post.tvcn.org/article/color-management/)，横向读 [陈设：用道具说人物](https://shoot.tvcn.org/article/set-dressing/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「道具连续性靠“照片+表格”，不靠记忆」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「道具连续性靠“照片+表格”，不靠记忆」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

@@ -182,12 +182,20 @@ To see what problem this action solves in animation history, read [Animation His
 Public documentation checks keyframe, drawing, layer and output terminology; it does not prescribe how many drawings an action needs. Passage-level uses, access records and exclusions appear in the sources and method notes below.
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-640.webp 640w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-960.webp 960w, /assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro-960.webp" alt="Licensed stock context photo related to 2D Animation: Keyframes, Breakdowns, Loops (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 2D Animation: Keyframes, Breakdowns, Loops. <span class="media-credit">Photo: Kurt Kaiser · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D drawing, keyframe, timeline and layer terminology. It does not set key-pose counts, loop lengths or performance aesthetics; confirm menus in the locked project version.
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation and image-sequence concepts. It does not prove the artistic result of this frame chart or imply that all software shares one workflow.
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks digital keyframes, layer timing and downstream output checks. It does not support hand-drawn breakdown rules or the delay-frame values in this article.
+- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D drawing, keyframe, timeline and layer terminology. It does not set key-pose counts, loop lengths or performance aesthetics; confirm menus in the locked project version. · No public snapshot (checked 2026-12-16)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation and image-sequence concepts. It does not prove the artistic result of this frame chart or imply that all software shares one workflow. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks digital keyframes, layer timing and downstream output checks. It does not support hand-drawn breakdown rules or the delay-frame values in this article. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the five-pose workflow, layer delays and record fields are a reusable TVCN constructed exercise. No client-project or shoot count is claimed, and the example is not presented as a real shot. Recalculate frame numbers, coordinates and acceptance conditions for each project.
 <!-- SOURCES_END -->

@@ -147,6 +147,13 @@ Experience page. An AI-assisted desk review of the page Tripod: Load and Head ch
 | Observed result | The full rig weight is measured against the rating with 30% headroom |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-zeiss-batis-distagon-f2-8-18mm" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-640.webp 640w, /assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-960.webp 960w, /assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-960.webp" alt="Licensed stock context photo related to Tripod: Load and Head (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Tripod: Load and Head. <span class="media-credit">Photo: Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) upstream, [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
 

@@ -149,12 +149,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 <ul><li>前 10 秒有一个可重复的母题。</li><li>主歌给空间，不是每句换地点。</li><li>预副歌用景别/空间收窄。</li><li>第一次副歌有动作升级。</li><li>桥段有一个长镜头/静止。</li><li>最终副歌三个母题同框。</li><li>尾奏回到第一个母题，变一点。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-640.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp 960w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp" alt="MV 拉片：歌的结构怎么变成画面 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：MV 拉片：歌的结构怎么变成画面。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [MV 案例：三个母题撑一首歌](https://tvcn.org/article/case-music-video/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

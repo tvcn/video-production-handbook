@@ -144,13 +144,27 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Master covers the whole action</li><li>Every group has wide, medium, close, insert</li><li>At least two takes per angle</li><li>Reverse and reaction shots listed separately</li><li>Movement did not replace coverage</li><li>Check whether actors are blocked by foreground</li><li>Log actual takes per shot</li><li>Pick up missing inserts before wrap</li><li>Photograph the sheet and send it to edit</li><li>Confirm backup before formatting cards</li></ul><p>Coverage is not shooting more; it is shooting complete. The take the edit needs is often one angle you skipped.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-640.webp 640w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-960.webp 960w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-960.webp" alt="Licensed stock context photo related to Coverage: Do Not Shoot One Angle (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Coverage: Do Not Shoot One Angle. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-cog-wheel-on-a-huge-crane-claw-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-640.webp 640w, /assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-960.webp 960w, /assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-960.webp" alt="Licensed stock context photo related to Coverage: Do Not Shoot One Angle (not a test of this page)" width="960" height="614" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Coverage: Do Not Shoot One Angle. <span class="media-credit">Photo: W.carter · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Coverage gives the edit choices" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Coverage gives the edit choices" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

@@ -126,12 +126,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Take one filmable core from the real event:" and "Compress time to twenty-four hours and cut years". Cut every explanation and ask one person to retell what the character wants.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-interior-embassy-of-the-united-states-in-budapest-19" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-640.webp 640w, /assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-960.webp 960w, /assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-960.webp" alt="Licensed stock context photo related to Adaptation: From Real Event to Shootable Scene (not a test of this page)" width="960" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Adaptation: From Real Event to Shootable Scene. <span class="media-credit">Photo: FOTO:Fortepan — ID 105668: Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Cannot Write a Script](https://tvcn.org/en/article/method-no-script/) upstream, [Short drama: template, breakdown, script](https://formats.tvcn.org/en/article/deep-short-drama/) downstream and [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) sideways.
 
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Adaptation changes the medium, not reads the novel aloud" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Adaptation changes the medium, not reads the novel aloud" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

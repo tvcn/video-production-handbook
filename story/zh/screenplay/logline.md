@@ -141,6 +141,13 @@ verified: 2026-11-22
 - 一个没看过素材的人，听完能复述。
 - 这句话能直接想出至少 3 个画面。
 
+
+
+<figure class="article-photo" data-media-id="photo-story-screenwriting" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-640.webp 640w, /assets/media/derived/photo-story-screenwriting-960.webp 960w, /assets/media/derived/photo-story-screenwriting-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-960.webp" alt="一句话故事：谁想要什么，被什么挡住 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：一句话故事：谁想要什么，被什么挡住。 <span class="media-credit">摄影：Jgmz at English Wikipedia · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)。
 
@@ -149,7 +156,7 @@ verified: 2026-11-22
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「为什么先写这一句」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「三个零件」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「为什么先写这一句」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「三个零件」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

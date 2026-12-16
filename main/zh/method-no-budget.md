@@ -157,13 +157,20 @@ source_kind: sourced
 <ul><li>先删掉三样拍不起的东西</li><li>场景围绕现有空间写</li><li>只用一扇窗或一盏 practical</li><li>拍摄安排在光线稳定时段</li><li>会挡光和反光</li><li>白平衡和曝光手动锁定</li><li>声音用有线麦或贴近人物</li><li>用三个时间段区分空间</li><li>限制变成可见风格</li><li>省下的钱花在一个可见细节</li></ul><p>零预算不是没有条件，是把条件写进剧本，让片子从第一秒就承认自己是什么。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-640.webp 640w, /assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-960.webp 960w, /assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002-960.webp" alt="预算为零 相关场景与器材的图库示意照片（非本页实测）" width="960" height="743" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：预算为零。 <span class="media-credit">摄影：[w.] · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
 
 ## 参考与延伸阅读
 
-- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没钱时先换“规模”，不换“标准”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「零预算项目，先定“不能做什么”」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没钱时先换“规模”，不换“标准”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「零预算项目，先定“不能做什么”」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 <!-- SOURCES_END -->
 

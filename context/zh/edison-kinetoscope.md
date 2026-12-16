@@ -135,6 +135,20 @@ source_kind: sourced
 
 <ul><li>模型有窥孔，观看方式是一人一次。</li><li>片长控制在约 20 秒并循环。</li><li>能说清它与投影放映的差别：没有银幕和集体观众。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-640.webp 640w, /assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-960.webp 960w, /assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg-960.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：SunOfErat · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-maine-state-library-museum-and-archives-in-augusta-i" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-640.webp 640w, /assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-960.webp 960w, /assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-maine-state-library-museum-and-archives-in-augusta-i-960.webp" alt="爱迪生 Kinetoscope：一个人看的电影 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：爱迪生 Kinetoscope：一个人看的电影。 <span class="media-credit">摄影：Billy Hathorn · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)。
 
@@ -143,8 +157,8 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「不要误用」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 <!-- SOURCES_END -->
 

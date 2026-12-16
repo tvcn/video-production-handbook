@@ -122,12 +122,19 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-playhousetheatreinterior" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-playhousetheatreinterior-640.webp 640w, /assets/media/derived/photo-formats-playhousetheatreinterior-960.webp 960w, /assets/media/derived/photo-formats-playhousetheatreinterior-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-playhousetheatreinterior-960.webp" alt="新闻模板：现场、背景、影响 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：新闻模板：现场、背景、影响。 <span class="media-credit">摄影：Peripatetic · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)，横向读 [新闻结构：先给现场，再给核实](https://formats.tvcn.org/article/news-structure/)。
 
 ## 参考与延伸阅读
 
-- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

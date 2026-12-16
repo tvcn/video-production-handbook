@@ -155,12 +155,19 @@ Download and duplicate the [four-segment event coverage and backup record (Markd
 - Dual recording and two copies do not prevent accidental deletion, fire, permission errors or simultaneous operator mistakes; important projects still need an off-site copy and restore test.
 - Final acceptance uses actual exported files, the final agenda, name permissions and the target playback chain. This page provides no views, conversion or success-rate claims.
 
+
+
+<figure class="article-photo" data-media-id="photo-main-sony-bve-600-umatic-edit-controller-45807889494" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-640.webp 640w, /assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-960.webp 960w, /assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-45807889494-960.webp" alt="Licensed stock context photo related to Event case: four segments in one night (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Event case: four segments in one night. <span class="media-credit">Photo: Richard Ash · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/get-funding-support/film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S148] [Film Independent: Film Independent](https://www.filmindependent.org/). Official entry registered on 2026-12-16. Checks Checks independent filmmaker programmes and resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261211055119/https://www.filmindependent.org/)
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S101] [BFI: BFI Film Academy](https://www.bfi.org.uk/bfi-film-academy). Official entry registered on 2026-12-16. Checks Checks youth filmmaking programmes and pathways; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

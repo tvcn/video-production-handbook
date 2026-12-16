@@ -26,9 +26,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.video-assist, tools.tutorial.white-balance-gray, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>Body: shutter count, sensor dead pixels, card slots, ports, screw marks. Lens: fungus, haze, scratches, aperture blades, autofocus. Audio: battery corrosion and XLR locks. Test each in person.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -95,6 +98,14 @@ Worked example: a used camera with 2 years of use and 80000 shutter clicks; test
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Too far below market usually has a reason.", with "Check shutter count or hours and ask for repair history." as the first action and "Shutter count, hours, and repair history are known." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Check shutter count or hours and ask for repair history.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Record serial number, boot screen and test results before paying; do not rely on seller photos.</p>
@@ -129,6 +140,13 @@ Experience page. An AI-assisted desk review of the page Used Gear Check: Shutter
 | Equipment and setting | Check shutter count or hours and ask for repair  |
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-640.webp 640w, /assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-960.webp 960w, /assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-960.webp" alt="Licensed stock context photo related to Used Gear Check: Shutter, Mount, Sensor (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Used Gear Check: Shutter, Mount, Sensor. <span class="media-credit">Photo: Kamil Czaiński · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Buying Used Gear: Shutter, Sensor, and Service](https://tools.tvcn.org/en/article/buy-used-gear/) sideways.

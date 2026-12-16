@@ -180,6 +180,14 @@ source_kind: sourced
 </ul>
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11-960.webp" alt="Licensed stock context photo related to Interview Structure: The Question Matters More (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Structure: The Question Matters More. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Dialogue](https://story.tvcn.org/en/article/dialogue/) upstream, [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [Documentary Short](https://formats.tvcn.org/en/article/documentary/) sideways.
 

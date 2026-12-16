@@ -144,6 +144,13 @@ source_kind: experience
 | 观测结果 | 地面三个距离标记清晰 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-holo-camera-rig-nara-17475300" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-640.webp 640w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-960.webp 960w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475300-960.webp" alt="跟焦器：单手能跟 相关场景与器材的图库示意照片（非本页实测）" width="960" height="751" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：跟焦器：单手能跟。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [无线图传：延迟与干扰](https://tools.tvcn.org/article/wireless-video/)。
 

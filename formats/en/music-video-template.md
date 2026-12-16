@@ -128,12 +128,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-wset-tv-studios" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wset-tv-studios-640.webp 640w, /assets/media/derived/photo-formats-wset-tv-studios-960.webp 960w, /assets/media/derived/photo-formats-wset-tv-studios-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wset-tv-studios-960.webp" alt="Licensed stock context photo related to Music Video Template: Verse, Chorus, Memory (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Video Template: Verse, Chorus, Memory. <span class="media-credit">Photo: Nyttend · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Music Video Structure: The Song Is the Timeline](https://formats.tvcn.org/en/article/music-video-structure/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

@@ -93,12 +93,19 @@ source_kind: sourced
 <h2>决策表：按预算和用途直接选</h2>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>你的情况</th><th>选哪档</th><th>先别买/注意</th></tr></thead><tbody><tr><td>预算落在 1,000–3,000，用途需要5–7 寸、500 nit、HDMI</td><td>选入门档，按本页测试口径逐项验机</td><td>户外与校准有限</td></tr><tr><td>预算落在 3,000–8,000，用途需要7 寸、1000 nit、SDI、LUT</td><td>选主力档，按本页测试口径逐项验机</td><td>电池/遮光罩另算</td></tr><tr><td>预算落在 8,000–25,000，用途需要高亮、广色域、专业校准</td><td>选进阶档，按本页测试口径逐项验机</td><td>套件与供电</td></tr><tr><td>只拍一次或需求还不确定</td><td>先租或借，用本页检查表验机</td><td>不要为单次项目直接买进阶档</td></tr></tbody></table></div>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase-640.webp 640w, /assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase-960.webp 960w, /assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase-960.webp" alt="购买监视器：亮度、色域与延迟 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买监视器：亮度、色域与延迟。 <span class="media-credit">摄影：Deni Williams from São Paulo, Brasil / Brazil · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [AI 素材与商用权利核对](https://tvcn.org/article/method-ai-rights/)，下游读 [灯比记录：把亮度差测清楚，再决定怎么拍](https://shoot.tvcn.org/article/ratio/)，横向读 [购买无线领夹：距离、断点与延迟](https://tools.tvcn.org/article/buy-wireless-lav/)。
 
 ## 参考与延伸阅读
 
-- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（BT.2020 超高清参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261210132759/https://acescentral.com/)
+- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（BT.2020 超高清参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202192158/https://www.itu.int/rec/R-REC-BT.2020/en)
 <!-- SOURCES_END -->
 

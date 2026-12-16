@@ -125,12 +125,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给同一段 30 秒动作：进门、找东西、发现不对”和“两个人用同一机位、同一台词”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-recording-studio-sundarrajaa-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-640.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp 960w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp" alt="复试：用同一段动作对比 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：复试：用同一段动作对比。 <span class="media-credit">摄影：ஆதேஷ் · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

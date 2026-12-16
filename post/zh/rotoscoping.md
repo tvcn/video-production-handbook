@@ -140,6 +140,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-youth-conservation-corps-editing-videos-35797798654" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-640.webp 640w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-960.webp 960w, /assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-youth-conservation-corps-editing-videos-35797798654-960.webp" alt="遮罩：一笔一笔跟 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：遮罩：一笔一笔跟。 <span class="media-credit">摄影：Joshua Tree National Park · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场景发动机：欲望、障碍、转折](https://story.tvcn.org/article/deep-scene-engine/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)。
 

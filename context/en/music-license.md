@@ -129,13 +129,27 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Use, media, territory, term are written.</li><li>Composition and master cleared separately.</li><li>Platform library scope is confirmed.</li><li>Adaptation/paid/overseas checked separately.</li><li>Credit matches contract.</li><li>License archived with delivery.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-film-reel-le-gendarme-et-les-gendarmettes" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-640.webp 640w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp 960w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Licensing: Sync, Performance, and Platform Libraries. <span class="media-credit">Photo: FR · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-student-with-film-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-student-with-film-camera-640.webp 640w, /assets/media/derived/photo-context-student-with-film-camera-960.webp 960w, /assets/media/derived/photo-context-student-with-film-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-student-with-film-camera-960.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Licensing: Sync, Performance, and Platform Libraries. <span class="media-credit">Photo: AiClassEland at English Wikibooks · CC BY SA 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Performance direction: rehearsal, notes, scale](https://story.tvcn.org/en/article/deep-performance-direction/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) sideways.
 
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four rights" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: from track selection to archive" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four rights" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: from track selection to archive" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

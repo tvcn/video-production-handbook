@@ -119,11 +119,19 @@ sources:
 ### 可复用模型
 <p><strong>检查 → 清洁 → 存放 → 记录。</strong> 检查让故障提前出现；清洁让故障不累积；存放让器材不在等待中坏；记录让下一次检查有依据。四步都不需要高深技术，需要的是每次都做。</p><p>把维护写成一张 5 分钟的卡片，贴在器材箱内侧；每次开机前照着做，不靠记忆。卡片比经验可靠，尤其在你赶时间的时候。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-640.webp 640w, /assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-960.webp 960w, /assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa-960.webp" alt="器材维护：开机前、收工后与存放 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：器材维护：开机前、收工后与存放。 <span class="media-credit">摄影：Tim Walker · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [存储链：卡、SSD、NAS 与 LTO](https://tools.tvcn.org/article/deep-storage-chain/)。
 
 ## 参考与延伸阅读
 
-- [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S33] [Canon 支持：Canon 支持](https://www.usa.canon.com/support) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+- [S33] [Canon 支持：Canon 支持](https://www.usa.canon.com/support) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261213232054/https://www.usa.canon.com/support)
 <!-- SOURCES_END -->

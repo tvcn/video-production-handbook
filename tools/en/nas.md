@@ -149,6 +149,13 @@ The template has a permission sheet, conflict and restore logs, failure attribut
 | Observed result | User groups and read-only permissions are set, not open write for all |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-pixelmusica-video-production-behind-the-scenes-corri" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-640.webp 640w, /assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-960.webp 960w, /assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-pixelmusica-video-production-behind-the-scenes-corri-960.webp" alt="Licensed stock context photo related to NAS: Shared Storage, Shared Rules (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: NAS: Shared Storage, Shared Rules. <span class="media-credit">Photo: Le Martel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
 

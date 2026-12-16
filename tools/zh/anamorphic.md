@@ -149,12 +149,19 @@ source_kind: sourced
   <figcaption>变形镜头的三项试拍检查：倍率与画幅、逆光横向炫光、边缘畸变与焦点，试拍后再决定是否用。</figcaption>
 </figure>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-patten-news-office-lccn2016824479" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-patten-news-office-lccn2016824479-640.webp 640w, /assets/media/derived/photo-tools-patten-news-office-lccn2016824479-960.webp 960w, /assets/media/derived/photo-tools-patten-news-office-lccn2016824479-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-patten-news-office-lccn2016824479-960.webp" alt="变形宽银幕：炫光与畸变 相关场景与器材的图库示意照片（非本页实测）" width="960" height="734" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：变形宽银幕：炫光与畸变。 <span class="media-credit">摄影：National Photo Company Collection · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/cine/en/home.html)。官方入口登记于 2026-12-16。用于核对核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S142] [ZEISS：ZEISS 电影镜头](https://www.zeiss.com/corporate/en/home.html)。官方入口登记于 2026-12-16。用于核对核对电影镜头像场、卡口与规格；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S123] [DJI：DJI 支持](https://www.dji.com/support)。官方入口登记于 2026-12-16。用于核对核对无人机与手持稳定器说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211164300/https://www.dji.com/support)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

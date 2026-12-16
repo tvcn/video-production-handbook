@@ -146,6 +146,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-television-camera-fortepan-60728" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-television-camera-fortepan-60728-640.webp 640w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp 960w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp" alt="窗光补光：反光板位置 相关场景与器材的图库示意照片（非本页实测）" width="960" height="772" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：窗光补光：反光板位置。 <span class="media-credit">摄影：FOTO:Fortepan — ID 60728: Adományozó/Donor: Krantz Károly. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [色彩管理：把 LUT 放在正确的位置](https://post.tvcn.org/article/color-management/)，横向读 [灰卡白平衡：混合光怎么对](https://tools.tvcn.org/article/white-balance-gray/)。
 

@@ -140,6 +140,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-editing-department-of-faculty-of-dramatic-arts-in-be" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-640.webp 640w, /assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-960.webp 960w, /assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-960.webp" alt="Licensed stock context photo related to Sponsorship Disclosure: Make the Ad Visible (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sponsorship Disclosure: Make the Ad Visible. <span class="media-credit">Photo: Faculty of Dramatic Arts in Belgrade · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
 
@@ -147,8 +154,8 @@ Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/them
 
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 <!-- SOURCES_END -->
 

@@ -154,12 +154,19 @@ source_kind: sourced
   <figcaption>柔光箱的三项布光检查：尺寸与网格、主光距离、色偏与中心热点；看脸部阴影过渡是否自然。</figcaption>
 </figure>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-cti-news-camera-tripod-20101010" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-640.webp 640w, /assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-960.webp 960w, /assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cti-news-camera-tripod-20101010-960.webp" alt="柔光箱：尺寸决定柔度 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：柔光箱：尺寸决定柔度。 <span class="media-credit">摄影：Solomon203 · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

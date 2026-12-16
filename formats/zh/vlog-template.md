@@ -121,13 +121,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“用出发理由开场，交代为什么来”和“拍遇到的人或事，让意外进来”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-radio-mart-broadcast-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-640.webp 640w, /assets/media/derived/photo-formats-radio-mart-broadcast-studio-960.webp 960w, /assets/media/derived/photo-formats-radio-mart-broadcast-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-radio-mart-broadcast-studio-960.webp" alt="Vlog 模板：出发、遇到、改变 相关场景与器材的图库示意照片（非本页实测）" width="960" height="625" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Vlog 模板：出发、遇到、改变。 <span class="media-credit">摄影：Broadcasting Board of Governors · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [旅拍 Vlog 结构：先给一个地方的理由](https://formats.tvcn.org/article/vlog-structure/)。
 
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

@@ -128,11 +128,18 @@ Failure contrast: if 1 implicit label field disappears after export in step 2, r
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp" alt="Licensed stock context photo related to AI compliance: labelling, deepfakes, data (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: AI compliance: labelling, deepfakes, data. <span class="media-credit">Photo: Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [DIT and Data Handoff: The First Handoff from Set to Post](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) sideways.
 
 ## References and further reading
 
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against EU AI Act policy page, not Chinese law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against EU AI Act policy page, not Chinese law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 <!-- SOURCES_END -->

@@ -130,11 +130,25 @@ Failure contrast: if someone cannot repeat the assembly point in step 4, return 
   <figcaption>Three pre-shoot set-safety checks: anchoring and ballast, power protection, and emergency cutoff and contacts; stop if any fails.</figcaption>
 </figure>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-640.webp 640w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-960.webp 960w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-960.webp" alt="Licensed stock context photo related to Set safety: risk, permit, wrap (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Set safety: risk, permit, wrap. <span class="media-credit">Photo: Tzim78 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-bts-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-bts-studio-640.webp 640w, /assets/media/derived/photo-shoot-bts-studio-960.webp 960w, /assets/media/derived/photo-shoot-bts-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-bts-studio-960.webp" alt="Licensed stock context photo related to Set safety: risk, permit, wrap (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Set safety: risk, permit, wrap. <span class="media-credit">Photo: HeatherSignal · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) sideways.
 
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->

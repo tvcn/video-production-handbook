@@ -141,12 +141,19 @@ Download the subtitle production and delivery record. It includes a master card,
 - SDH, translation subtitles, open captions and audio description are different delivery tasks; none is a universal substitute for another.
 - The example claims no audience test, reading-success rate, client approval or platform acceptance. Its results come only from the stated text, duration and rules.
 
+
+
+<figure class="article-photo" data-media-id="photo-post-wwoz-broadcast-board-21-oct-2019" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-640.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp 960w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp" alt="Licensed stock context photo related to Subtitles: Help Them Read, Not Just Transcribe (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Pacing Is Not Speed; It Is When They Want the Next Line](https://post.tvcn.org/en/article/edit-pacing/) sideways.
 
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance.
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check guidance on readability, speakers, sound information and different caption needs; delivery still follows the destination specification.
-- [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-28. Used to check upload-file and encoding delivery boundaries; it does not define universal subtitle line, timing or regional acceptance rules.
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-28. Used to check guidance on readability, speakers, sound information and different caption needs; delivery still follows the destination specification. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
+- [S29] [YouTube: Upload Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-28. Used to check upload-file and encoding delivery boundaries; it does not define universal subtitle line, timing or regional acceptance rules. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->

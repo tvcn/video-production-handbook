@@ -166,11 +166,18 @@ In dialogue, a J-cut can let a listener's reaction be heard first, while an L-cu
 
 If every transition leads by one second, viewers soon expect "hear first, see second" and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.
 
+
+
+<figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-640.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-960.webp 960w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-960.webp" alt="Licensed stock context photo related to Let Sound Cross the Cut: J-cuts and L-cuts (not a test of this page)" width="960" height="539" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Let Sound Cross the Cut: J-cuts and L-cuts. <span class="media-credit">Photo: Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
 
 ## Sources and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio-clip and editing entry points; feature names and linked behavior require version-specific review.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-28. Used to check timeline, audio-clip and editing entry points; feature names and linked behavior require version-specific review. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->

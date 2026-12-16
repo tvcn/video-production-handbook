@@ -138,12 +138,19 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 - Latency and dropout thresholds change with environment, distance and band; this page offers a measurement method, not universal numbers.
 - Verify against the actual walk-test on the target set and the delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-boat-crane-near-savudrija" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-boat-crane-near-savudrija-640.webp 640w, /assets/media/derived/photo-tools-boat-crane-near-savudrija-960.webp 960w, /assets/media/derived/photo-tools-boat-crane-near-savudrija-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-boat-crane-near-savudrija-960.webp" alt="Licensed stock context photo related to Wireless Video: Latency and Interference (not a test of this page)" width="960" height="635" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wireless Video: Latency and Interference. <span class="media-credit">Photo: This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.li... · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S138] [Teradek: Teradek Support](https://teradek.com/pages/support). Official entry registered on 2026-12-16. Checks Checks wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S145] [Accsoon: Accsoon Support](https://accsoon.com/support/). Official entry registered on 2026-12-16. Checks Checks wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S138] [Teradek: Teradek Support](https://teradek.com/). Official entry registered on 2026-12-16. Checks Checks wireless video transmitters and latency; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S145] [Accsoon: Accsoon Support](https://accsoon.com/). Official entry registered on 2026-12-16. Checks Checks wireless video and phone monitoring setup; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20230925033918/https://accsoon.com/support/)
+- [S118] [FCC: Wireless Microphones](https://www.fcc.gov/wireless-microphones). Official entry registered on 2026-12-16. Checks Checks wireless audio spectrum and power rules; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

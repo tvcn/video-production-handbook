@@ -131,12 +131,26 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Stand feet shoulder-width apart and keep elbows against". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-salve-studio-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-salve-studio-1-640.webp 640w, /assets/media/derived/photo-shoot-salve-studio-1-960.webp 960w, /assets/media/derived/photo-shoot-salve-studio-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-salve-studio-1-960.webp" alt="Licensed stock context photo related to Handheld: Let Breathing Into the Frame (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Handheld: Let Breathing Into the Frame. <span class="media-credit">Photo: SALVETV · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf-640.webp 640w, /assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf-960.webp 960w, /assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf-960.webp" alt="Licensed stock context photo related to Handheld: Let Breathing Into the Frame (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Handheld: Let Breathing Into the Frame. <span class="media-credit">Photo: Jasmin Hagendorfer · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/article/smartphone-video/) upstream, [Loop design: walk, run and breathing](https://animation.tvcn.org/en/article/deep-loop-cycle-design/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

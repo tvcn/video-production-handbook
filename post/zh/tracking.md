@@ -132,12 +132,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“贴三个跟踪点：一个有纹理的角、一个高对比标记、一个备用”；记下一个时间码和一处差异，再决定是否保留。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-meeting-of-the-mind-script-open" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-meeting-of-the-mind-script-open-640.webp 640w, /assets/media/derived/photo-post-meeting-of-the-mind-script-open-960.webp 960w, /assets/media/derived/photo-post-meeting-of-the-mind-script-open-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-meeting-of-the-mind-script-open-960.webp" alt="跟踪：点要贴在实处 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：跟踪：点要贴在实处。 <span class="media-credit">摄影：Sgerbic · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [LED 虚拟拍摄：先对跟踪，再对光](https://shoot.tvcn.org/article/led-volume/)，横向读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)。
 
 ## 参考与延伸阅读
 
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

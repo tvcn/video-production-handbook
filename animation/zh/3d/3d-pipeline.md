@@ -219,13 +219,21 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 进入制作后，把镜头记录与 animatic 和复盘一起交接。需要先解决配音、定时和改镜头时读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)；需要从分镜追到成片时读 [短片复盘：从分镜到成片](https://animation.tvcn.org/article/animation-case/)；需要约束人物、事件和变化时读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-animation-filming-machine-desk-top-2023-09-14" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-640.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp 960w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp" alt="3D 动画管线：从 blockout 到渲染 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：3D 动画管线：从 blockout 到渲染。 <span class="media-credit">摄影：Asanagi · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 要知道管线为什么按这几道门拆，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：五道门、交接物和记录字段是 TVCN 的可复用构造演练，未统计客户项目或渲染次数。帧数由算术得出，设置与文件名仅作示例；实际项目必须重新记录版本、依赖、问题和复测结果。
 <!-- SOURCES_END -->

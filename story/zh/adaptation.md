@@ -122,12 +122,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“从真实事件里只取一个可拍的核心：一个人在一间屋里做一个决定”和“把时间压到 24 小时，删掉无法拍摄的几年背景”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-interior-embassy-of-the-united-states-in-budapest-19" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-640.webp 640w, /assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-960.webp 960w, /assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-interior-embassy-of-the-united-states-in-budapest-19-960.webp" alt="改编：从真实事件到可拍剧本 相关场景与器材的图库示意照片（非本页实测）" width="960" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：改编：从真实事件到可拍剧本。 <span class="media-credit">摄影：FOTO:Fortepan — ID 105668: Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [不会写剧本](https://tvcn.org/article/method-no-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「改编换的是媒介，不是把小说念一遍」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「改编换的是媒介，不是把小说念一遍」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

@@ -88,6 +88,13 @@ Conditions: one day, 8 shots, 2 takes each. Recalc: 8 x 2 = 16 takes max; at an 
 | Observed result | Header lists date, place, theme and main action |
 | Failure condition | Symptom: Phone storage fills up; Cause: Space not cleared before shooting; Fix: Clear twice the planned 30 minutes of space. |
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-960.webp" alt="Licensed stock context photo related to Vlog shot list template: 8 shots for a one-day shoot (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Vlog shot list template: 8 shots for a one-day shoot. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

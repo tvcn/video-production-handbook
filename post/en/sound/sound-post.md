@@ -152,11 +152,18 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 - Loudness and true-peak compliance do not prove dialogue intelligibility, spatial quality, every-device playback or legal/platform certification; each needs separate acceptance.
 - The example uses documentation and arithmetic only, with no client-file, software, encoder, platform or playback-device test; accept against actual delivery files and receiver-chain receipts.
 
+
+
+<figure class="article-photo" data-media-id="photo-post-video-shooter-at-work" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-640.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-960.webp 960w, /assets/media/derived/photo-post-video-shooter-at-work-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-960.webp" alt="Licensed stock context photo related to Sound Post: Final Mix, Masters and the Receiving Chain (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sound Post: Final Mix, Masters and the Receiving Chain. <span class="media-credit">Photo: KelvinJM · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
 
 ## Sources and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing.
-- [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export; not used to confirm version-specific channel behavior, encoder results, loudness compliance or receiver performance.
+- [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid Resource Center](https://www.avid.com/resource-center) — Project registry date 2026-11-26. Used to verify operational entry points for timeline routing, automation, mixing and export; not used to confirm version-specific channel behavior, encoder results, loudness compliance or receiver performance. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->

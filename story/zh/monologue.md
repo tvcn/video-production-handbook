@@ -141,6 +141,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-early-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-640.webp 640w, /assets/media/derived/photo-story-early-shang-bronze-tripod-ding-960.webp 960w, /assets/media/derived/photo-story-early-shang-bronze-tripod-ding-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-early-shang-bronze-tripod-ding-960.webp" alt="独白：别让人物对着空气演讲 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：独白：别让人物对着空气演讲。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [赞助披露：广告要让人看见](https://context.tvcn.org/article/sponsorship-disclosure/)，下游读 [采访拉片：3 分钟怎么让人物成立](https://formats.tvcn.org/article/interview-breakdown/)，横向读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)。
 

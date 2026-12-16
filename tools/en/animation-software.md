@@ -148,12 +148,26 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 
 Experience page. An AI-assisted desk review of the page Animation Software: 2D, 3D, Stop Motion checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-640.webp 640w, /assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-960.webp 960w, /assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall-960.webp" alt="Licensed stock context photo related to Animation Software: 2D, 3D, Stop Motion (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation Software: 2D, 3D, Stop Motion. <span class="media-credit">Photo: Amelia Hollis · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-640.webp 640w, /assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-960.webp 960w, /assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m-960.webp" alt="Licensed stock context photo related to Animation Software: 2D, 3D, Stop Motion (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation Software: 2D, 3D, Stop Motion. <span class="media-credit">Photo: Shixart1985 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S124] [Aputure: Aputure Manuals](https://www.aputure.com/pages/manuals). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S125] [Godox: Godox Support](https://godox.com/support/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S124] [Aputure: Aputure Manuals](https://aputure.com/en-US/pages/downloads). Official entry registered on 2026-12-16. Checks Checks LED power, dimming and modifiers; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S125] [Godox: Godox Support](https://godox.com/). Official entry registered on 2026-12-16. Checks Checks strobe and continuous light guides; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

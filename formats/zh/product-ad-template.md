@@ -132,11 +132,18 @@ source_kind: sourced
 
 本页为经验型内容。编辑部用 AI 辅助对《产品广告模板：三秒问题、十秒证明》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-the-museum-of-moving-image-49399929613" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-640.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp 960w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp" alt="产品广告模板：三秒问题、十秒证明 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品广告模板：三秒问题、十秒证明。 <span class="media-credit">摄影：Mig Gilbert from Brighton · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。官方入口登记于 2026-12-16。用于核对核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。官方入口登记于 2026-12-16。用于核对核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

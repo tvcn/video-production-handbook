@@ -115,13 +115,27 @@ Recheck: reuse after 3 years, 5 parts, restore within 30 minutes, 10-second samp
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-post-me-in-the-coach-house-studio-control-room-5371950661" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-640.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp 960w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="960" height="713" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Archive and Asset Reuse: Make the Next Film Faster. <span class="media-credit">Photo: Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-sound-engineer-41645836885" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-engineer-41645836885-640.webp 640w, /assets/media/derived/photo-post-sound-engineer-41645836885-960.webp 960w, /assets/media/derived/photo-post-sound-engineer-41645836885-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-engineer-41645836885-960.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Archive and Asset Reuse: Make the Next Film Faster. <span class="media-credit">Photo: David Lee from Redmond, WA, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Subplot: Only the One That Presses the Main Line](https://story.tvcn.org/en/article/subplot/) upstream, [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) downstream and [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) sideways.
 
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: what is worth archiving" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archive package: five parts, none optional" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Restore test: the pass line for an archive" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: what is worth archiving" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archive package: five parts, none optional" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Restore test: the pass line for an archive" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

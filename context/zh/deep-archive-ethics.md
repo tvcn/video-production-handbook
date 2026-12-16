@@ -122,11 +122,19 @@ sources:
 ### 可复用模型
 <p><strong>原件 → 修复 → 删改 → 署名。</strong> 原件是证据，修复是编辑，删改是选择，署名是责任。四本账都留着，档案使用才不是“拿来就用”。</p><p>每次使用档案，写一张 A4 说明：来源、授权、修复范围、删改内容、署名、联系人。说明跟着片子走，不跟着项目走；三年后有人质疑，你能拿出这张纸。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09-960.webp" alt="档案伦理：修复、删改与署名 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：档案伦理：修复、删改与署名。 <span class="media-credit">摄影：Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 
-- [S43] [BFI：BFI 国家电影档案](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S44] [奥斯卡电影档案馆：电影档案与修复](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S43] [BFI：BFI 国家电影档案](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S44] [奥斯卡电影档案馆：电影档案与修复](https://www.oscars.org/film-archive) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 <!-- SOURCES_END -->

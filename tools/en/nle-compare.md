@@ -146,6 +146,13 @@ Experience page. An AI-assisted desk review of the page Choosing an NLE: Start W
 | Observed result | One minute cut in each candidate from the same footage |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-video-tech-vec1070-high-resolution-video-processor-f" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-tech-vec1070-high-resolution-video-processor-f-640.webp 640w, /assets/media/derived/photo-tools-video-tech-vec1070-high-resolution-video-processor-f-960.webp 960w, /assets/media/derived/photo-tools-video-tech-vec1070-high-resolution-video-processor-f-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-tech-vec1070-high-resolution-video-processor-f-960.webp" alt="Licensed stock context photo related to Choosing an NLE: Start With the Project (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Choosing an NLE: Start With the Project. <span class="media-credit">Photo: Antonio Roberts from Birmingham, Britain · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) sideways.
 

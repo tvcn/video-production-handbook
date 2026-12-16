@@ -146,6 +146,13 @@ Experience page. An AI-assisted desk review of the page You Cannot Find Actors c
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-640.webp 640w, /assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-960.webp 960w, /assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp-960.webp" alt="Licensed stock context photo related to You Cannot Find Actors (not a test of this page)" width="960" height="653" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: You Cannot Find Actors. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.
 

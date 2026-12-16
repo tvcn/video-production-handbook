@@ -139,12 +139,19 @@ source_kind: sourced
 <ul><li>电缆全部压边</li><li>过道保持清空</li><li>不用椅子当灯架</li><li>插排不超载</li><li>梯子有人扶</li><li>工具系绳</li><li>三脚架加沙袋</li><li>举灯前看头顶</li><li>路边穿反光衣并设锥</li><li>紧急联系人发到群里</li></ul><p>安全不是拍得慢，是让所有人还能拍下一条。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-gaffer-project-177369245" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-640.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp 960w, /assets/media/derived/photo-shoot-gaffer-project-177369245-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp" alt="现场安全：电线、高处、道路 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：现场安全：电线、高处、道路。 <span class="media-credit">摄影：Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [现场安全：风险评估、许可、收工](https://shoot.tvcn.org/article/deep-set-safety/)。
 
 ## 参考与延伸阅读
 
-- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先保人，再保镜头」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先保人，再保镜头」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S36] [国家广播电视总局：官网](https://www.nrta.gov.cn/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（广电总局官网，不是具体许可代办）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

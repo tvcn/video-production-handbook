@@ -221,14 +221,21 @@ source_kind: sourced
 
 本页处理公开素材的来源与具体事实核查，不代替法律、安全、隐私或专业调查。两个独立来源不是数学保证，一个可核验原始文件也不能自动证明解说。平台时间、账号状态、搜索结果和网页存档都会变化。以下正反例均为虚构教学材料，不是真实案件；最终以可复核记录、编辑标准和实际发布场景验收。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-old-style-161867745" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-style-161867745-640.webp 640w, /assets/media/derived/photo-context-old-style-161867745-960.webp 960w, /assets/media/derived/photo-context-old-style-161867745-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-style-161867745-960.webp" alt="来源核查：这条视频最初是谁发的 相关场景与器材的图库示意照片（非本页实测）" width="960" height="635" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：来源核查：这条视频最初是谁发的。 <span class="media-credit">摄影：Fangel · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)。
 
 ## 参考与延伸阅读
 
 - [UNESCO：学术与科学信息评估](https://www.unesco.org/mil4teachers/en/module3/unit3) — 2026-11-28 访问。用于支持从原创性、可靠性、相关性、作者、发布者、日期和交叉核对评估信息；不是平台规则。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于支持准确性与审慎核实的原则；本页的具体核查表和披露句式是 TVCN 工作方法，不冒充 BBC 原文。
-- [S17] [Reuters：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于支持准确、独立和不偏倚的采信原则；不用于证明任何具体素材。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于支持准确性与审慎核实的原则；本页的具体核查表和披露句式是 TVCN 工作方法，不冒充 BBC 原文。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters：信任原则](https://reutersagency.com/about/our-trust-principles/) — 2026-11-28 访问。用于支持准确、独立和不偏倚的采信原则；不用于证明任何具体素材。 · [存档快照](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 - [Google Search Help：以图搜图](https://support.google.com/websearch/answer/1325808?hl=en) — 2026-11-28 访问。用于支持上传图片、拖放图片和粘贴图片网址的反向搜索操作；搜索结果本身仍需人工核查。
 
 来源边界：本页没有引用无关法规或论文来替代核查证据。外部来源只支撑评估与搜索方法，不证明文中虚构案例；每个项目仍须保存自己的原始链接、文件、搜索日志和复核记录。

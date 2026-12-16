@@ -137,6 +137,20 @@ source_kind: sourced
 
 <ul><li>用对方能懂的话说明了发布范围和后果。</li><li>退出机制是书面的，且随时可用。</li><li>能写出至少一项潜在伤害及应对，答案不清就不拍。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-640.webp 640w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-960.webp 960w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-960.webp" alt="纪录片伦理：拍脆弱的人 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录片伦理：拍脆弱的人。 <span class="media-credit">摄影：Paul Hermans · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-noel-butlin-archives-centre-and-university-archives" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-640.webp 640w, /assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-960.webp 960w, /assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-960.webp" alt="纪录片伦理：拍脆弱的人 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录片伦理：拍脆弱的人。 <span class="media-credit">摄影：Aliceinthealice · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
 
@@ -145,7 +159,7 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先问“他能不能承担被看见的后果”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先问“他能不能承担被看见的后果”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

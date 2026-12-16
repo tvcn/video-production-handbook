@@ -147,11 +147,19 @@ known_failures: "已知限制：未量化观众理解效果；类型、文化和
 
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责单场冲突的目标、阻力、代价与升级；同集群先读 <a href="https://story.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a> 建立全片转折判断，再回到本页逐场填写四格。对白潜台词、场面覆盖和构图分别到对应页面，不在本页增加镜头参数。</p></section>
+
+
+
+<figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-640.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp 960w, /assets/media/derived/photo-story-entrance-to-original-animation-building-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：Coolcaesar · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)。
 
 ## 参考与经验说明
 
-- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。
+- [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学以角色目标与障碍组织问题的基本思路；限制：不是“双方都合理”的冲突效果实验，不验证本文虚构人物、对白、结果、观众理解或任何分钟比例。来源登记访问日期为 2026-11-26。 · 无公开快照（2026-12-16 查询）
 方法说明：本页的四格、三轮升级与记录表是原创教学组织方式，不是外部研究结论；未声称项目数量、客户复盘或观众测试，示例只用于展示可检查的因果关系。
 <!-- SOURCES_END -->

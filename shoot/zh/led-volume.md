@@ -129,12 +129,26 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-s-ance-de-projection-cin-ucad-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-640.webp 640w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-960.webp 960w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-960.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="432" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：先对跟踪，再对光。 <span class="media-credit">摄影：4MAPS · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-640.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-960.webp 960w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-960.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="541" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：先对跟踪，再对光。 <span class="media-credit">摄影：Bernd Schwabe in Hannover · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [手机影像：人人都有摄影机](https://context.tvcn.org/article/smartphone-video/)，下游读 [购买 LED 灯：亮度、频闪与供电](https://tools.tvcn.org/article/buy-light-led/)，横向读 [LED 虚拟拍摄：墙、跟踪、同步与色温](https://shoot.tvcn.org/article/led-virtual-production/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 <!-- SOURCES_END -->
 

@@ -148,6 +148,13 @@ Experience page. An AI-assisted desk review of the page Fluid Head: Pan and Tilt
 | Observed result | 3-5-3 start-pan-stop run with the full rig mounted |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-holo-camera-rig-nara-17475297" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475297-640.webp 640w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475297-960.webp 960w, /assets/media/derived/photo-tools-holo-camera-rig-nara-17475297-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-holo-camera-rig-nara-17475297-960.webp" alt="Licensed stock context photo related to Fluid Head: Pan and Tilt Need Drag (not a test of this page)" width="960" height="755" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Fluid Head: Pan and Tilt Need Drag. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
 

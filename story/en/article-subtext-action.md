@@ -88,6 +88,13 @@ Conditions: 3 subtext lines, one action each, one read-aloud. Recalc: 3 lines x 
 | Observed result | Three subtext lines each have one concrete goal |
 | Failure condition | Symptom: Action is abstract; Cause: It says he is conflicted; Fix: Replace with a visible action such as repeatedly touching a pocket. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-gulzar-calligraphic-panel-gulzar-script" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-640.webp 640w, /assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-960.webp 960w, /assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-960.webp" alt="Licensed stock context photo related to Turning subtext into action: 3 rewrite steps (not a test of this page)" width="960" height="601" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Turning subtext into action: 3 rewrite steps. <span class="media-credit">Photo: Hasan Zarrin Qalam · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

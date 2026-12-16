@@ -223,14 +223,21 @@ Download and duplicate the [source-check record template](../../../assets/templa
 
 This page covers provenance and specific factual checks for public material. It does not replace legal, safety, privacy or professional investigation. Two independent sources are not a mathematical guarantee, and one verifiable original file does not automatically prove its narration. Platform times, account states, search results and web archives change. Both examples are fictional teaching material, not real cases. Acceptance depends on a reviewable record, editorial standards and the actual publishing context.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-old-style-161867745" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-style-161867745-640.webp 640w, /assets/media/derived/photo-context-old-style-161867745-960.webp 960w, /assets/media/derived/photo-context-old-style-161867745-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-style-161867745-960.webp" alt="Licensed stock context photo related to Source Check: Who Posted It First? (not a test of this page)" width="960" height="635" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Source Check: Who Posted It First?. <span class="media-credit">Photo: Fangel · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
 
 ## References and further reading
 
 - [UNESCO: Evaluation of Academic and Scientific Information](https://www.unesco.org/mil4teachers/en/module3/unit3) — Accessed 2026-11-28. Supports assessing originality, reliability, relevance, author, publisher, date and cross-checking; it is not a platform rule.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports accuracy and careful verification principles. The check sheet and disclosure wording here are TVCN workflow, not quotations from BBC guidance.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Supports accuracy, independence and freedom from bias; it does not prove any specific item.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports accuracy and careful verification principles. The check sheet and disclosure wording here are TVCN workflow, not quotations from BBC guidance. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Supports accuracy, independence and freedom from bias; it does not prove any specific item. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 - [Google Search Help: Search with an image](https://support.google.com/websearch/answer/1325808?hl=en) — Accessed 2026-11-28. Supports image upload, drag-and-drop and image-URL reverse search. Results still require human checking.
 
 Source boundary: no unrelated statute or paper is used as a substitute for evidence. External references support evaluation and search methods only, not the fictional cases. Every project still needs its own original links, files, search logs and review record.

@@ -125,12 +125,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“拍手 3 次，录机也录”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-640.webp 640w, /assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-960.webp 960w, /assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998-960.webp" alt="双系统合板：拍手与时间码 相关场景与器材的图库示意照片（非本页实测）" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：双系统合板：拍手与时间码。 <span class="media-credit">摄影：John Winder · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [时间不够](https://tvcn.org/article/method-deadline/)，下游读 [双系统录音：合板不靠猜](https://shoot.tvcn.org/article/dual-system-sound/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
 
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261208095925/https://datatracker.ietf.org/doc/html/rfc8216)
 <!-- SOURCES_END -->
 

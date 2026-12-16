@@ -145,6 +145,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The edit proceeds linearly with no jump back.</li><li>Every hard cut has a logged position.</li><li>At least one tape artifact is named, such as wobble or color edging.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-naxian-dream-of-my-old-camera-naxo99x" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-640.webp 640w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-960.webp 960w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-960.webp" alt="Licensed stock context photo related to Video Tape: Television Could Replay (not a test of this page)" width="960" height="713" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Video Tape: Television Could Replay. <span class="media-credit">Photo: Zde · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Vlog Template: Go, Meet, Change](https://formats.tvcn.org/en/article/vlog-template/) downstream and [Camera Obscura: The Image Learned to Stand Upside Down](https://context.tvcn.org/en/article/camera-obscura/) sideways.
 
@@ -152,8 +159,8 @@ Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/reh
 
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Video tape is not "low definition"; it is instant playback and overwrite" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212184136/https://www.britannica.com/technology/photography)
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Video tape is not "low definition"; it is instant playback and overwrite" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
 <!-- SOURCES_END -->
 

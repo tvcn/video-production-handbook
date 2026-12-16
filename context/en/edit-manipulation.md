@@ -140,6 +140,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-640.webp 640w, /assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-960.webp 960w, /assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp-960.webp" alt="Licensed stock context photo related to Edit Manipulation: Which Sentence Was Cut? (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Edit Manipulation: Which Sentence Was Cut?. <span class="media-credit">Photo: Bagolina · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-national-film-archive-of-india-building-in-pune" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-640.webp 640w, /assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-960.webp 960w, /assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-national-film-archive-of-india-building-in-pune-960.webp" alt="Licensed stock context photo related to Edit Manipulation: Which Sentence Was Cut? (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Edit Manipulation: Which Sentence Was Cut?. <span class="media-credit">Photo: DesiBoy101 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) downstream and [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) sideways.
 
@@ -147,8 +161,8 @@ Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/a
 
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 <!-- SOURCES_END -->
 

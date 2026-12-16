@@ -130,12 +130,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Leave a gap every 20 to 30 seconds". Note one timecode and one difference before keeping it.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-brian-tetsuro-ivie-and-christian-schultz" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-640.webp 640w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-960.webp 960w, /assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-brian-tetsuro-ivie-and-christian-schultz-960.webp" alt="Licensed stock context photo related to Audio Description: Say What Matters (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Audio Description: Say What Matters. <span class="media-credit">Photo: Moments in Between · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Image History](https://tvcn.org/en/article/path-history/) upstream, [Experimental Structure: Rules Before Effects](https://formats.tvcn.org/en/article/experimental-structure/) downstream and [Multilingual Subtitles: One Language at a Time](https://post.tvcn.org/en/article/multilingual-subtitles/) sideways.
 
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Describe what is unseen but necessary" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Describe what is unseen but necessary" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215185547/https://www.w3.org/TR/webvtt1/)
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215230225/https://www.w3.org/WAI/media/av/captions/)
 <!-- SOURCES_END -->
 

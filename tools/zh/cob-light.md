@@ -151,12 +151,19 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
   <figcaption>COB 点光源的三项检查：供电与调光、色温显色、柔光附件下的热点；用测光结果决定去留。</figcaption>
 </figure>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-pocket-cinema-camera-4k-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-640.webp 640w, /assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-960.webp 960w, /assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-3-960.webp" alt="COB 灯：一盏灯加柔光箱 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：COB 灯：一盏灯加柔光箱。 <span class="media-credit">摄影：KKPCW（Kyu3） · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S124] [Aputure：Aputure 说明书](https://www.aputure.com/pages/manuals)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S125] [Godox：Godox 支持](https://godox.com/support/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S124] [Aputure：Aputure 说明书](https://aputure.com/en-US/pages/downloads)。官方入口登记于 2026-12-16。用于核对核对 LED 灯具供电、调光与附件；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S125] [Godox：Godox 支持](https://godox.com/)。官方入口登记于 2026-12-16。用于核对核对闪光灯与持续灯使用说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

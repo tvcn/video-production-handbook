@@ -28,6 +28,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.script-format, story.storyboard.sequence-board, shoot.production.scene-space]
 source_kind: sourced
 sources:
@@ -35,6 +37,7 @@ sources:
 - S42
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <p>A scene change is not "then he went to the office." Write what the last action left behind: he slams the door and it is still ringing; she sets down a cup and someone else holds it. Consequence connects the spaces.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -104,6 +107,14 @@ Worked example: a 90 pages script has about 45 scenes at 2 pages each; plan 1 tr
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A transition is not a title card.", with "Find a shared action: door closes in one scene, opens in the next" as the first action and "Adjacent scenes share at least one action, object, or sound." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Find a shared action: door closes in one scene, opens in the next.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Adjacent scenes share at least one action, object, or sound.</li><li><strong>2.</strong> The time jump reads without a title card.</li><li><strong>3.</strong> Remove the card and the audience can still say how much time passed or where they are.</li></ul>
@@ -114,12 +125,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Find a shared action: door closes in one" and "Or a shared object: cup picked up, then". Cut every explanation and ask one person to retell what the character wants.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-film-still-from-1911-edison-film-the-battle-of-trafa" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-640.webp 640w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-960.webp 960w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-960.webp" alt="Licensed stock context photo related to Scene Transitions: Carry an Action Across the Cut (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Scene Transitions: Carry an Action Across the Cut. <span class="media-credit">Photo: Thomas A. Edison, Inc., West Orange, New Jersey (Life time: pre-1925 image by now-defunct corporation published in defunct publication ) · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Rewrite: Delete the Explanation, Add the Action](https://story.tvcn.org/en/article/rewrite-pass/) sideways.
 
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write the consequence of an action, not "then"" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write the consequence of an action, not "then"" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

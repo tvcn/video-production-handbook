@@ -156,14 +156,28 @@ It includes a blank top-view area, screen direction, camera side, bridge method,
 - The 50 mm lens, 2 metre distance and camera directions are calculation conditions, not set measurements or unique answers.
 - Continuous playback is the final test. A top view prevents mistakes on set but does not replace acceptance of the edited scene.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-jan-parti" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-640.webp 640w, /assets/media/derived/photo-shoot-jan-parti-960.webp 960w, /assets/media/derived/photo-shoot-jan-parti-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-960.webp" alt="Licensed stock context photo related to The Axis Record: Lock Left and Right Before Crossing (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Axis Record: Lock Left and Right Before Crossing. <span class="media-credit">Photo: Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-filming-at-round-table-club-building-again-new-orlea" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-640.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-960.webp 960w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-960.webp" alt="Licensed stock context photo related to The Axis Record: Lock Left and Right Before Crossing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Axis Record: Lock Left and Right Before Crossing. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) downstream and [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) sideways.
 
 ## Sources / Further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera and lens-system terminology background only. The axis, bridge and editing guidance here is organised from general production methods; the ARRI page does not directly prove those rules.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only; official specifications are not measurements of axis rules or on-set effects in this article.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the performance of the example setups.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera and lens-system terminology background only. The axis, bridge and editing guidance here is organised from general production methods; the ARRI page does not directly prove those rules. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only; official specifications are not measurements of axis rules or on-set effects in this article. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the performance of the example setups. · No public snapshot (checked 2026-12-16)
 
 This page claims no client project, audience test or measured crossing effect. Examples are calculation conditions that require review with the actual footage and edit.
 <!-- SOURCES_END -->

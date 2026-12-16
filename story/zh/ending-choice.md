@@ -142,12 +142,19 @@ sources:
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-640.webp 640w, /assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp 960w, /assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp" alt="结尾：停在选择之后 相关场景与器材的图库示意照片（非本页实测）" width="960" height="584" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：结尾：停在选择之后。 <span class="media-credit">摄影：Martin Pettitt · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

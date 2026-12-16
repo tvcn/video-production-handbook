@@ -144,12 +144,19 @@ source_kind: sourced
   <figcaption>监听耳机的三项检查：接口与阻抗匹配、从零开始加音量、左右声道与环境声对照，保护耳朵也听准问题。</figcaption>
 </figure>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-640.webp 640w, /assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-960.webp 960w, /assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j-960.webp" alt="监听耳机：闭耳与漏音 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：监听耳机：闭耳与漏音。 <span class="media-credit">摄影：Roland Tanglao · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/service-support)。官方入口登记于 2026-12-16。用于核对核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S120] [Sennheiser：Sennheiser 支持](https://www.sennheiser.com/en-us/support)。官方入口登记于 2026-12-16。用于核对核对耳机与话筒技术资料；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20231207131548/https://www.sennheiser.com/en-us/service-support)
+- [S127] [Tiffen：Tiffen 滤镜](https://www.tiffen.com/)。官方入口登记于 2026-12-16。用于核对核对摄影滤镜种类与系数说明；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S112] [OSHA：用电安全](https://www.osha.gov/electrical)。官方入口登记于 2026-12-16。用于核对核对电气连接、接地与触电防护；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20260917211046/https://www.osha.gov/electrical)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

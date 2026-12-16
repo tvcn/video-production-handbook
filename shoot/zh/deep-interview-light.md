@@ -125,11 +125,26 @@ sources:
 ### 可复用模型
 <p><strong>方向 → 比例 → 补光 → 背景。</strong> 方向决定人物有没有立体感；比例决定他和墙是不是分开；补光决定暗部有没有细节；背景决定观众会不会分心。四步按顺序做，不要先买灯。</p><p>每次布光只改一个变量，拍 10 秒回看。先改方向，再改比例，再改补光；一次改三个，回看时不知道是哪一个起了作用。访谈布光的终点不是“好看”，是“他愿意继续说”。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-640.webp 640w, /assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-960.webp 960w, /assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt-960.webp" alt="访谈布光：窗光、单灯与混合光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="686" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：访谈布光：窗光、单灯与混合光。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3220-edit" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-640.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-960.webp 960w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit-960.webp" alt="访谈布光：窗光、单灯与混合光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="677" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：访谈布光：窗光、单灯与混合光。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [硬光：影子也是构图](https://shoot.tvcn.org/article/hard-light/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 <!-- SOURCES_END -->

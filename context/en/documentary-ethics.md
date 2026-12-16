@@ -140,6 +140,20 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>Release scope and consequences are explained in plain language.</li><li>Withdrawal is written and available at any time.</li><li>At least one potential harm and response are written; if unclear, no shoot.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-640.webp 640w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-960.webp 960w, /assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu-960.webp" alt="Licensed stock context photo related to Documentary Ethics: Filming Vulnerable People (not a test of this page)" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Ethics: Filming Vulnerable People. <span class="media-credit">Photo: Paul Hermans · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-noel-butlin-archives-centre-and-university-archives" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-640.webp 640w, /assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-960.webp 960w, /assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-noel-butlin-archives-centre-and-university-archives-960.webp" alt="Licensed stock context photo related to Documentary Ethics: Filming Vulnerable People (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Ethics: Filming Vulnerable People. <span class="media-credit">Photo: Aliceinthealice · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
 
@@ -147,7 +161,7 @@ Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org
 
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whether they can carry being seen" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whether they can carry being seen" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260715201946/https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

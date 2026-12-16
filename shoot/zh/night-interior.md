@@ -139,12 +139,19 @@ sources:
 <ul><li>先找一个画面里的 practical</li><li>窗外比室内亮三档</li><li>人脸补到比背景亮一档</li><li>黑旗压背景</li><li>Log 不要欠曝</li><li>回放看暗部噪点</li></ul><p>夜景先有理由，再谈气氛；理由是一盏灯，气氛是脸还看得见。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-camera-at-iris-2-filming" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-camera-at-iris-2-filming-640.webp 640w, /assets/media/derived/photo-shoot-camera-at-iris-2-filming-960.webp 960w, /assets/media/derived/photo-shoot-camera-at-iris-2-filming-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-camera-at-iris-2-filming-960.webp" alt="夜景内景：一盏 practical 怎么撑 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：夜景内景：一盏 practical 怎么撑。 <span class="media-credit">摄影：Teemeah · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [灯比记录：把亮度差测清楚，再决定怎么拍](https://shoot.tvcn.org/article/ratio/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「室内夜景先定“哪盏灯是真的”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「室内夜景先定“哪盏灯是真的”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

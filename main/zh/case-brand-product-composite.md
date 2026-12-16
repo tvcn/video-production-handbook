@@ -135,12 +135,19 @@ source_kind: sourced
 - 温度声明须按产品说明、适用法规和客户合规流程复核；食品与饮料安全不由本页判断。
 - 最终以客户批准的证据文件、目标平台当前规格、实际交付画面和声音为准，不以分镜表替代验收。
 
+
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-29" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-29-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-29-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-29-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-29-960.webp" alt="产品案例：一句卖点与六个镜头 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品案例：一句卖点与六个镜头。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S103] [IndieWire：IndieWire](https://www.indiewire.com/)。官方入口登记于 2026-12-16。用于核对核对影视行业与电影节公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S97] [No Film School：No Film School 制作资料](https://nofilmschool.com/)。官方入口登记于 2026-12-16。用于核对核对独立制作流程与器材经验文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S100] [American Film Institute：AFI 电影教育](https://www.afi.com/)。官方入口登记于 2026-12-16。用于核对核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S103] [IndieWire：IndieWire](https://www.indiewire.com/)。官方入口登记于 2026-12-16。用于核对核对影视行业与电影节公开报道；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261216082239/https://www.indiewire.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

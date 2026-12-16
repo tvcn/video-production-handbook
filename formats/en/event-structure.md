@@ -139,12 +139,26 @@ Failure contrast: if the middle becomes a list of officials in step 4, return to
 <ul><li>Busiest moment within three seconds</li><li>No opening at registration</li><li>One subtitle for time, place, attendance</li><li>One highlight each for people, action, space</li><li>Five to eight seconds per highlight</li><li>Live sound or one interview line</li><li>Only one interview line</li><li>One information item per closing frame</li><li>Fifteen to sixty seconds</li><li>No "complete success" instead of a result</li></ul><p>An event film does not finish the schedule; it helps the viewer decide whether to come next time.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-640.webp 640w, /assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-960.webp 960w, /assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-960.webp" alt="Licensed stock context photo related to Event Film Structure: Result First, Process Second (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Event Film Structure: Result First, Process Second. <span class="media-credit">Photo: Ank Kumar · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-design-for-a-stage-set-met-dp819365" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-640.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-960.webp 960w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-960.webp" alt="Licensed stock context photo related to Event Film Structure: Result First, Process Second (not a test of this page)" width="960" height="610" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Event Film Structure: Result First, Process Second. <span class="media-credit">Photo: Eugène Ciceri · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) sideways.
 
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Result first, process second" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Result first, process second" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

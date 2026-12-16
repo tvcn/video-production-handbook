@@ -119,12 +119,26 @@ source_kind: sourced
 
 <ul><li>演员需要看见的背景，确实值得搭墙。</li><li>跟踪同时记录相机、焦距、畸变。</li><li>延迟已用移动物体和口型测试。</li><li>墙刷新与快门匹配，无扫描线。</li><li>墙的色温和亮度先服务人脸。</li><li>色彩管线每段有转换，并有灰卡/肤色参考。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-on-location-spring-street-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-640.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp 960w, /assets/media/derived/photo-shoot-on-location-spring-street-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="960" height="588" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：墙、跟踪、同步与色温。 <span class="media-credit">摄影：Downtowngal · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3262-edit" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-640.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp 960w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：墙、跟踪、同步与色温。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)，下游读 [跟踪：点要贴在实处](https://post.tvcn.org/article/tracking/)，横向读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：什么时候用墙，什么时候用绿幕」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「墙与跟踪：先把“看见”变成坐标」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：什么时候用墙，什么时候用绿幕」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「墙与跟踪：先把“看见”变成坐标」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
 <!-- SOURCES_END -->
 

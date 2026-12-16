@@ -136,13 +136,27 @@ source_kind: sourced
 
 <ul><li>用途、媒介、地区、期限写清。</li><li>词曲与录音分别授权。</li><li>平台曲库范围已确认。</li><li>改编/投流/海外单独确认。</li><li>署名格式符合合同。</li><li>授权文件归档到交付包。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-film-reel-le-gendarme-et-les-gendarmettes" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-640.webp 640w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp 960w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp" alt="音乐授权：同步权、表演权与平台曲库 相关场景与器材的图库示意照片（非本页实测）" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：音乐授权：同步权、表演权与平台曲库。 <span class="media-credit">摄影：FR · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-student-with-film-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-student-with-film-camera-640.webp 640w, /assets/media/derived/photo-context-student-with-film-camera-960.webp 960w, /assets/media/derived/photo-context-student-with-film-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-student-with-film-camera-960.webp" alt="音乐授权：同步权、表演权与平台曲库 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：音乐授权：同步权、表演权与平台曲库。 <span class="media-credit">摄影：AiClassEland at English Wikibooks · CC BY SA 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [表演指导：排练、给笔记、尺度](https://story.tvcn.org/article/deep-performance-direction/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [AI 内容标识：技术标识、平台披露与地区法律](https://context.tvcn.org/article/ai-label-law/)。
 
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：四个权利别混」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S03] [全国人大：《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — 2026-11-26 访问。用于核对「关键条款：四个权利别混」一节的术语/方法/规则（《个人信息保护法》条文，不是内容版权）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 - [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「执行流程：从选曲到存档」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
 <!-- SOURCES_END -->
 

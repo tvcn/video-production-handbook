@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a campus sports club has 2 hours after a game to post a 90-second highlight, logging 12 timecodes from 4 camera angles before cutting six 15-second parts.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 90 seconds, 6 parts, 15 seconds each, 12 timecodes. Recalc: 6 x 15 =
 - Symptom: Score caption reversed; Cause: Home and away order swapped; Fix: Recheck the scoreboard before export.
 - Symptom: Music buries crowd sound; Cause: Music track too dense; Fix: Drop music 6 dB and keep the crowd.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the 90-second sports highlight the fourth score lacks a reverse angle", with "Only 6 main-angle timecodes were logged" as the first action and "Add one reverse timecode or use one slow-motion shot" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Shaky picture; Cause: Handheld telephoto without support; Fix: Use the tripod angle or apply one stabilization pass.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "90 seconds in six 15-second parts, 2,160 frames" and note the date, conditions and observed result while running "During or right after play log 12 timecodes: six main angles and six reverses, each with camera, quarter and player number.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] 90 seconds in six 15-second parts, 2,160 frames
 - [ ] 12 timecodes logged: 6 main plus 6 reverse
@@ -87,6 +98,20 @@ Conditions: 90 seconds, 6 parts, 15 seconds each, 12 timecodes. Recalc: 6 x 15 =
 | Equipment and setting | During or right after play log 12 timecodes: six |
 | Observed result | 90 seconds in six 15-second parts, 2,160 frames |
 | Failure condition | Symptom: Shaky picture; Cause: Handheld telephoto without support; Fix: Use the tripod angle or apply one stabilization pass. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-cerem" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-cerem-640.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-cerem-960.webp 960w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-cerem-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-cerem-960.webp" alt="Licensed stock context photo related to Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight. <span class="media-credit">Photo: U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-640.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-960.webp 960w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-960.webp" alt="Licensed stock context photo related to Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight (not a test of this page)" width="960" height="546" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight. <span class="media-credit">Photo: Kinglevel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

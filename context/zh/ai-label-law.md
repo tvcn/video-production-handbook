@@ -161,12 +161,19 @@ source_kind: sourced
 - 角色认定、例外、深度伪造定义、过渡安排和新闻/广告/医疗/金融等特别法问题必须由适用地区专业律师或合规人员复核。
 - 技术检查不能保证标识不可被移除，也不能鉴定内容真假；最终证据以原始文件、成片、平台记录和书面复核意见共同验收。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-23-0041089-convair-negative-image-equipment-on-shelv" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-640.webp 640w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-960.webp 960w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-960.webp" alt="AI 内容标识：技术标识、平台披露与地区法律 相关场景与器材的图库示意照片（非本页实测）" width="960" height="740" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 内容标识：技术标识、平台披露与地区法律。 <span class="media-credit">摄影：San Diego Air &amp; Space Museum Archives · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [平台不过审](https://tvcn.org/article/method-platform-reject/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)。
 
 ## 参考与延伸阅读
 
-- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”第 2–3 步中中国大陆生成式 AI 服务提供者与内容责任的角色背景；它不提供本页全部显式/隐式标识细节，不适用于欧盟，也不判断本项目是否需备案。
-- [S05] [欧盟委员会：AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-28 访问。用于核对“地区与时间必须写进记录”的欧盟分支，即第 50 条透明度、合成内容可识别性与可见披露的官方入口，以及官方页所述 2026-08-02 适用日期；它不替代正式法律文本、角色/例外分析，也不证明中国或其他地区有同样义务。
-- [S85] [国家网信办等：《人工智能生成合成内容标识办法》](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — 2026-11-28 访问。用于核对“三层标识”的中国大陆术语、“地区与时间”的 2025-09-01 施行日，以及“怎么做”第 5–8 步对应的服务提供者、用户声明、传播平台和禁止恶意移除标识条款；它不决定每个项目是否适用，不提供平台界面操作，也不构成法律意见。
+- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”第 2–3 步中中国大陆生成式 AI 服务提供者与内容责任的角色背景；它不提供本页全部显式/隐式标识细节，不适用于欧盟，也不判断本项目是否需备案。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S05] [欧盟委员会：AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-28 访问。用于核对“地区与时间必须写进记录”的欧盟分支，即第 50 条透明度、合成内容可识别性与可见披露的官方入口，以及官方页所述 2026-08-02 适用日期；它不替代正式法律文本、角色/例外分析，也不证明中国或其他地区有同样义务。 · [存档快照](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [S85] [国家网信办等：《人工智能生成合成内容标识办法》](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — 2026-11-28 访问。用于核对“三层标识”的中国大陆术语、“地区与时间”的 2025-09-01 施行日，以及“怎么做”第 5–8 步对应的服务提供者、用户声明、传播平台和禁止恶意移除标识条款；它不决定每个项目是否适用，不提供平台界面操作，也不构成法律意见。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

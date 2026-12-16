@@ -133,12 +133,26 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-nbc-color-camera-at-the-early-television-museum-june" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-640.webp 640w, /assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-960.webp 960w, /assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nbc-color-camera-at-the-early-television-museum-june-960.webp" alt="Licensed stock context photo related to Brand Film Template: Stance, Evidence, Landing (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Brand Film Template: Stance, Evidence, Landing. <span class="media-credit">Photo: DogsRNice · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-640.webp 640w, /assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-960.webp 960w, /assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2-960.webp" alt="Licensed stock context photo related to Brand Film Template: Stance, Evidence, Landing (not a test of this page)" width="960" height="400" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Brand Film Template: Stance, Evidence, Landing. <span class="media-credit">Photo: DiscoA340 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [How to Choose a Camera: Constraints Before Brands](https://tools.tvcn.org/en/article/camera-choice/) downstream and [Brand Film Breakdown: Build a World in Ninety Seconds](https://formats.tvcn.org/en/article/brand-film-breakdown/) sideways.
 
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 45-second segment table" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 45-second segment table" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

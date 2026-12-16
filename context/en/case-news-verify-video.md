@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a campus media team has 90 minutes to publish a 60-second news short, cross-checking 2 key facts with 3 independent sources and logging time and place for every clip.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 60 seconds, 90 minutes, 2 facts, 3 sources each. Recalc: 60 seconds 
 - Symptom: Clip comes from an older event; Cause: Provider did not give a shooting date; Fix: Add time evidence or replace with recent footage.
 - Symptom: Two sources share one press release; Cause: Independence was misjudged; Fix: Add one firsthand or on-scene record.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Only 2 sources support the first fact in the 60-second news short", with "Pause publishing and add a third independent source" as the first action and "All 3 sources avoid citing the same upstream" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Subtitle misspells a name; Cause: Only one spelling source was checked; Fix: Verify against an official document or the person's own account.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Two key facts have 3 independent sources each, 6 notes total" and note the date, conditions and observed result while running "List 2 key facts and find 3 independent sources for each, logging source and acquisition time.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Two key facts have 3 independent sources each, 6 notes total
 - [ ] Every clip lists time, place and provider
@@ -87,6 +98,20 @@ Conditions: 60 seconds, 90 minutes, 2 facts, 3 sources each. Recalc: 60 seconds 
 | Equipment and setting | List 2 key facts and find 3 independent sources  |
 | Observed result | Two key facts have 3 independent sources each, 6 notes total |
 | Failure condition | Symptom: Subtitle misspells a name; Cause: Only one spelling source was checked; Fix: Verify against an official document or the person's own account. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-119" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-119-640.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-119-960.webp 960w, /assets/media/derived/photo-context-cinema-museum-london-object-119-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-119-960.webp" alt="Licensed stock context photo related to Case breakdown: a 3-source verification flow for a 60-second news short (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 3-source verification flow for a 60-second news short. <span class="media-credit">Photo: Edwardx · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-cinema-museum-london-object-114" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cinema-museum-london-object-114-640.webp 640w, /assets/media/derived/photo-context-cinema-museum-london-object-114-960.webp 960w, /assets/media/derived/photo-context-cinema-museum-london-object-114-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cinema-museum-london-object-114-960.webp" alt="Licensed stock context photo related to Case breakdown: a 3-source verification flow for a 60-second news short (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 3-source verification flow for a 60-second news short. <span class="media-credit">Photo: Edwardx · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

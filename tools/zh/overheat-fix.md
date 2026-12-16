@@ -123,13 +123,20 @@ sources:
 
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“降分辨率或码率，关掉机身防抖和长时间监看”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-video-switcher-rear" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-switcher-rear-640.webp 640w, /assets/media/derived/photo-tools-video-switcher-rear-960.webp 960w, /assets/media/derived/photo-tools-video-switcher-rear-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-switcher-rear-960.webp" alt="相机过热：降温与分段拍 相关场景与器材的图库示意照片（非本页实测）" width="960" height="717" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：相机过热：降温与分段拍。 <span class="media-credit">摄影：Shadowlink1014 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [定格动画：一张一张拍](https://animation.tvcn.org/article/stop-motion/)，横向读 [租相机：保险、押金、检查](https://tools.tvcn.org/article/rent-camera/)。
 
 ## 参考与延伸阅读
 
-- [S58] [Blackmagic：Pocket Cinema Camera 6K 规格](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — 2026-11-26 访问。用于核对「过热先降规格，不要等死机」一节的术语/方法/规则（Pocket Cinema Camera 6K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S58] [Blackmagic：Pocket Cinema Camera 6K 规格](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — 2026-11-26 访问。用于核对「过热先降规格，不要等死机」一节的术语/方法/规则（Pocket Cinema Camera 6K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260722013633/https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs)
+- [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

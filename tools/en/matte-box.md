@@ -154,6 +154,13 @@ The template carries a condition sheet, logs for both tests, failure attribution
 | Observed result | No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-microphone-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-studio-640.webp 640w, /assets/media/derived/photo-tools-microphone-studio-960.webp 960w, /assets/media/derived/photo-tools-microphone-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-studio-960.webp" alt="Licensed stock context photo related to Matte Box: Filters and Stray Light (not a test of this page)" width="960" height="788" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Matte Box: Filters and Stray Light. <span class="media-credit">Photo: Zzubnik · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) sideways.
 

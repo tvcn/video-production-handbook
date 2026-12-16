@@ -130,11 +130,18 @@ Failure contrast: if 1 character changes in the goal column at step 1, restore t
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
+
+
+<figure class="article-photo" data-media-id="photo-story-a-dynamic-xlr-microphone-weisre-dm-701" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-640.webp 640w, /assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-960.webp 960w, /assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-dynamic-xlr-microphone-weisre-dm-701-960.webp" alt="Licensed stock context photo related to Structure turn: midpoint, ending, format (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Structure turn: midpoint, ending, format. <span class="media-credit">Photo: BRONSKIARCHIVE · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Music video: template, structure, breakdown](https://formats.tvcn.org/en/article/deep-music-video/) downstream and [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 <!-- SOURCES_END -->

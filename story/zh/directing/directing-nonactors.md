@@ -151,13 +151,20 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 
 本页为经验型内容。编辑部用 AI 辅助对《拍不演戏的人：别让他演，给他一件事做》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 35 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-640.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp 960w, /assets/media/derived/photo-story-femp-31-6235-30885657272-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S95] [StoryCorps：StoryCorps 故事档案](https://storycorps.org/)。官方入口登记于 2026-12-16。用于核对核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S149] [Austin Film Festival：Austin Film Festival](https://austinfilmfestival.com/)。官方入口登记于 2026-12-16。用于核对核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy：BBC Academy](https://www.bbc.co.uk/academy/en)。官方入口登记于 2026-12-16。用于核对核对广播电视制作与编辑培训资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [StoryCorps：StoryCorps 故事档案](https://storycorps.org/)。官方入口登记于 2026-12-16。用于核对核对口述史采访方法与档案伦理；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214071718/https://storycorps.org/)
+- [S149] [Austin Film Festival：Austin Film Festival](https://austinfilmfestival.com/)。官方入口登记于 2026-12-16。用于核对核对剧本竞赛与编剧会议公开信息；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261119183240/https://austinfilmfestival.com/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

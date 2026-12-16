@@ -139,12 +139,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Track split into clear sections</li><li>One emotional job per section</li><li>One memory point</li><li>Three visual motifs</li><li>Chorus lifts the same motif</li><li>Verse and chorus differ in scale</li><li>Bridge allowed to go quiet</li><li>Lip-sync line by line</li><li>Inserts stand alone</li><li>Lyrics not illustrated line by line</li></ul><p>The memory point is not the most expensive shot; it is the action the viewer recalls when the chorus hits.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-640.webp 640w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-960.webp 960w, /assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup-960.webp" alt="Licensed stock context photo related to Music Video Structure: The Song Is the Timeline (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Video Structure: The Song Is the Timeline. <span class="media-credit">Photo: Shixart1985 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Music Video Template: Verse, Chorus, Memory](https://formats.tvcn.org/en/article/music-video-template/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut action to the beat, not cuts to the beat" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut action to the beat, not cuts to the beat" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->
 

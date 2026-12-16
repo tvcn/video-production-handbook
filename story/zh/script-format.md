@@ -135,12 +135,19 @@ sources:
 <ul><li>场景标题写清内景或外景、地点、时间</li><li>动作只写镜头能看见的东西</li><li>人物第一次出现时名字全大写</li><li>每行对白控制在三十五字以内</li><li>每场只承担一个转折，不塞两个</li><li>解释性形容词全部删掉</li><li>心理描写改成可拍的动作</li><li>场次编号从头到尾连续</li><li>补拍和闪回单独标清楚</li><li>给场记留一列写备注</li></ul><p>这十项里有两项没做到，先别写新场。回去把这一页改到能拍，比多写三页有用。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-640.webp 640w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-960.webp 960w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-960.webp" alt="剧本格式：让全组读得懂 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：剧本格式：让全组读得懂。 <span class="media-credit">摄影：Irmin Wehmeier (iwpfw) · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [不会写剧本](https://tvcn.org/article/method-no-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「剧本是工作文件，不是文学作品」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「剧本是工作文件，不是文学作品」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

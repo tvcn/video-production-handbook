@@ -205,14 +205,21 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 - Historical interpretation grants no right to use films, music, likenesses, patent text or archive assets. Follow source terms and applicable project rules.
 - Final acceptance uses normal-speed playback on the target device, the delivery specification and locatable evidence. Judge visual style and historical claims separately.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-israel-film-archive-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-12-640.webp 640w, /assets/media/derived/photo-context-israel-film-archive-12-960.webp 960w, /assets/media/derived/photo-context-israel-film-archive-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-12-960.webp" alt="Licensed stock context photo related to Animation History: From Cels to 3D (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 To connect historical conditions to scene organisation, read [Scene Sequence](https://story.tvcn.org/en/article/scene-sequence/) first.
 
 ## Sources / Experience note
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular "first."
-- [S43] [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used to explain how collection, preservation, restoration, search and licensing records can support version and craft judgments. The institutional homepage does not prove a film's period sound or audience response.
-- [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-28. Used for current software entry points on animation, keys, timelines and playback. A software manual is not historical-date evidence.
-- [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular "first." · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S43] [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used to explain how collection, preservation, restoration, search and licensing records can support version and craft judgments. The institutional homepage does not prove a film's period sound or audience response. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-28. Used for current software entry points on animation, keys, timelines and playback. A software manual is not historical-date evidence. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed. · No public snapshot (checked 2026-12-16)
 - The timeline, evidence tiers and 48-frame exercise are method synthesis and calculations, not a TVCN client project, measured animation, audience study or object examination. No communication-performance data is claimed.
 <!-- SOURCES_END -->

@@ -159,10 +159,17 @@ source_kind: sourced
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-a-new-day-in-samoa-film-reel-8972699595" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-640.webp 640w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-960.webp 960w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-960.webp" alt="音频接口：输入与增益 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：音频接口：输入与增益。 <span class="media-credit">摄影：Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)。
 
 ## 参考与延伸阅读
 
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「选型先看什么」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「选型先看什么」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->

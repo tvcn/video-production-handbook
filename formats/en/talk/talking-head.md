@@ -177,13 +177,20 @@ Download the [60-second talking-head production and acceptance record](../../../
 - Final acceptance uses the target phone picture, headphone audio and the project's approved publishing specification.
 - Platform upload and community rules constrain publication; they do not prove that this creative structure works.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-640.webp 640w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-960.webp 960w, /assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della-960.webp" alt="Licensed stock context photo related to Talking Head: Make One 60-Second Idea Verifiable (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Talking Head: Make One 60-Second Idea Verifiable. <span class="media-credit">Photo: Dispe · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Tutorial Structure](https://formats.tvcn.org/en/article/tutorial-structure/) sideways.
 
 ## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used as a reminder to check publishing rules; it is not a talking-head writing, read-through or completion standard.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for publishing limits; it does not prove sentence length, cut frequency or timing effects.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for pre-delivery upload checks; it is not an audio, framing or audience-test specification.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used as a reminder to check publishing rules; it is not a talking-head writing, read-through or completion standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for publishing limits; it does not prove sentence length, cut frequency or timing effects. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for pre-delivery upload checks; it is not an audio, framing or audience-test specification. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - The workflow and 60-second example are method illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size or performance data.
 <!-- SOURCES_END -->

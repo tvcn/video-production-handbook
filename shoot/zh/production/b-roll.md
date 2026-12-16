@@ -197,6 +197,20 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 - B-roll 能提供视觉对应，但不能单独证明时间、因果或数量；事实核对仍以可靠来源和完整记录为准。
 - 最终以主镜头规格、目标画幅、动作可读性、声音质量和许可范围验收；本页不替代法律、安全和录音专业判断。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02-960.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-640.webp 640w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-960.webp 960w, /assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371-960.webp" alt="B-roll：让那句话有画面 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：B-roll：让那句话有画面。 <span class="media-credit">摄影：U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [剪辑节奏：毛边与共同倒计时](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [拍摄清单：写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)。
 
@@ -204,7 +218,7 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 
 本文不声称客户项目数、拍摄次数或素材测试量；镜头数量与时间均为演算示例。来源用于设备和录制规格语境，不把设备规格当作 B-roll 有效性证据。
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及制作术语；不是 B-roll 清单教程，不验证本文时间预算。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景；不是独立素材测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头与灯光资料入口及制作术语；不是 B-roll 清单教程，不验证本文时间预算。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格、Log-C 与色彩流程术语，作为主镜头和 B-roll 保持一致规格的背景；不是独立素材测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认画幅、帧率和文件交接条件；不证明某个镜头能支撑原话。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

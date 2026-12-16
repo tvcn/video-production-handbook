@@ -160,13 +160,20 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 
 Experience page. An AI-assisted desk review of the page Slate and Continuity: Make Every Take Traceable for the Edit checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-15" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-15-960.webp" alt="Licensed stock context photo related to Slate and Continuity: Make Every Take Traceable for the Edit (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Slate and Continuity: Make Every Take Traceable for the Edit. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/drones-air-mobility). Official entry registered on 2026-12-16. Checks Checks EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S116] [EASA: Drones](https://www.easa.europa.eu/en/domains/civil-drones). Official entry registered on 2026-12-16. Checks Checks EU open-category drone limits; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

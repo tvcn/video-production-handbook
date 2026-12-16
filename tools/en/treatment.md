@@ -127,12 +127,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Use twelve pages: one sentence, three reference frames,". Record two numbers: what you need and what the gear actually gives.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-barrandov-studios-2019" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-640.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-960.webp 960w, /assets/media/derived/photo-tools-barrandov-studios-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-960.webp" alt="Licensed stock context photo related to Treatment: Make the Film Visible on Paper (not a test of this page)" width="960" height="756" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Treatment: Make the Film Visible on Paper. <span class="media-credit">Photo: 1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [The Rough Cut: Make the Film Work First](https://post.tvcn.org/en/article/rough-cut/) downstream and [Live chain: wireless, monitoring, timecode](https://tools.tvcn.org/en/article/deep-live-stream-chain/) sideways.
 
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

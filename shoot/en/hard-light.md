@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.virtual-production.led-virtual-production, shoot.virtual-production.led-volume, post.color.color]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S23
 - S25
 ---
+<!-- DEEP_DIVE_START -->
 <p>Hard light has a crisp shadow edge and high contrast. Use a small source, bare lamp or distant sun; to keep it hard without clipping, lower output or add ND, not a big softbox.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -101,6 +104,14 @@ Worked example: moving a hard light from 2 meters to 3 meters drops exposure by 
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Hard is not "no lighting." It needs more precise placement and control", with "Place the hard source to the side so the shadow falls on the wall or background" as the first action and "The shadow falls on the background or wall and becomes part of the composition" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place the hard source to the side so the shadow falls on the wall or background.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The shadow falls on the background or wall and becomes part of the composition.</li><li><strong>2.</strong> Eyes and mouth are not cut by shadow and features remain readable.</li><li><strong>3.</strong> The fix moved the lamp or actor ten centimeters instead of swapping in a softbox.</li></ul>
@@ -111,12 +122,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the hard source to the side so". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-aline-juliet-camera-assistant-26351220135" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-640.webp 640w, /assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-960.webp 960w, /assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-aline-juliet-camera-assistant-26351220135-960.webp" alt="Licensed stock context photo related to Hard Light: The Shadow Is the Shape (not a test of this page)" width="960" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Hard Light: The Shadow Is the Shape. <span class="media-credit">Photo: Carlos Ebert from São Paulo, BrazilGRU · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-640.webp 640w, /assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-960.webp 960w, /assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12-960.webp" alt="Licensed stock context photo related to Hard Light: The Shadow Is the Shape (not a test of this page)" width="960" height="457" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Hard Light: The Shadow Is the Shape. <span class="media-credit">Photo: User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Interview Lighting: Window, Single Lamp, Mixed Light](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hard light is read at the shadow edge" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hard light is read at the shadow edge" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

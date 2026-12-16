@@ -128,12 +128,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a circle and a square. Action: write one line about what changes into what, then build a single shape morph. Pass signal: the transition shows how the circle becomes the square and carries information. Failure: a white flash or preset push hides the change and carries no meaning. Next: delete the flash, rewrite the from-to statement, then morph.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-13" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-13-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-13-960.webp" alt="Licensed stock context photo related to Motion Graphics Transition: Shape to Shape (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Motion Graphics Transition: Shape to Shape. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Transition Is Jarring](https://tvcn.org/en/article/method-transition-jarring/) upstream, [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) downstream and [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) sideways.
 
 ## References and further reading
 
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A transition must carry information, not hide a cut" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A transition must carry information, not hide a cut" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->
 

@@ -88,6 +88,13 @@ Conditions: 30 pages, 90 minutes, three blocks, three note categories. Recalc: e
 | Observed result | 30 pages in 3 blocks with 20 minutes reading and 10 discussion each |
 | Failure condition | Symptom: Page numbers mismatch; Cause: Print and digital drafts differ; Fix: Unify page numbers and reprint. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-sony-video-camera-hvc-3000p-51881163519" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-640.webp 640w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp 960w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp" alt="Licensed stock context photo related to Table-read check tool: 90 minutes and 3 categories of notes (not a test of this page)" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Table-read check tool: 90 minutes and 3 categories of notes. <span class="media-credit">Photo: Joost J. Bakker IJmuiden · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

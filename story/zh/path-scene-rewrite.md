@@ -87,6 +87,13 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 | 观测结果 | 5 天按 1/1/2/1 推进并留 v1–v4 四版 |
 | 失效条件 | 症状：人物说话都一样；原因：每句都是完整陈述；修复：给其中 1 人加入打断和答非所问。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-2012-10-03-132232-desk-typewriter-train-station-ely" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-640.webp 640w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp 960w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp" alt="5 天一场戏重写学习路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：5 天一场戏重写学习路径。 <span class="media-credit">摄影：Hermann Luyken · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

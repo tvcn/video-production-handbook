@@ -137,12 +137,19 @@ sources:
 <ul><li>三轴调平再开机</li><li>电机不烫手</li><li>电池和卡都装好</li><li>选择跟随或锁定模式</li><li>手臂贴住身体</li><li>走路慢三成</li><li>脚跟先落地</li><li>眼睛看前方</li><li>转身用脚不用腰</li><li>拍一条回放看上下呼吸</li></ul><p>稳定器的稳，先在身上，再在机器上。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-12-960.webp" alt="稳定器：走路的节奏 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：稳定器：走路的节奏。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [1839：摄影第一次变成可复制的图像](https://context.tvcn.org/article/1839/)，下游读 [剪辑节奏：精剪、并行、音乐](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「稳定先看“有没有空间裁切”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「稳定先看“有没有空间裁切”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

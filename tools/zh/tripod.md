@@ -147,6 +147,13 @@ source_kind: experience
 | 观测结果 | 称过完整配置重量，与标称承重对照并留 30% 余量 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-zeiss-batis-distagon-f2-8-18mm" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-640.webp 640w, /assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-960.webp 960w, /assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-zeiss-batis-distagon-f2-8-18mm-960.webp" alt="三脚架：云台与承重 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：三脚架：云台与承重。 <span class="media-credit">摄影：Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [最低设备组合](https://tvcn.org/article/tool-card-basic-kit/)，下游读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 

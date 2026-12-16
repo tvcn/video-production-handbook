@@ -132,12 +132,19 @@ source_kind: sourced
 
 本页为经验型内容。编辑部用 AI 辅助对《婚礼模板：开场、仪式、祝福》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-yakima-capitol-theatre-stage-11-2018" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-640.webp 640w, /assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-960.webp 960w, /assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-yakima-capitol-theatre-stage-11-2018-960.webp" alt="婚礼模板：开场、仪式、祝福 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：婚礼模板：开场、仪式、祝福。 <span class="media-credit">摄影：Steve Groom · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。官方入口登记于 2026-12-16。用于核对核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S89] [Meta：Meta 商业帮助中心](https://www.facebook.com/business/help)。官方入口登记于 2026-12-16。用于核对核对广告素材规格与投放规则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261209104037/https://www.facebook.com/business/help/)
+- [S90] [Google：Google Ads 创意帮助](https://support.google.com/google-ads/answer/6167118?hl=en)。官方入口登记于 2026-12-16。用于核对核对广告文案与素材政策；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261211024752/https://support.google.com/google-ads/answer/6167118)
+- [S99] [PremiumBeat：PremiumBeat 博客](https://www.premiumbeat.com/blog/)。官方入口登记于 2026-12-16。用于核对核对剪辑与音乐授权实践文章；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210135550/https://www.premiumbeat.com/blog/)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

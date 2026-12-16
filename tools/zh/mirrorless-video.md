@@ -151,6 +151,13 @@ source_kind: experience
 | 观测结果 | 连续 30 分钟 4K 25p 有温度或警告记录，无意外停机 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-640.webp 640w, /assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-960.webp 960w, /assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-960.webp" alt="微单拍视频：过热、果冻、裁切 相关场景与器材的图库示意照片（非本页实测）" width="960" height="515" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：微单拍视频：过热、果冻、裁切。 <span class="media-credit">摄影：AnonymousUnknown author · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [视频助理：现场回放](https://tools.tvcn.org/article/video-assist/)。
 

@@ -27,6 +27,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.short-drama-script, story.story.short-film-economy, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S43
 - S43
 ---
+<!-- DEEP_DIVE_START -->
 <p>A sequence board is not a spread of beautiful panels. First decide how the previous shot ends and how the next begins. Each cut names the match—action, gaze or sound—then the panels fill in.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -103,6 +106,14 @@ Worked example: a 6 minutes sequence across 4 boards gives 90 seconds per board;
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Panels do not need finish, but each must answer why it sits here rather than before or after", with "Draw three panels: what to show first, what to hide, what to reveal last" as the first action and "The first three panels show what is shown, hidden, and revealed last" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Draw three panels: what to show first, what to hide, what to reveal last.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first three panels show what is shown, hidden, and revealed last.</li><li><strong>2.</strong> Middle shots fill by information order, not line count.</li><li><strong>3.</strong> A third person can repeat the release order from the board.</li></ul>
@@ -113,12 +124,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Draw three panels: what to show first, what" and "Fill the middle shots so information releases in". Cut every explanation and ask one person to retell what the character wants.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-yuva-the-writer" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yuva-the-writer-640.webp 640w, /assets/media/derived/photo-story-yuva-the-writer-960.webp 960w, /assets/media/derived/photo-story-yuva-the-writer-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yuva-the-writer-960.webp" alt="Licensed stock context photo related to Sequence Board: Shoot the Scene, Not the Script (not a test of this page)" width="960" height="625" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sequence Board: Shoot the Scene, Not the Script. <span class="media-credit">Photo: Dharaan · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) upstream, [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) downstream and [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lay out the cuts before drawing panels" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lay out the cuts before drawing panels" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 <!-- SOURCES_END -->
 

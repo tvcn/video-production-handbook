@@ -140,13 +140,27 @@ source_kind: sourced
 <ul><li>主机位完整覆盖整场动作</li><li>每组都有全景、中景、近景、插入</li><li>每个角度至少两条</li><li>反打和反应镜头单独列</li><li>运动镜头没有替代覆盖</li><li>检查演员是否被前景挡住</li><li>记录每个镜头实际条数</li><li>收工前补拍缺失的插入</li><li>镜头表拍照发给剪辑</li><li>确认备份后再格式化卡</li></ul><p>覆盖不是拍得多，是拍得全。剪辑需要的那一条，现场往往只差一个角度。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-640.webp 640w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-960.webp 960w, /assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203-960.webp" alt="覆盖：别只拍一个角度 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：覆盖：别只拍一个角度。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-cog-wheel-on-a-huge-crane-claw-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-640.webp 640w, /assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-960.webp 960w, /assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cog-wheel-on-a-huge-crane-claw-1-960.webp" alt="覆盖：别只拍一个角度 相关场景与器材的图库示意照片（非本页实测）" width="960" height="614" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：覆盖：别只拍一个角度。 <span class="media-credit">摄影：W.carter · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「覆盖是给剪辑留选择，不是多拍角度」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「覆盖是给剪辑留选择，不是多拍角度」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ALEXA 35 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

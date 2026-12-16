@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a three-person team has 15 days to finish a 15-second clay stop-motion ad, shooting at 12fps and delivering at 24fps, with a checkable handoff record for storyboard, props, shooting and post.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 15-second film, 5 shots, 12fps capture. Recalc: 3 seconds x 12fps = 
 - Symptom: Adjacent shots turn yellow; Cause: Mixed color temperatures from ceiling and fill lights; Fix: Kill the ceiling light and reshoot the color card to lock white balance.
 - Symptom: Audio is 2 frames early; Cause: Sound was cut before the frame order changed; Fix: Lock picture first, then sync action sound within 1 frame.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "At shot 3 of the 15-second clay stop-motion ad a character arm cracks", with "Stop and swap in the backup arm instead of gluing it" as the first action and "Play back 3 seconds; the crack is invisible" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Fingerprints appear on the clay edge; Cause: Fingers touched the surface; Fix: Re-seat with a silicone tool and reshoot the frame.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The film runs 15 seconds with five 36-frame shots totaling 180 frames" and note the date, conditions and observed result while running "Split 15 seconds into five 3-second shots; log 36 frames per shot at 12fps with start and end frames in the storyboard.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] The film runs 15 seconds with five 36-frame shots totaling 180 frames
 - [ ] Two takes per shot give 10 takes with traceable hero and backup
@@ -87,6 +98,13 @@ Conditions: 15-second film, 5 shots, 12fps capture. Recalc: 3 seconds x 12fps = 
 | Equipment and setting | Split 15 seconds into five 3-second shots |
 | Observed result | The film runs 15 seconds with five 36-frame shots totaling 180 frames |
 | Failure condition | Symptom: Fingerprints appear on the clay edge; Cause: Fingers touched the surface; Fix: Re-seat with a silicone tool and reshoot the frame. |
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-33" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-33-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-33-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-33-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-33-960.webp" alt="Licensed stock context photo related to Case breakdown: a 15-second clay stop-motion ad handoff at 24fps (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 15-second clay stop-motion ad handoff at 24fps. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

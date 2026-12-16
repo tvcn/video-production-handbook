@@ -88,6 +88,13 @@ Conditions: 3-second shot, 12fps capture, 24fps delivery, one exposure per pose.
 | Observed result | Three stages appear in order in 1 comparison table |
 | Failure condition | Symptom: Picture flickers; Cause: Lights and camera run on different power cycles; Fix: Share one supply, lock color temperature and reshoot. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-22" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp" alt="Licensed stock context photo related to Stop-motion evolution: from frame-by-frame posing to digital compositing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stop-motion evolution: from frame-by-frame posing to digital compositing. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

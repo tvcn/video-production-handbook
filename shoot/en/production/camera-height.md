@@ -151,14 +151,28 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 - The 1.20 m, 2.00 m, 50 mm and angles in the example are calculation conditions, not TVCN measurements or quotas.
 - Final acceptance uses the target frame, viewing size and continuous playback. Specialised supports and elevated positions require separate safety assessment.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-640.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp 960w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp" alt="Licensed stock context photo related to The Camera-Height Record: Measure Eye Level Before Offsetting (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Camera-Height Record: Measure Eye Level Before Offsetting. <span class="media-credit">Photo: BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp" alt="Licensed stock context photo related to The Camera-Height Record: Measure Eye Level Before Offsetting (not a test of this page)" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Camera-Height Record: Measure Eye Level Before Offsetting. <span class="media-credit">Photo: ŠJů · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
 
 ## Sources / Further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only; it does not directly prove audience emotional responses to camera height.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only. The geometry and examples here are not measured results from that camera.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only; it does not directly prove audience emotional responses to camera height. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Product-name and model background only. The geometry and examples here are not measured results from that camera. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Product-name and model background only; it does not establish the effect of a height in a particular scene. · No public snapshot (checked 2026-12-16)
 
 This page claims no client project, audience test or measured emotional effect. Examples demonstrate geometry and recording only and require review with the actual footage.
 <!-- SOURCES_END -->

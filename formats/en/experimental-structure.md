@@ -148,12 +148,26 @@ Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 na
 <ul><li>The rule fits in one sentence</li><li>The rule is simple and repeatable</li><li>The rule breaks once</li><li>Sound or cut changes at the break</li><li>No pile of effects</li><li>Sound carries structure</li><li>Not wall-to-wall music</li><li>One to five minutes</li><li>The ending has a reason to stop</li><li>No story is fine, no ending is not</li></ul><p>Experimental freedom is not "shoot anything." It is setting one rule and daring to break it once.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-lighting-designer-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-lighting-designer-6-640.webp 640w, /assets/media/derived/photo-formats-lighting-designer-6-960.webp 960w, /assets/media/derived/photo-formats-lighting-designer-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-lighting-designer-6-960.webp" alt="Licensed stock context photo related to Experimental Structure: Rules Before Effects (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Experimental Structure: Rules Before Effects. <span class="media-credit">Photo: Christopher Snape · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3-960.webp" alt="Licensed stock context photo related to Experimental Structure: Rules Before Effects (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Experimental Structure: Rules Before Effects. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/article/case-experimental/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) sideways.
 
 ## References and further reading
 
-- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Experimental can be strange, but it needs a traceable rule" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Experimental can be strange, but it needs a traceable rule" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260801064212/https://www.moma.org/visit/film)
+- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215081151/https://www.oscars.org/film-archive)
 <!-- SOURCES_END -->
 

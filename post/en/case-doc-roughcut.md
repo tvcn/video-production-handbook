@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: an editor has one day to rough-cut 90 minutes of documentary footage into 5 minutes using four steps, no music or transitions, just a clear story spine.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 90 minutes of footage, 12 timecodes, five segments near 60 seconds. 
 - Symptom: Segments jump; Cause: Missing transition actions; Fix: Mark three B-roll pickups with shot needs.
 - Symptom: Rough export shows black frames; Cause: Clips have empty tails; Fix: Check segment by segment and trim blanks.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Rough cut of 90 minutes of documentary footage lacks an opening", with "Timecodes logged events only" as the first action and "Revisit the first 15 minutes and log people and conflict" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Timecodes do not match footage; Cause: Used an unsynced transcript; Fix: Recheck all 12 timecodes on the timeline.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "90 minutes logged into 12 timecodes" and note the date, conditions and observed result while running "Screen 90 minutes and log at least one timecode per 7.5 minutes for 12 total, noting content, speaker and usable scene.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] 90 minutes logged into 12 timecodes
 - [ ] Each timecode lists content, speaker and usable scene
@@ -87,6 +98,20 @@ Conditions: 90 minutes of footage, 12 timecodes, five segments near 60 seconds. 
 | Equipment and setting | Screen 90 minutes and log at least one timecode  |
 | Observed result | 90 minutes logged into 12 timecodes |
 | Failure condition | Symptom: Timecodes do not match footage; Cause: Used an unsynced transcript; Fix: Recheck all 12 timecodes on the timeline. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-post-ce18-awards-ceremony-alexander-fischbacher-managing" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-640.webp 640w, /assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-960.webp 960w, /assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing-960.webp" alt="Licensed stock context photo related to Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut. <span class="media-credit">Photo: Crossing Europe Film Festival Linz from Linz, Österreich · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-640.webp 640w, /assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-960.webp 960w, /assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi-960.webp" alt="Licensed stock context photo related to Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut. <span class="media-credit">Photo: SavidgeMichael · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

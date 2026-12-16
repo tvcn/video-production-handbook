@@ -128,11 +128,18 @@ source_kind: sourced
 - 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
+
+
+<figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [DIT 与数据交接：现场到后期的第一次交接](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
 
 ## 参考与延伸阅读
 
-- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S05] [欧盟委员会：AI Act 政策页](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（欧盟 AI Act 政策页，不是中国法规）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
+- [S05] [欧盟委员会：AI Act 政策页](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（欧盟 AI Act 政策页，不是中国法规）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214224343/https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
 <!-- SOURCES_END -->

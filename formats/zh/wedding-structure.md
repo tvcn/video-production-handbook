@@ -135,6 +135,13 @@ source_kind: sourced
 <ul><li>誓言完整录到</li><li>交换戒指有画面</li><li>父母反应有镜头</li><li>机位不挡过道</li><li>新人各有一个领夹</li><li>台口有独立录音</li><li>找到一个安静瞬间</li><li>安静瞬间有动作和关系</li><li>准备段不超过三分之一</li><li>音乐不盖誓言</li></ul><p>婚礼片不是证明你拍到了多少，是证明你看见两个人怎么照顾彼此。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-bbc-radio-outside-broadcasts-4979728292" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-640.webp 640w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-960.webp 960w, /assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bbc-radio-outside-broadcasts-4979728292-960.webp" alt="婚礼片结构：先保仪式，再谈风格 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：婚礼片结构：先保仪式，再谈风格。 <span class="media-credit">摄影：Amanda Slater from Coventry, West Midlands, UK · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [婚礼案例：誓言不能补拍](https://tvcn.org/article/case-wedding/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [婚礼模板：开场、仪式、祝福](https://formats.tvcn.org/article/wedding-template/)。
 
@@ -157,7 +164,7 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/travel/)——判断是�
 
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「用一天的动作，不用婚纱静物」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「用一天的动作，不用婚纱静物」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

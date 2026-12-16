@@ -87,6 +87,13 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 | 观测结果 | 第 1 天完成 3 片型评分并选定 1 个 |
 | 失效条件 | 症状：片型分数相同；原因：3 个条件都没写具体；修复：给每个条件写下 1 个可验证事实再评分。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-640.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp 960w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp" alt="7 天选片型并拍第一条片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="760" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：7 天选片型并拍第一条片学习路径。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

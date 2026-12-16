@@ -88,6 +88,13 @@ Conditions: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 3 x 10 seconds = 30 s
 | Observed result | Header states 30 seconds, 3 scenes, 25fps |
 | Failure condition | Symptom: Board seconds disagree with timeline; Cause: Seconds were estimated at 30fps; Fix: Recalculate at 25fps and update the board. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-storyboard-iv-n-l-pez-fuente" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-640.webp 640w, /assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-960.webp 960w, /assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-iv-n-l-pez-fuente-960.webp" alt="Licensed stock context photo related to Motion-graphics storyboard: a 3-scene, 4-layer template (not a test of this page)" width="960" height="673" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Motion-graphics storyboard: a 3-scene, 4-layer template. <span class="media-credit">Photo: Iván López Fuente · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -149,6 +149,13 @@ Experience page. An AI-assisted desk review of the page Exposure Check: Waveform
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-dj-rupture-lecture-demo-in-chattanooga" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-640.webp 640w, /assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-960.webp 960w, /assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dj-rupture-lecture-demo-in-chattanooga-960.webp" alt="Licensed stock context photo related to Exposure Check: Waveform, Zebra, False Color (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Exposure Check: Waveform, Zebra, False Color. <span class="media-credit">Photo: Michael Miller · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Log and exposure: waveform, false colour, ND](https://shoot.tvcn.org/en/article/deep-log-exposure/) downstream and [Gimbal Balance: Five Minutes Before Power](https://tools.tvcn.org/en/article/gimbal-balance/) sideways.
 

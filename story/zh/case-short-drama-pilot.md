@@ -87,6 +87,13 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 | 观测结果 | 全片 120 秒、4 场各 30 秒 |
 | 失效条件 | 症状：首集人物太多；原因：4 场出现了 5 个有名角色；修复：删到 3 个以内，只留主角、对手和 1 个见证者。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-looxcie-2-video-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-looxcie-2-video-camera-640.webp 640w, /assets/media/derived/photo-story-looxcie-2-video-camera-960.webp 960w, /assets/media/derived/photo-story-looxcie-2-video-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-looxcie-2-video-camera-960.webp" alt="案例拆解：2 分钟竖屏短剧首集的 3 次钩子 相关场景与器材的图库示意照片（非本页实测）" width="960" height="622" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧首集的 3 次钩子。 <span class="media-credit">摄影：Intel Free Press · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -26,6 +26,8 @@ authors:
 - TVCN Story Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.adaptation, story.storyboard.animatic-boarding, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S16
 - S41
 ---
+<!-- DEEP_DIVE_START -->
 <p>"Be sadder" rarely works. Replace it with a playable action: push the cup to the edge, glance then look down, stop mid-sentence. Change the action and the feeling follows.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -99,6 +102,14 @@ Recompute: shoot 2 takes and keep 1 variable per take - 1 verb, 0 adjectives - a
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not perform it for them.", with "Give one verb at a time, then watch playback." as the first action and "Each adjustment gives one verb with no adjective stack." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Give one verb at a time, then watch playback.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each adjustment gives one verb with no adjective stack.</li><li><strong>2.</strong> Two takes differ by one variable and the difference can be named.</li><li><strong>3.</strong> The actor can repeat their next action.</li></ul>
@@ -109,12 +120,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give one verb at a time, then watch" and "If it is still wrong, change the verb,". Cut every explanation and ask one person to retell what the character wants.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-film-production-in-paris-place-concorde" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-640.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp 960w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp" alt="Licensed stock context photo related to Adjusting Actors: Give Verbs, Not Adjectives (not a test of this page)" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Adjusting Actors: Give Verbs, Not Adjectives. <span class="media-credit">Photo: Marimarina · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) upstream, [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) downstream and [Directing Children: Give a Task, Not a Line Reading](https://story.tvcn.org/en/article/child-actors/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give an action, not an emotion adjective" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give an action, not an emotion adjective" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

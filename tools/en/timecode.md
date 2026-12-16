@@ -143,12 +143,19 @@ The template carries a condition sheet, logs for jam/re-check/wrap comparison, f
 
 Experience page. An AI-assisted desk review of the page Timecode: Sync Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-drum-microphone-setting-studio-d-bu-cdia" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-640.webp 640w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-960.webp 960w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-960.webp" alt="Licensed stock context photo related to Timecode: Sync Without Guessing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Timecode: Sync Without Guessing. <span class="media-credit">Photo: dan paluska · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S132] [Adorama: Adorama Learning Center](https://www.adorama.com/alc/). Official entry registered on 2026-12-16. Checks Checks photo and video learning articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214235949/https://www.adorama.com/alc/)
+- [S139] [Sound Devices: Sound Devices Support](https://www.sounddevices.com/support/). Official entry registered on 2026-12-16. Checks Checks recorders, timecode and input settings; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261028120819/https://www.sounddevices.com/support/)
+- [S122] [Zoom: Zoom Support](https://zoomcorp.com/en/us/support/). Official entry registered on 2026-12-16. Checks Checks recorder inputs, gain and file formats; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119035854/https://zoomcorp.com/en/us/support/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

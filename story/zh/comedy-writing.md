@@ -131,12 +131,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“先写观众预期的三个步骤”和“把第二步换成一个合理但错的东西”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-640.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp 960w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp" alt="喜剧：先搭预期，再拆 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：喜剧：先搭预期，再拆。 <span class="media-credit">摄影：Ajay Suresh from New York, NY, USA · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [潜台词：台词下面那件事](https://story.tvcn.org/article/subtext/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

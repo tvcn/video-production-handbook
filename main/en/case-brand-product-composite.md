@@ -136,12 +136,19 @@ Download the [six-shot product case record template (Markdown)](../../../assets/
 - Temperature claims require review against product instructions, applicable rules and the client's compliance process. This page does not assess food or beverage safety.
 - Final acceptance uses approved evidence, current target-platform specifications and the actual picture and sound, not the shot list alone.
 
+
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-29" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-29-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-29-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-29-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-29-960.webp" alt="Licensed stock context photo related to Product case: one claim, six shots (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Product case: one claim, six shots. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S103] [IndieWire: IndieWire](https://www.indiewire.com/). Official entry registered on 2026-12-16. Checks Checks film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S97] [No Film School: No Film School](https://nofilmschool.com/). Official entry registered on 2026-12-16. Checks Checks indie production workflow and gear articles; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214060112/https://nofilmschool.com/)
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S103] [IndieWire: IndieWire](https://www.indiewire.com/). Official entry registered on 2026-12-16. Checks Checks film industry and festival reporting; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261216082239/https://www.indiewire.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -131,11 +131,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Baseline → practicals → fill → test.</strong> Baseline protects highlights, practicals make the scene believable, fill makes the subject readable, and the test keeps you honest. Do all four before the take, not halfway through.</p><p>Before a night shoot, write three lines: which blacks must be visible, which highlights must hold, and what action must be readable. If you cannot write the three, the night scene has not been designed; it is just dark.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-2026-path-full" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2026-path-full-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2026-path-full-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2026-path-full-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2026-path-full-960.webp" alt="Licensed stock context photo related to Low-Light Shooting: Noise, Shutter, Practicals (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Low-Light Shooting: Noise, Shutter, Practicals. <span class="media-credit">Photo: BlueHypercane761 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-video-recording-behind-shibuya-stream" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-640.webp 640w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-960.webp 960w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-960.webp" alt="Licensed stock context photo related to Low-Light Shooting: Noise, Shutter, Practicals (not a test of this page)" width="960" height="723" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Low-Light Shooting: Noise, Shutter, Practicals. <span class="media-credit">Photo: Syced · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Night Practical: Balance the Lamp](https://tools.tvcn.org/en/article/night-practical/) downstream and [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) sideways.
 
 ## Further reading
 
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->

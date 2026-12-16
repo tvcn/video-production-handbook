@@ -177,6 +177,13 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 - Colour temperature and skin are accepted under target exposure, white balance and a delivery-compliant monitor; an uncalibrated screen supports only rough inspection.
 - BT.709 documentation provides HD SDR colour and viewing-condition background. It does not prove 4:1 or a particular skin result and does not replace HDR or display-specific validation.
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-shooting-autumn" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-640.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-960.webp 960w, /assets/media/derived/photo-shoot-shooting-autumn-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-960.webp" alt="Licensed stock context photo related to How to Use One Window as Your Key Light (not a test of this page)" width="960" height="743" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: George Morland · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
 
@@ -184,7 +191,7 @@ Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/)
 
 No project count, window count or number of test sessions is claimed. Every numerical example is labelled as a calculation. Sources support equipment, standards and viewing context rather than replacing on-set metering.
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and equipment terminology; it is not a one-window lighting tutorial and does not verify the field results here.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used to locate standards and production-process context; the portal itself does not provide the camera-exposure or reflector-distance settings in this article.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Used to check HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section; it does not prove 4:1 or a skin result and does not replace HDR testing.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and equipment terminology; it is not a one-window lighting tutorial and does not verify the field results here. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used to locate standards and production-process context; the portal itself does not provide the camera-exposure or reflector-distance settings in this article. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-28. Used to check HD SDR gamut, transfer function and viewing conditions for the target-monitor acceptance section; it does not prove 4:1 or a skin result and does not replace HDR testing. · [Archived snapshot](https://web.archive.org/web/20261210224903/https://www.itu.int/rec/R-REC-BT.709/en)
 <!-- SOURCES_END -->

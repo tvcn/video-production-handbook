@@ -27,6 +27,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.multicam.multicam-live, shoot.multicam.multicam-sync, post.color.color]
 source_kind: sourced
 sources:
@@ -34,6 +36,7 @@ sources:
 - S23
 - S25
 ---
+<!-- DEEP_DIVE_START -->
 <p>With window, lamp and neon together, decide the dominant temperature: daylight leans to window, night to lamp. Use gel or fill to bring others closer; do not neutralize everything to white and lose the place.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -100,6 +103,14 @@ Recompute: keep 2 colour temperatures with cool window light and warm bulbs, set
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Mixed light is not "bad white balance." A warm-cool contrast can be the point", with "With 5600K daylight outside and 3200K bulbs inside, do not force one white balance" as the first action and "The frame shows a cool window and a warm bulb as an intentional contrast" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "With 5600K daylight outside and 3200K bulbs inside, do not force one white balance.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The frame shows a cool window and a warm bulb as an intentional contrast.</li><li><strong>2.</strong> Skin stays neutral without a green or yellow cast on one side.</li><li><strong>3.</strong> One white balance was not used to erase both sources into one color.</li></ul>
@@ -110,12 +121,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "With 5600K daylight outside and 3200K bulbs inside,". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-640.webp 640w, /assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-960.webp 960w, /assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm-960.webp" alt="Licensed stock context photo related to Mixed Light: Keep the Two Temperatures (not a test of this page)" width="960" height="672" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Mixed Light: Keep the Two Temperatures. <span class="media-credit">Photo: Manfred Werner - Tsui · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-fcm" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-fcm-640.webp 640w, /assets/media/derived/photo-shoot-dolly-fcm-960.webp 960w, /assets/media/derived/photo-shoot-dolly-fcm-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-fcm-960.webp" alt="Licensed stock context photo related to Mixed Light: Keep the Two Temperatures (not a test of this page)" width="960" height="752" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Mixed Light: Keep the Two Temperatures. <span class="media-credit">Photo: Photograph: Frank C. Müller, Baden-Baden · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Multilingual Subtitles: One Language at a Time](https://post.tvcn.org/en/article/multilingual-subtitles/) downstream and [Hard Light: The Shadow Is the Shape](https://shoot.tvcn.org/en/article/hard-light/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Choose one dominant temperature in mixed light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Choose one dominant temperature in mixed light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

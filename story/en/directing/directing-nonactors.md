@@ -154,13 +154,20 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 
 Experience page. An AI-assisted desk review of the page Directing Non-Actors: Give Them a Task, Not a Performance checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-640.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp 960w, /assets/media/derived/photo-story-femp-31-6235-30885657272-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp" alt="Licensed stock context photo related to Directing Non-Actors: Give Them a Task, Not a Performance (not a test of this page)" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Directing Non-Actors: Give Them a Task, Not a Performance. <span class="media-credit">Photo: U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S149] [Austin Film Festival: Austin Film Festival](https://austinfilmfestival.com/). Official entry registered on 2026-12-16. Checks Checks screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S151] [BBC Academy: BBC Academy](https://www.bbc.co.uk/academy/en). Official entry registered on 2026-12-16. Checks Checks broadcast production and editorial training; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261124025122/https://www.bbc.co.uk/academy/en)
+- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214071718/https://storycorps.org/)
+- [S149] [Austin Film Festival: Austin Film Festival](https://austinfilmfestival.com/). Official entry registered on 2026-12-16. Checks Checks screenplay competition and conference info; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261119183240/https://austinfilmfestival.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

@@ -137,12 +137,19 @@ sources:
 <ul><li>中点换的是方法不是目标</li><li>前半段的方法先有效</li><li>中点证明旧方法失效</li><li>新方法有学习成本</li><li>代价能拍出来</li><li>旧盟友或旧资源失去</li><li>后半段不能用旧方法</li><li>新方法从旧目标长出来</li><li>中点后节奏明显改变</li><li>四行表没有缺行</li></ul><p>中点不是让故事更复杂，是让人物不能再走原来的路。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-middle-shang-bronze-tripod-ding" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-640.webp 640w, /assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-960.webp 960w, /assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-middle-shang-bronze-tripod-ding-960.webp" alt="中点转向：换方法，不换目标 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：中点转向：换方法，不换目标。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)，下游读 [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/)，横向读 [障碍升级：同一堵墙越收越紧](https://story.tvcn.org/article/obstacle-escalation/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

@@ -145,6 +145,13 @@ Experience page. An AI-assisted desk review of the page CG Integration: Match Li
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-cast-and-crew-of-undertone-at-sundance-film-festival" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-640.webp 640w, /assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-960.webp 960w, /assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival-960.webp" alt="Licensed stock context photo related to CG Integration: Match Light, Shadow, Atmosphere (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: CG Integration: Match Light, Shadow, Atmosphere. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [VFX History: From Glass Paintings to CG](https://context.tvcn.org/en/article/vfx-history/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Cleanup: Remove the Mistake, Keep the Information](https://post.tvcn.org/en/article/cleanup/) sideways.
 

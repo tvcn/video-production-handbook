@@ -148,12 +148,19 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 - Peak speed, sustained write and heat are three independent issues; this page tests them separately and does not carry a conclusion from one over to another.
 - Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-will-thomas-photographer-on-location-in-western-nort" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-640.webp 640w, /assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-960.webp 960w, /assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-will-thomas-photographer-on-location-in-western-nort-960.webp" alt="Licensed stock context photo related to CFexpress: Speed and Heat (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: CFexpress: Speed and Heat. <span class="media-credit">Photo: WillThomas · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Official entry registered on 2026-12-16. Checks Checks gear buying and technical primers; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S134] [Fujifilm: Fujifilm X Support](https://fujifilm-x.com/en-us/support/). Official entry registered on 2026-12-16. Checks Checks camera manuals and firmware downloads; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260609234630/http://www.fujifilm-x.com/en-us/support/)
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S131] [B&H: B&H Explora](https://www.bhphotovideo.com/explora). Official entry registered on 2026-12-16. Checks Checks gear buying and technical primers; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261206062655/https://www.bhphotovideo.com/explora/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

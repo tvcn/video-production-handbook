@@ -122,11 +122,19 @@ sources:
 ### 可复用模型
 <p><strong>意图 → 预备 → 动作 → 反应。</strong> 意图让观众知道为什么动；预备让观众知道要动；动作让观众看到做什么；反应让观众看到结果落在谁身上。四拍里最难的是反应，很多动画只做到动作就停了。</p><p>每个镜头只写一个主意图，最多两个阻力。写不出主意图，说明这个镜头还没有设计，只是在移动角色。先写意图，再 K 帧；不要用 K 帧找意图。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-fibula-structure" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-fibula-structure-960.webp" alt="动画表演：给角色一个意图 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：动画表演：给角色一个意图。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)。
 
 ## 参考与延伸阅读
 
-- [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S62] [Blender Foundation：Blender 官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

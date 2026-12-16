@@ -144,12 +144,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Walk it once without lines</li><li>Mark start, end, and turns</li><li>Test sitting and standing</li><li>Confirm the key light does not hide the face</li><li>Give every group actor one action</li><li>Photograph the blocking diagram</li></ul><p>Right blocking gives dialogue a place to land; wrong blocking makes actors carry it with their faces.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-640.webp 640w, /assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-960.webp 960w, /assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-960.webp" alt="Licensed stock context photo related to Blocking: Let the Body Tell the Story (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Blocking: Let the Body Tell the Story. <span class="media-credit">Photo: U.S. Marine Corps photo by Lance Cpl. Eric Reyes · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-960.webp" alt="Licensed stock context photo related to Blocking: Let the Body Tell the Story (not a test of this page)" width="960" height="712" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Blocking: Let the Body Tell the Story. <span class="media-credit">Photo: ŠJů · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the relationship spatial" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the relationship spatial" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

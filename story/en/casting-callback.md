@@ -73,6 +73,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <h2>Check</h2><ul><li>Both actors perform the same thirty-second task with identical lines.</li><li>Camera, lens, and light match so the takes can play side by side.</li><li>Comparison addresses reaction and action, not likability.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers "Callback: Compare the Same Action"; it does not replace Character Arc: Not Better, Different Choices, Directing Children: Give a Task, Not a Line Reading, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+
+
+
+<figure class="article-photo" data-media-id="photo-story-recording-studio-sundarrajaa-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-640.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp 960w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp" alt="Licensed stock context photo related to Callback: Compare the Same Action (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Callback: Compare the Same Action. <span class="media-credit">Photo: ஆதேஷ் · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) sideways.
 
@@ -80,7 +88,7 @@ A callback should compare the same action under the same conditions, not ask for
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

@@ -133,13 +133,20 @@ source_kind: sourced
 
 <ul><li>前 3 秒能看到具体问题，不是产品旋转。</li><li>产品第一次出现不早于 5 秒。</li><li>中段有一个同机位、可验证的证据。</li><li>价格/参数只读关键数字，不念说明书。</li><li>第二个证据不是演员演的惊喜。</li><li>结尾只有一个动作。</li><li>全片没有一句旁白替观众下结论。</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-max-mittelbach-digital-editing-suite" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-640.webp 640w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-960.webp 960w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-960.webp" alt="产品广告拉片：问题怎么变成证据 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品广告拉片：问题怎么变成证据。 <span class="media-credit">摄影：Klaus Eichler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/)。
 
 ## 参考与延伸阅读
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「结构判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-26 访问。用于核对「时间码拆解：9 个节点」一节的术语/方法/规则（TikTok 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对「结构判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->
 

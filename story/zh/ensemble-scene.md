@@ -122,12 +122,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给每个人一个动作和一个目标：找钥匙、躲电话、等一个人”和“写满一页再开机，确保没有人在背景里空站”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-nightschool-films-production-still" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nightschool-films-production-still-640.webp 640w, /assets/media/derived/photo-story-nightschool-films-production-still-960.webp 960w, /assets/media/derived/photo-story-nightschool-films-production-still-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nightschool-films-production-still-960.webp" alt="群戏：让每个人都有事做 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：群戏：让每个人都有事做。 <span class="media-credit">摄影：Geordiedouglasday · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [手机影像：人人都有摄影机](https://context.tvcn.org/article/smartphone-video/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [复试：用同一段动作对比](https://story.tvcn.org/article/casting-callback/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「群戏先定“谁在看谁”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「群戏先定“谁在看谁”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

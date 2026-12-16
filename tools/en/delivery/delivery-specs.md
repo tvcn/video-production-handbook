@@ -163,13 +163,20 @@ Write the intended destinations and required specifications into the next shooti
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp" alt="Licensed stock context photo related to Delivery Specifications: Turn Requirements into Acceptable Files (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Delivery Specifications: Turn Requirements into Acceptable Files. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Publish Checklist](https://tools.tvcn.org/en/article/publish-checklist/) sideways.
 
 ## Sources / Experience note
 
-- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to locate upload encoding, container and audio/video fields. It is not a universal platform standard; current documentation and project specifications govern.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules.
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to locate upload encoding, container and audio/video fields. It is not a universal platform standard; current documentation and project specifications govern. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to show that professional delivery benefits from itemised specifications and asset notes. Partner requirements are not general website or client-delivery rules. · No public snapshot (checked 2026-12-16)
 
 Experience note: this page turns specification confirmation, mastering, derivation, file inspection and receipts into a reusable workflow. It claims no real platform upload, device test or client acceptance. Replace every example field with current project information.
 <!-- SOURCES_END -->

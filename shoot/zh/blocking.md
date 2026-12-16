@@ -141,12 +141,26 @@ source_kind: sourced
 <ul><li>先走一遍，不拿台词</li><li>标出起点、终点、转身点</li><li>让演员试一次坐下和起身</li><li>确认主光不挡脸</li><li>群戏给每个人一个动作</li><li>拍一张走位图存档</li></ul><p>走位对了，台词才有地方落；走位错了，演员只能用表情硬撑。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-640.webp 640w, /assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-960.webp 960w, /assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888-960.webp" alt="走位：让人用身体说话 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：走位：让人用身体说话。 <span class="media-credit">摄影：U.S. Marine Corps photo by Lance Cpl. Eric Reyes · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-960.webp" alt="走位：让人用身体说话 相关场景与器材的图库示意照片（非本页实测）" width="960" height="712" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：走位：让人用身体说话。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「让关系在空间里发生」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「让关系在空间里发生」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

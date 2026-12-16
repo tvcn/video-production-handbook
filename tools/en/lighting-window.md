@@ -149,6 +149,13 @@ Experience page. An AI-assisted desk review of the page Window Light Fill: Refle
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-television-camera-fortepan-60728" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-television-camera-fortepan-60728-640.webp 640w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp 960w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp" alt="Licensed stock context photo related to Window Light Fill: Reflector Placement (not a test of this page)" width="960" height="772" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Window Light Fill: Reflector Placement. <span class="media-credit">Photo: FOTO:Fortepan — ID 60728: Adományozó/Donor: Krantz Károly. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.
 

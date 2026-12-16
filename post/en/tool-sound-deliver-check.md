@@ -88,6 +88,13 @@ Conditions: 3 minutes or 180 seconds, 3 tracks, 3 devices. Recalc: 180 seconds x
 | Observed result | Dialogue, effects and music exist as 3 separate tracks |
 | Failure condition | Symptom: Dialogue sibilance harsh; Cause: Highs too bright; Fix: Add light de-essing and relisten. |
 
+
+
+<figure class="article-photo" data-media-id="photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-640.webp 640w, /assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-960.webp 960w, /assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2-960.webp" alt="Licensed stock context photo related to Sound delivery check tool: 3 tracks and 3 metrics (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sound delivery check tool: 3 tracks and 3 metrics. <span class="media-credit">Photo: Katie Chan · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

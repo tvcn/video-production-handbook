@@ -128,11 +128,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Version → note → consolidation → turnaround.</strong> Version makes everyone watch the same cut; notes make comments locatable; consolidation gives conflict a ruling; turnaround makes changes traceable. When the four close, remote review is not "send link, wait for voice, guess".</p><p>At the end of each round write one line: version, number of notes, number of must-fix, who approved, when the next review. At wrap that line is delivery evidence and the basis for the next quote.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-post-byu-football-camera-operators-32878966678" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-640.webp 640w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp 960w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp" alt="Licensed stock context photo related to Remote Review: Versions, Notes, Turnaround (not a test of this page)" width="960" height="650" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Remote Review: Versions, Notes, Turnaround. <span class="media-credit">Photo: Ben P L from Provo, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Delivery Risk: From Master to Client Sign-Off](https://tvcn.org/en/article/deep-delivery-risk/) upstream, [Asset Handoff: Names, Versions, Cache](https://animation.tvcn.org/en/article/asset-handoff/) downstream and [Conform and Online: Relink, Round-Trip, and Master](https://post.tvcn.org/en/article/conform-online/) sideways.
 
 ## Further reading
 
-- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S28] [Netflix Partner Help: Netflix Partner Help](https://partnerhelp.netflixstudios.com/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S28] [Netflix Partner Help: Netflix Partner Help](https://partnerhelp.netflixstudios.com/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->

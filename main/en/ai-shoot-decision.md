@@ -22,11 +22,14 @@ format: handbook
 authors: [TVCN editors]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
+depth: deep
+deep_minutes: 9
 related: [main.method.method-ai-rights, context.law.ai-label-law, main.method.delivery-gate]
 verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
+<!-- DEEP_DIVE_START -->
 ## At a glance
 
 Task: decide whether this film should be shot, generated or mixed. Conclusion: three questions decide the route — is there a real subject to film, is verifiable evidence needed, can rights be cleared? Tools come after the route.
@@ -94,6 +97,14 @@ Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evid
 | An AI person has no disclosure | The face was made before rights were cleared | Stop at the rights gate; clear it or use a non-person shot |
 | Filmed and generated colours do not match | No shared grade was set before mixing | Lock the LUT first, then shoot and generate to it |
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Question", with "Yes goes to" as the first action and "Check" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three questions answered with a written record" and note the date, conditions and observed result while running "Write down the shootable subject or location with a time and place; if you cannot, move to question two.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] Three questions answered with a written record
@@ -117,6 +128,13 @@ Experience page. An AI-assisted desk review of the page Shoot, generate or mix: 
 | Equipment and setting | Write down the shootable subject or location wit |
 | Observed result | Three questions answered with a written record |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+
+
+<figure class="article-photo" data-media-id="photo-main-video-production-class-50551734163" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-class-50551734163-640.webp 640w, /assets/media/derived/photo-main-video-production-class-50551734163-960.webp 960w, /assets/media/derived/photo-main-video-production-class-50551734163-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-class-50551734163-960.webp" alt="Licensed stock context photo related to Shoot, generate or mix: pass this gate first (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shoot, generate or mix: pass this gate first. <span class="media-credit">Photo: Jorge Franganillo · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: the route is derived from three questions and observable evidence, combining existing rights, evidence and delivery checks on this site. The order of questions, branch pages and the rule that tools follow the route are teaching conventions, not platform rules or client statistics. No unverified disclosure requirements are added.

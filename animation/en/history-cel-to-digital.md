@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for readers who want to see why traditional animation workflow still shapes today's roles, this page compares layering and handoff files across cel, scan-and-paint and fully digital eras in 10 minutes.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: one 3-layer character shot, 2.5 seconds, 24fps. Recalc: 2.5 seconds 
 - Symptom: Layer count is off; Cause: Background layer was omitted; Fix: Add the background and recount.
 - Symptom: Delivery spec lacks frame rate; Cause: Only resolution was listed; Fix: Add 24fps before handoff.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Layer names are a mess in the cel-to-digital workflow", with "Rename by layer and shot number" as the first action and "All 3 layer files match within 1 minute" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Era dates are wrong; Cause: Digital paint listed as the 1970s; Fix: Correct to the 1990s and check the milestone table.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Page orders 3 eras and includes 1 comparison table" and note the date, conditions and observed result while running "Start with the 1930s-1980s cel era: transparent sheets stack over a background, and one shot often needs several layers filmed together.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Page orders 3 eras and includes 1 comparison table
 - [ ] Each era explains layering and handoff files
@@ -87,6 +98,13 @@ Conditions: one 3-layer character shot, 2.5 seconds, 24fps. Recalc: 2.5 seconds 
 | Equipment and setting | Start with the 1930s-1980s cel era: transparent  |
 | Observed result | Page orders 3 eras and includes 1 comparison table |
 | Failure condition | Symptom: Era dates are wrong; Cause: Digital paint listed as the 1970s; Fix: Correct to the 1990s and check the milestone table. |
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-640.webp 640w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp 960w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp" alt="Licensed stock context photo related to From cel to digital paint: 3 shifts in animation production (not a test of this page)" width="960" height="497" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: From cel to digital paint: 3 shifts in animation production. <span class="media-credit">Photo: Martin Pettitt · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

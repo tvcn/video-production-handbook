@@ -193,12 +193,19 @@ verified: 2026-11-22
 
 “能画出来”不等于“能拍出来”。任何需要移动、等待、配合或改道具的镜头，都要在现场用实际人和设备走一遍。
 
+
+
+<figure class="article-photo" data-media-id="photo-story-yashica-j-film-camera-1961" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-640.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp 960w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp" alt="分镜表：把一句话拆成 8 个能拍的镜头 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：分镜表：把一句话拆成 8 个能拍的镜头。 <span class="media-credit">摄影：Dillan Payne · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 原页记录访问日期 2026-11-26；本次未重新访问。用于理解影像资料与叙事语境，不用于核验本页的现场设备、动作结果或覆盖门槛。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。 · 无公开快照（2026-12-16 查询）
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 原页记录访问日期 2026-11-26；本次未重新访问。用于理解影像资料与叙事语境，不用于核验本页的现场设备、动作结果或覆盖门槛。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
 - 示例边界：人物、地点、八镜、38 秒与覆盖决定均由 TVCN 编写，用于演示方法，不对应单一真实项目。
 <!-- SOURCES_END -->

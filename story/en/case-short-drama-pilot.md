@@ -88,6 +88,13 @@ Conditions: 2 minutes or 120 seconds, four 30-second scenes, 3 hooks. Recalc: 4 
 | Observed result | Film runs 120 seconds in four 30-second scenes |
 | Failure condition | Symptom: Too many characters in the pilot; Cause: 4 scenes introduce 5 named roles; Fix: Cut to 3: lead, rival and one witness. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-looxcie-2-video-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-looxcie-2-video-camera-640.webp 640w, /assets/media/derived/photo-story-looxcie-2-video-camera-960.webp 960w, /assets/media/derived/photo-story-looxcie-2-video-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-looxcie-2-video-camera-960.webp" alt="Licensed stock context photo related to Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot (not a test of this page)" width="960" height="622" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot. <span class="media-credit">Photo: Intel Free Press · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

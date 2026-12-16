@@ -125,11 +125,26 @@ sources:
 ### 可复用模型
 <p><strong>基准 → 实用光 → 补光 → 测试。</strong> 基准决定高光，实用光决定可信，补光决定人物可读，测试决定你有没有自欺。四步都做完再开机，不要拍到一半才想“后期能不能救”。</p><p>夜拍前写一张三行表：哪些黑必须看见、哪些高光必须保住、人物动作必须读到什么。三行写不出，说明这场夜戏还没有设计，只是天黑了。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-2026-path-full" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2026-path-full-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2026-path-full-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2026-path-full-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2026-path-full-960.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：BlueHypercane761 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-video-recording-behind-shibuya-stream" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-640.webp 640w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-960.webp 960w, /assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-video-recording-behind-shibuya-stream-960.webp" alt="低照度拍摄：噪点、快门与实用光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="723" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：低照度拍摄：噪点、快门与实用光。 <span class="media-credit">摄影：Syced · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [夜景实用光：曝光平衡](https://tools.tvcn.org/article/night-practical/)，横向读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)。
 
 ## 参考与延伸阅读
 
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

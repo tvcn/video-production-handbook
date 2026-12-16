@@ -27,9 +27,12 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [tools.capability.wireless-video, tools.capability.zoom-lens, shoot.camera.composition]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>White balance is not clicking on sky or a white wall. Place the card at the face position, facing camera, in the same light as the subject. Under mixed light it represents one direction only.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -99,6 +102,14 @@ Worked example: under tungsten at 3200 kelvin set the camera to 3200 kelvin; und
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A gray card cannot turn two temperatures into one.", with "Place the gray card at the subject position with light falling on it" as the first action and "The gray card sits at the subject position, not under the lamp" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Place the gray card at the subject position with light falling on it.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The gray card sits at the subject position, not under the lamp.</li><li><strong>2.</strong> A manual white-balance sample shows judgeable skin.</li><li><strong>3.</strong> Mixed-light cast is removed or explicitly logged.</li></ul>
@@ -131,6 +142,13 @@ Experience page. An AI-assisted desk review of the page Gray Card White Balance:
 | Equipment and setting | Place the gray card at the subject position with |
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-photo-studio-set-up-at-museum-to-photograph-objects" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-640.webp 640w, /assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-960.webp 960w, /assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects-960.webp" alt="Licensed stock context photo related to Gray Card White Balance: Mixed Light (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Gray Card White Balance: Mixed Light. <span class="media-credit">Photo: Myotus · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.

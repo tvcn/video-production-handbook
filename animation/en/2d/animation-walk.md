@@ -199,14 +199,22 @@ Final decision: do not add cloth and hair until the eight keys pass support and 
 Carry the loop record into production with anticipation and character-support checks. Read [Anticipation: Show the Next Move](https://animation.tvcn.org/article/anticipation/) when direction must be anticipated, [Armature: It Must Stand Before It Acts](https://animation.tvcn.org/article/armature/) when a puppet or rig must first prove support, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) when the walk must serve character, event and change.
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-of-lumbosacral-plaxus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-of-lumbosacral-plaxus-960.webp" alt="Licensed stock context photo related to The Walk Cycle: The Foot Plant (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Walk Cycle: The Foot Plant. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 To see why a cycle is timed rather than counted in drawings, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 
-- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance.
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation, rigging and image-sequence concepts. Software operation is not a gait-aesthetic or body-measurement standard.
-- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing.
+- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance. · No public snapshot (checked 2026-12-16)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, interpolation, rigging and image-sequence concepts. Software operation is not a gait-aesthetic or body-measurement standard. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, image sequences and downstream output. It does not support this article's delay frames or foot coordinates and does not replace target-player testing. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 Method note: the four pose groups, 32-frame cycle and record fields are a reusable TVCN constructed exercise. No client-shot or performer-test count is claimed. Coordinates and frame numbers explain the method; retest support, rhythm and seams for each character.
 <!-- SOURCES_END -->

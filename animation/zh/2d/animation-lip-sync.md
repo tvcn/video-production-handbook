@@ -198,12 +198,20 @@ verified: 2026-11-22
 把口型表与表演原则、动作时间和镜头目的一起交接。需要决定一句动作优先使用哪些原则时读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)；需要调整两张关键姿势之间的重量时读 [动画的时间感：两张原画之间，决定重量](https://animation.tvcn.org/article/animation-timing/)；需要让对白服务于一句话和一个变化时读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-corona-virus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-corona-virus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-corona-virus-960.webp" alt="口型：先对辅音，再画表情 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：口型：先对辅音，再画表情。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## 参考与延伸阅读
 
-- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制、图层和音频预览术语；不把软件功能当作音素映射或表演审美标准。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、变形、动画和图像序列概念；不证明本文台词的同步结果，也不代表语音识别能力。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、音频预览和下游输出检查；不支撑本文的闭唇帧号、表情偏移或语言判断。
+- [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制、图层和音频预览术语；不把软件功能当作音素映射或表演审美标准。 · 无公开快照（2026-12-16 查询）
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于交叉核对关键帧、变形、动画和图像序列概念；不证明本文台词的同步结果，也不代表语音识别能力。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对图层时序、音频预览和下游输出检查；不支撑本文的闭唇帧号、表情偏移或语言判断。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 
 方法说明：四组嘴形、声音事件表和表情偏移是 TVCN 的可复用构造演练，未统计客户台词、演员次数或识别准确率。帧号仅用于说明操作顺序，实际项目必须以定稿声音和母语审听为准。
 <!-- SOURCES_END -->

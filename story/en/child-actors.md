@@ -125,12 +125,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give a concrete task and a time limit:" and "Do not say "act natural"; state the task". Cut every explanation and ask one person to retell what the character wants.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-book-of-mountains-and-seas-the-studebaker-theater" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-640.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp 960w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp" alt="Licensed stock context photo related to Directing Children: Give a Task, Not a Line Reading (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Directing Children: Give a Task, Not a Line Reading. <span class="media-credit">Photo: Yinweiaiqing · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) upstream, [Vlog Breakdown: One Discovery in Ninety Seconds](https://formats.tvcn.org/en/article/vlog-breakdown/) downstream and [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) sideways.
 
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect rest and guardianship before performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect rest and guardianship before performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

@@ -87,6 +87,13 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 8 小时拆为 16 个 30 分钟块 |
 | 失效条件 | 症状：时间块和实际不符；原因：通告单没按块写；修复：把时间、块号一起发给全员。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-video-editor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-640.webp 640w, /assets/media/derived/photo-tools-video-editor-960.webp 960w, /assets/media/derived/photo-tools-video-editor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-960.webp" alt="拍摄日时间块工具：8 小时拍 6 场的 30 分钟块 相关场景与器材的图库示意照片（非本页实测）" width="960" height="606" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍摄日时间块工具：8 小时拍 6 场的 30 分钟块。 <span class="media-credit">摄影：Maurice TUYISHIME · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

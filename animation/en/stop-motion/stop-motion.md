@@ -191,12 +191,20 @@ To see why stop-motion locks physical conditions first, read [Animation History:
 Kodak material explains the background of film exposure and scanning, the Blender manual checks image-sequence playback and frame-rate concepts, and Britannica checks the background of stop motion as a technique. None supplies measured fixture, camera or track parameters for this example. Passage-level uses appear in the sources and method notes below.
 
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-640.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-960.webp 960w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-960.webp" alt="Licensed stock context photo related to Stop Motion: One Frame at a Time (not a test of this page)" width="960" height="539" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stop Motion: One Frame at a Time. <span class="media-credit">Photo: iNK Stories · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks background concepts in film exposure, specifications and scanning. Film material is not treated as digital-camera, LED-dimmer or shutter documentation and does not verify this example's lighting stability.
-- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks image sequences, timelines, frame rates and frame-by-frame playback. It does not prescribe set lighting, model travel or capture efficiency.
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks stop motion as a frame-by-frame technique. It does not support this page's equipment choices, millimetre travel or acceptance thresholds.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks background concepts in film exposure, specifications and scanning. Film material is not treated as digital-camera, LED-dimmer or shutter documentation and does not verify this example's lighting stability. · [Archived snapshot](https://web.archive.org/web/20261213030512/https://www.kodak.com/en/motion/home/)
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks image sequences, timelines, frame rates and frame-by-frame playback. It does not prescribe set lighting, model travel or capture efficiency. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks stop motion as a frame-by-frame technique. It does not support this page's equipment choices, millimetre travel or acceptance thresholds. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
 
 Method note: the lock order, travel calculations and record fields are a reusable TVCN constructed exercise. No shoot-day, shot-count or client-project total is claimed. Test results must come from actual work; the article's pass criteria are not presented as completed measurements.
 <!-- SOURCES_END -->

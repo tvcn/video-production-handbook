@@ -191,6 +191,20 @@ verified: 2026-11-22
 
 <!-- INTENT_SCOPE -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-640.webp 640w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-960.webp 960w, /assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank-960.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank Kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-640.webp 640w, /assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-960.webp 960w, /assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br-960.webp" alt="构图：先让观众知道看哪里 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：构图：先让观众知道看哪里。 <span class="media-credit">摄影：Ank kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)。
 
@@ -198,7 +212,7 @@ verified: 2026-11-22
 
 本文没有声称项目数量或现场次数；方法是可复用的拍摄流程，例子均为明确标注的演算示例。以下来源只支撑设备与制作语境，不把设备规格当作构图效果证据。
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头和灯光资料入口及本页相关设备术语；不是通用构图教程，也不验证本文的观看顺序结论。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景；不是独立构图测试。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于核对摄影机、镜头和灯光资料入口及本页相关设备术语；不是通用构图教程，也不验证本文的观看顺序结论。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对摄影机规格与 Log-C、色彩流程术语，作为目标画幅和设备复核的背景；不是独立构图测试。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机身规格、录制格式与接口术语，帮助确认示例所需的交付画幅条件；不证明任何主体位置百分比。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

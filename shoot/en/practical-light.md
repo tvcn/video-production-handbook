@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.art.prop-continuity, shoot.lighting.ratio, post.color.color]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S23
 - S25
 ---
+<!-- DEEP_DIVE_START -->
 <p>Lamps, windows and neon can be in frame, but confirm color, output and flicker. Swap bulbs for adjustable temperature, add diffusion or dimmers; do not let a practical blow out the face.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -100,6 +103,14 @@ Conditions: A lamp in frame must actually turn on
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A practical is not a key light.", with "Keep the practical visibly on but dim it to 20 or 30 percent" as the first action and "The practical is visibly on without clipping into a white block" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Keep the practical visibly on but dim it to 20 or 30 percent.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The practical is visibly on without clipping into a white block.</li><li><strong>2.</strong> A separate lamp shapes the face while the practical motivates the background.</li><li><strong>3.</strong> Turn the practical off and the face is still supported by its key.</li></ul>
@@ -110,12 +121,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Keep the practical visibly on but dim it". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-dolly-2008-path" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2008-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2008-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2008-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2008-path-960.webp" alt="Licensed stock context photo related to Practical Light: Use the Lamp in the Frame (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Practical Light: Use the Lamp in the Frame. <span class="media-credit">Photo: Atomic7732 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Music Video Breakdown: Map Song Structure to Image](https://formats.tvcn.org/en/article/music-video-breakdown/) downstream and [Lighting Ratio: Measure the Relationship Before You Shoot](https://shoot.tvcn.org/en/article/ratio/) sideways.
 
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Practicals must be believable and controllable" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Practicals must be believable and controllable" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

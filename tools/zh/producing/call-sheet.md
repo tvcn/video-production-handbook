@@ -158,13 +158,20 @@ verified: 2026-11-28
 - 不应在广泛传播的通告单中放无关身份证件、健康信息或私人住址；联系方式按项目必要范围共享。
 - 天气、日落、交通和人员时间会变化。页面中的时间与地点均为教学设定，没有客户或真实项目数据；最终以现场确认和当前版本为准。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-640.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-960.webp 960w, /assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-960.webp" alt="通告单：一张纸，把今天说清 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：通告单：一张纸，把今天说清。 <span class="media-credit">摄影：Tinh tế Photo · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [现场安全：风险、沙袋与复核](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算分配图：四块比例与每天对账](https://tools.tvcn.org/article/budget-map/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-28 访问。用于提醒项目排期和人员安排须核对适用合同与署名要求；该资源不是通告单格式标准，也不适用于所有地区。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-28 访问。用于提醒合同、隐私和场地权利应回到适用法律与项目文件确认；不直接规定本页字段。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-28 访问。用于提醒项目排期和人员安排须核对适用合同与署名要求；该资源不是通告单格式标准，也不适用于所有地区。 · 无公开快照（2026-12-16 查询）
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-28 访问。用于提醒合同、隐私和场地权利应回到适用法律与项目文件确认；不直接规定本页字段。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [OSHA：Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — 2026-11-28 访问。用于支持应急计划可包含报告方式、疏散路线、人员清点、救援职责和联系人；本页只借用字段思路，不声称该规则适用于每个拍摄地。
 
 经验说明：本页给出的是制作协调方法，不是从真实客户通告单提取的数据。所有人员、地点、日期与时间均为教学设定；应急、合同和隐私要求须由项目现场与适用规则复核。

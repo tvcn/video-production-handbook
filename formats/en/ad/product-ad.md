@@ -178,13 +178,20 @@ Download the [15-second product-ad evidence and acceptance record](../../../asse
 - Medical, food, beauty, financial and cross-border advertising have additional compliance requirements by territory and category.
 - Final acceptance uses normal-speed footage, evidence sources, target-phone preview and approved copy. Platform rules do not replace advertising-compliance review.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-640.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp 960w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp" alt="Licensed stock context photo related to Product Ad: Build 15 Seconds from Problem, Proof and One Action (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Product Ad: Build 15 Seconds from Problem, Proof and One Action. <span class="media-credit">Photo: Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Brand Film](https://formats.tvcn.org/en/article/brand-film/) sideways.
 
 ## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not an ad-effectiveness or product-evidence standard.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace claim substantiation, evidence or regional compliance review.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not an ad-effectiveness or product-evidence standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace claim substantiation, evidence or regional compliance review. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - The evidence chain, boards and folding-table example are teaching illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size, conversion or performance data.
 <!-- SOURCES_END -->

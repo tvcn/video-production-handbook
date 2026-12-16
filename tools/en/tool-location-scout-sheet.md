@@ -88,6 +88,13 @@ Conditions: one location, six checks, 30 minutes. Recalc: 6 x 5 minutes = 30 min
 | Observed result | Six checks completed within 30 minutes |
 | Failure condition | Symptom: Phone noise readings vary; Cause: Only sampled 1 second; Fix: Average 30 seconds before logging. |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-640.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp 960w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp" alt="Licensed stock context photo related to Location scout tool: 6 checks in 30 minutes per location (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Location scout tool: 6 checks in 30 minutes per location. <span class="media-credit">Photo: dobroide · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

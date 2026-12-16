@@ -151,13 +151,20 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 - File tags, signal transport, display transform and calibration are different stages; one passing stage does not prove another.
 - Final acceptance combines the recipient's written spec, actual files on one signal chain, target-mode calibration evidence and a controlled environment.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-640.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp 960w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp" alt="Licensed stock context photo related to Buying an HDR Monitor: Verify Five Separate Jobs (not a test of this page)" width="960" height="592" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Buying an HDR Monitor: Verify Five Separate Jobs. <span class="media-credit">Photo: Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Official entry registered on 2026-12-16. Checks Checks monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S137] [SmallHD: SmallHD Support](https://smallhd.com/pages/support). Official entry registered on 2026-12-16. Checks Checks on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/page/education). Official entry registered on 2026-12-16. Checks Checks film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S127] [Tiffen: Tiffen](https://www.tiffen.com/). Official entry registered on 2026-12-16. Checks Checks photographic filter types and factors; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261020081318/https://tiffen.com/)
+- [S136] [Atomos: Atomos Support](https://www.atomos.com/support/). Official entry registered on 2026-12-16. Checks Checks monitor-recorders and timecode guides; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20260807113229/https://www.atomos.com/support/)
+- [S137] [SmallHD: SmallHD Support](https://smallhd.com/). Official entry registered on 2026-12-16. Checks Checks on-set monitor setup and power; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
+- [S133] [Kodak: Kodak Motion Education](https://www.kodak.com/en/motion/products/). Official entry registered on 2026-12-16. Checks Checks film stock, exposure and scanning resources; it does not replace a field test, and current specs or terms on the official site prevail. · No public snapshot (checked 2026-12-16)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

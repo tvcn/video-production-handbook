@@ -177,16 +177,23 @@ sources:
 
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-circa-lighting-console-imgp9066" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-640.webp 640w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-960.webp 960w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-960.webp" alt="发布前 12 项检查：别在最后一小时翻车 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：发布前 12 项检查：别在最后一小时翻车。 <span class="media-credit">摄影：Glogger · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
 
 ## 参考与延伸阅读
 
-- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 来源库访问日期 2026-11-26。用于核对“先查授权”中版权保护与权利范围的背景；具体许可仍以合同和适用法律为准。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源库访问日期 2026-11-26。用于核对肖像、隐私、合同与场地权利的法律背景；不替代针对具体项目的法律意见。
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 来源库访问日期 2026-11-26。用于核对版权、误导内容与披露的平台规则入口；发布前仍需查看当前条款。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 来源库访问日期 2026-11-26。用于说明不同平台对生成内容与商业披露可能有不同要求；不把单一平台规则推广到所有地区。
-- [S27] [ITU-R BS.1770：响度与真峰值](https://www.itu.int/rec/R-REC-BS.1770/en) — 来源库访问日期 2026-11-27。用于核对“再查技术”中响度和真峰值测量术语；具体目标值由客户或平台书面给出。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 来源库访问日期 2026-11-26。用于核对画面、帧率、码率和音频编码检查项；不是所有平台的统一交付标准。
-- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 来源库访问日期 2026-11-26。用于说明平台 QC 与交付要求需要按具体去处核对；Netflix 规格不直接套用于普通网络发布。
+- [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 来源库访问日期 2026-11-26。用于核对“先查授权”中版权保护与权利范围的背景；具体许可仍以合同和适用法律为准。 · [存档快照](https://web.archive.org/web/20261207175857/https://www.wipo.int/en/web/copyright/faq-copyright)
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 来源库访问日期 2026-11-26。用于核对肖像、隐私、合同与场地权利的法律背景；不替代针对具体项目的法律意见。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 来源库访问日期 2026-11-26。用于核对版权、误导内容与披露的平台规则入口；发布前仍需查看当前条款。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 来源库访问日期 2026-11-26。用于说明不同平台对生成内容与商业披露可能有不同要求；不把单一平台规则推广到所有地区。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S27] [ITU-R BS.1770：响度与真峰值](https://www.itu.int/rec/R-REC-BS.1770/en) — 来源库访问日期 2026-11-27。用于核对“再查技术”中响度和真峰值测量术语；具体目标值由客户或平台书面给出。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 来源库访问日期 2026-11-26。用于核对画面、帧率、码率和音频编码检查项；不是所有平台的统一交付标准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 来源库访问日期 2026-11-26。用于说明平台 QC 与交付要求需要按具体去处核对；Netflix 规格不直接套用于普通网络发布。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

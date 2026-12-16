@@ -26,6 +26,8 @@ authors:
 - TVCN Post Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.color.color, post.color.color-management, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S59
 - S35
 ---
+<!-- DEEP_DIVE_START -->
 <p>Before removing a cable, mic or stand, read the background: a plain wall is easy; foliage, crowds and texture are not. Shoot a clean plate or empty frame so post has a source.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -100,6 +103,14 @@ Conditions: Cleanup removes the mistake
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Do not erase story information.", with "List what must stay: faces, text, action." as the first action and "Faces, text, and action remain; only the error object is gone" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "List what must stay: faces, text, action.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Faces, text, and action remain; only the error object is gone.</li><li><strong>2.</strong> The patch disappears at 100 and 50 percent and texture connects.</li><li><strong>3.</strong> A before-and-after shows what was removed rather than a full repaint.</li></ul>
@@ -110,12 +121,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "List what must stay: faces, text, action.". Note one timecode and one difference before keeping it.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-body-camera-police-body-camera-bodyworn-794101" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-640.webp 640w, /assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-960.webp 960w, /assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-960.webp" alt="Licensed stock context photo related to Cleanup: Remove the Mistake, Keep the Information (not a test of this page)" width="960" height="584" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Cleanup: Remove the Mistake, Keep the Information. <span class="media-credit">Photo: Utility Inc from Pixabay · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Continuity Broke](https://tvcn.org/en/article/method-continuity-break/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [Rotoscoping: One Frame at a Time](https://post.tvcn.org/en/article/rotoscoping/) sideways.
 
 ## References and further reading
 
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the background contains before erasing" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the background contains before erasing" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

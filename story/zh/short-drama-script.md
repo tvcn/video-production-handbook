@@ -136,10 +136,10 @@ source_kind: sourced
 <!-- SOURCES_START -->
 ## 来源与方法说明
 
-- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S147] [Writer's Guild Foundation：编剧工会基金会](https://www.wgfoundation.org/)。官方入口登记于 2026-12-16。用于核对核对编剧教育与访谈档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。
-- [S70] [Animation Mentor：动画十二原则](https://www.animationmentor.com/blog/12-principles-of-animation/)。官方入口登记于 2026-12-16。用于核对核对预备、跟随与挤压拉伸等原则；不替代现场测试，具体规格与条款以官网现行版本为准。
+- [S96] [Sundance Institute：Sundance Institute 项目](https://www.sundance.org/)。官方入口登记于 2026-12-16。用于核对核对独立叙事开发与工作坊资源；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S146] [MIT Classics：亚里士多德《诗学》](https://classics.mit.edu/Aristotle/poetics.html)。官方入口登记于 2026-12-16。用于核对核对情节、结构与模仿的古典论述；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S147] [Writer's Guild Foundation：编剧工会基金会](https://www.wgfoundation.org/)。官方入口登记于 2026-12-16。用于核对核对编剧教育与访谈档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261213163904/https://www.wgfoundation.org/)
+- [S70] [Animation Mentor：动画十二原则](https://www.animationmentor.com/blog/12-principles-of-animation/)。官方入口登记于 2026-12-16。用于核对核对预备、跟随与挤压拉伸等原则；不替代现场测试，具体规格与条款以官网现行版本为准。 · [存档快照](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
 
 方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。
 <!-- SOURCES_END -->

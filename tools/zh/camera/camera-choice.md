@@ -164,14 +164,21 @@ verified: 2026-11-28
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-640.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp 960w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="960" height="807" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流；不是通用品牌排名。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对具体型号的公开录制格式、帧率与许可证限制；不构成本页实测或购买建议。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流；不是通用品牌排名。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对具体型号的公开录制格式、帧率与许可证限制；不构成本页实测或购买建议。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对具体型号的公开格式、接口、供电与散热信息；实际表现仍须按项目测试。 · 无公开快照（2026-12-16 查询）
 - [ARRI：AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — 2026-11-28 访问。用于区分传感器模式、录制格式与发行格式，并说明传感器模式会影响镜头覆盖和记录数据率。
 
 经验说明：本页使用公开规格作为筛选依据，用教学例子演示计算和淘汰流程。没有候选机实测、客户案例或真实价格；最终以实际录制文件、完整拍摄日和项目交付规范为准。

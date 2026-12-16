@@ -177,13 +177,20 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 - 医疗、食品、美妆、金融及跨境广告另有合规要求，需按地区和品类审核。
 - 最终以原速素材、证据来源、目标手机预览和已批准文案验收；平台规则不替代广告合规审查。
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-640.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp 960w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp" alt="产品广告：把15秒做成问题、证据和一个动作 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品广告：把15秒做成问题、证据和一个动作。 <span class="media-credit">摄影：Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 复核用途。用于发布前核对平台限制；不是广告效果或产品证据标准。
-- [S15] [TikTok：社区准则](https://www.tiktok.com/community-guidelines/en/) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明15秒结构、转化率或比较方法。
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代广告主张、证据和地区合规审查。
+- [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-28 复核用途。用于发布前核对平台限制；不是广告效果或产品证据标准。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok：社区准则](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — 2026-11-28 复核用途。用于核对内容与发布要求；不证明15秒结构、转化率或比较方法。 · [存档快照](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-28 复核用途。用于交付前核对上传要求；不替代广告主张、证据和地区合规审查。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - 本页证据链、分镜和折叠边桌例子是教学示例，不是TVCN客户复盘；没有实拍、预算、样本量、转化或性能数据。
 <!-- SOURCES_END -->

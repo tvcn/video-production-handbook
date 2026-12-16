@@ -88,6 +88,13 @@ Conditions: a 30-second demo claims 3-second generation and first-pass success. 
 | Observed result | All 3 questions have an answer and evidence |
 | Failure condition | Symptom: Swept along by editing rhythm; Cause: Cut video treated as real-time generation; Fix: Recalculate 720 frames for 30 seconds before judging. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-khq-tvbroadcaststudio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-640.webp 640w, /assets/media/derived/photo-animation-khq-tvbroadcaststudio-960.webp 960w, /assets/media/derived/photo-animation-khq-tvbroadcaststudio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-960.webp" alt="Licensed stock context photo related to Spotting exaggeration in animation demos: 3 questions for visual claims (not a test of this page)" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Spotting exaggeration in animation demos: 3 questions for visual claims. <span class="media-credit">Photo: T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

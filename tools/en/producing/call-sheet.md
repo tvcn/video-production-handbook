@@ -156,13 +156,20 @@ Download and duplicate the [call sheet and change record template](../../../asse
 - Do not distribute unrelated identity documents, health details or home addresses. Share contact details only to the extent the project requires.
 - Weather, sunset, traffic and availability change. All times and places here are teaching assumptions, with no client or real-project data. On-site confirmation and the current version govern.
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-640.webp 640w, /assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-960.webp 960w, /assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801-960.webp" alt="Licensed stock context photo related to Call Sheet: One Page, One Plan (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Call Sheet: One Page, One Plan. <span class="media-credit">Photo: Tinh tế Photo · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Map](https://tools.tvcn.org/en/article/budget-map/) sideways.
 
 ## Sources / Experience note
 
-- [S41] [Writers Guild of America: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere.
-- [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-28. Used to remind producers to confirm contracts, privacy and location rights under applicable law and project documents. It does not directly prescribe these fields.
+- [S41] [Writers Guild of America: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere. · No public snapshot (checked 2026-12-16)
+- [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-28. Used to remind producers to confirm contracts, privacy and location rights under applicable law and project documents. It does not directly prescribe these fields. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 - [OSHA: Emergency Action Plans](https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap) — Accessed 2026-11-28. Supports emergency-plan elements such as reporting, evacuation routes, accountability, rescue duties and contacts. This page borrows field logic and does not claim the rule applies at every shoot location.
 
 Experience note: this is a coordination method, not data extracted from a client call sheet. People, places, dates and times are teaching assumptions. Emergency, contract and privacy requirements must be reviewed against the actual site and applicable rules.

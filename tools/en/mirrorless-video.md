@@ -152,6 +152,13 @@ Experience page. An AI-assisted desk review of the page Mirrorless for Video: He
 | Observed result | A 30-minute 4K 25p run logs temperature or warnings with no unexpected stop |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-640.webp 640w, /assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-960.webp 960w, /assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi-960.webp" alt="Licensed stock context photo related to Mirrorless for Video: Heat, Rolling Shutter, Crop (not a test of this page)" width="960" height="515" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Mirrorless for Video: Heat, Rolling Shutter, Crop. <span class="media-credit">Photo: AnonymousUnknown author · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Video Assist: Playback on Set](https://tools.tvcn.org/en/article/video-assist/) sideways.
 

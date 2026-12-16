@@ -173,6 +173,20 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 <h3>案例：8 分钟纪录短片，等来一个“变化”才开机（匿名复合复盘）</h3>
 <p>此标题用于兼容旧内容导航。本段只提供方法，不把虚构摊贩例子描述成匿名客户复盘，也不沿用其中的预算、客户成果或平台表现。可复用的是等待真实决定和逐句核对证据，不可照搬的是具体人物、时长和授权条件。</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-surveyor-television-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-surveyor-television-camera-640.webp 640w, /assets/media/derived/photo-formats-surveyor-television-camera-960.webp 960w, /assets/media/derived/photo-formats-surveyor-television-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-surveyor-television-camera-960.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Sanjay_ach · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2-960.webp" alt="纪录短片：拍到一个变化 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录短片：拍到一个变化。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [采访结构：问题比机器重要](https://formats.tvcn.org/article/interview-structure/)。
 

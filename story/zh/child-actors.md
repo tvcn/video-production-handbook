@@ -122,12 +122,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给给孩子一个具体任务和一个时限：30 秒内把三样东西装进袋子”和“不要喊“表现自然”，只说明任务和边界”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-story-book-of-mountains-and-seas-the-studebaker-theater" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-640.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp 960w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp" alt="拍孩子：给任务，不给指令 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍孩子：给任务，不给指令。 <span class="media-credit">摄影：Yinweiaiqing · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)，下游读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)，横向读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先保作息和监护，再谈表演」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先保作息和监护，再谈表演」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

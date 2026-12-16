@@ -88,6 +88,13 @@ Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second si
 | Observed result | Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close |
 | Failure condition | Symptom: Answers are hard to hear; Cause: Clocks tick inside the shop; Fix: Stop nearby clocks or move to a quiet corner and rerecord. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-640.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp 960w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp" alt="Licensed stock context photo related to Case breakdown: a 5-minute documentary built around one interviewee (not a test of this page)" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 5-minute documentary built around one interviewee. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

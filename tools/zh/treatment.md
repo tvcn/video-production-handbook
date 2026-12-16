@@ -122,12 +122,19 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-barrandov-studios-2019" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-640.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-960.webp 960w, /assets/media/derived/photo-tools-barrandov-studios-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-960.webp" alt="提案：先让人看见片子 相关场景与器材的图库示意照片（非本页实测）" width="960" height="756" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：提案：先让人看见片子。 <span class="media-credit">摄影：1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [赞助披露：广告要让人看见](https://context.tvcn.org/article/sponsorship-disclosure/)，下游读 [粗剪：先让片子成立](https://post.tvcn.org/article/rough-cut/)，横向读 [直播链：无线、监看、时码](https://tools.tvcn.org/article/deep-live-stream-chain/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一页 treatment 只回答三个问题」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一页 treatment 只回答三个问题」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S22] [全国人大：《民法典》](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（《民法典》条文，不是行业惯例）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

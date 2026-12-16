@@ -134,12 +134,26 @@ source_kind: sourced
 <ul><li>三秒内给最热闹的瞬间</li><li>不从签到台开始</li><li>一句字幕交代时间地点人数</li><li>人、动作、空间各一个亮点</li><li>每个亮点五到八秒</li><li>亮点配现场声或一句采访</li><li>采访只留一句</li><li>结尾信息一条一画面</li><li>时长十五到六十秒</li><li>不用“圆满成功”代替结果</li></ul><p>活动片不是把流程走完，是让人看完之后知道下一次该不该来。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-640.webp 640w, /assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-960.webp 960w, /assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li-960.webp" alt="活动片结构：先给结果，再给过程 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：活动片结构：先给结果，再给过程。 <span class="media-credit">摄影：Ank Kumar · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-design-for-a-stage-set-met-dp819365" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-640.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-960.webp 960w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819365-960.webp" alt="活动片结构：先给结果，再给过程 相关场景与器材的图库示意照片（非本页实测）" width="960" height="610" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：活动片结构：先给结果，再给过程。 <span class="media-credit">摄影：Eugène Ciceri · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [活动片模板：开场、现场、收束](https://formats.tvcn.org/article/event-template/)。
 
 ## 参考与延伸阅读
 
-- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「先给结果，再给流程」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「案例：90 秒活动回顾，先给结果再给过程」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「先给结果，再给流程」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215210616/https://www.bfi.org.uk/bfi-national-archive)
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「案例：90 秒活动回顾，先给结果再给过程」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->
 

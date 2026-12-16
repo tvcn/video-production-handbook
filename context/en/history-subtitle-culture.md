@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for readers wondering why automatic captions still need human review, compare production method and proofreading responsibility across cinema titles, TV closed captions and online automatic captions.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 60-second clip, 4 characters per second, 24fps, 2 proofing passes. R
 - Symptom: Name misheard; Cause: Homophone confusion; Fix: Check against credits or the person.
 - Symptom: Captions cover key action; Cause: Fixed bottom center; Fix: Move into the lower safe area clear of the subject.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the subtitle technology example a 60-second clip carries 300 characters", with "Above the 4-per-second ceiling" as the first action and "Cut to 240 or fewer and rebreak lines" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Caption spills past 2 lines; Cause: One sentence was not broken; Fix: Split into 2 lines within 4 characters per second.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three eras ordered and compared on production and proofreading" and note the date, conditions and observed result while running "Cinema hand-lettered era: titles burned into film, so changing one line meant remaking the section and checks were manual reads.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Three eras ordered and compared on production and proofreading
 - [ ] States 4-per-second ceiling and the 240-character example
@@ -87,6 +98,20 @@ Conditions: 60-second clip, 4 characters per second, 24fps, 2 proofing passes. R
 | Equipment and setting | Cinema hand-lettered era: titles burned into fil |
 | Observed result | Three eras ordered and compared on production and proofreading |
 | Failure condition | Symptom: Caption spills past 2 lines; Cause: One sentence was not broken; Fix: Split into 2 lines within 4 characters per second. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-interior-of-the-national-museum-of-indian-cinema-bom" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-640.webp 640w, /assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-960.webp 960w, /assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-interior-of-the-national-museum-of-indian-cinema-bom-960.webp" alt="Licensed stock context photo related to Subtitle technology evolution: from cinema titles to automatic captions (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtitle technology evolution: from cinema titles to automatic captions. <span class="media-credit">Photo: Khushi Vaishya · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-backside-of-national-film-archive-of-india-building" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-640.webp 640w, /assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-960.webp 960w, /assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-backside-of-national-film-archive-of-india-building-960.webp" alt="Licensed stock context photo related to Subtitle technology evolution: from cinema titles to automatic captions (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtitle technology evolution: from cinema titles to automatic captions. <span class="media-credit">Photo: DesiBoy101 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

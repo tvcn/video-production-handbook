@@ -133,12 +133,19 @@ Failure contrast: if 5 angles all show the speaker in step 5, the missing shot i
 
 Experience page. An AI-assisted desk review of the page You Have No Coverage checked the conclusion and limits sections, 0 boundary bullets, 18 table rows, 6 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+
+
+<figure class="article-photo" data-media-id="photo-main-chronicles-from-the-siege-film-crew-at-algiers-film" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-algiers-film-640.webp 640w, /assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp 960w, /assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-algiers-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp" alt="Licensed stock context photo related to You Have No Coverage (not a test of this page)" width="960" height="454" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: You Have No Coverage. <span class="media-credit">Photo: Dzkouslavia · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S150] [The Black List: The Black List](https://blcklst.com/). Official entry registered on 2026-12-16. Checks Checks screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S100] [American Film Institute: AFI](https://www.afi.com/). Official entry registered on 2026-12-16. Checks Checks film education programs and archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261212202513/https://www.afi.com/)
+- [S104] [Academy of Motion Picture Arts and Sciences: Oscars](https://www.oscars.org/). Official entry registered on 2026-12-16. Checks Checks Academy rules and film archive entry; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215061419/https://www.oscars.org/)
+- [S150] [The Black List: The Black List](https://blcklst.com/). Official entry registered on 2026-12-16. Checks Checks screenplay evaluation and industry access; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261006155709/https://blcklst.com/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

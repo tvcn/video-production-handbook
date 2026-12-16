@@ -131,12 +131,19 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a forward dash. Action: draw two anticipation frames then three dash frames. Pass signal: viewers can predict the direction before the dash. Failure: eight anticipation frames look like hesitation and one frame is invisible. Next: set anticipation to two to four frames and export the 2 seconds again.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-640.webp 640w, /assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-960.webp 960w, /assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-960.webp" alt="Licensed stock context photo related to Anticipation: Show the Next Move (not a test of this page)" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Anticipation: Show the Next Move. <span class="media-credit">Photo: Marko Vuokola · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Composition: Tell the Eye Where to Look](https://shoot.tvcn.org/en/article/composition/) downstream and [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) sideways.
 
 ## References and further reading
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Go opposite before going forward" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Go opposite before going forward" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->
 

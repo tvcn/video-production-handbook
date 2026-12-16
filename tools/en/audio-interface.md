@@ -161,10 +161,17 @@ The template carries a condition sheet, logs for the noise and gain tests, failu
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-a-new-day-in-samoa-film-reel-8972699595" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-640.webp 640w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-960.webp 960w, /assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-a-new-day-in-samoa-film-reel-8972699595-960.webp" alt="Licensed stock context photo related to Audio Interface: Inputs and Gain (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Audio Interface: Inputs and Gain. <span class="media-credit">Photo: Archives New Zealand from New Zealand · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) sideways.
 
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What to compare first" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What to compare first" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->

@@ -153,14 +153,28 @@ sources:
 - 示例中的 1.20 m、2.00 m、50 mm 与角度均为演算条件，不是 TVCN 实测或拍摄定额。
 - 最终以目标画幅、观看尺寸和连续播放验收；特种支撑与高处拍摄必须另行做安全评估。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-640.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp 960w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景；不直接证明观众对高、低机位的情绪反应。
-- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；本页几何计算与示例不是该机型的实测结果。
-- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景；不直接证明观众对高、低机位的情绪反应。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI：ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — 2026-11-28 访问。用于核对机型名称与产品背景；本页几何计算与示例不是该机型的实测结果。 · [存档快照](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-28 访问。用于核对机型名称与产品背景；不据此推断机位高度在具体场景中的表现。 · 无公开快照（2026-12-16 查询）
 
 本页没有声称客户项目、观众测试或情绪效果实测；示例只演示几何计算与记录方法，最终应在实际镜头中复核。
 <!-- SOURCES_END -->

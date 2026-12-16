@@ -135,12 +135,19 @@ sources:
 <ul><li>每场只回答一个主问题</li><li>结尾处境和开头不同</li><li>第一场建立常态</li><li>第二场打破旧办法</li><li>第三场做出新选择</li><li>每场结尾改变下一场条件</li><li>三场方法不一样</li><li>每场加一个新限制</li><li>用重复道具或动作串联</li><li>三句话连读不重复</li></ul><p>序列不是三场戏排队，是三场戏互相逼出下一步。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-640.webp 640w, /assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-960.webp 960w, /assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-960.webp" alt="场景序列：三场戏推一个变化 相关场景与器材的图库示意照片（非本页实测）" width="960" height="443" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场景序列：三场戏推一个变化。 <span class="media-credit">摄影：Devftii · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)。
 
 ## 参考与延伸阅读
 
-- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一场只推一个变化」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一场只推一个变化」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

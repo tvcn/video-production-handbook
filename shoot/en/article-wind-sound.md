@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: recording dialogue outdoors in a force-3 breeze, apply a windscreen, shelter the mic and move closer, then run one 30-second test to confirm clear speech before rolling.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: force-3 wind, lav mic, 30-second test with 3 sentences, mic 20 centi
 - Symptom: Sibilance too sharp; Cause: Mic points straight at the mouth; Fix: Offset the lav 2 centimeters below and beside the mouth.
 - Symptom: Only one channel has sound; Cause: Wireless receiver cable loose; Fix: Reseat the receiver and confirm two channels on playback.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In windproof location sound playback still whooshes", with "Furry cover is loose" as the first action and "Tighten the cover, turn to the leeward side and retest 30 seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Wind noise mixed with clothing rustle; Cause: Mic rubs the collar; Fix: Tape a strain relief loop and route cable behind the back.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Lav or shotgun has a furry cover or blimp" and note the date, conditions and observed result while running "Fix 1, windscreen: add a furry cover to the lav and a blimp plus furry cover to the shotgun, checking foam is secure.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Lav or shotgun has a furry cover or blimp
 - [ ] Speaker faces downwind with mic on leeward side
@@ -87,6 +98,20 @@ Conditions: force-3 wind, lav mic, 30-second test with 3 sentences, mic 20 centi
 | Equipment and setting | Fix 1 |
 | Observed result | Lav or shotgun has a furry cover or blimp |
 | Failure condition | Symptom: Wind noise mixed with clothing rustle; Cause: Mic rubs the collar; Fix: Tape a strain relief loop and route cable behind the back. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-ariyippu-film-crew-at-iffk" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-640.webp 640w, /assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-960.webp 960w, /assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-ariyippu-film-crew-at-iffk-960.webp" alt="Licensed stock context photo related to Windproof location sound: 3 fixes and one 30-second test (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Windproof location sound: 3 fixes and one 30-second test. <span class="media-credit">Photo: Sai K shanmugam · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-nrk-camera-rig-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nrk-camera-rig-2-640.webp 640w, /assets/media/derived/photo-shoot-nrk-camera-rig-2-960.webp 960w, /assets/media/derived/photo-shoot-nrk-camera-rig-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nrk-camera-rig-2-960.webp" alt="Licensed stock context photo related to Windproof location sound: 3 fixes and one 30-second test (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Windproof location sound: 3 fixes and one 30-second test. <span class="media-credit">Photo: Birgit Fostervold · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

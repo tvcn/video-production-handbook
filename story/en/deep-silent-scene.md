@@ -131,11 +131,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Want → action → obstacle → cost.</strong> All four must happen in the image, not only in the director's statement. Run a sound-off test: if a viewer cannot name the four from the picture alone, change the action instead of adding voice-over.</p><p>Silence does not mean no lines; it means the function of lines has been taken over by action. Information that action cannot carry goes to sound: steps tell who is coming, a doorbell tells who is outside, breath tells who is holding something in.</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-640.webp 640w, /assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-960.webp 960w, /assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-960.webp" alt="Licensed stock context photo related to The Silent Scene: Tell It Without Dialogue (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Silent Scene: Tell It Without Dialogue. <span class="media-credit">Photo: Fatihah Umi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
 
 ## Further reading
 
-- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · No public snapshot (checked 2026-12-16)
+- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->

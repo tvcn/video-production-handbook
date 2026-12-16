@@ -94,12 +94,26 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 
 <!-- INTENT_SCOPE -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-adapted-lens-on-mirrorless-camera-side-view" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-640.webp 640w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp 960w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp" alt="Licensed stock context photo related to Field Recorder: Channels, 32-bit Float, and Timecode (not a test of this page)" width="960" height="710" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Field Recorder: Channels, 32-bit Float, and Timecode. <span class="media-credit">Photo: Hallo3800 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-640.webp 640w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp 960w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp" alt="Licensed stock context photo related to Field Recorder: Channels, 32-bit Float, and Timecode (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Field Recorder: Channels, 32-bit Float, and Timecode. <span class="media-credit">Photo: Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Buy Audio First: Mic, Noise Floor, and Gain](https://tools.tvcn.org/en/article/buy-audio-first/) sideways.
 
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

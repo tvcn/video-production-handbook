@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="crew-management-core">
   <img src="/images/diagrams/en/crew-management.svg" alt="Crew-management three-sheet diagram">
-  <figcaption>Diagram: each sheet has one owner. The call sheet is the day’s only version, not a notification.</figcaption>
+  <figcaption>Diagram: each sheet has one owner. The call sheet is the day's only version, not a notification.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -114,12 +114,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Call sheet 24 hours ahead with address, contact, hospital, weather backup.</li><li>Every risk has a name and backup.</li><li>Key roles have backups.</li><li>Sign-in records insurance status.</li><li>Change form names affected shots and approver.</li><li>Two backups and a gear count on wrap day.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp" alt="Licensed stock context photo related to Crew Management: Call Sheet, Sign-In, Wrap, and Ownership (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Crew Management: Call Sheet, Sign-In, Wrap, and Ownership. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Producing & Management](https://tvcn.org/en/article/path-producing/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Gear Maintenance: Before Call, After Wrap, In Storage](https://tools.tvcn.org/en/article/deep-camera-maintenance/) sideways.
 
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Call sheet: one page decides the day" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Roles and ownership: every risk gets a person" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Call sheet: one page decides the day" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Roles and ownership: every risk gets a person" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

@@ -88,6 +88,13 @@ Conditions: 400-character draft, 3 passes, about 40 characters cut each. Recalc:
 | Observed result | Log records 3 passes with before-after counts |
 | Failure condition | Symptom: Key information cut; Cause: A prop clue was treated as filler; Fix: Restore the line and cut another explanation. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-photo-leica-24x36-camera-1965-touring-club-italiano" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-640.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-960.webp 960w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-960.webp" alt="Licensed stock context photo related to Dialogue polish log: 3 passes from 400 to 280 characters (not a test of this page)" width="960" height="800" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue polish log: 3 passes from 400 to 280 characters. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

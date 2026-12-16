@@ -139,6 +139,20 @@ source_kind: sourced
 
 <ul><li>放映分辨率明确是 DCI 2K 或 4K。</li><li>P3 色域和密钥有效期都有记录。</li><li>能说出一个数字放映的新失败点，如密钥或压缩。</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-bangladesh-film-archive-theatre-lobby-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-640.webp 640w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-960.webp 960w, /assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-bangladesh-film-archive-theatre-lobby-2-960.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：数字影院：胶片退场。 <span class="media-credit">摄影：Tausheef Hassan Auntu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-the-film-museum-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-film-museum-4-640.webp 640w, /assets/media/derived/photo-context-the-film-museum-4-960.webp 960w, /assets/media/derived/photo-context-the-film-museum-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-film-museum-4-960.webp" alt="数字影院：胶片退场 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：数字影院：胶片退场。 <span class="media-credit">摄影：Gerarus · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)，横向读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)。
 
@@ -146,6 +160,6 @@ source_kind: sourced
 
 ## 参考与延伸阅读
 
-- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261204100336/https://www.dcimovies.com/dci-specification/)
 <!-- SOURCES_END -->
 

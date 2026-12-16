@@ -143,10 +143,10 @@ Experience page. An AI-assisted desk review of the page Notes to Actors: One Exe
 <!-- SOURCES_START -->
 ## Sources and method notes
 
-- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail.
-- [S83] [Poynter: Poynter Institute](https://www.poynter.org/). Official entry registered on 2026-12-16. Checks Checks journalism ethics and verification practice; it does not replace a field test, and current specs or terms on the official site prevail.
+- [S146] [MIT Classics: Aristotle Poetics](https://classics.mit.edu/Aristotle/poetics.html). Official entry registered on 2026-12-16. Checks Checks classical discussion of plot, structure and imitation; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261207152231/https://classics.mit.edu/Aristotle/poetics.html)
+- [S95] [StoryCorps: StoryCorps](https://storycorps.org/). Official entry registered on 2026-12-16. Checks Checks oral-history interview method and archive ethics; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214071718/https://storycorps.org/)
+- [S96] [Sundance Institute: Sundance Institute](https://www.sundance.org/). Official entry registered on 2026-12-16. Checks Checks independent storytelling development resources; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261214030518/https://www.sundance.org/)
+- [S83] [Poynter: Poynter Institute](https://www.poynter.org/). Official entry registered on 2026-12-16. Checks Checks journalism ethics and verification practice; it does not replace a field test, and current specs or terms on the official site prevail. · [Archived snapshot](https://web.archive.org/web/20261215222313/https://www.ap.org/about/news-values-and-principles/)
 
 Method note: values, steps and filenames on this page are TVCN teaching exercise settings, not field measurements or client results; sources check terminology, norms and method limits.
 <!-- SOURCES_END -->

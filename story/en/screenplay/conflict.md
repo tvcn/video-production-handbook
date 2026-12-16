@@ -148,11 +148,19 @@ Download the conflict grid and escalation record. Duplicate it for each scene: f
 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles goals, obstacles, costs and escalation within one scene. Start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for whole-story turns, then return here to fill the four boxes. Subtext, coverage and composition belong to their own pages; this page does not add camera parameters.</p></section>
+
+
+
+<figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-640.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp 960w, /assets/media/derived/photo-story-entrance-to-original-animation-building-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp" alt="Licensed stock context photo related to Conflict: Both Sides Need a Point (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Conflict: Both Sides Need a Point. <span class="media-credit">Photo: Coolcaesar · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
 
 ## Sources and method note
 
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check the broad story-teaching idea of organizing problems around character goals and obstacles. Limit: it is not an experiment proving that two reasonable sides produce better conflict, and it does not validate the fictional characters, dialogue, result, audience comprehension or any minute ratio. Registry access date: 2026-11-26.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check the broad story-teaching idea of organizing problems around character goals and obstacles. Limit: it is not an experiment proving that two reasonable sides produce better conflict, and it does not validate the fictional characters, dialogue, result, audience comprehension or any minute ratio. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: the four-box model, three-turn escalation and record are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates checkable causality only.
 <!-- SOURCES_END -->

@@ -119,11 +119,19 @@ sources:
 ### 可复用模型
 <p><strong>入口 → 注意力 → 时长 → 反馈。</strong> 入口决定观众怎么来；注意力决定前几秒给什么；时长决定故事怎么收；反馈决定结尾是否可循环。四件事按平台阶段变，不按导演偏好变。</p><p>做一张“平台版本表”：频道、网站、推荐流各一行，列入口、前 3 秒、时长、结尾、字幕位置。同一支片子可以有三种版本，但只能有一个核心变化。版本变的是入口，不是主题。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-context-diversity-sounds-recording-studio-in-ratingen-german" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-640.webp 640w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-960.webp 960w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-960.webp" alt="平台史：从频道到推荐流 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：平台史：从频道到推荐流。 <span class="media-credit">摄影：Xalo Mustafa · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 要知道分发变化怎样改写结构，读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)。
 
 ## 参考与延伸阅读
 
-- [S10] [BFI：BFI](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S14] [YouTube 社区准则：YouTube 社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S10] [BFI：BFI](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
+- [S14] [YouTube 社区准则：YouTube 社区准则](https://support.google.com/youtube/answer/2801973?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
 <!-- SOURCES_END -->

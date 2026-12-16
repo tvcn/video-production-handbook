@@ -87,6 +87,13 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 | 观测结果 | 12 件事全部列出并覆盖 6 场拍摄关键环节 |
 | 失效条件 | 症状：签名格有空白；原因：开拍前有人没到；修复：开工前补齐签名，缺签的职责临时改派。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-640.webp 640w, /assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-960.webp 960w, /assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co-960.webp" alt="小团队分工检查工具：4 人拍 1 天各担 3 件事 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：小团队分工检查工具：4 人拍 1 天各担 3 件事。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

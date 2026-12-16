@@ -149,6 +149,13 @@ source_kind: sourced
 </ul>
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-640.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-960.webp 960w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-960.webp" alt="字幕交付：SDH、多语、音频描述 相关场景与器材的图库示意照片（非本页实测）" width="960" height="524" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：字幕交付：SDH、多语、音频描述。 <span class="media-credit">摄影：Kyler Chin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [声音混音：对白、响度、拟音](https://post.tvcn.org/article/deep-sound-mix/)。
 

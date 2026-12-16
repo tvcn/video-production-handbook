@@ -174,6 +174,13 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 <h3>Case: a 90-second brand film that needed two cities removed (anonymous composite)</h3>
 <p>This heading preserves the legacy navigation label. The paragraph does not supply or repeat an anonymous client, cities, budget or outcomes; the 90-second repair exercise is explicitly fictional. Removing cities and spectacle unrelated to human evidence is reusable. The specific setting, brand promise and authorization conditions are not.</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-studio-wien-schautv-schau-aktuell" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-640.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-960.webp 960w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-960.webp" alt="Licensed stock context photo related to Brand Film: Make Them Believe One Sentence (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Brand Film: Make Them Believe One Sentence. <span class="media-credit">Photo: Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) sideways.
 

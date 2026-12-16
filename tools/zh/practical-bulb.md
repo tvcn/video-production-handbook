@@ -150,6 +150,13 @@ source_kind: experience
 | 观测结果 | 灯泡能调到 3200K 并接调光器降到 30% |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-control-desk-with-monitor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-control-desk-with-monitor-640.webp 640w, /assets/media/derived/photo-tools-control-desk-with-monitor-960.webp 960w, /assets/media/derived/photo-tools-control-desk-with-monitor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-control-desk-with-monitor-960.webp" alt="实用灯泡：色温与调光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：实用灯泡：色温与调光。 <span class="media-credit">摄影：Leon Brooks · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
 

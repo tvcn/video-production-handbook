@@ -141,6 +141,13 @@ related: [main.method.method-actor-stiff, main.method.method-ai-consistency, con
 | 观测结果 | 成片时长可用播放器读出，且在 60–90 秒之间。 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-23" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-23-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-23-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-23-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-23-960.webp" alt="7 天第一条片 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：7 天第一条片。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)。
 

@@ -179,12 +179,19 @@ Download the [AI video lineage and generation record](../../../assets/templates/
 - Copyright, privacy, likeness and AI disclosure depend on publication region, use and platform. This is not local legal advice.
 - Final acceptance uses original material, traceable project files, target-screen playback and applicable delivery standards, not one selected output in place of the whole film.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-israel-film-archive-7" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-7-640.webp 640w, /assets/media/derived/photo-context-israel-film-archive-7-960.webp 960w, /assets/media/derived/photo-context-israel-film-archive-7-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-7-960.webp" alt="Licensed stock context photo related to AI Video Prehistory: From Automatic Processing to Traceable Generation (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: AI Video Prehistory: From Automatic Processing to Traceable Generation. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 To connect this lineage to filmable judgements, read [Scene Description](https://story.tvcn.org/en/article/scene-description/) first.
 
 ## Sources / Experience note
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research, not an evaluation of a particular video product.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-28. Used for the 2020 timeline node and the noising-to-denoising path. It does not prove the full capability of a modern video model.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research, not an evaluation of a particular video product. · [Archived snapshot](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-28. Used for the 2020 timeline node and the noising-to-denoising path. It does not prove the full capability of a modern video model. · [Archived snapshot](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
 - The method branches, migration table and 24-second plan are reusable TVCN working models, not a project retrospective. No client, generation-count, success-rate or performance data is claimed.
 <!-- SOURCES_END -->

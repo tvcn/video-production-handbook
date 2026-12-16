@@ -88,6 +88,13 @@ Conditions: 30-second clip, 3 clues, 1 verification. Recalc: 30 seconds / 5 seco
 | Observed result | Six pauses checked across 30 seconds |
 | Failure condition | Symptom: Accent treated as proof of synthesis; Cause: Dialect pauses misread; Fix: Rely on the 3 clues plus verification. |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-640.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp 960w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp" alt="Licensed stock context photo related to Recognizing synthetic voice: 3 clues and 1 verification step (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Recognizing synthetic voice: 3 clues and 1 verification step. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

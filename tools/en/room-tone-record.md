@@ -146,6 +146,13 @@ Experience page. An AI-assisted desk review of the page Room Tone: Thirty Second
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-640.webp 640w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-960.webp 960w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-960.webp" alt="Licensed stock context photo related to Room Tone: Thirty Seconds per Location (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Room Tone: Thirty Seconds per Location. <span class="media-credit">Photo: Stephan Ridgway from Sydney, Australia · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Color Checker: Shoot It Before the Scene](https://tools.tvcn.org/en/article/color-checker/) sideways.
 

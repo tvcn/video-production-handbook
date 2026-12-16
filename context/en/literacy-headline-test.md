@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: when a high-emotion headline or exaggerated thumbnail appears, run three checks in 60 seconds: image source, headline promise and matching evidence in the body, so clickbait does not drive the judgment.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: one headline with 2 numbers, one thumbnail, an 800-character body. R
 - Symptom: Headline unit is wrong; Cause: 10 percent written as 10 times; Fix: Correct against body and original report.
 - Symptom: Comment treated as evidence; Cause: Only the top comment was read; Fix: Check the body and linked original.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the headline and thumbnail check the image comes from a 2-year-old story", with "Date and corner mark were cropped" as the first action and "Restore the dated original and label it archive" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Reverse search finds nothing; Cause: Image is a secondhand crop; Fix: Search again with an original-page screenshot.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Thumbnail has a reverse-search record and original date" and note the date, conditions and observed result while running "Check the thumbnail: reverse-search for the original image and date, watching for cropped context or a photo from another event.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Thumbnail has a reverse-search record and original date
 - [ ] Headline keeps at most 3 verifiable subjects, places or numbers
@@ -87,6 +98,13 @@ Conditions: one headline with 2 numbers, one thumbnail, an 800-character body. R
 | Equipment and setting | Check the thumbnail: reverse-search for the orig |
 | Observed result | Thumbnail has a reverse-search record and original date |
 | Failure condition | Symptom: Reverse search finds nothing; Cause: Image is a secondhand crop; Fix: Search again with an original-page screenshot. |
+
+
+
+<figure class="article-photo" data-media-id="photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-640.webp 640w, /assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-960.webp 960w, /assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri-960.webp" alt="Licensed stock context photo related to Headline and thumbnail evidence check: 3 steps to spot exaggeration (not a test of this page)" width="960" height="673" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Headline and thumbnail evidence check: 3 steps to spot exaggeration. <span class="media-credit">Photo: Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

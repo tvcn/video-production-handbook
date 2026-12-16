@@ -151,6 +151,13 @@ Experience page. An AI-assisted desk review of the page Wireless Lav: Frequency 
 | Observed result | A two-minute scan was done on arrival and a clean frequency logged |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r-640.webp 640w, /assets/media/derived/photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r-960.webp 960w, /assets/media/derived/photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r-960.webp" alt="Licensed stock context photo related to Wireless Lav: Frequency and Backup (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wireless Lav: Frequency and Backup. <span class="media-credit">Photo: Hannu Makarainen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
 

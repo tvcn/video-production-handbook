@@ -124,11 +124,26 @@ sources:
 ### 可复用模型
 <p><strong>入口 → 动线 → 功能 → 决定。</strong> 入口让观众知道自己在哪；动线让观众记住顺序；功能让观众看见生活；决定让观众知道自己想不想住。四段都在，房产片才不是房间幻灯片。</p><p>拍摄前让经纪人用一句话说“这套房最适合谁”。如果说不出来，片子会拍成通用房源；先定人，再定动线。不同买家看同一套房，动线顺序应该不一样。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-front-4440" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-640.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-960.webp 960w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-960.webp" alt="房产空间：把户型拍成动线 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：房产空间：把户型拍成动线。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-from-stage-4436" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-from-stage-4436-640.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-from-stage-4436-960.webp 960w, /assets/media/derived/photo-formats-aphrodisias-theatre-from-stage-4436-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-from-stage-4436-960.webp" alt="房产空间：把户型拍成动线 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：房产空间：把户型拍成动线。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [采访别问“你有什么感受”：把问题换成动作](https://story.tvcn.org/article/interview-questions/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [房产空间结构：六个拍点](https://formats.tvcn.org/article/real-estate-video-structure/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S29] [YouTube 上传规格：YouTube 上传规格](https://support.google.com/youtube/answer/1722171?hl=en) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 <!-- SOURCES_END -->

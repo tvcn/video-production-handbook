@@ -147,6 +147,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <ul><li>The camera is locked and the train enters on a diagonal into depth.</li><li>No cut occurs; one long take carries the shot.</li><li>The fear comes from motion toward the lens, not stereoscopy.</li></ul>
 
+
+
+<figure class="article-photo" data-media-id="photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-640.webp 640w, /assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-960.webp 960w, /assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv-960.webp" alt="Licensed stock context photo related to Lumière: The Train That Made People Flinch (not a test of this page)" width="960" height="602" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Lumière: The Train That Made People Flinch. <span class="media-credit">Photo: Kevin Payravi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Sound Era: The Voice Arrived](https://context.tvcn.org/en/article/sound-era/) sideways.
 
@@ -154,7 +161,7 @@ Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.
 
 ## References and further reading
 
-- [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261029072932/https://www.institut-lumiere.org/en/lumiere-museum)
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261215104145/https://www.bfi.org.uk/)
 <!-- SOURCES_END -->
 

@@ -24,6 +24,8 @@ authors:
 - TVCN 动画组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [animation.motion-graphics.mg-rhythm, animation.motion-graphics.mg-transition, formats.brand.brand-film]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S62
 - S62
 ---
+<!-- DEEP_DIVE_START -->
 <p>信息图不是把数字放大再加箭头。先确定关系：比较、趋势、占比、流程；每种关系对应一种图形。关系错了，动画再顺也读不懂。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -39,6 +42,10 @@ sources:
   <figcaption>看“一条线只承载一个变量”和“先把线画成静态，再让它随数据长出来”两处，核对本页“信息动画一条线只讲一件事”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-mg-infographic-deep-check">
+  <img src="/images/diagrams/zh/animation-mg-infographic-check-zh.svg" width="1280" height="720" alt="信息动画：一条线只讲一件事 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：一条线只承载一个变量；先把线画成静态。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -97,8 +104,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“装饰不能替代数据”，优先动作是“一条线只承载一个变量。”，验证时看“每条线只对应一个变量，标题能说出它是什么。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“一条线只承载一个变量。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 每条线只对应一个变量，标题能说出它是什么。</li><li><strong>2.</strong> 线的生长和数字变化同步，不是先画完再补数。</li><li><strong>3.</strong> 静音看一遍，能复述每条线在讲什么。</li></ul>
 
 <ul><li>每条线只对应一个变量，标题能说出它是什么。</li><li>线的生长和数字变化同步，不是先画完再补数。</li><li>静音看一遍，能复述每条线在讲什么。</li></ul>
@@ -112,7 +126,7 @@ sources:
 
 ## 参考与延伸阅读
 
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「图表动画先画“关系”，再画“装饰”」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「图表动画先画“关系”，再画“装饰”」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->
 

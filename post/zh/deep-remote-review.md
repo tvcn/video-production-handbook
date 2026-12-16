@@ -124,11 +124,19 @@ sources:
 ### 可复用模型
 <p><strong>版本 → 标注 → 汇总 → 回批。</strong> 版本让所有人看同一条；标注让意见可定位；汇总让冲突有裁决；回批让修改可追踪。四段闭合，远程审片才不是“发链接—等语音—猜意见”。</p><p>每轮结束写一行记录：版本号、收到多少条、必须改多少、谁批准、下一次什么时候看。项目结束后这行记录就是交付证据，也是下一次报价的依据。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-post-byu-football-camera-operators-32878966678" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-640.webp 640w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp 960w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp" alt="远程审片：版本、标注与回批 相关场景与器材的图库示意照片（非本页实测）" width="960" height="650" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：远程审片：版本、标注与回批。 <span class="media-credit">摄影：Ben P L from Provo, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [交付风险：从母版到客户回执](https://tvcn.org/article/deep-delivery-risk/)，下游读 [资产交接：命名、版本、缓存](https://animation.tvcn.org/article/asset-handoff/)，横向读 [Conform / Online：套底、回批与母版](https://post.tvcn.org/article/conform-online/)。
 
 ## 参考与延伸阅读
 
-- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S28] [Netflix 制作与交付帮助：Netflix 制作与交付帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
+- [S28] [Netflix 制作与交付帮助：Netflix 制作与交付帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->

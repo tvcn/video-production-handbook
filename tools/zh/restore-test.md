@@ -139,6 +139,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-the-tonight-show-with-conan-o-brien-24-061109" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-640.webp 640w, /assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-960.webp 960w, /assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-tonight-show-with-conan-o-brien-24-061109-960.webp" alt="恢复演练：随机抽一个文件 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：恢复演练：随机抽一个文件。 <span class="media-credit">摄影：rds323 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [ProRes 导出：归档与交付](https://tools.tvcn.org/article/export-prores/)。
 

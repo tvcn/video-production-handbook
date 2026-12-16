@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: community volunteers have 2 days to record three elders, cut a 5-minute oral-history short for library archiving, and complete four releases plus one archive numbering scheme.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 3 elders, 20 minutes each, 5-minute film. Recalc: 3 x 20 minutes = 6
 - Symptom: Elder's name is unclear; Cause: No self-introduction at the start; Fix: Record a 10-second name slate and add it to the open.
 - Symptom: Subtitles drift; Cause: Subtitles built at 25fps but footage is 24fps; Fix: Re-export at 24fps and check segment by segment.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The oral-history short lacks the fourth archive-deposit release", with "Only likeness and audio were signed" as the first action and "Sign archive deposit before handing to the library" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Location recording has wind noise; Cause: No windscreen on the mic; Fix: Add a windscreen, move out of the wind and rerecord.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four releases exist with copies, originals and signature dates" and note the date, conditions and observed result while running "Read release points aloud before recording and collect four signatures: likeness, audio, location and archive deposit, keeping one copy of each.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Four releases exist with copies, originals and signature dates
 - [ ] Three elders recorded about 20 minutes each, 60 total
@@ -87,6 +98,20 @@ Conditions: 3 elders, 20 minutes each, 5-minute film. Recalc: 3 x 20 minutes = 6
 | Equipment and setting | Read release points aloud before recording and c |
 | Observed result | Four releases exist with copies, originals and signature dates |
 | Failure condition | Symptom: Location recording has wind noise; Cause: No windscreen on the mic; Fix: Add a windscreen, move out of the wind and rerecord. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-copyright-loupe" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-copyright-loupe-640.webp 640w, /assets/media/derived/photo-context-copyright-loupe-960.webp 960w, /assets/media/derived/photo-context-copyright-loupe-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-copyright-loupe-960.webp" alt="Licensed stock context photo related to Case breakdown: 4 releases and archive handoff for a community oral-history short (not a test of this page)" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 4 releases and archive handoff for a community oral-history short. <span class="media-credit">Photo: PDPics · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-israel-film-archive-03" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-03-640.webp 640w, /assets/media/derived/photo-context-israel-film-archive-03-960.webp 960w, /assets/media/derived/photo-context-israel-film-archive-03-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-03-960.webp" alt="Licensed stock context photo related to Case breakdown: 4 releases and archive handoff for a community oral-history short (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: 4 releases and archive handoff for a community oral-history short. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

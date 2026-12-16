@@ -148,11 +148,19 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles changing choices, cost and opening/closing states under repeated pressure. Start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the character's desire and whole-story stakes, then return here to design three choices. Subtext, directing children and composition belong to their own pages.</p></section>
+
+
+
+<figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-640.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp 960w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp" alt="Licensed stock context photo related to Character Arc: Not Better, Different Choices (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Character Arc: Not Better, Different Choices. <span class="media-credit">Photo: Wikimedia Commons contributor · CC0-1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Edit Manipulation: Which Sentence Was Cut?](https://context.tvcn.org/en/article/edit-manipulation/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Three Acts: Put the Character Against a Wall](https://story.tvcn.org/en/article/three-act/) sideways.
 
 ## Sources and method note
 
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: "default reaction—old benefit—failed retreat—final cost" is an original teaching check, not an external research conclusion. No project count or audience data is claimed; the example demonstrates observable causality only.
 <!-- SOURCES_END -->

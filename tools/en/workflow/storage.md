@@ -173,12 +173,19 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-640.webp 640w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-960.webp 960w, /assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621-960.webp" alt="Licensed stock context photo related to Media Management: Back Up Today, Name for Finding (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Media Management: Back Up Today, Name for Finding. <span class="media-credit">Photo: Tony Webster · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) upstream, [DIT Data Handoff](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [3-2-1 Backup](https://tools.tvcn.org/en/article/deep-backup-321/) sideways.
 
 ## Sources and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page.
-- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive"; it does not set naming rules, copy counts or card-release decisions.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specifications](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Source-registry access date 2026-11-26. Supports the instruction to obtain bitrate and recording mode from the specific device specification; the example is not claimed as a measurement from that camera.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page. · [Archived snapshot](https://web.archive.org/web/20261210112517/https://ffmpeg.org/documentation.html)
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171?hl=en) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive"; it does not set naming rules, copy counts or card-release decisions. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S57] [Blackmagic: URSA Mini Pro 12K Specifications](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Source-registry access date 2026-11-26. Supports the instruction to obtain bitrate and recording mode from the specific device specification; the example is not claimed as a measurement from that camera. · [Archived snapshot](https://web.archive.org/web/20260924205730/https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs)
 <!-- SOURCES_END -->

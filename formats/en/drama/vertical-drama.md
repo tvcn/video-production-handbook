@@ -162,6 +162,13 @@ Download the [30-second vertical-drama design and acceptance record](../../../as
 - Vertical composition does not replace blocking, evidence planning or continuity management.
 - Final acceptance uses target-phone legibility, complete 30-second material and the project's clearance list. Platform rules constrain publication; they do not prove the drama works.
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5-960.webp" alt="Licensed stock context photo related to Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Short Drama](https://formats.tvcn.org/en/article/deep-short-drama/) sideways.
 
@@ -184,8 +191,8 @@ AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be genera
 
 ## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace target-platform safe-area previews.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973?hl=en) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard. · [Archived snapshot](https://web.archive.org/web/20261212064253/https://support.google.com/youtube/answer/2801973)
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method. · [Archived snapshot](https://web.archive.org/web/20260327164119/https://www.tiktok.com/community-guidelines/en)
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171?hl=en) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace target-platform safe-area previews. · [Archived snapshot](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
 - The scene, timing and review questions are teaching examples, not a TVCN project retrospective; there are no client, budget, sample-size or performance data.
 <!-- SOURCES_END -->

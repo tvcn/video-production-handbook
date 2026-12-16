@@ -153,6 +153,6 @@ Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) 
 
 ## Sources and method note
 
-- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26.
+- [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26. · No public snapshot (checked 2026-12-16)
 Method note: the three-act function cards and because-therefore chain are original teaching structures, not external research findings. No project count, client review or audience test is claimed; the example demonstrates structural causality only.
 <!-- SOURCES_END -->

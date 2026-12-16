@@ -124,11 +124,19 @@ sources:
 ### 可复用模型
 <p><strong>目标 → 示范 → 练习 → 验收。</strong> 目标是“能做一个动作”；示范是“先看结果”；练习是“马上做一次”；验收是“自己判断过关”。四步都在片子里，课程才不是讲座。</p><p>每节课只保留一个动作，其他内容写成“下一节”或“附录”。删掉的内容不是浪费，是让学员这一次真的学会。学员学会一个动作，才有信心回来学第二个。</p>
 <!-- DEEP_DIVE_END -->
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-640.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp 960w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Sigma Software Labs · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [字幕：让观众读完，不是逐字抄](https://post.tvcn.org/article/subtitles/)，横向读 [直播播客结构：六个拍点](https://formats.tvcn.org/article/live-podcast-structure/)。
 
 ## 参考与延伸阅读
 
-- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
-- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。
+- [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · 无公开快照（2026-12-16 查询）
+- [S16] [BBC 编辑准则：BBC 编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
 <!-- SOURCES_END -->

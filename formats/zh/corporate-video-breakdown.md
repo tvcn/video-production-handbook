@@ -146,12 +146,26 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-tlos-theatre-stage-building-4275" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-640.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp 960w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传拉片：六个段落怎么落地。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-filmprojector-westrand-dilbeek" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-640.webp 640w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp 960w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：企业宣传拉片：六个段落怎么落地。 <span class="media-credit">摄影：Geertivp · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [重量：落地的加速度](https://animation.tvcn.org/article/weight/)，横向读 [时尚美妆拉片：六个段落怎么落地](https://formats.tvcn.org/article/fashion-beauty-video-breakdown/)。
 
 ## 参考与延伸阅读
 
-- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「逐段拆解：五列对齐」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · 无公开快照（2026-12-16 查询）
 <!-- SOURCES_END -->
 

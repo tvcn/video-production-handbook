@@ -159,13 +159,27 @@ Download and duplicate the [microphone position and recording template](../../..
 - 32-bit float preserves a large digital recording range. It cannot restore uncaptured sound, analog overload, dropouts or damaged files.
 - No device or location was physically tested for this page. Examples are teaching assumptions. Actual manuals, recorded files, project specifications and target-device playback govern acceptance.
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-tools-modern-mixing-console-32961446438" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-640.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-960.webp 960w, /assets/media/derived/photo-tools-modern-mixing-console-32961446438-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-32961446438-960.webp" alt="Licensed stock context photo related to Audio Basics: Mic Position Beats Price (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Audio Basics: Mic Position Beats Price. <span class="media-credit">Photo: Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-faders-of-a-mixing-console-46771748902" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-640.webp 640w, /assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-960.webp 960w, /assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-faders-of-a-mixing-console-46771748902-960.webp" alt="Licensed stock context photo related to Audio Basics: Mic Position Beats Price (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Audio Basics: Mic Position Beats Price. <span class="media-credit">Photo: Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Mixing](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Buy Audio First](https://tools.tvcn.org/en/article/buy-audio-first/) sideways.
 
 ## Sources / Experience note
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology; it does not provide microphone placement rules or verify the examples.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used as an institutional reference for timecode, signal-chain and professional audio-video standards; it does not prescribe the distances on this page.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology; it does not provide microphone placement rules or verify the examples. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-28. Used as an institutional reference for timecode, signal-chain and professional audio-video standards; it does not prescribe the distances on this page. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 - [Shure: SM87A User Guide](https://www.shure.com/en-US/docs/guide/SM87A) — Accessed 2026-11-28. Supports the effects of direction, distance, proximity effect and ambient noise on tone. It concerns one microphone and does not replace other model manuals.
 - [ZOOM: F3 Operation Manual](https://zoomcorp.com/manuals/f3-en/) — Accessed 2026-11-28. Supports the low-level resolution and digital-clipping recovery benefits of 32-bit float WAV. It does not prove that every device avoids analog overload.
 

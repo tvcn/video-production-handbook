@@ -88,6 +88,13 @@ Conditions: 15 seconds, 12 shots, 24fps, 7 days. Recalc: 15 seconds x 24fps = 36
 | Observed result | 7 days follow 2/2/2/1 with one completion note per day |
 | Failure condition | Symptom: Board sequence is hard to follow; Cause: 12 shots lack numbers and direction; Fix: Add shot number, in/out points and motion arrows. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-10" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-960.webp" alt="Licensed stock context photo related to 7-day 2D short film learning path (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 7-day 2D short film learning path. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

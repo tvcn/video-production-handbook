@@ -24,6 +24,8 @@ authors:
 - TVCN 后期组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [post.color.color, post.color.color-management, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S59
 - S35
 ---
+<!-- DEEP_DIVE_START -->
 <p>移除电线、麦克风、灯架前，先看背景：纯墙容易补，纹理、树叶、人群难补。拍摄时多拍一条“干净板”或空镜，后期才有源可补。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -98,8 +101,15 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
-## 验收
+## 深读：边界条件与复核
 
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“不要擦掉叙事信息”，优先动作是“先列必须保留的信息：人脸、文字、动作。”，验证时看“人脸、文字和动作都还在，擦掉的只有错误物件。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“”作为第一项，配合“先列必须保留的信息：人脸、文字、动作。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
+## 验收
 <p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 人脸、文字和动作都还在，擦掉的只有错误物件。</li><li><strong>2.</strong> 补丁在 100% 和 50% 下都不显眼，纹理接得上。</li><li><strong>3.</strong> 前后对比能指出擦掉了什么，而不是整块重绘。</li></ul>
 
 <ul><li>人脸、文字和动作都还在，擦掉的只有错误物件。</li><li>补丁在 100% 和 50% 下都不显眼，纹理接得上。</li><li>前后对比能指出擦掉了什么，而不是整块重绘。</li></ul>
@@ -108,12 +118,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先列必须保留的信息：人脸、文字、动作”；记下一个时间码和一处差异，再决定是否保留。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-post-body-camera-police-body-camera-bodyworn-794101" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-640.webp 640w, /assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-960.webp 960w, /assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-body-camera-police-body-camera-bodyworn-794101-960.webp" alt="清理：去掉穿帮，不擦掉信息 相关场景与器材的图库示意照片（非本页实测）" width="960" height="584" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：清理：去掉穿帮，不擦掉信息。 <span class="media-credit">摄影：Utility Inc from Pixabay · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [穿帮了](https://tvcn.org/article/method-continuity-break/)，下游读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)，横向读 [遮罩：一笔一笔跟](https://post.tvcn.org/article/rotoscoping/)。
 
 ## 参考与延伸阅读
 
-- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「擦除先问“背景有没有信息”」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「擦除先问“背景有没有信息”」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261215135509/https://www.blackmagicdesign.com/products/davinciresolve)
+- [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20260217155859/https://helpx.adobe.com/after-effects/user-guide.html)
 <!-- SOURCES_END -->
 

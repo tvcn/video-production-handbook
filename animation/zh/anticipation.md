@@ -127,12 +127,19 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一个向前冲的动作。动作：画 2 帧预备接 3 帧前冲。通过信号：观众在冲出前能预见方向。失败现象：预备 8 帧像犹豫，1 帧又看不见。下一步：把预备帧数改到 2 到 4 帧，再导出 2 秒。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-640.webp 640w, /assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-960.webp 960w, /assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute-960.webp" alt="预备动作：让观众先知道 相关场景与器材的图库示意照片（非本页实测）" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：预备动作：让观众先知道。 <span class="media-credit">摄影：Marko Vuokola · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [构图：先让观众知道看哪里](https://shoot.tvcn.org/article/composition/)，横向读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)。
 
 ## 参考与延伸阅读
 
-- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「先反向，再正向」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「预备动作只提前 2–4 帧」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「先反向，再正向」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261118021235/https://www.britannica.com/art/animation)
+- [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「预备动作只提前 2–4 帧」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261202045115/https://docs.blender.org/manual/en/latest/)
 <!-- SOURCES_END -->
 

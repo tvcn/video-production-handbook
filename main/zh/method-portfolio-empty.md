@@ -159,13 +159,20 @@ sources:
 <ul><li>三条完整片不是混剪</li><li>每条只证明一种能力</li><li>三条对准一个方向</li><li>每案一页五件事</li><li>写清 brief 和约束</li><li>写清关键决定</li><li>写清结果</li><li>写一个错误</li><li>有两张对比图</li><li>每个案例三种尺寸</li></ul><p>作品集不是证明你拍过多少，是证明你能在约束里做完三条。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-640.webp 640w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-960.webp 960w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-960.webp" alt="没有作品集 相关场景与器材的图库示意照片（非本页实测）" width="960" height="723" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：没有作品集。 <span class="media-credit">摄影：Tom Page · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [示波器：黑位、白位、肤色](https://post.tvcn.org/article/scopes/)，横向读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)。
 
 ## 参考与延伸阅读
 
-- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没有作品，就先做“可署名的三个小交付”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「没有客户，也能做出可被信任的作品集」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没有作品，就先做“可署名的三个小交付”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214154226/https://arxiv.org/abs/1406.2661)
+- [S20] [DDPM 原始论文（2020）](https://arxiv.org/abs/2006.11239) — 2026-11-26 访问。用于核对「没有客户，也能做出可被信任的作品集」一节的术语/方法/规则（DDPM 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261214060257/https://arxiv.org/abs/2006.11239)
+- [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261216002039/https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)
 <!-- SOURCES_END -->
 

@@ -150,6 +150,13 @@ The template has a condition sheet, a log for the three tests, failure attributi
 | Observed result | Five minutes of 4K 60p recorded on your own lens and card, and it plays back |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-editathon-at-bmcc-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-editathon-at-bmcc-02-640.webp 640w, /assets/media/derived/photo-tools-editathon-at-bmcc-02-960.webp 960w, /assets/media/derived/photo-tools-editathon-at-bmcc-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-editathon-at-bmcc-02-960.webp" alt="Licensed stock context photo related to Cine Camera: Sensor, Mount, Codec (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Cine Camera: Sensor, Mount, Codec. <span class="media-credit">Photo: Heathart · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
 

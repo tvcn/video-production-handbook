@@ -87,6 +87,13 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 | 观测结果 | 8 帧循环在 3 秒内完成，实测约 2.67 秒 |
 | 失效条件 | 症状：循环停顿 2 帧；原因：时间线末帧被延长；修复：把末帧时长改回 1/3 秒并重导。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：8 帧循环游戏道具的 24fps 交付。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

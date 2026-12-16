@@ -26,6 +26,8 @@ authors:
 - TVCN Shoot Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [shoot.production.camera-height, shoot.camera.camera-move, post.color.color]
 source_kind: sourced
 sources:
@@ -33,6 +35,7 @@ sources:
 - S23
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <p>It is not holding the pole high. Listen to breath and footsteps, anticipate the next line and action; the tip follows action, not dialogue. When the actor stops, the pole stops; when they turn, go around the outside.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -102,6 +105,14 @@ Worked example: a 2 meters boom pole held 1.5 meters from the actor keeps the mi
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Longer is not better.", with "Follow the actor's hands and footsteps instead of swinging on every line" as the first action and "The boom tip never enters frame and casts no edge shadow" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "" and note the date, conditions and observed result while running "Follow the actor's hands and footsteps instead of swinging on every line.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The boom tip never enters frame and casts no edge shadow.</li><li><strong>2.</strong> Dialogue level stays stable as the actor walks and turns.</li><li><strong>3.</strong> The pole does not pump on every line and the voice does not shift direction.</li></ul>
@@ -112,12 +123,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Follow the actor's hands and footsteps instead of". Compare highlights, skin and background; keep the one that is editable.</p>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-universal-studios-hollywood-2012-52" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-universal-studios-hollywood-2012-52-640.webp 640w, /assets/media/derived/photo-shoot-universal-studios-hollywood-2012-52-960.webp 960w, /assets/media/derived/photo-shoot-universal-studios-hollywood-2012-52-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-universal-studios-hollywood-2012-52-960.webp" alt="Licensed stock context photo related to Boom Operator: Follow the Action, Not the Line (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Boom Operator: Follow the Action, Not the Line. <span class="media-credit">Photo: Photograph by Mike Peel (www.mikepeel.net). · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-moscow-film-crew-in-kadashi-08" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-moscow-film-crew-in-kadashi-08-640.webp 640w, /assets/media/derived/photo-shoot-moscow-film-crew-in-kadashi-08-960.webp 960w, /assets/media/derived/photo-shoot-moscow-film-crew-in-kadashi-08-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-moscow-film-crew-in-kadashi-08-960.webp" alt="Licensed stock context photo related to Boom Operator: Follow the Action, Not the Line (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Boom Operator: Follow the Action, Not the Line. <span class="media-credit">Photo: Retired electrician · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Boom Swing: Follow the Chest](https://tools.tvcn.org/en/article/boom-swing/) downstream and [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) sideways.
 
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Boom operating is listening before lifting" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Boom operating is listening before lifting" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

@@ -88,6 +88,13 @@ Conditions: one two-page scene, six beats, under 70 characters each. Recalc: 6 x
 | Observed result | Header lists scene, characters, location and one change |
 | Failure condition | Symptom: Beat order jumps; Cause: Beat 3 jumps to the result; Fix: Add one transition action and renumber. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-640.webp 640w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-960.webp 960w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-960.webp" alt="Licensed stock context photo related to Scene beat breakdown sheet: 6 beats and a change check (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Scene beat breakdown sheet: 6 beats and a change check. <span class="media-credit">Photo: Matt Harrop · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

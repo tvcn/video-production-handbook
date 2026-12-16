@@ -88,6 +88,13 @@ Conditions: 8 hours, six scenes, one 30-minute block. Recalc: 8 x 60 / 30 = 16 b
 | Observed result | 8 hours split into 16 half-hour blocks |
 | Failure condition | Symptom: Blocks and reality diverge; Cause: Call sheet lacks block numbers; Fix: Send both clock times and block numbers to everyone. |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-video-editor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-640.webp 640w, /assets/media/derived/photo-tools-video-editor-960.webp 960w, /assets/media/derived/photo-tools-video-editor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-960.webp" alt="Licensed stock context photo related to Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours (not a test of this page)" width="960" height="606" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours. <span class="media-credit">Photo: Maurice TUYISHIME · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

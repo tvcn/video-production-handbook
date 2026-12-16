@@ -88,6 +88,13 @@ Conditions: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.
 | Observed result | Header states 15 seconds, 6 shots, 24fps |
 | Failure condition | Symptom: Animatic and sheet disagree; Cause: Frame numbers were entered at 25fps; Fix: Switch every row to 24fps and 60-frame shots. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-storyboarding-template-02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboarding-template-02-640.webp 640w, /assets/media/derived/photo-animation-storyboarding-template-02-960.webp 960w, /assets/media/derived/photo-animation-storyboarding-template-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboarding-template-02-960.webp" alt="Licensed stock context photo related to Animatic sheet: a 6-shot rhythm check template (not a test of this page)" width="960" height="679" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animatic sheet: a 6-shot rhythm check template. <span class="media-credit">Photo: Tomas Mitkus · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

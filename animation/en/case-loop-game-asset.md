@@ -88,6 +88,13 @@ Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3f
 | Observed result | Eight-frame loop finishes under 3 seconds, measured near 2.67 |
 | Failure condition | Symptom: Loop pauses for 2 frames; Cause: The last frame was held longer; Fix: Restore the last frame to 1/3 second and re-export. |
 
+
+
+<figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp" alt="Licensed stock context photo related to Case breakdown: delivering an 8-frame looping game prop at 24fps (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: delivering an 8-frame looping game prop at 24fps. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

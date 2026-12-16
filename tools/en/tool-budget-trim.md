@@ -88,6 +88,13 @@ Conditions: original budget CNY 100,000, target 90,000, cut 10,000. Recalc: lodg
 | Observed result | Cut target 10,000 with new budget 90,000 |
 | Failure condition | Symptom: Cut total misadded; Cause: Three items sum to 9,500; Fix: Re-add each line and confirm 10,000. |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-640.webp 640w, /assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-960.webp 960w, /assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c-960.webp" alt="Licensed stock context photo related to Budget trim tool: which 3 lines to cut first when trimming 10% (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Budget trim tool: which 3 lines to cut first when trimming 10%. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

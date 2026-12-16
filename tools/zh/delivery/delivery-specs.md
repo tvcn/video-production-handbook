@@ -162,13 +162,20 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [发布前 12 项检查：别在最后一小时翻车](https://tools.tvcn.org/article/publish-checklist/)。
 
 ## 参考与延伸阅读 / 经验说明
 
-- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对上传编码、容器和音视频字段；不是所有平台的统一标准，具体限制以当前页面和项目规范为准。
-- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。
+- [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171?hl=en) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对上传编码、容器和音视频字段；不是所有平台的统一标准，具体限制以当前页面和项目规范为准。 · [存档快照](https://web.archive.org/web/20261215065700/https://support.google.com/youtube/answer/1722171)
+- [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对专业交付中的分项规范和资产说明；不把其合作方要求当作普通网站或客户交付规则。 · 无公开快照（2026-12-16 查询）
 
 经验说明：本页把规格确认、母版、派生、实际文件检查和回执写成可复用流程。没有声称完成真实平台上传、设备测试或客户验收；示例字段必须由使用者按当前项目替换。
 <!-- SOURCES_END -->

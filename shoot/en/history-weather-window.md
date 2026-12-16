@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: readers planning exterior shoots need three weather-management stages, reading the sky, scheduling on 24-hour forecasts and splitting crews by 3-hour window sheets, and their prep times.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: sunrise 6:00, sunset 18:00, two 3-hour windows. Recalc: post-sunrise
 - Symptom: Sheet lacks weather thresholds; Cause: Even light rain proceeds; Fix: Add one wind-rain threshold such as stop at force 4.
 - Symptom: Backup venue never contacted; Cause: Only a name written; Fix: Confirm availability a day ahead and log a phone number.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the weather window sheet the crew arrives before sunrise yet misses the golden window", with "Started 1 hour late" as the first action and "Move call time 90 minutes earlier and put it on the call sheet" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Sunrise time wrong; Cause: Data came from another city; Fix: Check local sunrise and sunset for the shoot date.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Page compares prep time and decisions across 3 stages" and note the date, conditions and observed result while running "Sky-reading stage: one decision maker checks cloud and wind before leaving, prep about 30 minutes, and waste is controlled by experience.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Page compares prep time and decisions across 3 stages
 - [ ] Sheet has 2 windows, 3 hours after sunrise and 3 before sunset
@@ -87,6 +98,20 @@ Conditions: sunrise 6:00, sunset 18:00, two 3-hour windows. Recalc: post-sunrise
 | Equipment and setting | Sky-reading stage: one decision maker checks clo |
 | Observed result | Page compares prep time and decisions across 3 stages |
 | Failure condition | Symptom: Sunrise time wrong; Cause: Data came from another city; Fix: Check local sunrise and sunset for the shoot date. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-cinematography-quarter-2023-07-1689970685" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-640.webp 640w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-960.webp 960w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970685-960.webp" alt="Licensed stock context photo related to Exterior shooting and weather windows: from watching the sky to 3-hour window sheets (not a test of this page)" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Exterior shooting and weather windows: from watching the sky to 3-hour window sheets. <span class="media-credit">Photo: Artyom Svetlov · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-cinematography-quarter-2023-07-1689970222" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-640.webp 640w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-960.webp 960w, /assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-960.webp" alt="Licensed stock context photo related to Exterior shooting and weather windows: from watching the sky to 3-hour window sheets (not a test of this page)" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Exterior shooting and weather windows: from watching the sky to 3-hour window sheets. <span class="media-credit">Photo: Artyom Svetlov · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

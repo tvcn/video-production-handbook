@@ -146,11 +146,18 @@ verified: 2026-11-28
 - 示例没有声称客户试映、理解率提升、设备对比或软件实机复跑；它只展示如何记录分层决策。
 - Avid 资料用于确认常见时间线音频操作入口，不构成对具体降噪算法或音乐平衡的独立评测。
 
+
+
+<figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-640.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-5-960.webp 960w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-5-960.webp" alt="声音：先对白，再音乐 相关场景与器材的图库示意照片（非本页实测）" width="960" height="539" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音：先对白，再音乐。 <span class="media-credit">摄影：Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)，横向读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)。
 
 ## 参考与延伸阅读
 
-- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度、真峰值与对白可懂度；不用于证明音乐平衡、降噪强度或本例的创意决定。
-- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段、自动化和混音操作入口；不同版本的功能名称与联动行为需单独复核。
+- [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度、真峰值与对白可懂度；不用于证明音乐平衡、降噪强度或本例的创意决定。 · [存档快照](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S35] [Avid：资源中心](https://www.avid.com/resource-center) — 2026-11-28 访问。用于核对时间线、音频片段、自动化和混音操作入口；不同版本的功能名称与联动行为需单独复核。 · [存档快照](https://web.archive.org/web/20261215033628/https://www.avid.com/resource-center)
 <!-- SOURCES_END -->

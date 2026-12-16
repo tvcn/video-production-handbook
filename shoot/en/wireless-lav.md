@@ -137,12 +137,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Read the fabric before choosing a position</li><li>On a stiff collar, place the mic a palm below</li><li>Use a furry cover on a sweater, not bare skin</li><li>Keep silk off skin; it slips and rustles</li><li>Tape the clothes first, then the skin</li><li>Leave a slack fold; never stretch the cable</li><li>Test sitting</li><li>Test turning</li><li>Test crossed arms</li><li>Record on the transmitter and keep camera and phone backups</li></ul><p>The expensive part of a lav is not the gear; it is discovering the rustle after the performance is over. Listen ten seconds to each of the three tracks before wrap and write down the unusable one; do not wait for post.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-shoot-newton-stabilized-camera-head-on-a-technocrane" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-640.webp 640w, /assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-960.webp 960w, /assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-newton-stabilized-camera-head-on-a-technocrane-960.webp" alt="Licensed stock context photo related to Wireless Lav: Hide It, Back It Up (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wireless Lav: Hide It, Back It Up. <span class="media-credit">Photo: Testosterossa · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [1895: Turn Film History into a Production Check](https://context.tvcn.org/en/article/1895/) upstream, [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) downstream and [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) sideways.
 
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scan frequencies before discussing range" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scan frequencies before discussing range" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261201231935/https://www.itu.int/rec/R-REC-BS.1770/en)
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

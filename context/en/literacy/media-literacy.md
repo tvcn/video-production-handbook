@@ -150,12 +150,19 @@ Download and duplicate the [media-literacy check record](../../../assets/templat
 - The teaching example is fictional; TVCN has not validated a propagation model with real accounts.
 - Final use follows project editorial standards, reviewable evidence and second approval; legal, medical and safety allegations need professional review.
 
+
+
+<figure class="article-photo" data-media-id="photo-context-music-studio-music-studio-sound-edited-2020-taken-on" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-640.webp 640w, /assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-960.webp 960w, /assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-music-studio-music-studio-sound-edited-2020-taken-on-960.webp" alt="Licensed stock context photo related to Media Literacy: Five Questions for Any Video (not a test of this page)" width="960" height="581" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Media Literacy: Five Questions for Any Video. <span class="media-credit">Photo: Mic JohnsonLP · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Media Literacy](https://tvcn.org/en/article/path-literacy/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) sideways.
 
 ## Sources and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in "When to use it" and "How to do it" that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 retrieval attempt failed; the 2026-11-26 registry entry is retained and no same-day review is claimed. Used to check the emphasis on accuracy, context and editorial review in steps 6–8. It does not supply the emotional-timestamp method here or replace any platform's community rules.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Used to check the independence, accuracy and freedom-from-bias principles behind the decision table and checklist. It cannot authenticate a source or guarantee complete facts after this process.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in "When to use it" and "How to do it" that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow. · [Archived snapshot](https://web.archive.org/web/20261204055822/https://www.unesco.org/mil4teachers/en/module1)
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 retrieval attempt failed; the 2026-11-26 registry entry is retained and no same-day review is claimed. Used to check the emphasis on accuracy, context and editorial review in steps 6–8. It does not supply the emotional-timestamp method here or replace any platform's community rules. · [Archived snapshot](https://web.archive.org/web/20261115081925/https://www.bbc.co.uk/editorialguidelines)
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Used to check the independence, accuracy and freedom-from-bias principles behind the decision table and checklist. It cannot authenticate a source or guarantee complete facts after this process. · [Archived snapshot](https://web.archive.org/web/20261208185231/https://reutersagency.com/about/our-trust-principles/)
 <!-- SOURCES_END -->

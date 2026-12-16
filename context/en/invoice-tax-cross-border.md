@@ -134,12 +134,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>Entity and place of service are written.</li><li>Invoice type/rate confirmed.</li><li>Tax inclusive/exclusive and withholding are written.</li><li>Transfer fees are in the quote.</li><li>Exemption/zero-rating has evidence.</li><li>PE/visa/ATA assessed.</li></ul>
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-context-nitrate-film-restoration-18000576702" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-640.webp 640w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp 960w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp" alt="Licensed stock context photo related to Cross-border Production Invoices and Tax: Contract, Invoice, Withholding (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Cross-border Production Invoices and Tax: Contract, Invoice, Withholding. <span class="media-credit">Photo: Erwin Verbruggen from Amsterdam, The Netherlands · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-history-of-photography" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-history-of-photography-640.webp 640w, /assets/media/derived/photo-context-history-of-photography-960.webp 960w, /assets/media/derived/photo-context-history-of-photography-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-history-of-photography-960.webp" alt="Licensed stock context photo related to Cross-border Production Invoices and Tax: Contract, Invoice, Withholding (not a test of this page)" width="960" height="610" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Cross-border Production Invoices and Tax: Contract, Invoice, Withholding. <span class="media-credit">Photo: Petar Milošević · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](https://context.tvcn.org/en/article/insurance-equipment/) sideways.
 
 ## References and further reading
 
-- [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20261213084331/https://www.chinatax.gov.cn/)
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · [Archived snapshot](https://web.archive.org/web/20250419055803/http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html)
 <!-- SOURCES_END -->
 

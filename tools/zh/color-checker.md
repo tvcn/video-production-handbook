@@ -146,6 +146,13 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-view-from-the-video-camera-13219569093-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-640.webp 640w, /assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-960.webp 960w, /assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-view-from-the-video-camera-13219569093-2-960.webp" alt="色卡拍摄：后期对色 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：色卡拍摄：后期对色。 <span class="media-credit">摄影：Irish Defence Forces from Ireland · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [14 天真人短片](https://tvcn.org/article/path-live-film/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [相机黑平衡：别把噪点当风格](https://tools.tvcn.org/article/camera-black-balance/)。
 

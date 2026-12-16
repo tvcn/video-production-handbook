@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a two-person teaching team has 10 days for five 3-minute episodes, each teaching one action, with a shared open, subtitle style, exercise file and delivery list across all five.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recal
 - Symptom: A step is skipped; Cause: Edit removed an intermediate menu; Fix: Add a 5-second transition shot.
 - Symptom: Subtitles cover buttons; Cause: Captions fixed bottom center; Fix: Move to the lower safe area and shrink type.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Episode 3 of the 5 x 3-minute tutorial series runs long", with "The operation section runs 150 seconds" as the first action and "Cut repeated clicks and return it to 120 seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: On-screen text is too small; Cause: Captured at only 720p; Fix: Record at 1080p and zoom to 125%.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Five episodes near 180 seconds each, 900 total" and note the date, conditions and observed result while running "Split one complete workflow into five actions, each written as one checkable result and mapped to one episode.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Five episodes near 180 seconds each, 900 total
 - [ ] Each splits 20/120/30/10 seconds within 2 seconds
@@ -87,6 +98,20 @@ Conditions: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recal
 | Equipment and setting | Split one complete workflow into five actions |
 | Observed result | Five episodes near 180 seconds each, 900 total |
 | Failure condition | Symptom: On-screen text is too small; Cause: Captured at only 720p; Fix: Record at 1080p and zoom to 125%. |
+
+
+
+
+
+<figure class="article-photo" data-media-id="photo-formats-television-outside-broadcast-unit-8724322710" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-640.webp 640w, /assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-960.webp 960w, /assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-television-outside-broadcast-unit-8724322710-960.webp" alt="Licensed stock context photo related to Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series. <span class="media-credit">Photo: John K Thorne from Dor · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-640.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-960.webp 960w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2-960.webp" alt="Licensed stock context photo related to Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series (not a test of this page)" width="960" height="517" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series. <span class="media-credit">Photo: Kinglevel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

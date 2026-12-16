@@ -87,6 +87,13 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 | 观测结果 | 7 天按 2/2/2/1 推进且每日有记录 |
 | 失效条件 | 症状：授权书缺日期；原因：签字页空白处未填；修复：补日期并由本人重签。 |
 
+
+
+<figure class="article-photo" data-media-id="photo-context-boite-film-8-mm-kodak-verso" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-640.webp 640w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp 960w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp" alt="7 天校园媒体项目合规路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="671" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：7 天校园媒体项目合规路径。 <span class="media-credit">摄影：Lionel Allorge · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

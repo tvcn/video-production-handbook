@@ -134,12 +134,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>One main question per scene</li><li>Situation differs at the end</li><li>Scene one establishes the norm</li><li>Scene two breaks the old method</li><li>Scene three makes a new choice</li><li>Each ending changes the next conditions</li><li>Three different methods</li><li>One new constraint per scene</li><li>Link with a repeated prop or action</li><li>Three lines do not repeat</li></ul><p>A sequence is not three scenes in a row; it is three scenes forcing each other forward.</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+<figure class="article-photo" data-media-id="photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-640.webp 640w, /assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-960.webp 960w, /assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan-960.webp" alt="Licensed stock context photo related to A Sequence: Three Scenes, One Change (not a test of this page)" width="960" height="443" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: A Sequence: Three Scenes, One Change. <span class="media-credit">Photo: Devftii · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
 
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. · No public snapshot (checked 2026-12-16)
 <!-- SOURCES_END -->
 

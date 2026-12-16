@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a three-person documentary team raised CNY 100,000 and has 6 months for an 8-minute short, needing a public ledger for budget lines, subject releases, music rights and contingency.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,14 @@ Conditions: CNY 100,000 total, 5 expense lines, 4 rights categories, 6 months. R
 - Symptom: Location release missing; Cause: Only a subject release was signed; Fix: Add the location release with shooting hours.
 - Symptom: Film runs past 8 minutes; Cause: Rough cut had no cap; Fix: Recut to 6 minutes and keep a 2-minute buffer.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Crowdfunded documentary funds move from contingency to reshoots", with "An extra day was added late" as the first action and "Rebalance inside shooting before touching the 15% reserve" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom: Ledger does not balance; Cause: One location deposit was missed; Fix: Add it and recompute the five lines.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Five budget lines total CNY 100,000 with 15,000 or 15% contingency" and note the date, conditions and observed result while running "Set five budget lines with caps and reserve 15% for contingency that cannot be spent elsewhere.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Five budget lines total CNY 100,000 with 15,000 or 15% contingency
 - [ ] At least 1 file per 4 rights categories with uses stated
@@ -87,6 +98,13 @@ Conditions: CNY 100,000 total, 5 expense lines, 4 rights categories, 6 months. R
 | Equipment and setting | Set five budget lines with caps and reserve 15%  |
 | Observed result | Five budget lines total CNY 100,000 with 15,000 or 15% contingency |
 | Failure condition | Symptom: Ledger does not balance; Cause: One location deposit was missed; Fix: Add it and recompute the five lines. |
+
+
+
+<figure class="article-photo" data-media-id="photo-context-central-library-archives-halifax-geograph-org-uk-604" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-central-library-archives-halifax-geograph-org-uk-604-640.webp 640w, /assets/media/derived/photo-context-central-library-archives-halifax-geograph-org-uk-604-960.webp 960w, /assets/media/derived/photo-context-central-library-archives-halifax-geograph-org-uk-604-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-central-library-archives-halifax-geograph-org-uk-604-960.webp" alt="Licensed stock context photo related to Case breakdown: budget and rights ledger for a crowdfunded documentary short (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: budget and rights ledger for a crowdfunded documentary short. <span class="media-credit">Photo: Phil Champion · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.

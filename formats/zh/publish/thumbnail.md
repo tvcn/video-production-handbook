@@ -156,6 +156,13 @@ verified: 2026-11-28
 <h3>深读：把测试问题改成信息问题</h3>
 <p>不要问“哪个更高级”，改问“你看到了谁或什么、正在发生什么、以为接下来会讲什么”。记录回答中的主语、动作和预期词，再定位到主体、裁切或文字。只有当测试者说出的承诺与成片一致，审美偏好才有参考意义。</p>
 
+
+
+<figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-640.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp 960w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [平台多版本交付：一版母版，多版安全区](https://post.tvcn.org/article/platform-deliverables/)，横向读 [时尚美妆结构：六个拍点](https://formats.tvcn.org/article/fashion-beauty-video-structure/)。
 

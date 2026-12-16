@@ -165,14 +165,21 @@ Download and duplicate the [camera selection and test template](../../../assets/
 
 <!-- INTENT_SCOPE -->
 
+
+
+<figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-640.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp 960w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp" alt="Licensed stock context photo related to How to Choose a Camera: Constraints Before Brands (not a test of this page)" width="960" height="807" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: How to Choose a Camera: Constraints Before Brands. <span class="media-credit">Photo: Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Camera-Lens Kit](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) sideways.
 
 ## Sources / Experience note
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. It is not a universal brand ranking.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check public recording formats, frame rates and licence limits for one model. It is not a physical test or purchase recommendation.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check public formats, ports, power and cooling information for one model. Project testing is still required.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. It is not a universal brand ranking. · [Archived snapshot](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check public recording formats, frame rates and licence limits for one model. It is not a physical test or purchase recommendation. · [Archived snapshot](https://web.archive.org/web/20260514141416/https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35)
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check public formats, ports, power and cooling information for one model. Project testing is still required. · No public snapshot (checked 2026-12-16)
 - [ARRI: AMIRA FAQ](https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq) — Accessed 2026-11-28. Used to distinguish sensor mode, recording format and distribution format, and to explain how sensor mode affects lens coverage and recording data rate.
 
 Experience note: public specifications screen candidates, while teaching examples demonstrate calculations and elimination. This page contains no candidate-camera tests, client cases or real prices. Actual files, a complete shooting day and project delivery specifications govern.

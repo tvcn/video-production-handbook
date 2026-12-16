@@ -139,12 +139,26 @@ source_kind: sourced
 <ul><li>先决定影子要多长</li><li>柔光看光源相对面积</li><li>柔光箱离脸越近越柔</li><li>硬光控制鼻影角度</li><li>暗部用反光板补</li><li>自然光先找窗和阴影</li><li>关掉不需要的混合光</li><li>开机前后各拍一张</li><li>检查肤色和背景分离</li><li>不要半硬不硬</li></ul><p>先决定影子要多长，再决定买什么灯。</p>
 <!-- DEEP_DIVE_END -->
 
+
+
+
+
+<figure class="article-photo" data-media-id="photo-shoot-abc-crane-paleo02" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-abc-crane-paleo02-640.webp 640w, /assets/media/derived/photo-shoot-abc-crane-paleo02-960.webp 960w, /assets/media/derived/photo-shoot-abc-crane-paleo02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-abc-crane-paleo02-960.webp" alt="灯光风格：柔、硬、自然 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：灯光风格：柔、硬、自然。 <span class="media-credit">摄影：Manuguf · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-film-director-and-crew" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-director-and-crew-640.webp 640w, /assets/media/derived/photo-shoot-film-director-and-crew-960.webp 960w, /assets/media/derived/photo-shoot-film-director-and-crew-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-director-and-crew-960.webp" alt="灯光风格：柔、硬、自然 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：灯光风格：柔、硬、自然。 <span class="media-credit">摄影：AiClassEland at English Wikibooks · CC BY SA 2.5 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [调色：先统一，再风格](https://post.tvcn.org/article/color/)，横向读 [访谈布光：窗光、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)。
 
 ## 参考与延伸阅读
 
-- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「风格先写“光比”，再写“颜色”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
-- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。
+- [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「风格先写“光比”，再写“颜色”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20261026115840/https://www.arri.com/en/cine-systems)
+- [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 · [存档快照](https://web.archive.org/web/20200927191524/https://www.smpte.org/standards)
 <!-- SOURCES_END -->
 

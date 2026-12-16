@@ -88,6 +88,13 @@ Conditions: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 d
 | Observed result | Five days follow 1/1/2/1 with drafts v1-v4 |
 | Failure condition | Symptom: Characters sound alike; Cause: Every line is a complete statement; Fix: Let one interrupt and answer sideways. |
 
+
+
+<figure class="article-photo" data-media-id="photo-story-2012-10-03-132232-desk-typewriter-train-station-ely" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-640.webp 640w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp 960w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp" alt="Licensed stock context photo related to 5-day path to rewriting one scene (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 5-day path to rewriting one scene. <span class="media-credit">Photo: Hermann Luyken · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->
