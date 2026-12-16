@@ -114,6 +114,23 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [房产空间结构：六个拍点](https://formats.tvcn.org/article/real-estate-video-structure/)。
 
+## 制作路线
+
+按下面 6 个阶段走完，就能把「企业宣传结构：六个拍点」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [企业宣传结构：六个拍点](https://formats.tvcn.org/article/corporate-video-structure/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
+
+AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是否可生成，生成镜头逐镜标注。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「先判断：什么时候用」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

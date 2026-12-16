@@ -106,6 +106,23 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Real Estate & Space Structure: Six Beats](https://formats.tvcn.org/en/article/real-estate-video-structure/) sideways.
 
+## Production route
+
+Follow these six stages to take "Corporate Video Structure: Six Beats" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Corporate Video Structure: Six Beats](https://formats.tvcn.org/en/article/corporate-video-structure/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
+
+AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
+
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -182,6 +182,23 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/)。
 
+## 制作路线
+
+按下面 6 个阶段走完，就能把「访谈结构：问题比机位重要」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
+
+AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
+
 <h2>参考与延伸阅读 / 方法依据</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC 编辑准则</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。</li>

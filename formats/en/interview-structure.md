@@ -183,6 +183,23 @@ source_kind: sourced
 <!-- SOURCES_START -->
 Read [Dialogue](https://story.tvcn.org/en/article/dialogue/) upstream, [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [Documentary Short](https://formats.tvcn.org/en/article/documentary/) sideways.
 
+## Production route
+
+Follow these six stages to take "Interview Structure: The Question Matters More" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Interview Structure: The Question Matters More](https://formats.tvcn.org/en/article/interview-structure/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
+
+AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
+
 <h2>Sources and method notes</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.</li>

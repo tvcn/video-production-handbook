@@ -165,6 +165,23 @@ Download the [30-second vertical-drama design and acceptance record](../../../as
 <!-- SOURCES_START -->
 Read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Short Drama](https://formats.tvcn.org/en/article/deep-short-drama/) sideways.
 
+## Production route
+
+Follow these six stages to take "Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn](https://formats.tvcn.org/en/article/vertical-drama/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
+
+AI route:[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
+
 ## Sources / Experience note
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard.

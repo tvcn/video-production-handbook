@@ -118,6 +118,23 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [口播：把60秒做成可验收的单观点视频](https://formats.tvcn.org/article/talking-head/)。
 
+## 制作路线
+
+按下面 6 个阶段走完，就能把「教程结构：一个问题只教一件事」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
+
+AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断是否可生成，生成镜头逐镜标注。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先给成品，再给步骤」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

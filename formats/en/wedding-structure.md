@@ -142,6 +142,23 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 Read [Wedding Case: Vows Cannot Be Reshot](https://tvcn.org/en/article/case-wedding/) upstream, [Title Design: Readable Before Cool](https://post.tvcn.org/en/article/title-design/) downstream and [Wedding Template: Opening, Ceremony, Blessing](https://formats.tvcn.org/en/article/wedding-template/) sideways.
 
+## Production route
+
+Follow these six stages to take "Wedding Film Structure: Ceremony Before Style" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Wedding Template: Opening, Ceremony, Blessing](https://formats.tvcn.org/en/article/wedding-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
+
+AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
+
 ## References and further reading
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use the actions of the day, not dress still lifes" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
