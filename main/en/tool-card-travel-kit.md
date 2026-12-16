@@ -80,6 +80,9 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 
 Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 1, 24, 7, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -117,6 +120,12 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - This page covers only this checking order, not a professional inspection.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Travel Kit checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) upstream, [Vlog Structure: Give the Place a Reason](https://formats.tvcn.org/en/article/vlog-structure/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.

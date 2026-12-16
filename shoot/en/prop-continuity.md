@@ -78,6 +78,11 @@ Conditions: Continuity lives in photos: shoot the table
 | 2 | Shoot the same frames at the end of each scene and compare side by side | Every scene has before-and-after continuity photos. |
 | 3 | If something moved, reset it or shoot an insert that hides the break | A break is either reset or covered by an insert, not ignored |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 3 props across 8 scenes need 24 photos; keep 2 versions of each hero prop and log 8 scenes in one pass.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -81,6 +81,8 @@ Conditions: Title design must be readable before it is cool;
 
 Recompute: keep two or three characters per line, make 1 pass in white on black readable first, then compare 3 screenshots and 1 phone pass for the safe area.
 
+Worked example: a 28 pixels title on a 1080 pixels frame is 2.6% of frame height; keep 5% safe margin (54 pixels) on each side.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

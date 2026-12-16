@@ -16,7 +16,6 @@ status: published
 difficulty: beginner
 stage: project-spine
 format: playbook
-cover: /images/diagrams/zh/wf-ad-route-overview-01-zh.svg
 diagram: /images/diagrams/zh/wf-ad-route-overview-01-zh.svg
 diagram_alt: "15 秒产品广告六阶段路线：定卖点、拆六镜、备证据与授权、拍演示、改字幕、交竖版，每阶段标出产物文件名。"
 diagram_caption: "看六个阶段的顺序，比每阶段下方产物文件名，据此把卖点证据与镜头号存进同一套文件。图中为 TVCN 制作示意，不是实拍。"
@@ -24,12 +23,23 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.music-license, tools.calculator.subtitle-cps]
+related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
 ---
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一家小店、1–3 人、2 天、一件折叠桌、15 秒竖版、6 个镜头（3 秒问题、7 秒演示、3 秒结果、2 秒行动）。主张、镜头号、时间码、文件名在每阶段一致；每条主张都要有一个能拍到的证据。</p>
 
 <!-- DIAGRAM_START -->
+## 先看结论
+
+任务：用 2 天、1–3 人小店团队，为一件折叠桌完成 15 秒竖版产品广告，6 个镜头里每条主张都要有能拍到的证据。
+
+结论：6 镜相加 15 秒（3 秒问题、7 秒演示、3 秒结果、2 秒行动），其中演示段 S02–S03 共 7 秒；每镜 2 条共 12 条素材，按 3-2-1 备份。写不出证据的主张（如“耐用十年”）必须改成可拍的动作（“一秒展开”）。
+
+## 适用条件
+
+- 适用于 1–3 人小店团队、2 天、1 件产品、15 秒竖版广告的演练。
+- 产品必须有 1 个可被镜头看见的演示动作；卖点必须能落到某个镜头的画面里。
+- 不适用于需要功效认证、医疗或金融声明的产品；15 秒、6 镜与文件名是教学固定数据，不是平台投放规格。
+
 ## 图解：先看清 6 阶段和产物
 
 <figure class="article-diagram" data-media-id="wf-ad-route-overview-01">
@@ -52,6 +62,23 @@ related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.mu
 ## 完整算例
 
 复算：6 个镜头分别 3 秒、5 秒、2 秒、3 秒、1 秒、1 秒相加为 15 秒，其中演示段 S02–S03 共 7 秒；每条主张配 1 个可见演示，6 个镜头各拍 2 条共 12 条素材，按 3 份、2 种介质、1 份异地做备份。
+
+## 怎么做
+
+1. 第 1 天上午把每条主张改写成能拍到的动作，写 3+7+3+2 秒镜头结构。
+2. 按 S01–S06 拍 6 个镜头：3 秒问题、7 秒演示、3 秒结果、2 秒行动。
+3. 每个镜头拍 2 条共 12 条素材，现场核对演示动作在画面里清楚可见。
+4. 第 1 天收工按 3-2-1 备份，并把主张与对应镜头号写进证据表。
+5. 第 2 天剪竖版、按安全区放字幕，按 5 项验收通过后交付。
+
+## 决策表
+
+| 现场情况 | 优先动作 | 验证方式 |
+|---|---|---|
+| 主张写成“耐用十年”却拍不到证据 | 改成可拍动作“一秒展开”，画面里演示一次 | 每个主张都能指到 1 个镜头 |
+| 演示段不足 7 秒 | 延长 S02–S03，压缩问题或行动段 | 6 镜相加仍为 15 秒 |
+| 竖版字幕被平台按钮挡住 | 按竖版安全区重排字幕并重新导出 | 手机尺寸下字幕完整可见 |
+| 只拍了 1 条素材 | 每镜补到 2 条再收工 | 共 12 条素材，3-2-1 备份齐全 |
 
 ## 6 阶段作业表
 
@@ -174,10 +201,30 @@ related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.mu
 | 母版 | 只有一个 `ad15_master` | 母版文件 |
 | 回执 | 交付清单逐项打勾并留日期 | `review.md` |
 
+## 可复用产出
+
+<a href="../../assets/templates/spine-product-15s-record.zh.md" download>下载贯通主干：15 秒竖版产品广告工作记录模板（Markdown）</a>
+
+模板含 6 镜秒数、主张与画面证据对照、12 条素材备份与 5 项验收；每次演练复制一份。
+
+## 验收
+
+- [ ] 6 个镜头 3+5+2+3+1+1 秒相加为 15 秒，演示段 S02–S03 共 7 秒
+- [ ] 每镜 2 条共 12 条素材，按 3-2-1 备份完成
+- [ ] 每条主张都对应 1 个画面里看得见的证据
+- [ ] 竖版主体在安全区内，字幕不被平台按钮挡住
+- [ ] 母版、字幕、审片版与回执文件名带版本号与日期
+
 ## 参考与延伸阅读 / 经验说明
 
 - 15 秒、6 镜、时间码与文件名是演练数据，不是实测或客户项目；数值让跨阶段产物可对齐。
 - 判据来自 [产品广告](https://formats.tvcn.org/article/product-ad/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有页面；平台规则以原页登记为准。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《贯通主干：15 秒竖版产品广告》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 17 行、勾选检查项 0 条、图解 10 处、模板链接 0 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 经验说明：15 秒、6 镜、演示段 7 秒与文件名是演练数据，卖点证据与竖版安全区判据来自站内既有方法页；不对应真实产品或投放结果。

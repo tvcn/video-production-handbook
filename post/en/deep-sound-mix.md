@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Dialogue is s
 
 Failure contrast: if true peak holds in the red at step 3, return to the platform target, meter loudness and true peak again, change 1 gain and remeasure. Do not fill the rough cut with music: once dialogue is buried and music is lowered later, the dynamics are already flat.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 2, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

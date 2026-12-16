@@ -93,6 +93,9 @@ source_kind: sourced
 | 2 | 看像是否倒置，量清楚倒像的大小 | [ ] 能量出倒像的大小，并说清它与孔距的关系 |
 | 3 | 把针孔扩大一倍，再看亮度与清晰度的交换 | [ ] 针孔扩大后画面变亮但变糊，这个交换被记录 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 11、1、0.5、15、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -128,6 +131,8 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [职业与接单](https://tvcn.org/article/path-career/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
+
+- 能用「暗箱：图像先学会倒过来」的判断处理一个新案例，并写下依据。
 
 ## 参考与延伸阅读
 

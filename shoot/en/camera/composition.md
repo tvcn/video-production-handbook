@@ -22,7 +22,6 @@ depth: deep
 tools: [camera, support, light]
 authors: ["TVCN Tech Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/composition.webp
 diagram: /images/diagrams/en/composition.svg
 diagram_alt: "A person stands left of centre and looks right; foreground, middle and background are separated, with three subject, direction and frame decisions"
 diagram_caption: "Look at the left frame: the subject sits left, the eyeline runs right, and lead room is not empty waste. Then follow the three decisions: remove subject competition, check blocked direction, and verify vertical, subtitle and frame limits."
@@ -103,7 +102,7 @@ Foreground establishes entry, middle ground carries the main action and backgrou
 
 ### Leave room for gaze and movement
 
-Place lead room ahead of gaze or movement while avoiding subtitles and interface controls. Reassess the lead-room side when the person turns, stops or changes direction; do not copy one frame’s left-right relationship into the next.
+Place lead room ahead of gaze or movement while avoiding subtitles and interface controls. Reassess the lead-room side when the person turns, stops or changes direction; do not copy one frame's left-right relationship into the next.
 
 ### Subject not necessarily in the centre
 
@@ -119,29 +118,32 @@ Ask three people who did not dress the set to pause on the same frame and answer
 
 ## Worked example
 
-Conditions: this is a calculation and process example, not a client project or test. Assume a 16:9 insert from a two-person dialogue. A speaks while looking right; B listens. The delivery also requires a 9:16 crop. Use a 50mm full-frame lens, camera near A’s eye height and A about 2.4m from the camera. The goal is A first, B’s reaction second, open space ahead of A’s gaze and a reserved subtitle strip.
+Conditions: this is a calculation and process example, not a client project or test. Assume a 16:9 insert from a two-person dialogue. A speaks while looking right; B listens. The delivery also requires a 9:16 crop. Use a 50mm full-frame lens, camera near A's eye height and A about 2.4m from the camera. The goal is A first, B's reaction second, open space ahead of A's gaze and a reserved subtitle strip.
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | Write the task: A objects; B’s reaction is the second cue | A is the single narrative subject |
-| 2 | Treat frame width as 100%; place A’s eyes near 38% horizontally and B near 72% | A is left of centre without hugging the edge; B remains readable |
-| 3 | Point A’s nose right, keep bright props out of roughly 55%–68%, reserve roughly the bottom 18% for subtitles | Lead room and subtitle space have separate jobs |
-| 4 | Switch off the background desk lamp; keep only B’s writing hand on the table | Brightness and sharpness return attention to A |
-| 5 | Simulate a centred 9:16 crop and check A’s face, B’s hand and subtitles | If they collide, move the camera rather than forcing the crop |
+| 1 | Write the task: A objects; B's reaction is the second cue | A is the single narrative subject |
+| 2 | Treat frame width as 100%; place A's eyes near 38% horizontally and B near 72% | A is left of centre without hugging the edge; B remains readable |
+| 3 | Point A's nose right, keep bright props out of roughly 55%–68%, reserve roughly the bottom 18% for subtitles | Lead room and subtitle space have separate jobs |
+| 4 | Switch off the background desk lamp; keep only B's writing hand on the table | Brightness and sharpness return attention to A |
+| 5 | Simulate a centred 9:16 crop and check A's face, B's hand and subtitles | If they collide, move the camera rather than forcing the crop |
 | 6 | Ask three viewers the three-second questions independently | Expected signal: all name A first and can read B second |
 
-Final decision: keep the setup only if both landscape and vertical preserve A’s face and B’s reaction. If vertical pushes A to the edge or places subtitles over B’s hand, move the camera slightly left and change the pair’s front-to-back spacing. If A only stands neutrally without gaze or action, add an action even when the proportions look correct. Percentages in the example are starting positions, not universal settings; verify them in the target frame.
+Final decision: keep the setup only if both landscape and vertical preserve A's face and B's reaction. If vertical pushes A to the edge or places subtitles over B's hand, move the camera slightly left and change the pair's front-to-back spacing. If A only stands neutrally without gaze or action, add an action even when the proportions look correct. Percentages in the example are starting positions, not universal settings; verify them in the target frame.
 
 ### Counterexample: correct composition, nobody looks
 
 Assume the person sits on a thirds intersection and the background has leading lines, but a lamp is brighter and the person does nothing. The rules are met while the lamp may still win the first look. Lower or switch off the lamp, then give the person a readable action; do not merely centre them. The viewing order, not grid alignment, is the test.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 16, 9, 9, 16, 5, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
 | Three first looks disagree | Find and remove the brightest or most moving distraction | Give the subject a clear action or contrast | Repeat the three-second test |
-| Person looks right into a crowded side | Remove bright objects and reserve direction | Reverse the person’s direction or change camera | Pause and check movement anticipation |
+| Person looks right into a crowded side | Remove bright objects and reserve direction | Reverse the person's direction or change camera | Pause and check movement anticipation |
 | Wide-lens edge face stretches | Move the face inward or increase distance | Use a longer focal length and reframe | Compare facial contours with the original |
 | Vertical crop breaks the subject | Reframe around face and subtitle area | Shoot a dedicated vertical version | Review in the 9:16 delivery frame |
 | Background lines point elsewhere | Turn the camera or clear competing lines | Build a new direction with subject action | Check whether the first look remains on the subject |

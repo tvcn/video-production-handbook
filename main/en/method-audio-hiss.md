@@ -107,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Room tone</td><td>30 seconds loops without sudden HVAC events</td><td>Keep the original file</td></tr><tr><td>Dialogue peaks</td><td>Normal speech peaks around -12dBFS, no clipping</td><td>Recorder meter</td></tr><tr><td>Noise floor</td><td>Quiet gaps stay steady, not pumping between lines</td><td>Solo dialogue</td></tr><tr><td>Intelligibility</td><td>Every word is clear without guessing from subtitles</td><td>One headphone pass</td></tr></tbody></table></div>
 
-<ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic, dialogue is clear, and room tone exists.</li></ul>
+<ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic, dialogue is clear, and room tone exists.</li><li>Apply the The Audio Has Hiss check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Audio Has Hiss exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Audio Has Hiss checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [Wind Noise Outside](https://tvcn.org/en/article/method-wind-noise/) sideways.

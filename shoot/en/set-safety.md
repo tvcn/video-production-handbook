@@ -94,6 +94,9 @@ Conditions: a composite drill of 1 shoot day, 3 hazard types (cables, stands, ro
 Failure contrast: if step 2 lets 1 person move a stand alone, 0 people can catch it if it falls. Use 2 people per stand, put 2 sandbags on each of 4 stands and walk the site once more.
 Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 errors in 6 recitals of 3 points; stop the shoot if any item fails.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 4, 2, 2, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

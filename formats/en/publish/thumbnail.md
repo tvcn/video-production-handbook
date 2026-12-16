@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/thumbnail.webp
 diagram: /images/diagrams/en/thumbnail.svg
 diagram_alt: "Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications."
 diagram_caption: "Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data."

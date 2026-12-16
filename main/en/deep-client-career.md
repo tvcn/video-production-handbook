@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a measurement. Client profi
 
 Failure contrast: if the quote is still pushed to cost in step 3, return to "revision rounds and overage rate are written" and put 4 parts and the count in the contract before sending 1 revised quote. Do not mass-message "I make videos"; none of the 3 profile boxes could then be ticked.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 30, 4, 6, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

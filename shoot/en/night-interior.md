@@ -90,6 +90,9 @@ Conditions: a composite drill of 1 night room, 1 visible table lamp as motivatio
 Failure contrast: if step 3 switches on the ceiling lamp, background and face differ by 0 stops and night looks like dim day. Turn it off, return to 1 practical plus 1 small light at 45 degrees and measure the 1-stop gap again.
 Final decision: 1 motivated practical, background at least 1 stop down, 1 nose shadow and the same light direction from 2 cameras; 0 ceiling lamps are on.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 45, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

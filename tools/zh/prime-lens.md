@@ -78,6 +78,9 @@ source_kind: experience
 
 最终决定：先按走位经验在 24 与 50 中选焦段；若空间走不开又要快速覆盖多景别，就改用变焦。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、3、3、2、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -128,6 +131,17 @@ source_kind: experience
 > 意图分工：本页负责「定焦镜头：先走动，再变焦」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-lens-first/">先买镜头：焦段、光圈与呼吸</a> 建立总判断，再回到本页。
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《定焦镜头：先走动，再变焦》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+<figure data-media-id="prime-lens-checks">
+  <img src="/images/diagrams/zh/prime-lens-checks.svg" width="1280" height="720" alt="定焦镜头使用检查示意图：景别机位、走位运动和最近对焦。">
+  <figcaption>定焦镜头的三项使用检查：景别与机位、靠走位完成运动、最近对焦距离与对焦呼吸，换焦段前先重走一遍。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。

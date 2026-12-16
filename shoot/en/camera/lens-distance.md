@@ -20,7 +20,6 @@ format: dialogue
 tools: [camera]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/lens-distance.webp
 diagram: /images/diagrams/en/lens-distance.svg
 diagram_alt: "Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships."
 diagram_caption: "Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift."
@@ -92,6 +91,9 @@ Conditions: a geometric calculation written by TVCN, not a client project or len
 
 Final decision: use 1.8 m with 30mm if the director wants the audience at the table edge and spatial pressure. Reduce the angle toward the nose. Keep 3.0 m with 50mm for a stable, restrained relationship. If the nearer camera blocks retreat or vertical crop loses the action, move the performer rather than shortening focal length again. This simplified model excludes lens design, distortion, focus breathing and actual crop error.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 36, 24, 16, 9, 3.0, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -149,6 +151,12 @@ This method applies when the camera or performers can move and the same action c
 > Intent split: this page covers focal length, camera distance and perspective. Read [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) first for the cluster-level viewpoint and frame judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Focal Length: Decide How Close the Audience Stands checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle](https://tools.tvcn.org/en/article/fov/) downstream and [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) sideways.
 

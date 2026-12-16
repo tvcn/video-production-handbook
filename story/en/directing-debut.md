@@ -77,6 +77,11 @@ Conditions: On a first directing job
 | 2 | Shoot a wide and two close-ups so a full performance exists | A wide and two close-ups exist, so more than one complete performance is usable |
 | 3 | Simplify light and camera and leave time for rehearsal and another take | Light and setup count stay low enough to wrap on time |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 5 minutes short over 4 days needs 20 seconds finished per day; plan 2 hours of setup for the first scene.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -99,7 +99,7 @@ Recompute: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as co
 
 ## Check
 
-<p>Budget templates by scale: small ¥3,000–15,000, mid ¥15,000–60,000, large ¥60,000–300,000+. Quote margin is often 15–30%, but contingency is not margin; it is the project’s own insurance.</p>
+<p>Budget templates by scale: small ¥3,000–15,000, mid ¥15,000–60,000, large ¥60,000–300,000+. Quote margin is often 15–30%, but contingency is not margin; it is the project's own insurance.</p>
 
 <ul><li>Four stop-shoot lines are written.</li><li>Five blocks each have a cap and cut order.</li><li>Contingency is 10–15%, not margin.</li><li>Quote splits production, post, rights, and rush.</li><li>Revision rounds are numeric with overage pricing.</li><li>Payment milestones have dates.</li></ul>
 

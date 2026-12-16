@@ -88,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 1 venue, 1 sh
 
 Failure contrast: if the middle becomes a list of officials in step 4, return to 1 highlight each from people, action and space and re-pick 3 shots. Do not use music and slow motion to fill what did not happen; when 3 questions go unanswered, drop 1 highlight and put the information on screen.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 90, 1, 10 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

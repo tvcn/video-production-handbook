@@ -111,6 +111,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>The film runs three to eight minutes and has one clear change.</li><li>Every shoot day has a safe master and a Plan B.</li><li>Dialogue is audible without subtitles and ambience is continuous.</li><li>Media has two copies and the project opens offline.</li><li>Permits, insurance, and contacts are on the call sheet.</li><li>The master matches the delivery sheet: frame, loudness, captions, filename.</li></ul>
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page 14-Day Live-Action Short checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Sports Film Structure: Six Beats](https://formats.tvcn.org/en/article/sports-video-structure/) downstream and [Producing & Management](https://tvcn.org/en/article/path-producing/) sideways.
 

@@ -84,6 +84,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 1 dialogue sc
 
 Failure contrast: if 5 angles all show the speaker in step 5, the missing shot is the listener, not another angle; add 1 reaction and play once more. Do not repeat the wide: time stops advancing. Do not cross the line for coverage: the space flips.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 3, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -122,6 +125,12 @@ Failure contrast: if 5 angles all show the speaker in step 5, the missing shot i
 ### Reusable model
 <p><strong>Cut point → information → alternative → tick.</strong> List cut points, write the information each carries, decide the alternative, then tick on set. Coverage is not quantity; it is a fallback for every point.</p><p>Run an empty-timeline test that day: lay the usable shots against the cut points and fill the missing point tomorrow, not at rough cut.</p>
 <!-- DEEP_DIVE_END -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Have No Coverage checked the conclusion and limits sections, 0 boundary bullets, 18 table rows, 6 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [There Is No Time](https://tvcn.org/en/article/method-deadline/) sideways.

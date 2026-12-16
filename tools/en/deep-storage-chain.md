@@ -92,6 +92,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 
 Failure contrast: if the working array copy is short of N at step 2, return to 3 copies completed the same day with matching file counts. Restore only the missing file and count all 3 again. Do not treat two disks inside a RAID as two backups: a RAID 0 failure loses all media on that array.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 0, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

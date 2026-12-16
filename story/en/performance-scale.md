@@ -78,6 +78,11 @@ Conditions: The closer the camera
 | 2 | Before the close-up, ask the actor to halve the action | The hand close-up looks natural in joints and pressure. |
 | 3 | Shoot a hand close-up first and confirm it does not look performed | Put the close action back into the wide and it feels too small, proving the scale |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 15 meters distance on a 50 mm lens makes a 1.8 meters actor fill 40% of frame height; move 5 meters closer to reach 60%.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

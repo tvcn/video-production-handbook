@@ -80,6 +80,9 @@ Failure contrast: if fewer than 8 of 10 pulls land within 5 cm in step 4, check 
 
 Final decision: the unit is usable only when at least 8 of 10 pulls land within 5 cm; otherwise fix gear ratio, mark ring or mounting play instead of hiding an installation fault with practice.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 3, 1, 1.5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -122,6 +125,11 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 - It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - The five-centimetre error and three distances are judgement examples, not universal standards; use the target lens's depth of field and focal length.
 - Lens throw, camera position and team habits change the technique; accept against playback and delivery standards on set.
+
+<figure data-media-id="follow-focus-checks">
+  <img src="/images/diagrams/en/follow-focus-checks.svg" width="1280" height="720" alt="Follow focus diagram: mark blocking, set travel, and review frame by frame.">
+  <figcaption>Three follow-focus checks: mark the path and focus distance, set the wheel travel, and review frame by frame.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.

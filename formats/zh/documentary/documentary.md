@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 片型组"]
 reviewers: [technical-reviewer]
-cover: /images/formats/documentary.webp
 diagram: /images/diagrams/zh/documentary.svg
 diagram_alt: "纪录片变化证据链：从人物与时限出发，经过同意、观察、覆盖、采访、剪辑和回看；无法证明变化时回到现场补拍。"
 diagram_caption: "沿箭头核对人物、时限、阻碍和前后动作是否构成证据链；右下角决定补拍、换人物或停止，不用旁白制造变化。"
@@ -118,6 +117,8 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/deliver/export/)——�
 <tr><td>余波</td><td>07:20–08:00</td><td>回到已处理的纸箱与两人继续收摊</td><td>变化之后仍有生活，不用口号总结</td></tr>
 </tbody></table></div>
 <p>时长核算：35＋45＋50＋50＋80＋80＋100＋40＝480 秒，即 8 分钟。最终决定是保留“拒绝—受阻—开口—合作”的连续证据。如果开口只存在于采访，画面没有对应动作，则应删去这段因果；如果三个夜晚都没有发生选择，应结束该项目或改换人物，而不是补旁白。</p>
+
+复算：8 分钟成片 480 秒按起点、阻碍、选择、结果四段回填时间码；每个关键变化至少 1 段现场动作配 1 条采访细节，虚构或未发生的部分按 0 计，不补造结果。
 
 <h2>决策表</h2>
 <div class="table-scroll"><table class="data-table"><caption>素材不足以证明变化时的选择</caption><thead><tr><th>现场情况</th><th>优先动作</th><th>替代动作</th><th>验证方法</th></tr></thead><tbody>

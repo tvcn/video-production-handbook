@@ -87,6 +87,9 @@ source_kind: sourced
 | 2 | 看两句是否同一件事，证据是否支撑承诺 | [ ] 检查了两者是否同一件事、证据是否支撑 |
 | 3 | 标题承诺 A、正文给 B，就判为标题党 | [ ] 能指出标题承诺 A、正文给 B 的地方 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -122,6 +125,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [标题没信息](https://tvcn.org/article/method-title-boring/)，下游读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)，横向读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)。
+
+- [ ] 能用「标题党：标题承诺了什么，正文给了什么」的判断处理一个新案例，并写下依据。
+- [ ] 在「标题党：标题承诺了什么，正文给了什么」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

@@ -90,6 +90,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 4 key p
 
 Failure contrast: If step 2 makes eyes, head and hand arrive on the same frame, the action reads robotic. Split the 3 arrivals across 3 frames, then replay 6 poses to confirm the weight shift.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 2, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The audience can say what the character wants before the action.</li><li>At least one anticipation group precedes the action; it does not start directly.</li><li>Eyes, head and hand arrive at three separate times.</li><li>After the action, the body shows a reaction change.</li></ul>
+<ul><li>The audience can say what the character wants before the action.</li><li>At least one anticipation group precedes the action; it does not start directly.</li><li>Eyes, head and hand arrive at three separate times.</li><li>After the action, the body shows a reaction change.</li><li>Apply the Animation Acting: Give the Character an Intention check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

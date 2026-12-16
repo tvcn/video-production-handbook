@@ -92,6 +92,9 @@ Conditions: a composite drill of 1 project with 4 root folders, 5 sortable filen
 Failure contrast: if step 5 leaves media on the desktop, 0 paths survive a machine change. Return to 4 root folders, rename 5 files date_scene_shot_version and let 1 person repeat the 5-minute check.
 Final decision: 4 root folders, 5 sortable filenames, 3 same-day backups and 2 targets found in 5 minutes; when the app changes, 0 paths break.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 4, 5, 3, 2, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -103,6 +106,10 @@ Final decision: 4 root folders, 5 sortable filenames, 3 same-day backups and 2 t
 ## Failure and fix
 
 <ul><li><strong>Media on the desktop:</strong>0 paths survive a reinstall; move media into 01_media by date and scene.</li><li><strong>Files called final:</strong>2 of 5 files carry the word final and nobody knows which is latest; rename them date_scene_shot_version.</li><li><strong>Proxies beside originals:</strong>originals get overwritten and 0 files can be traced at relink; set originals read-only and move proxies to a subfolder.</li></ul>
+
+
+
+<a href="../../assets/templates/project-structure-record.en.md" download>Download the Project Structure: Folders Beat Software work record (Markdown)</a>
 
 ## Check
 

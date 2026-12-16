@@ -89,6 +89,9 @@ Conditions: an original fictional interview with "Mr Zhou" in a gray sweater. A 
 
 Reshoot B and keep A's white balance. If the lamp must remain, build a stable creative version around it and accept the temperature difference rather than forcing both shots to be identical.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 430, 4, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -135,6 +138,12 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 - Teaching white-balance and scene values do not transfer to every light, lens or colour space.
 - A gray card supplies a neutral reference; it does not automatically solve mixed light, skin preference, exposure or local casts.
 - Final acceptance uses the actual export, target playback environment and continuous adjacent-shot review, not a LUT preview or isolated scope value.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Colour Cast and Adjacent-Shot Matching checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.

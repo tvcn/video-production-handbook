@@ -20,7 +20,6 @@ format: dialogue
 tools: [camera, monitor]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/camera-height.webp
 diagram: /images/diagrams/en/camera-height.svg
 diagram_alt: "Side-view camera-height diagram: the subject's eyes form a baseline, low, level and high cameras show offsets, and a decision strip puts level before offset"
 diagram_caption: "Compare the optical axis with eye level, not the top of the camera or the operator's height. Capture a level baseline before retaining an offset for a relationship task. Original TVCN explanatory diagram, not a location photograph."

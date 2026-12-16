@@ -85,6 +85,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. A 3-person te
 Failure contrast: if step 3 shows no conflict when 2 people write 1 file, write access is too broad. Revoke the extra write permissions and retest in 1 pass; do not leave it for later.
 Final decision: all 5 checks, permissions, bin, conflict, snapshot and offline copy, must pass before the NAS serves as a collaboration drive; fix any failing item first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 2, 1, 1, 2, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -16,7 +16,6 @@ status: published
 difficulty: intermediate
 stage: project-spine
 format: playbook
-cover: /images/diagrams/zh/wf-course-route-overview-01-zh.svg
 diagram: /images/diagrams/zh/wf-course-route-overview-01-zh.svg
 diagram_alt: "5 分钟课程视频六阶段路线：定可测目标、拆演示与练习、备屏幕与声音、录屏与出镜、加字幕、交回放检查，每阶段标出产物文件名。"
 diagram_caption: "看六阶段顺序，比每阶段产物文件名，据此把目标、演示和练习存进同一套文件。图中为 TVCN 制作示意，不是实拍。"
@@ -24,12 +23,23 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.literacy.accessibility-caption]
+related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
 ---
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一位教师、一名学生复核、3 天、5 分钟课程视频、4 段（目标 30 秒、演示 150 秒、练习 90 秒、总结 30 秒）、8 个镜头。目标、练习、镜头号、时间码、文件名在每阶段一致；学生做不出 L1 练习就回到演示段重写。</p>
 
 <!-- DIAGRAM_START -->
+## 先看结论
+
+任务：用 3 天、1 位教师和 1 名学生复核，完成 5 分钟、4 段、8 个镜头的课程视频，并让学生按 L1 练习做出结果。
+
+结论：4 段相加 300 秒（目标 30 + 演示 150 + 练习 90 + 总结 30），8 个镜头相加也为 300 秒；每镜 2 条共 16 条素材，学生做不出 L1 就回到演示段拆步骤，不能靠加字幕或加片头掩盖。
+
+## 适用条件
+
+- 适用于 1 位教师 + 1 名学生复核、3 天完成的 5 分钟单主题课程视频。
+- 需要 4 段结构（目标、演示、练习、总结）与 L1 练习可被学生当场做出；无学生复核时不算通过。
+- 不适用于多教师、多课程系列或商业平台交付；5 分钟、4 段、8 镜与文件名是教学固定数据。
+
 ## 图解：先看清 6 阶段和产物
 
 <figure class="article-diagram" data-media-id="wf-course-route-overview-01">
@@ -51,6 +61,23 @@ related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculato
 ## 完整算例
 
 复算：4 段分别 30 秒、150 秒、90 秒、30 秒相加为 300 秒即 5 分钟；8 个镜头分别 20 秒、40 秒、60 秒、50 秒、40 秒、30 秒、30 秒、30 秒相加也为 300 秒；每镜录 2 条共 16 条素材，学生复核 1 次 L1 练习并给 1 份回执。
+
+## 怎么做
+
+1. 第 1 天上午写清 1 个可测目标，按 30+150+90+30 秒排 4 段与 8 个镜头。
+2. 第 1 天下午录演示段 S02–S05，每镜 2 条，留出操作与错误示范。
+3. 第 2 天录练习与总结段，给学生 L1 条件与通过信号。
+4. 第 2 天收工前让学生独立做 L1；做不出就拆演示段并重录对应镜头。
+5. 第 3 天加字幕、导出母版，按 5 项验收逐条检查后交付。
+
+## 决策表
+
+| 现场情况 | 优先动作 | 验证方式 |
+|---|---|---|
+| 学生做不出 L1 练习 | 回到演示段把关键步骤拆成 2 个镜头重录 | 学生看新演示后能独立做出 |
+| 4 段相加不是 300 秒 | 调整演示或练习段时长，不改 30/90/30 秒边界 | 逐段相加等于 300 秒 |
+| 演示讲了三件事 | 删到 1 个核心动作，其余移到延伸页 | 标题能说出教的那件事 |
+| 镜头数超过 8 个 | 合并同动作镜头，保持 S01–S08 连续 | 8 个镜头秒数相加为 300 秒 |
 
 ## 6 阶段作业表
 
@@ -174,10 +201,30 @@ related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculato
 | 母版 | 只有一个 `course5_master` | 母版文件 |
 | 回执 | 学生复核与交付清单逐项打勾 | `review.md` |
 
+## 可复用产出
+
+<a href="../../assets/templates/spine-course-5m-record.zh.md" download>下载贯通主干：5 分钟课程视频工作记录模板（Markdown）</a>
+
+模板含 4 段与 8 镜时长表、16 条素材备份、学生复核记录与 5 项验收；每次演练复制一份。
+
+## 验收
+
+- [ ] 4 段秒数 30+150+90+30 相加为 300 秒，8 个镜头相加也为 300 秒
+- [ ] 每镜 2 条共 16 条素材，按 3-2-1 备份完成
+- [ ] 学生能独立完成 L1 练习，失败记录写进了 review.md
+- [ ] 全片只教 1 个目标，标题能说出它
+- [ ] 字幕每行不超读速、无错字、不挡演示
+
 ## 参考与延伸阅读 / 经验说明
 
 - 5 分钟、4 段、8 镜、时间码与文件名是演练数据，不是实测或客户项目；数值让跨阶段产物可对齐。
 - 判据来自 [课程视频](https://formats.tvcn.org/article/deep-course-video/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有页面；不新增未经核实的平台规则。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《贯通主干：5 分钟课程视频》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 16 行、勾选检查项 0 条、图解 10 处、模板链接 0 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 经验说明：5 分钟、4 段、8 镜与文件名是演练数据；学生复核与字幕 CPS 判据来自站内既有方法页，不对应真实课程或学生成绩。

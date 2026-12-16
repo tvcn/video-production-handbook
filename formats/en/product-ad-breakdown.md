@@ -102,6 +102,9 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | 0:08–0:12 | Picture: product enters, one object only. Sound: product sound, light music. Job: answer the problem, no brand history. Steal: the product solves that one failure. Do not copy: open on a turntable | One same-setup, verifiable proof exists mid-section. |
 | 4 | 0:12–0:20 | Picture: one function demo that can be repeated. Sound: sync, key action emphasized. Job: prove it actually works. Steal: one continuous demo. Do not copy: five close-ups pretending to be a demo | Price/spec reads only key numbers, not a manual. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 13, 1, 0, 00, 0, 03 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

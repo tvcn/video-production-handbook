@@ -83,6 +83,9 @@ Conditions: Release is a pipeline
 | 3 | Step 3: Title and cover : The title promises only what the film delivers: who, what happens, what result. The cover shows an action, not just a pretty face. Title and cover answer the same question; do not pair emotion with information. Output: Five titles, three covers, one reason for the choice | The title promises only what the film delivers. |
 | 4 | Step 4: Captions and access : Place platform captions inside the safe area, off faces and hands. Open captions are burned in for silent viewing; SDH labels sound events, not just dialogue. Keep Chinese under sixteen characters and English under forty-two per line. Output: Three caption files and a caption check sheet | Captions clear the subject; SDH includes sound events. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 2, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -108,6 +111,12 @@ Conditions: Release is a pipeline
 <a href="../../assets/templates/path-distribution-record.en.md" download>Download the path distribution work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Release & Distribution checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) sideways.

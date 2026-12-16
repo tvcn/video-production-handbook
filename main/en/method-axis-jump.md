@@ -79,7 +79,9 @@ Conclusion:Return to a wide or add a neutral shot; do not hard-cut reversed face
 
 ## Worked example
 
-Reproduce once with this page's object: Shoot a wide or neutral shot between the two people to re-establish the line" is not the main problem, start with "Keep the next setup on the same side
+Case: two people in conversation. Camera A shoots the man from the left of the line; camera B crosses to the right to shoot the woman, so the rough cut shows opposing eyelines. Insert one 4-second wide shot (both people in frame, camera on the line) before shot 3, then keep shot 4 onward on the same side. In a 30-second rough cut, viewers should be able to say who is on the left and who is on the right.
+
+Recheck: two cameras, one 4-second neutral shot, three consecutive shots on the same side. Substitute them into the order "cross the line, neutral shot, re-establish same side"; if any setup moves to the other side, review the 30-second cut again.
 
 ## Decision table
 
@@ -105,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Axis</td><td>All cameras on one side or a neutral transition exists</td><td>Paper axis map</td></tr><tr><td>Gaze</td><td>Screen direction is continuous</td><td>Compare shots</td></tr><tr><td>Movement</td><td>Exit and entry directions match</td><td>Watch the action</td></tr><tr><td>Space</td><td>A viewer can say who is left and right</td><td>Ask someone who has not seen it</td></tr></tbody></table></div>
 
-<ul><li>A wide or neutral shot sits between the two people.</li><li>The next setup stays on the same side; the line is not crossed.</li><li>Any crossing is bridged with an insert or a moving shot.</li></ul>
+<ul><li>A wide or neutral shot sits between the two people.</li><li>The next setup stays on the same side; the line is not crossed.</li><li>Any crossing is bridged with an insert or a moving shot.</li><li>Apply the You Crossed the Axis check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Crossed the Axis exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Crossed the Axis checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Insert Shot: One Detail Beats One Line](https://story.tvcn.org/en/article/insert-shot/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) sideways.

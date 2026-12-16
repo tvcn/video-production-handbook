@@ -92,6 +92,9 @@ source_kind: sourced
 | 2 | 记录每次硬切的位置 | [ ] 每个硬切都有位置记录 |
 | 3 | 看老节目里的录带痕迹，比如抖动和色彩边缘 | [ ] 能指出至少一种录带痕迹，如抖动或色彩边缘 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -127,6 +130,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [Vlog 模板：出发、遇到、改变](https://formats.tvcn.org/article/vlog-template/)，横向读 [暗箱：图像先学会倒过来](https://context.tvcn.org/article/camera-obscura/)。
+
+- [ ] 能用「录像带：电视可以重播」的判断处理一个新案例，并写下依据。
+- [ ] 在「录像带：电视可以重播」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

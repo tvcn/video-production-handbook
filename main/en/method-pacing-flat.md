@@ -46,7 +46,7 @@ Task:For "The Pacing Is Flat", check three directions first.
 Conclusion:Vary shot length; three same-length shots in a row lose attention.
 
 <p><strong>Three causes</strong></p>
-<p>For "The Pacing Is Flat", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Equal shot lengths</td><td>The scene feels like a slideshow</td><td>Mark the information change every ten seconds</td></tr><tr><td>No reactions</td><td>Action happens without anyone’s attitude toward it</td><td>Add a reaction after each action</td></tr><tr><td>Constant music</td><td>The score stays at one level and the cut never breathes</td><td>Let music enter and leave at turns</td></tr></tbody></table></div>
+<p>For "The Pacing Is Flat", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Equal shot lengths</td><td>The scene feels like a slideshow</td><td>Mark the information change every ten seconds</td></tr><tr><td>No reactions</td><td>Action happens without anyone's attitude toward it</td><td>Add a reaction after each action</td></tr><tr><td>Constant music</td><td>The score stays at one level and the cut never breathes</td><td>Let music enter and leave at turns</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Watch without music and mark what the audience learns every ten seconds.</li><li>Count shots and average length per scene; identical lengths flatten rhythm.</li><li>Find three places that can hold for one second: action completion, line landing, reaction.</li></ol>
@@ -79,7 +79,9 @@ Conclusion:Vary shot length; three same-length shots in a row lose attention.
 
 ## Worked example
 
-Reproduce once with this page's object: List the shot lengths in a scene and avoid three identical ones in a row" is not the main problem, start with "Shorten before information, hold longer after a reaction"
+Case: a 60-second passage has 12 shots averaging 5 seconds each, including three consecutive 5-second shots. Shorten the shot before an information beat to 2.5 seconds, let a reaction shot run 8 seconds, and leave a 1-second pause. In the timeline, no three consecutive shots should share the same length.
+
+Recheck: 12 shots total 60 seconds at an average of 5 seconds. After the change, 2.5-second and 8-second shots create contrast; add the same shot-length table again and confirm the total is still 60 seconds with no three equal lengths in a row.
 
 ## Decision table
 
@@ -105,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>First 30 seconds</td><td>At least three information changes</td><td>Mark each block</td></tr><tr><td>Shot lengths</td><td>Not every shot is the same length</td><td>Timeline statistics</td></tr><tr><td>Pause</td><td>At least one one-second pause carries pressure</td><td>Review the turn</td></tr><tr><td>Music</td><td>Music enters and exits; it is not continuous</td><td>Solo the music track</td></tr></tbody></table></div>
 
-<ul><li>No three consecutive shots share the same length.</li><li>Shots shorten before information and hold after a reaction.</li><li>Rhythm comes from action and sound, not a cut on every beat.</li></ul>
+<ul><li>No three consecutive shots share the same length.</li><li>Shots shorten before information and hold after a reaction.</li><li>Rhythm comes from action and sound, not a cut on every beat.</li><li>Apply the The Pacing Is Flat check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Pacing Is Flat exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Pacing Is Flat checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.

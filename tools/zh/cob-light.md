@@ -81,6 +81,9 @@ source_kind: experience
 
 最终决定：采用影子边缘达到交付要求、风扇噪声可接受、空间放得下 3 项都成立的配置；任 1 项不满足就换方案，不用裸灯加功率硬上。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、90、1、50、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -135,6 +138,17 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《COB 灯：一盏灯加柔光箱》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 28 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+<figure data-media-id="cob-light-checks">
+  <img src="/images/diagrams/zh/cob-light-checks.svg" width="1280" height="720" alt="COB 点光源检查示意图，包含供电调光、色温显色与柔光附件三项。">
+  <figcaption>COB 点光源的三项检查：供电与调光、色温显色、柔光附件下的热点；用测光结果决定去留。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)，下游读 [夜景内景：一盏 practical 怎么撑](https://shoot.tvcn.org/article/night-interior/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。

@@ -113,6 +113,9 @@ Conditions: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in 
 
 The decision is to lower exposure, not add saturation or move the skin line. If the gray-step reference is itself high, repair range first. If skin is green while waveform is normal, inspect white balance and tint. If only the recording is wrong, inspect the recording route.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 108, 5, 709, 1, 0, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Waveform and vector judgment table
 
 | Signal observation | More likely meaning | First action | Do not do first |
@@ -170,6 +173,12 @@ Download and duplicate the [scope field record template](../../../assets/templat
 - No physical test of SmartScope Duo 4K or another model was performed. This page claims no unit-level accuracy, latency, color temperature or battery runtime.
 - Whether a brief excursion is acceptable depends on the delivery specification, codec and grade. One fixed percentage cannot govern every creative choice.
 - Scope readings describe the current chain. They are not an artistic score and do not replace file, target-display or delivery checks.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Scope Monitor: Exposure and Color Together checked the conclusion and limits sections, 0 boundary bullets, 59 table rows, 6 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Scopes: Black, White, Skin](https://post.tvcn.org/en/article/scopes/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.

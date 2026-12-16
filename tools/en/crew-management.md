@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="crew-management-core">
   <img src="/images/diagrams/en/crew-management.svg" alt="Crew-management three-sheet diagram">
-  <figcaption>Diagram: each sheet has one owner. The call sheet is the day’s only version, not a notification.</figcaption>
+  <figcaption>Diagram: each sheet has one owner. The call sheet is the day's only version, not a notification.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -58,7 +58,7 @@ Conclusion:Crew management is not sending a call sheet. It makes everyone know t
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Call sheet: one page decides the day</strong></p>
-<p>A call sheet includes call time, address, contact, parking, meals, nearest hospital, weather backup, and each department’s call time. Do not write "everyone at 8"; camera, lighting, and makeup need different calls, and one time makes everyone wait.</p><p>Send it 24 hours ahead. Changes go out as a new version at least an hour ahead with "this version governs" in the message. Verbal changes do not count; the set runs on the latest sheet.</p>
+<p>A call sheet includes call time, address, contact, parking, meals, nearest hospital, weather backup, and each department's call time. Do not write "everyone at 8"; camera, lighting, and makeup need different calls, and one time makes everyone wait.</p><p>Send it 24 hours ahead. Changes go out as a new version at least an hour ahead with "this version governs" in the message. Verbal changes do not count; the set runs on the latest sheet.</p>
 
 <p><strong>Roles and ownership: every risk gets a person</strong></p>
 <p>List risks: power, fire, height, traffic, weather, minors, animals, gear damage. Each gets an owner and a backup. The owner is not "everyone"; it is the person who can call a stop.</p><p>Key roles need backups: camera, sound, lighting, producing. A role without a backup is a single point of failure; one illness stops the project.</p>
@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Sign-in is not paperwork; it confirms who is on site, who is insured, and who can travel. The sheet lists name, role, phone, arrival, and insurance. A last-minute joiner signs in before entering set.</p><p>Changes go through a small form: who asked, what changes, which shots are affected, who approved. Do not "just grab one more" on set; grabbed shots usually lack light, sound, and clearance.</p>
 
 <p><strong>Wrap: backup, clear, report</strong></p>
-<p>Before wrap: confirm media backup, restore the location, and count gear. Backup is not "tomorrow"; two copies must exist that day. Restoration includes props, trash, and keys; gear count follows the rental list.</p><p>The wrap report states what was shot, what was missed, what is needed tomorrow, and any injury/damage/overtime. Send it to producer and director, not the whole crew; the crew only needs tomorrow’s call.</p>
+<p>Before wrap: confirm media backup, restore the location, and count gear. Backup is not "tomorrow"; two copies must exist that day. Restoration includes props, trash, and keys; gear count follows the rental list.</p><p>The wrap report states what was shot, what was missed, what is needed tomorrow, and any injury/damage/overtime. Send it to producer and director, not the whole crew; the crew only needs tomorrow's call.</p>
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "Crew Management: Call Sheet, Sign-In, Wrap, and Ownership"; it does not replace DaVinci Nodes: Nodes Are Not Filters, AI toolchain: generation, voice, render, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>

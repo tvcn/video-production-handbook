@@ -126,6 +126,12 @@ Download and duplicate the [7-day production record template](../../../assets/te
 - A phone recording does not establish rights; commercial use still requires likeness, location, music and footage clearance.
 - Final acceptance is complete playback on the target device. A successful export does not prove audience understanding or permission to publish.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Your First Film in 7 Days checked the conclusion and limits sections, 0 boundary bullets, 30 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Archive and Asset Reuse: Make the Next Film Faster](https://post.tvcn.org/en/article/archive-reuse/) downstream and [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) sideways.
 

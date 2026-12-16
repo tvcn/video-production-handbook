@@ -91,6 +91,9 @@ Conditions: a composite drill of a kitchen argument with 2 cameras, not a client
 Failure contrast: if step 4 cleans every line and removes all breaths, the characters sound like machines. Restore 0.3-0.5 seconds per exchange with pauses around actions; do not fill pauses with music.
 Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath and the scene holding with music off; if no one is shown listening, reshoot before cutting.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 0.3, 0.5, 1, 1, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -111,7 +114,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>At least one overlap remains, and the audience can hear who interrupts whom.</li><li>Each exchange has a reaction shot, not only the speaker.</li><li>The pause changes the character, not just the timing.</li><li>With music off, the dialogue still works.</li></ul>
+<ul><li>At least one overlap remains, and the audience can hear who interrupts whom.</li><li>Each exchange has a reaction shot, not only the speaker.</li><li>The pause changes the character, not just the timing.</li><li>With music off, the dialogue still works.</li><li>Apply the Dialogue Editing: Let the Pause Speak check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -89,6 +89,9 @@ Conditions: Check where the axis starts
 | 2 | Find the denominator and sample size, and confirm the same definition across groups | [ ] Denominator, sample size, and definitions are confirmed |
 | 3 | Redraw the chart yourself; if the numbers do not match, label it unverifiable | [ ] The chart was redrawn; mismatches are labeled unverifiable |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
+
+- Apply the Statistics Video: Did the Chart Lie? check to one new case and write down the evidence.
 
 ## References and further reading
 

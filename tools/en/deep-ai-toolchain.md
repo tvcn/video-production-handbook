@@ -91,6 +91,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 
 Failure contrast: if the commercial source still has a harsh sibilance on one line at step 4, return to the written commercial licence scope. Do not switch to the personal-use source just because its timbre is closer. Re-record that single line yourself, replace only that line, then listen to all three items across the same thirty-second line again.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 10, 10, 1, 3, 10 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

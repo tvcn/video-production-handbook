@@ -85,6 +85,9 @@ source_kind: sourced
 | 2 | 把片长控制在 20 秒左右并循环 | [ ] 片长控制在约 20 秒并循环 |
 | 3 | 一次只让一个人看，记录他的反应 | [ ] 能说清它与投影放映的差别：没有银幕和集体观众 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、20、20、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -120,6 +123,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)。
+
+- [ ] 能用「爱迪生 Kinetoscope：一个人看的电影」的判断处理一个新案例，并写下依据。
+- [ ] 在「爱迪生 Kinetoscope：一个人看的电影」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

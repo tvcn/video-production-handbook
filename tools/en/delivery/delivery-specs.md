@@ -20,7 +20,6 @@ format: workflow
 tools: [edit, output]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/delivery-specs.webp
 diagram: /images/diagrams/en/delivery-specs.svg
 diagram_alt: "Destination requirements feed a specification sheet, which controls the master and derived versions; actual files pass playback and receipt checks, and export stops when a required field is missing."
 diagram_caption: "Check the source for each destination, then whether the master and derivatives share one specification sheet, and finally the actual files and recipient receipt; return to confirmation when any required field is missing."
@@ -36,7 +35,6 @@ sources:
 test_context: "This is a delivery workflow with a teaching calculation. No real client files, platform upload results or device tests were performed; the example bitrate, capacity and filenames are illustrative."
 known_failures: "Platform requirements change. Encoders, source material, colour pipelines, playback devices and recipient environments can all change the result; a specification sheet cannot replace file inspection."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -99,6 +97,9 @@ Conditions: this teaching setup is a 90-second product film with a finished Rec.
 | 7 | Play the website version after platform processing and obtain client confirmation of opening and subtitles | Close delivery only when both receipts are complete; return each failed item to its version |
 
 The decision is to retain one master and deliver separately to two destinations. If the website changes the frame rate to 29.97, confirm the conversion method and recheck motion and lip sync rather than renaming the file. If the client requires burned-in subtitles, create a separate version and recheck the safe area. If HDR is required, reopen grading, monitoring and the receiving pipeline instead of changing a colour label.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 709, 1920, 1080, 25, 264 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -19,7 +19,6 @@ format: documentary
 tools: [script, camera, sound]
 authors: ["TVCN 故事组"]
 reviewers: [technical-reviewer]
-cover: /images/story/directing-nonactors.webp
 diagram: /images/diagrams/zh/directing-nonactors.svg
 diagram_alt: "非职业演员工作流程图：先确认同意与安全边界，再给动作任务、排练、低压力拍摄，最后按原意核对剪辑；停止条件贯穿全流程。"
 diagram_caption: "看顶部停止与安全边界如何覆盖每一步，再看动作任务、排练和低压力拍摄怎样逐级衔接，最后看剪辑核对；据此先处理同意和风险，再要求表演，任何一步越界都暂停。图中为 TVCN 原创示意，不是实拍。"
@@ -85,6 +84,9 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 
 最终保留“摆杯—发现一只杯底有水—用布擦干”的完整动作，不加入旁白说她“心情不好”。若主体撤回某条，即使画面很好也不得使用；若第三只杯子需要踮脚才能够到，应降低摆放位置，而不是要求她冒险。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3、4、5、6 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -135,6 +137,12 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责非职业演员的同意、安全边界、动作任务、排练和剪辑核对；同集群先读 <a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立排练总流程，再回到本页处理非职业主体的特殊边界。结尾选择、群戏调度和构图分别到对应页面；高风险动作不在本页范围。</p></section>
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《拍不演戏的人：别让他演，给他一件事做》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 35 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)。
 

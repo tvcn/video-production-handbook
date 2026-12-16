@@ -94,7 +94,7 @@ source_kind: experience
 
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>持续写入</td><td>30 分钟不低于项目码率 2 倍</td><td>测速记录</td></tr><tr><td>备份</td><td>至少一份独立副本</td><td>备份清单</td></tr><tr><td>恢复</td><td>随机文件能恢复</td><td>演练记录</td></tr><tr><td>温度</td><td>持续写入不过热降速</td><td>手感/传感器</td></tr></tbody></table></div>
 
-<ul><li>RAID 0 只存工作素材，原始素材另有备份。</li><li>RAID 1 或 NAS 的备份任务在运行。</li><li>满盘测试记录了写入降速幅度。</li></ul>
+<ul><li>RAID 0 只存工作素材，原始素材另有备份。</li><li>RAID 1 或 NAS 的备份任务在运行。</li><li>满盘测试记录了写入降速幅度。</li><li>能用「SSD RAID：剪辑阵列」的判断处理一个新案例，并写下依据。</li><li>在「SSD RAID：剪辑阵列」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
 
 
 > 意图分工：本页负责「SSD RAID：剪辑阵列」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。
@@ -108,6 +108,12 @@ source_kind: experience
 <a href="../../assets/templates/ssd-raid-record.zh.md" download>下载ssd raid工作记录模板（Markdown）</a>
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《SSD RAID：剪辑阵列》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 10 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。

@@ -93,6 +93,9 @@ All conditions are teaching assumptions: 24 fps, 100 Mb/s, 90 minutes of footage
 
 The final film uses only authorised, non-misleading material and keeps the closing action continuous, with no recreated lock. If the person changes their mind about a clip, pause its use and discuss removal, replacement or delay. If key sound lacks permission, retain authorised natural sound or a silent image rather than using music as a substitute for rights.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 24, 100, 90, 48, 24, 26 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -143,6 +146,12 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 - Consent is not permanently settled by one signature. Public scope, the person's wishes, privacy risk and legal requirements change and need continuing review.
 - Masking, blurring, pseudonyms or anonymisation cannot guarantee non-identification; place, voice, relationships and event combinations can still expose identity.
 - This page gives no legal advice. Final acceptance uses actual consent documents, rights lists, privacy review and a playable film. Every result is a teaching assumption, not a distribution-performance promise.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Documentary case: ninety minutes that cannot be repeated checked the conclusion and limits sections, 4 boundary bullets, 40 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) sideways.

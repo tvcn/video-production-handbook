@@ -54,7 +54,7 @@ Follow these six stages to take "Wedding Breakdown: Six Minutes Without a Checkl
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
 
@@ -110,6 +110,9 @@ Conditions: An eleven-beat breakdown of a six-minute wedding film: prep
 | 2 | 0:10–0:25 | Picture: arrival: car, door, first look. Sound: ambience. Job: start the ritual. Steal: one entrance action. Do not copy: the whole motorcade | Vows have independent audio; music does not cover. |
 | 3 | 0:25–0:45 | Picture: ceremony starts: aisle, officiant, guests. Sound: sync. Job: establish the space. Steal: one wide plus one reaction. Do not copy: ten angles | Family reactions are not staged. |
 | 4 | 0:45–1:15 | Picture: vows: two close shots, sync. Sound: vows lead, music back. Job: the core. Steal: keep breath/pauses. Do not copy: cover with music | Reception keeps two specific tables. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 10, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -116,6 +116,12 @@ source_kind: experience
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《抠像：先抠边缘，再调色》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)，横向读 [遮罩：一笔一笔跟](https://post.tvcn.org/article/rotoscoping/)。
 

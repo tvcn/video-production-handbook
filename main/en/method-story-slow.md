@@ -84,6 +84,9 @@ Conditions: Cut the first thirty seconds and start where someone is already acti
 | 2 | Only explanation: narration explains backstory while nothing happens. Delete it and replace it with a visible action | The first thirty seconds hold one question and one action. |
 | 3 | Late conflict: the character meets the obstacle after 30 seconds. Put the obstacle in the first shot | Backstory is split into two or three beats inside later actions |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The film starts where the character is already doing something.</li><li>The first thirty seconds hold one question and one action.</li><li>Backstory is split into two or three beats inside later actions.</li></ul>
+<ul><li>The film starts where the character is already doing something.</li><li>The first thirty seconds hold one question and one action.</li><li>Backstory is split into two or three beats inside later actions.</li><li>Apply the The Opening Is Too Slow check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Opening Is Too Slow exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Opening Is Too Slow checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) sideways.

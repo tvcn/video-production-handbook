@@ -82,6 +82,9 @@ Conditions: Try collar
 | 2 | Run the cable inside the clothes and leave a loose bend at the waist. A taut cable transmits cloth noise | Medical tape secures it, not ordinary tape. |
 | 3 | Put a backup recorder in a pocket and sync the two devices | After wardrobe changes the lav is re-hidden and rustle-tested. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

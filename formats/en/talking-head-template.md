@@ -83,6 +83,9 @@ Conditions: One claim
 | 2 | Three proofs: for each, write what the camera sees, not "it is convincing." | All three examples are filmable and each runs under ten seconds |
 | 3 | One action: what can the viewer do now? Open settings, comment or buy—pick one | The ending gives one action so viewers know what to do next |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

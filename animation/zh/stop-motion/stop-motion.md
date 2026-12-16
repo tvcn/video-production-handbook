@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 动画组"]
 reviewers: [technical-reviewer]
-cover: /images/animation/stop-motion.webp
 diagram: /images/diagrams/zh/stop-motion.svg
 diagram_alt: "定格拍摄先锁定相机、灯光、曝光与场景，再把总帧数拆成可测量的逐帧位移；测试片出现闪烁或支架漂移时回到对应锁定项，稳定后才进入正式拍摄。"
 diagram_caption: "看左侧四个锁定项是否共用同一份设置记录，再看右侧每段位移能否用尺子复现。测试片失败时只改一个变量并重拍；不要用后期稳定代替现场排查。图中为 TVCN 原创流程示意，不是实拍。"

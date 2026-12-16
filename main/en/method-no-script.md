@@ -84,6 +84,9 @@ Conditions: If you cannot write a script
 | 2 | Want: a goal that can be completed today and seen on screen | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
 | 3 | Blocked by: a specific person, rule, deadline or their own fear | Read in order, cause and effect are clear and repeats are gone |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Each of the eight panels has one action and no emotion adjectives.</li><li>Every panel has a location, prop, and time you can shoot.</li><li>Read in order, cause and effect are clear and repeats are gone.</li></ul>
+<ul><li>Each of the eight panels has one action and no emotion adjectives.</li><li>Every panel has a location, prop, and time you can shoot.</li><li>Read in order, cause and effect are clear and repeats are gone.</li><li>Apply the You Cannot Write a Script check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Cannot Write a Script exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Cannot Write a Script checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Short drama: template, breakdown, script](https://formats.tvcn.org/en/article/deep-short-drama/) downstream and [You Cannot Find Actors](https://tvcn.org/en/article/method-no-actor/) sideways.

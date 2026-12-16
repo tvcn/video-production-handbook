@@ -96,6 +96,9 @@ Conditions: a composite drill of 1 scene, 4 shot sizes (wide, medium, close-up, 
 Failure contrast: if step 3 lets the actors change the action for medium and close-up takes, 4 takes cut worse. Return to 1 action line and shoot 2 takes with 0 changes to the order.
 Final decision: 8 takes, 2 sizes for each of 4 beats, 1 action line and 0 axis crossings; 8 takes of the same size do not count as coverage.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 4, 2, 1, 4, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

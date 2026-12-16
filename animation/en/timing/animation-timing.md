@@ -20,7 +20,6 @@ format: animation
 tools: [animation, edit]
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/animation-timing.webp
 diagram: /images/diagrams/en/animation-timing.svg
 diagram_alt: "The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds."
 diagram_caption: "Compare the position gap between the two versions at the same moment to see which expresses acceleration. If weight still does not read without sound, fix key poses and contact before adding motion blur or effects. Original TVCN timing diagram, not a physical simulation."

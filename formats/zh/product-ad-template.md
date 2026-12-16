@@ -111,6 +111,12 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《产品广告模板：三秒问题、十秒证明》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/)。
 

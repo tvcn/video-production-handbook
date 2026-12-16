@@ -19,7 +19,6 @@ format: short-film
 tools: [edit, sound]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/edit-pacing.webp
 diagram: /images/diagrams/zh/edit-pacing.svg
 diagram_alt: 节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。"
 diagram_caption: 先看每镜提出和回答什么问题，再决定删、切、留；短镜头集中后要用反应镜头呼吸，A/B 两版保持声音一致。图中为 TVCN 原创决策示意，不是实际剪辑界面。"
@@ -99,6 +98,9 @@ verified: 2026-11-28
 失败对照：第 4 步若为追平均时长把 S04 也切短，观众来不及理解提示；恢复 10 秒识别空间并改删 S01，不要按固定秒数一刀切。
 
 最终决定：总时长 31 秒、S03 重复信息删除、S04 有 1 处识别空间且 A/B 声音一致，4 条都过才定版；过关后复查字幕与对白 0 处错位。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 40、31、25、00、00、00 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

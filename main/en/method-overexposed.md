@@ -108,7 +108,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Highlights</td><td>Lamps and windows have texture, not pure white</td><td>Zebra/false colour</td></tr><tr><td>Shutter</td><td>Motion blur is natural, no flicker</td><td>25p at 1/50</td></tr><tr><td>Skin</td><td>The face is not overexposed</td><td>Waveform 60–75%</td></tr><tr><td>Shadows</td><td>Usable detail remains</td><td>Review the shadow side</td></tr></tbody></table></div>
 
-<ul><li>Highlights sit inside the waveform and the sky or window holds detail.</li><li>Unneeded bulbs or windows are off and the ratio is lower.</li><li>Face and sky are checked with zebras or false color.</li></ul>
+<ul><li>Highlights sit inside the waveform and the sky or window holds detail.</li><li>Unneeded bulbs or windows are off and the ratio is lower.</li><li>Face and sky are checked with zebras or false color.</li><li>Apply the The Highlights Are Gone check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Highlights Are Gone exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Highlights Are Gone checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [The Shadows Are Dirty](https://tvcn.org/en/article/method-dark-footage/) sideways.

@@ -94,6 +94,9 @@ Conditions: Technicolor was not natural color;
 | 2 | Compare a red garment with skin tone | [ ] Red garment and skin tone are sampled separately |
 | 3 | Decide whether color serves spectacle or realism | [ ] A shot shows whether color serves spectacle or realism |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,6 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Secondary Correction: Change One Area](https://post.tvcn.org/en/article/secondary-correction/) downstream and [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) sideways.
+
+- Apply the Technicolor: Color Became a Selling Point check to one new case and write down the evidence.
 
 ## References and further reading
 

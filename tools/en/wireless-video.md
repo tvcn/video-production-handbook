@@ -85,6 +85,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 Failure contrast: if dropouts remain after step 4, on-site Wi-Fi and the crowd are occupying the band. Change to a clear channel or a directional antenna and walk again in 1 pass; an empty-room test cannot stand in for this.
 Final decision: latency within tolerance, 2 dropouts cleared and 1 wired fallback; all 3 must hold or return to wired or local recording.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

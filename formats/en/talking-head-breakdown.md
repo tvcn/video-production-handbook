@@ -103,6 +103,9 @@ Conditions: An eight-beat breakdown of a sixty-second talking head: claim
 | 3 | 0:10–0:18 | Picture: example one: one person/action/result. Sound: sync. Job: make it concrete. Steal: one real example. Do not copy: three people | Two examples each have one person/action/result. |
 | 4 | 0:18–0:26 | Picture: example two: new setting/person, same conclusion. Sound: one transition. Job: more than one proof. Steal: a second setting. Do not copy: repeat example one | Counter is stated directly, not a straw man. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 03, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -85,6 +85,9 @@ Failure contrast: if changing path and codec together in step 2 fixes it, you ca
 
 Final decision: a successful export is not a correct file; exclude the 5 types one at a time in 5 checks and isolate a single cause, then rebuild the project only after all 5 are ruled out.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 5, 1, 1, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -132,6 +135,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p>Log four lines per failure: exact error, failure time, what changed, result. Next time, read the log before experimenting from zero. Save the settings that finally worked as a preset and put them in the project README; reuse them on another machine.</p><p>Prevention is cheaper than repair: export a ten-second test at the start to confirm codec, path, fonts, and audio; split long films; leave half a day for export before delivery. The expensive part is not rerunning; it is discovering the failure two hours before deadline.</p>
 ### Ten export-failure checks
 <ul><li>Read the full error text</li><li>Record the failure time</li><li>Start failure: check codec and path</li><li>Fixed-time failure: check media and fonts</li><li>99% failure: check disk and file limit</li><li>Transcode variable frame rate to constant</li><li>Leave twice the estimated space</li><li>Short English path, pause cloud sync</li><li>Change one setting at a time</li><li>Split export to locate the bad section</li></ul><p>Export troubleshooting does not end at "it passed this time." It ends at "I know why it will pass next time."</p>
+<figure data-media-id="export-fail-fix-checks">
+  <img src="/images/diagrams/en/export-fail-fix-checks.svg" width="1280" height="720" alt="Export failure triage diagram: read log, check environment, retry simpler settings.">
+  <figcaption>Three export-failure checks: read the error log, inspect disk, permissions and cache, then retry with simpler settings.</figcaption>
+</figure>
+
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->

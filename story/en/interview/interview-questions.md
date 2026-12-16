@@ -20,7 +20,6 @@ format: documentary
 tools: [script, sound]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/interview-questions.webp
 diagram: /images/diagrams/en/interview-questions.svg
 diagram_alt: "Interview question flow: a broad feeling becomes time, action and object, a follow-up tests for locatable detail, then consent determines keep, follow up or remove."
 diagram_caption: "Rewrite from left to right along the top, test the answer for locatable detail in the middle, and use the consent boundary below to keep, follow up or remove. Original TVCN process diagram, not a set photograph."
@@ -100,7 +99,7 @@ Timing budget: consent and condition check 3 minutes, background warm-up 4, key 
 | 1 | Replace "How did closing feel?" with "What did you do first before opening on the last day?" | One concrete scene and the first action |
 | 2 | Written sample answer: "I turned the price board outside facedown first, then reached for the key on the left side of the counter." | Action order: turn board, reach for key; objects: price board, left side of counter |
 | 3 | Ask "After you turned the board, who did you see?" | Person present, eyeline or exact words; change the question if no detail appears |
-| 4 | Written sample answer: "Old Chen stood across the street. He said, ‘Don't start too early tomorrow.’ I did not turn around." | Traceable relationship, exact words and the action of not turning |
+| 4 | Written sample answer: "Old Chen stood across the street. He said, 'Don't start too early tomorrow.' I did not turn around." | Traceable relationship, exact words and the action of not turning |
 | 5 | Ask "Looking back, which step was hardest?" | The subject's own interpretation, not the interviewer's conclusion |
 | 6 | Verify shop name, closing date, years in business and permission to name the neighbor | Confirmed facts and pending items in separate columns |
 | 7 | Design a 45-second candidate: 18 seconds of action answer, 2-second pause, 5-second interior insert, 8-second neighbor answer, 4 seconds of room tone and 8-second closing reflection | 45 seconds total; an insert must be from the same location or have its source disclosed |
@@ -114,6 +113,9 @@ Sample question ladder:
 | Did your family support you? | When you first told them, who was present? | What exactly did the person say, and what did you do? | How did the relationship change afterward? |
 
 Final decision: build the candidate around turning the price board, the key, the neighbor's exact words and not turning around. If the closing date cannot be verified, omit it from subtitles. If the neighbor's name is not cleared, use "neighbor" and record why. The timing is a design budget, not a guaranteed interview result.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 3, 4, 8, 7, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

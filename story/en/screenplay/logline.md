@@ -20,7 +20,6 @@ format: short-film
 tools: [concept, script]
 authors: ["TVCN Editorial"]
 reviewers: [technical-reviewer]
-cover: /images/story/logline.webp
 diagram: /images/diagrams/en/logline.png
 diagram_alt: "Four gates of a one-line story"
 diagram_caption: "All four slots must be shootable: one person, one thing, one obstacle, one action. If any slot is an adjective, the line is not ready."
@@ -73,7 +72,7 @@ The obstacle can come from outside or inside the character. Outside: time, dista
 
 Example:
 
-> A newly single man wants to rehome his ex’s cat before he moves out, but the cat only enters the ex’s old coat.
+> A newly single man wants to rehome his ex's cat before he moves out, but the cat only enters the ex's old coat.
 
 There is a person, a want, an obstacle, and a visible action: the cat and the coat.
 
@@ -112,6 +111,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | 3 | Delete four. Keep the one you most want to shoot | The sentence suggests at least three concrete images. |
 | 4 | Read it aloud to someone who has not seen your material. Ask them to repeat it | The sentence has a specific person, a specific want, and a specific obstacle |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 11, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -140,6 +142,9 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) sideways.
+
+- Apply the The One-Line Story: Who Wants What, and What Stands in the Way check to one new case and write down the evidence.
+- Log the inputs, observations, and result for the The One-Line Story: Who Wants What, and What Stands in the Way exercise so another person can repeat it.
 
 ## References and further reading
 

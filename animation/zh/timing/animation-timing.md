@@ -19,7 +19,6 @@ format: animation
 tools: [animation, edit]
 authors: ["TVCN 动画组"]
 reviewers: [technical-reviewer]
-cover: /images/animation/animation-timing.webp
 diagram: /images/diagrams/zh/animation-timing.svg
 diagram_alt: "同样的下落距离分成匀速与加速两种时间表：加速版的中间姿势在起点附近更密、在落地前更疏。先比较间距，再用接触帧和停顿决定动作是否成立。"
 diagram_caption: "看同一时刻两种间距的位置差，就能判断哪一版表达了加速。若静音仍读不出重量，先改关键姿势与接触帧，不要直接叠运动模糊或音效。图中为 TVCN 原创时间示意，不是物理仿真。"

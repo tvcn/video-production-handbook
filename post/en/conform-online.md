@@ -101,7 +101,11 @@ Recompute: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item b
 
 ## Failure and fix
 
-<p>An ad edit used 120% speed changes and heavy nesting. The XML opened in the grade with the right duration, but every speed change pulled the wrong frames and transitions stretched. Two days of grading were wasted when the client saw the action was wrong.</p><p>The problem was not the software; speed and nests were not flattened and handles were missing. Conform starts with whether the timeline can be reconstructed, not whether it opens.</p>
+<ul>
+<li><strong>120% speed changes land on wrong frames</strong>: speed and nesting were not flattened before export and no handles were kept; fix: flatten or bake the timeline before conform, keep handles, and check 2 speed-ramped shots frame by frame.</li>
+<li><strong>transitions stretch while total duration still matches</strong>: only duration was checked, not the speed points and transitions; fix: test-round-trip 30 seconds first; compare 3 speed points and 2 transitions before grading the full cut.</li>
+<li><strong>two days of grading wasted before the client notices wrong action</strong>: conform started without proving the timeline can be restored; fix: fix the cut and re-export XML; never patch timing inside the grade.</li>
+</ul>
 
 ## Reusable output
 

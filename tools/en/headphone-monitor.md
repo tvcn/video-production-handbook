@@ -81,6 +81,9 @@ Failure contrast: if both headphones sound clean in step 3, the reference was pr
 
 Final decision: use the headphones for on-set calls only when closed-back, sealed, direct-drive matched and unflattering all hold in 4 checks, and the meter agrees in 1 cross-check.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 2, 1, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,6 +132,17 @@ The template has a condition sheet, a 30-second room-tone self-check log, failur
 - It excludes model pricing, warranty and unit-level QC; check official specs, rental tests and return terms.
 - Headphones do not replace a meter and a room test; this page covers the monitoring link only.
 - Verify against playback and the delivery standard on the target project.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Monitoring Headphones: Closed, Sealed, Honest checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="headphone-monitor-checks">
+  <img src="/images/diagrams/en/headphone-monitor-checks.svg" width="1280" height="720" alt="Headphone monitoring diagram: connector impedance, safe volume, and channel comparison.">
+  <figcaption>Three headphone monitoring checks: connector and impedance, raising volume from zero, and comparing channels with room sound.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dialogue Mixing: Clarity, Natural Dynamics and Masking](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.

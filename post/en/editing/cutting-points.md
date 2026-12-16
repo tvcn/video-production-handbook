@@ -20,7 +20,6 @@ format: workflow
 tools: [edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/cutting-points.webp
 diagram: /images/diagrams/en/cutting-points.svg
 diagram_alt: "Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision."
 diagram_caption: "Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage."
@@ -140,6 +139,12 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 - The 12 seconds, 24 fps, 8-frame bridge and two-second playback windows are teaching assumptions, not universal standards for delivery pace or platform.
 - "Mid-action is safer" and "reverse screen direction" are candidate tests only; abandon them when information or spatial continuity suffers.
 - The example is a fictional timeline calculation with no audience, device or software testing; accept against the reference picture, sound and target delivery version.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Cut Points: Hand Off Information, Action, Eye Line and Sound checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Let Sound Cross the Cut: J-cuts and L-cuts](https://post.tvcn.org/en/article/sound-bridge/) sideways.

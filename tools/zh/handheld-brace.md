@@ -115,6 +115,12 @@ source_kind: experience
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《手持支撑：三个接触点》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [MV 案例：三个母题撑一首歌](https://tvcn.org/article/case-music-video/)，下游读 [手持：让呼吸进画面](https://shoot.tvcn.org/article/handheld/)，横向读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)。
 

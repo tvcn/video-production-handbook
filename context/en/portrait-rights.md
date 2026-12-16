@@ -68,7 +68,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Put releases in the call sheet attachment: talent, guardian, location manager. For badges/IDs, separately tick "may be shown." Ads/paid media add "paid media" and "recut" options. On set, photograph the signed release with the person for confirmation and archive it in the project legal folder. Without a release, do not put identifiable people into commercial footage.</p>
 
 <p><strong>Common disputes: four traps</strong></p>
-<p><strong>"Street interview"</strong>: public space is not commercial consent; identifiable people in ads still need a release. <strong>"Ticket"</strong>: a ticket is not a commercial shoot permit; venues often require a separate license. <strong>"The child agreed"</strong>: a minor’s nod does not replace written guardian consent. <strong>"AI face swap"</strong>: face/voice swaps can involve likeness, voice, reputation, and AI labeling; an old release does not automatically cover it.</p>
+<p><strong>"Street interview"</strong>: public space is not commercial consent; identifiable people in ads still need a release. <strong>"Ticket"</strong>: a ticket is not a commercial shoot permit; venues often require a separate license. <strong>"The child agreed"</strong>: a minor's nod does not replace written guardian consent. <strong>"AI face swap"</strong>: face/voice swaps can involve likeness, voice, reputation, and AI labeling; an old release does not automatically cover it.</p>
 
 <p><strong>Template: ten release items</strong></p>
 <p>Name/ID/contact; date and project; media (film/ad/paid/offline/overseas); territory and term; exclusivity; adaptation/AI synthesis; credit/anonymity; fee; guardian signature; location owner/manager stamp. Attach scope illustration and withdrawal terms.</p>
@@ -95,6 +95,11 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 | 2 | Location is signed by owner/manager | [ ] Location is signed by owner/manager |
 | 3 | Minor has written guardian consent | [ ] Minor has written guardian consent |
 | 4 | AI synthesis is separately cleared | [ ] AI synthesis is separately cleared |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 2 years portrait licence for 4 channels at 800 yuan per channel totals 3200 yuan, with 30 days to remove the post after expiry.
 
 ## Decision table
 

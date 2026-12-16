@@ -77,6 +77,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 Recompute: split 60 seconds into 6 beats with 1 food close-up or hand action each; beat one carries 0 logos, and the result needs 1 visible change to pass.
 
+Worked example: a 45 second food video across 6 beats gives 7.5 seconds per beat; the first change must land by 10 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -87,7 +89,11 @@ Recompute: split 60 seconds into 6 beats with 1 food close-up or hand action eac
 
 ## Failure and fix
 
-<p><strong>1. Rotating platter first</strong>: the six beats become a display and the first change never happens. Move the camera to the pot or bowl and wait for one real change. <strong>2. Voiceover describes taste</strong>: the bite beat fills with adjectives while the sound evidence is lost. Keep one slurp or chew and do not bury it under music. <strong>3. Change made by jumping cuts</strong>: two frames do not prove a process. Keep one continuous shot that carries heat/time through.</p>
+<ul>
+<li><strong>1. Rotating platter first</strong>: the six beats become a display and the first change never happens. Move the camera to the pot or bowl and wait for one real change.</li>
+<li><strong>2. Voiceover describes taste</strong>: the bite beat fills with adjectives while the sound evidence is lost. Keep one slurp or chew and do not bury it under music.</li>
+<li><strong>3. Change made by jumping cuts</strong>: two frames do not prove a process. Keep one continuous shot that carries heat/time through.</li>
+</ul>
 
 ## Reusable output
 

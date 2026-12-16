@@ -83,6 +83,9 @@ Conditions: Land music hits on frames before easing.
 | 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | Animation changes land on the accents instead of music chasing picture |
 | 3 | Match transitions by shape or position, not a plugin. The plugin steals the message | Muted playback still holds rhythm without relying on music. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 4, 6, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

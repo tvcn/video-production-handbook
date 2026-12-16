@@ -90,6 +90,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. A 30-se
 
 Failure contrast: If step 3 gives 3 numbers 3 different easings, 3 of 5 viewers remember only 40 percent. Return to 3 easings in 1 direction and retest 5 viewers.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 3, 40, 18, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>With sound off, a viewer can name the first, second and third thing they see.</li><li>The film uses no more than three easings and one direction.</li><li>Each number holds at least half a second after landing.</li><li>The final frame, frozen as a still, still communicates the information.</li></ul>
+<ul><li>With sound off, a viewer can name the first, second and third thing they see.</li><li>The film uses no more than three easings and one direction.</li><li>Each number holds at least half a second after landing.</li><li>The final frame, frozen as a still, still communicates the information.</li><li>Apply the Motion Graphics Systems: From One Line to a Grammar check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

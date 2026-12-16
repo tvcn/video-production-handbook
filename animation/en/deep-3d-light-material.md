@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. HDRI uses 20%
 
 Failure contrast: if the terminator disappears at 30% HDRI in step 2, return to the key-light-first check and drop the share back to 20% for 1 more render. Do not replace the test sphere with 1 finished frame full of ambient light; then the key direction cannot be located at re-render.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 30, 0.2, 0.8, 2, 50 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

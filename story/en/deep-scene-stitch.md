@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 2 scenes shar
 
 Failure contrast: if viewers are lost once the card is removed in step 2, return to the 2 adjacent scenes and recut on 1 shared object, then watch 1 more pass. Do not keep an insert that only looks good; if no replaced line can be written, delete it.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 1, 2, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

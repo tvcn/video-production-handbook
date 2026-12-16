@@ -43,7 +43,7 @@ formats/    片型：19 种片型的模板与拆解
 tools/      工具：器材、选购、排障、计算器
 context/    影像史与素养：历史、法律、平台、媒介素养
 images/
-  diagrams/en/   580 个 SVG，中文 580 / 英文 580；1026 个页面引用
+  diagrams/en/   595 个 SVG，中文 595 / 英文 595；1026 个页面引用
 ```
 
 每个站再按 `zh/`、`en/` 分目录；目录层级保留 `paths/`、`screenplay/`、`history/photography/`
@@ -142,7 +142,7 @@ node generator/qa-links.mjs
 
 This is the bilingual content repository for the TVCN video-knowledge site. It contains
 1026 Markdown files in 513 zh/en pairs, grouped into 8 content sites,
-plus 1026 diagram references backed by 580 SVG files. Every document carries a `diagram` field and a
+plus 1026 diagram references backed by 595 SVG files. Every document carries a `diagram` field and a
 `<!-- DIAGRAM_START -->` figure block. `status` is an explicit publication signal; currently
 1026 of 1026 files are published. The machine-readable index is [`index.json`](index.json); the human-readable table of contents is
 [`INDEX.md`](INDEX.md). 187 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,

@@ -25,7 +25,7 @@ authors:
 - TVCN 拍摄组
 last_verified: '2026-11-30'
 review_due: '2027-05-30'
-related: [shoot.camera.frame-rate, shoot.camera.exposure, post.color.mastering]
+related: [shoot.camera.frame-rate, shoot.camera.exposure, post.delivery.mastering]
 source_kind: experience
 ---
 <p>延时摄影不是把视频放快，而是隔一段时间拍一张，再按正常速度连放。先算成片秒数，再锁曝光；光线会变时，自动曝光逐帧跳变会把成片毁掉。</p>
@@ -100,11 +100,17 @@ source_kind: experience
 
 ## 验收
 
-<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 场记里同时有间隔、拍摄时长和成片秒数，且算式可复算（本页为 7200 ÷ 2 ÷ 25 = 144 秒）。</li><li><strong>2.</strong> 曝光与白平衡为手动，前后 20 帧亮度与色温无跳变。</li><li><strong>3.</strong> 电池与存储余量按总时长预留，全程无中途换电或写满停拍。</li></ul>
+<p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 场记里同时有间隔、拍摄时长和成片秒数，且算式可复算（本页为 7200 ÷ 2 ÷ 25 = 144 秒）。</li><li><strong>2.</strong> 曝光与白平衡为手动，前后 20 帧亮度与色温无跳变。</li><li><strong>3.</strong> 电池与存储余量按总时长预留，全程无中途换电或写满停拍。</li><li>能用「延时摄影：定间隔，锁曝光」的判断处理一个新案例，并写下依据。</li><li>在「延时摄影：定间隔，锁曝光」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
 
 ## 延伸
 
 <p><strong>10 分钟练习：</strong>固定机位拍一段 30 帧的样片，间隔 2 秒；一版自动曝光、一版手动锁定，逐帧比较亮度，选能直接成片的一版。</p>
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《延时摄影：定间隔，锁曝光》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 19 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)（逐格采样再连续播放，是延时摄影的上游概念），下游读 [母版：交付前定一个唯一版本](https://post.tvcn.org/article/mastering/)，横向读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)。

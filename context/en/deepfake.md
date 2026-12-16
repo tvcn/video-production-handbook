@@ -89,6 +89,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Step th
 
 Failure contrast: If step 3 calls the clip high risk with all 3 sources missing, the verdict is 1 subjective sentence. Add 1 timecode and 1 located cue, then grade the 3 evidence sources before judging.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 3, 3, 3, 1, 5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -105,7 +108,7 @@ Failure contrast: If step 3 calls the clip high risk with all 3 sources missing,
 
 <p>Then check provenance: where is the original, who shot it, is there an uncompressed copy? Without a source chain, the eye alone cannot conclude.</p>
 
-<ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li></ul>
+<ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li><li>Apply the Deepfake Detection: Look Beyond the Face check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Deepfake Detection: Look Beyond the Face exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">

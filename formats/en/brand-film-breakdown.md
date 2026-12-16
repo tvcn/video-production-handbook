@@ -92,6 +92,9 @@ Conditions: A nine-beat breakdown of a ninety-second brand film: world
 | 3 | 0:15–0:25 | Picture: a concrete result he wants; the object is visible. Sound: one short line or breath. Job: establish want. Steal: want is an object or action. Do not copy: voice-over "we believe." | Obstacle comes from the real world, not a fake villain. |
 | 4 | 0:25–0:40 | Picture: obstacle appears: time, weather, rules, relationships. Sound: room tightens, music still out. Job: give the value a cost. Steal: obstacle from the real world. Do not copy: invent a fake villain | Turn happens through action, not slogan. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 05, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

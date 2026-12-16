@@ -86,6 +86,9 @@ source_kind: experience
 
 最终决定：封边后 0 处漏光、当前组合在最广端 0 处切角，2 条都过才上现场；否则减片、换薄框或改用遮光罩。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、1、1、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -132,6 +135,11 @@ source_kind: experience
 - 不含具体型号的价格、保修、卡口/固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。
 - 漏光与暗角是两类独立失败，本页分别给出测试方法，不把其中一项的结论套用到另一项。
 - 设备、焦段与团队习惯会改变临界值；最终以目标项目上的回放和交付标准验收。
+
+<figure data-media-id="matte-box-checks">
+  <img src="/images/diagrams/zh/matte-box-checks.svg" width="1280" height="720" alt="遮光斗安装检查示意图：口径转接、遮扉边缘与暗角反光。">
+  <figcaption>遮光斗的三项安装检查：口径与转接、遮扉是否入画、暗角与滤片反光；先看广角端再拍。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [达芬奇节点：节点不是滤镜](https://tools.tvcn.org/article/davinci-node/)。

@@ -97,6 +97,9 @@ Failure contrast: if recording stops during the 10 minutes in step 2, switch to 
 
 Final decision: keep the cheapest card that records 10 minutes without a stop, shows 0 copy drops and holds 2 copies; buy a faster grade only if it truly records longer.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 10, 1, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

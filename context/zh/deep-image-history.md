@@ -27,7 +27,6 @@ authors:
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 related: [context.deep.deep-media-literacy, context.literacy.deepfake, formats.deep.deep-brand-film]
-
 sources:
 - S10
 - S11
@@ -89,6 +88,9 @@ source_kind: sourced
 | 5 | 写静态与连续帧在时间和观看上的 2 处差别 | 能指出哪 1 条结论只适用于静态照片 |
 
 失败对照：第 4 步若失败只写成一句「看着不对」，回到「失败写成条件—动作—结果」这条判据，补成 3 行并标 1 个年份。不要把影像史讲成年份表，那样说不出技术条件，也定位不到 1839 或 1895。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1839、1、1895、1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

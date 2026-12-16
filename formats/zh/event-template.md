@@ -111,6 +111,12 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《活动片模板：开场、现场、收束》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [活动片拉片：90 秒怎么讲清现场](https://formats.tvcn.org/article/event-breakdown/)。
 

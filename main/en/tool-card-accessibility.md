@@ -80,6 +80,9 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 
 Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

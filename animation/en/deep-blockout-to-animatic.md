@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The box figur
 
 Failure contrast: if the first frame differs from the screenshot in 1 item at step 2, return to the fixed blockout camera and change only timing, not framing. Drawing all shots before dialogue means 1 tempo change forces a relayout of the whole 10-second window.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 10, 2, 1, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

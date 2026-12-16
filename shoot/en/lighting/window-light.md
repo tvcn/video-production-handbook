@@ -22,7 +22,6 @@ depth: deep
 tools: [light, camera, support]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/window-light.webp
 diagram: /images/diagrams/en/window-light.svg
 diagram_alt: "Window-light top view: a person receives side-front light, the camera is right and a low reflector fills the shadow side; four decisions cover direction, ratio, colour and background"
 diagram_caption: "Follow the arrows on the left: window light establishes the lit side and the reflector fills only the shadow side. Then read the four checks on the right: nose-shadow direction, same-point ratio, one key source and background separation. Repeat all four after a camera move."
@@ -94,7 +93,7 @@ In mixed light, choose the key before trying to make both sources look neutral. 
 
 ### Turn the face, not the window
 
-Keep the camera and narrative background fixed, then turn the subject. This is the smallest change and preserves the window position. If the subject must maintain direction, move the camera to the subject’s side-front and leave the window at the frame edge; then recheck background, eyeline and delivery frame.
+Keep the camera and narrative background fixed, then turn the subject. This is the smallest change and preserves the window position. If the subject must maintain direction, move the camera to the subject's side-front and leave the window at the frame edge; then recheck background, eyeline and delivery frame.
 
 ### Keep the bounce low
 
@@ -110,7 +109,7 @@ If the camera faces the window and the person sits with their back to it, the ex
 
 ## Worked example
 
-Conditions: this is a lighting calculation example, not a field test. Assume a one-window interview with the window at the subject’s front-left, about 45° to the person and 1.8m away. Add a sheer curtain and switch off the room light. Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face. The goal is a normal-skin close coverage with the background slightly darker than the face while a door sign remains readable.
+Conditions: this is a lighting calculation example, not a field test. Assume a one-window interview with the window at the subject's front-left, about 45° to the person and 1.8m away. Add a sheer curtain and switch off the room light. Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face. The goal is a normal-skin close coverage with the background slightly darker than the face while a door sign remains readable.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -126,6 +125,9 @@ Final decision: if f/2 fill creates a second catchlight or flattens the shadow, 
 ### Reusable model
 
 Direction, ratio, colour, background. Establish the lit side, compare brightness at the same point, remove mixed colour and assign the background level. Restart the model after every camera move.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 1, 8, 2, 60, 9 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

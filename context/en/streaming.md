@@ -94,6 +94,9 @@ Conditions: Streaming turned viewing from a schedule into a list
 | 2 | Count what the first thirty seconds deliver | [ ] The first thirty seconds carry a hook, not credits |
 | 3 | See how list recommendation changes a first episode's opening | [ ] One concrete effect of list recommendation on the opening is identified |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,6 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Music Video Breakdown: Map Song Structure to Image](https://formats.tvcn.org/en/article/music-video-breakdown/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
+
+- Apply the Streaming: Watching Became a List check to one new case and write down the evidence.
 
 ## References and further reading
 

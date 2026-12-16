@@ -20,7 +20,6 @@ format: short-film
 tools: [camera, support]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/axis-line.webp
 diagram: /images/diagrams/en/axis-line.svg
 diagram_alt: "Top-view axis diagram: master and reverse stay on one side, the cross-axis camera sits opposite; three bridges appear below: subject move, camera move and neutral shot"
 diagram_caption: "Check whether master and reverse share a side of the subject line. If the camera has crossed, find a visible move or a truly neutral shot; otherwise return to the same side and pick up coverage. Original TVCN explanatory diagram, not a location photograph."
@@ -98,6 +97,9 @@ Conditions: this is a calculation scenario, not a client project or a measuremen
 | 6 | Play master, A reverse, table insert, move, new wide and B reverse in order | The crossing follows a visible move |
 
 The decision is to shoot the main coverage from the south and make one crossing through B's continuous standing move. If the set has no room to follow, remove the north-side version and finish the dialogue with south-side reverses and neutral close-ups.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 50, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

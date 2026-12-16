@@ -111,6 +111,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <ul><li>The line is repeatable and ends on an action.</li><li>Every scene changes; removing one breaks the story.</li><li>One main action per shot.</li><li>The table read found at least three places needing explanation.</li><li>The rewrite has less explanation and more action.</li><li>The eight to twelve shots can be shot with what you have.</li></ul>
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Story, Script & Storyboard checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [Animation Case: From Board to Final](https://animation.tvcn.org/en/article/animation-case/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.
 

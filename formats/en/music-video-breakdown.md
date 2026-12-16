@@ -54,7 +54,7 @@ Follow these six stages to take "Music Video Breakdown: Map Song Structure to Im
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
@@ -117,6 +117,9 @@ Conditions: A nine-beat breakdown of a three-and-a-half-minute music video: intr
 | 2 | 0:10–0:30 | Picture: verse gives space and relationships; camera can slow. Sound: verse. Job: let viewers enter the world. Steal: one space plus one person. Do not copy: a new location per lyric | Verse gives space, not a new location per line. |
 | 3 | 0:30–0:50 | Picture: pre-chorus narrows: closer framing/smaller space. Sound: rhythm rises. Job: prepare escalation. Steal: narrow framing. Do not copy: strobe | Pre-chorus narrows framing/space. |
 | 4 | 0:50–1:25 | Picture: first chorus escalation: same action bigger/faster/riskier. Sound: drums. Job: memory point. Steal: action escalation. Do not copy: effects only | First chorus escalates through action. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 10, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

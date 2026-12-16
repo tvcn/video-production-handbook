@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/2d-animation.webp
 diagram: /images/diagrams/en/2d-animation.svg
 diagram_alt: "2D animation starts with five key poses for the beginning, turn and end, adds breakdowns to control acceleration and deceleration, then fills inbetweens; a loop needs a separate check from its last frame back to its first."
 diagram_caption: "First decide whether the key poses explain the action without sound; only then add breakdowns and inbetweens. Play the loop seam on the right as moving images rather than approving it from similar stills. Original TVCN process diagram, not a software screenshot."

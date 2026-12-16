@@ -92,6 +92,9 @@ source_kind: sourced
 | 2 | 看 HDR、防抖和夜景的算法痕迹 | [ ] 能指出 HDR、防抖或夜景的具体算法痕迹 |
 | 3 | 不要照搬大画幅布光，手机吃不了那么大的反差 | [ ] 手机布光没有照搬大画幅，反差控制在它能力内 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -127,6 +130,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)，横向读 [AI 影像前史：从自动处理走到可追溯生成](https://context.tvcn.org/article/ai-video-history/)。
+
+- [ ] 能用「手机影像：人人都有摄影机」的判断处理一个新案例，并写下依据。
+- [ ] 在「手机影像：人人都有摄影机」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

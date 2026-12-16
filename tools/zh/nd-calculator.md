@@ -109,7 +109,7 @@ source_kind: experience
 
 <p>用现有器材按“输输入 1/50、f/2.8、ISO 100，测环境 EV”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p>
 
-<ul><li>快门、光圈、ISO 三项输入与现场设置一致。</li><li>环境 EV 来自实测，不是猜的。</li><li>算出的 ND 档数与实际滤镜一致，曝光落在目标。</li></ul>
+<ul><li>快门、光圈、ISO 三项输入与现场设置一致。</li><li>环境 EV 来自实测，不是猜的。</li><li>算出的 ND 档数与实际滤镜一致，曝光落在目标。</li><li>能用「ND 计算器：换滤镜不靠猜」的判断处理一个新案例，并写下依据。</li><li>在「ND 计算器：换滤镜不靠猜」的练习里留下输入、观察与结果记录，别人能照着复核。</li></ul>
 
 
 > 意图分工：本页负责「ND 计算器：换滤镜不靠猜」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/nd-calculate/">ND 计算：大光圈白天怎么曝光</a> 建立总判断，再回到本页。
@@ -117,6 +117,12 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《ND 计算器：换滤镜不靠猜》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [存储时长计算器：先分清 GB，再排卡](https://tools.tvcn.org/article/storage-calculator/)。

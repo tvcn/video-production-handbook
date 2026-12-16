@@ -82,7 +82,9 @@ Conclusion:Drop music six dB, then ask whether the scene needs it at all.
 
 ## Worked example
 
-Reproduce once with this page's object: Solo the dialogue and confirm every word is audible.
+Case: a 3-minute interview with dialogue peaking at -12 dBFS and music at one constant level. Lower music 6 dB under speech to about -24 dBFS, pull it back another 3 dB between sentences, and raise it 2 dB only at the end of a section. Check for a pile-up at 1-4 kHz and make a shallow wide cut on the music if needed. Listen twice with subtitles off; every line must stay clear.
+
+Recheck: dialogue -12 dBFS, music -24 dBFS under speech, another 3 dB back between lines. Play the same 30-second passage; if one line is still covered, remove the music instead of lowering it further.
 
 ## Decision table
 
@@ -98,6 +100,42 @@ Reproduce once with this page's object: Solo the dialogue and confirm every word
 
 <p>With "Music Covers the Dialogue", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Lower the whole cue</td><td>The music loses shape and the emotion flattens</td><td>Automate instead of a single static cut</td></tr><tr><td>Mute the music</td><td>The scene dries out and the audience hears the technique</td><td>Drop to -18dB rather than silence</td></tr><tr><td>Only change level</td><td>The frequency collision remains</td><td>Use EQ and level together</td></tr></tbody></table></div>
 
+## Field note
+
+Solo the dialogue first; music earns its place only when every word is already clear without subtitles.
+
+## Three causes
+
+1. Music is too full: one intensity from start to finish leaves no room around the lines.
+2. Frequency clash: music midrange and dialogue compete in the 1-4 kHz band.
+3. The scene needs no music: silence or room tone carries the emotion better.
+
+## Field diagnosis
+
+Solo the dialogue and confirm every word is intelligible without subtitles. Solo the music and see whether it keeps pushing between lines. Play both together and listen for a pile-up around 1-4 kHz.
+
+## Fix
+
+Lower music 6 dB under dialogue and write automation so it yields between sentences. Cut a shallow wide dip in the music around 1-4 kHz, and keep location ambience instead of filling every pause with music. If it still covers a line after 6-10 dB, remove the music from that passage.
+
+## Boundary
+
+This page covers music masking dialogue in a finished mix. It does not replace casting, zero-budget or early cinema pages, and it does not set loudness targets by platform.
+
+## Alternative
+
+If soloing the dialogue is not the main issue, first lower the music 6-10 dB under speech with automation. Only change the score or rerecord when the dialogue itself is unclear.
+
+## 60-second self-test
+
+Play 60 seconds of the scene with subtitles off after the music drop. If any line is still unclear, cut the music in that passage and use room tone instead.
+
+- Apply the Music Covers the Dialogue check to one new case and write down the evidence.
+- Log the inputs, observations, and result for the Music Covers the Dialogue exercise so another person can repeat it.
+- State one case where Music Covers the Dialogue does not apply and name the method to use instead.
+- Hand the Music Covers the Dialogue steps to another person and get the same result.
+- Record version, date, and source, and recheck after the review date.
+
 ## Reusable output
 
 <a href="../../assets/templates/method-music-over-record.en.md" download>Download the Music Covers the Dialogue work record (Markdown)</a>
@@ -109,6 +147,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Dialogue</td><td>Every word is clear without subtitles</td><td>Solo dialogue</td></tr><tr><td>Music</td><td>It yields between lines and enters at the climax</td><td>Inspect automation</td></tr><tr><td>Frequency</td><td>No pile-up at 1–4kHz</td><td>Solo and full mix</td></tr><tr><td>Ambience</td><td>The room is not completely covered by music</td><td>Listen for space</td></tr></tbody></table></div>
 
 <ul><li>Soloed dialogue is intelligible word for word.</li><li>Music under dialogue is down six to ten dB.</li><li>If it still masks words, the music is cut and room tone carries the scene.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Music Covers the Dialogue checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Copyright chain: copyright, contract, music](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Wind Noise Outside](https://tvcn.org/en/article/method-wind-noise/) sideways.

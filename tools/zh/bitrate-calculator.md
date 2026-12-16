@@ -24,12 +24,11 @@ authors:
 - TVCN 工具组
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.guide.delivery-specs]
+related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.delivery.delivery-specs]
 source_kind: experience
 test_context: "2026-11-28 做公式、默认值与双语文案复核：10 分钟、十进制 4GB 复算为 53.333…Mbps。未录制或上传真实样片；5%–10%、双副本和 20GB 可用容量均为教学设定，不是平台规则、市场报价或实测。"
 known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平均码率，不识别音频、封装、代理、GiB、VBR 峰值、编码器缓冲、卡速、网络吞吐或平台动态限制；目标大小若包含全部轨道，直接得到的 53.3Mbps 会高估纯视频平均码率。"
 ---
-
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -145,6 +144,12 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 - 计算器只反推平均码率，不包含音频、封装、字幕、代理和元数据；10% 是教学规划假设，不是统一实测开销。
 - VBR 文件大小由整段实际位数决定，峰值用于编码器、缓冲和链路检查；本页未测试任何设备或平台。
 - 最终以目标编码器实际文件、接收方书面规格、独立媒体校验和完整上传回放验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《码率体积计算器：先定平均码率，再排容量》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [存储时长计算器：先分清 GB，再排卡](https://tools.tvcn.org/article/storage-calculator/)。

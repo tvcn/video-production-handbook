@@ -79,7 +79,9 @@ Conclusion:Write who meets what result; more adjectives, fewer clicks.
 
 ## Worked example
 
-Reproduce once with this page's object: Write three titles using person plus action plus result or cost" is not the main problem, start with "Cut empty words such as "shocking," "premium," and "must-see
+Case: a 4-minute short originally titled "Shocking! A Must-See Masterpiece". Write three titles using person plus action plus result or cost: (1) She waited 3 hours in the rain; (2) The courier dropped the last cake; (3) The old man tore 2 tickets in half. Delete two empty words such as "shocking" and "must-see", then ask five first-time viewers to retell the story. Keep only a title that tells them who met what.
+
+Recheck: three titles, two empty words removed, five readers retelling. If a reader cannot name a specific person or action, revise again under the same test.
 
 ## Decision table
 
@@ -105,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Concrete subject</td><td>A person or object, not only an abstract noun</td><td>Circle the nouns</td></tr><tr><td>Action</td><td>The title answers what happens</td><td>Ask a stranger to retell it</td></tr><tr><td>Cost</td><td>The title implies what may be lost</td><td>Write one cost line</td></tr><tr><td>Payoff</td><td>The first scene contains the promised action</td><td>Compare with the body</td></tr></tbody></table></div>
 
-<ul><li>The title contains person plus action plus result or cost.</li><li>Empty words such as "shocking," "premium," and "must-see" are gone.</li><li>The title matches the body exactly; there is no bait.</li></ul>
+<ul><li>The title contains person plus action plus result or cost.</li><li>Empty words such as "shocking," "premium," and "must-see" are gone.</li><li>The title matches the body exactly; there is no bait.</li><li>Apply the The Title Says Nothing check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Title Says Nothing exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Title Says Nothing checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.

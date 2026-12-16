@@ -127,6 +127,9 @@ Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, no
 
 Final decision: use a hybrid process and discuss publication only after rights and disclosure checks. If the generated building cannot retain a stable structure across candidates, replace it with a photographed establishing shot. If generation is not narratively necessary, remove it. More candidates do not hide a problem. These are planned outcomes, not measured quality, speed or cost.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 24, 1920, 1080, 2, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

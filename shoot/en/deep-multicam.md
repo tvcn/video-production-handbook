@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Three cameras
 
 Failure contrast: if camera B and A are both wide in step 1, return to "each size carries different information" and change B to a reverse medium, then redraw the map. Do not add 1 fourth camera to fake coverage; two cameras on the same size only duplicate footage and give the cut even less reason.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 10, 1, 3, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

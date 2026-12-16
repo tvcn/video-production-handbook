@@ -19,7 +19,6 @@ format: short-film
 tools: [light-meter, camera]
 authors: ["TVCN 技术组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/ratio.webp
 diagram: /images/diagrams/zh/ratio.svg
 diagram_alt: "灯比测量流程图：在人物脸部同一位置分别测主光与补光的入射照度，另用反射测光检查表面亮度，再根据平方反比调整灯距"
 diagram_caption: "入射与反射读数不能混用；先锁测光点和表面，再分别测主光、补光并计算比值。TVCN 原创示意，不是设备实测。"
@@ -141,6 +140,12 @@ verified: 2026-11-28
 - 反射亮度受表面颜色、纹理、角度与化妆品影响；入射比和反射比不能互换。
 - 本文全部数值是教学设定，没有指定灯具、测光表或摄影机实测。
 - 最终以录制素材在目标播放尺寸下的信息可读性、曝光与导演确认验收；光比不保证情绪、质感或审美结果。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《灯比记录：把亮度差测清楚，再决定怎么拍》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)。

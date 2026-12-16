@@ -104,6 +104,9 @@ Conditions: composite samples and public cases, not one real client project. Set
 Failure contrast: if step 3 has a second break, the viewer just gets tired. Keep the single break at second 45, turn the other back into a repeat and ask 1 newcomer to restate it; do not hide behind "hard to understand means deep."
 Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 nameable break and 2 correct answers from a newcomer; if any fails, cut segments first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 10, 1, 1, 0, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

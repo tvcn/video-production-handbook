@@ -93,6 +93,11 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 | 3 | Acceptance standard and one approver | Acceptance standard and one approver. |
 | 4 | Footage/music/font/AI rights are written | Footage/music/font/AI rights are written. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 100000 yuan contract with 30% upfront pays 30000 yuan now and 70000 yuan on delivery; allow 10 days per change round.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

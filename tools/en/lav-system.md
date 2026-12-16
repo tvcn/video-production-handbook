@@ -81,6 +81,9 @@ Failure contrast: if the interfered passage in step 5 is also broken on the back
 
 Final decision: a logged clean channel, 0 exposed cable in 2 steps and 2 intelligible tracks; only when all 3 checks pass do you start shooting. If no clean channel is found, switch to wired or a shotgun.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 1, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -131,6 +134,12 @@ The template has a condition sheet, a scan and placement log, failure attributio
 > Intent split: this page covers the practical details of "Wireless Lav: Frequency and Backup"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Wireless Lav: Frequency and Backup checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.

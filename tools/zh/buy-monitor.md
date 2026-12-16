@@ -70,6 +70,8 @@ source_kind: sourced
 
 最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。
 
+复核量化：按本页测试口径，把亮度（1000 nit）、3D LUT 与 Rec.709 色卡三项记为可复查数值，任何一项没有记录就不通过。
+
 ## 失败与修复
 
 | 现象 | 真正原因 | 修复动作 |
@@ -86,6 +88,10 @@ source_kind: sourced
 模板包含条件表、逐项检查、失败记录与验收栏；每次采购复制一份，只记录可观察事实。
 
 <h2>先判断：你缺的是哪一环</h2><p>室内监看 500 nit 够；户外必须 1000 nit 以上或加遮光罩。只看参数不够，带相机去店里，接上自己的 Log 素材，加载一个 LUT，拍移动物体看延迟。</p><p><strong>适合：</strong></p><ul><li>外景/高光环境，需要高亮</li><li>调色/多机位，需要 LUT 与校准</li><li>跟焦，需要低延迟</li></ul><p><strong>不适合：</strong></p><ul><li>室内固定机位，机头屏够用</li><li>只用来给客户看，不需要校准</li><li>预算极低，先买灯/麦</li></ul><h2>测试口径：可复现，不写假跑分</h2><p>把监视器带到窗边/户外，看 1000 nit 是否还能看清暗部；接相机加载项目 LUT，对比机头屏；拍一个横向移动物体，看画面是否拖尾。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>亮度</td><td>户外日光下暗部可见</td><td>窗边/户外</td></tr><tr><td>色域</td><td>Rec.709 色卡无明显偏色</td><td>校准后色卡</td></tr><tr><td>LUT</td><td>3D LUT 加载正确</td><td>Log 素材</td></tr><tr><td>延迟</td><td>移动物体无明显滞后</td><td>横移/手挥</td></tr><tr><td>接口</td><td>SDI/HDMI 与锁定供电</td><td>现场接线</td></tr></tbody></table></div><h2>价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。以下按“能完成一类真实项目”的最低配置分档，不是入门玩具价。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>1,000–3,000</td><td>5–7 寸、500 nit、HDMI</td><td>户外与校准有限</td></tr><tr><td>主力</td><td>3,000–8,000</td><td>7 寸、1000 nit、SDI、LUT</td><td>电池/遮光罩另算</td></tr><tr><td>进阶</td><td>8,000–25,000</td><td>高亮、广色域、专业校准</td><td>套件与供电</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2>替代与升级：别在错误的轴上加钱</h2><ul><li>机头屏 + 遮光罩</li><li>租高亮监视器</li><li>先买录机带监看</li></ul><h2>购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；任何一步失败，都不要用“后期能修”说服自己。</p><ol><li>带相机和 Log 素材</li><li>窗边看 1000 nit</li><li>加载 3D LUT 对比</li><li>拍移动物体看延迟</li><li>确认 SDI/供电接口</li></ol><h2>验收</h2><ul><li>户外能看清暗部。</li><li>Rec.709 可校准。</li><li>3D LUT 加载正确。</li><li>对焦无明显延迟。</li><li>SDI/HDMI 与供电锁定。</li><li>电池/遮光罩算进总价。</li></ul>
+
+<!-- BUY_DECISION_TABLE -->
+<h2>决策表：按预算和用途直接选</h2>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>你的情况</th><th>选哪档</th><th>先别买/注意</th></tr></thead><tbody><tr><td>预算落在 1,000–3,000，用途需要5–7 寸、500 nit、HDMI</td><td>选入门档，按本页测试口径逐项验机</td><td>户外与校准有限</td></tr><tr><td>预算落在 3,000–8,000，用途需要7 寸、1000 nit、SDI、LUT</td><td>选主力档，按本页测试口径逐项验机</td><td>电池/遮光罩另算</td></tr><tr><td>预算落在 8,000–25,000，用途需要高亮、广色域、专业校准</td><td>选进阶档，按本页测试口径逐项验机</td><td>套件与供电</td></tr><tr><td>只拍一次或需求还不确定</td><td>先租或借，用本页检查表验机</td><td>不要为单次项目直接买进阶档</td></tr></tbody></table></div>
 
 <!-- SOURCES_START -->
 上游读 [AI 素材与商用权利核对](https://tvcn.org/article/method-ai-rights/)，下游读 [灯比记录：把亮度差测清楚，再决定怎么拍](https://shoot.tvcn.org/article/ratio/)，横向读 [购买无线领夹：距离、断点与延迟](https://tools.tvcn.org/article/buy-wireless-lav/)。

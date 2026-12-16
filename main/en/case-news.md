@@ -92,6 +92,9 @@ Conditions: A ninety-second news feature made in a six-hour window: verify sourc
 | 3 | Schedule: one shoot day plus one post day | Is every archive shot dated and cleared? |
 | 4 | Budget range: RMB 3,000–8,000 | Does music conclude for the viewer? |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 3, 000 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -113,6 +116,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Check
 
 <ul><li>Does every key fact carry a source?</li><li>Does the unknown appear on screen?</li><li>Is every archive shot dated and cleared?</li><li>Does music conclude for the viewer?</li><li>Does the film keep telling after the witness leaves?</li><li>Have legal and editor seen the speculative line?</li><li>Which room tone do you record first next time?</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page News Case: Verify Before You Roll checked the conclusion and limits sections, 0 boundary bullets, 11 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) downstream and [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) sideways.

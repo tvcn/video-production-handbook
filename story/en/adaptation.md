@@ -78,6 +78,9 @@ Conditions: Adaptation is not retelling an event;
 | 2 | Compress time to twenty-four hours and cut years of unfilmable backstory | Time is compressed to twenty-four hours and years of backstory are gone |
 | 3 | Build the film on one character, one space, one choice | The film can be described with one person, one space, and one choice |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 7, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

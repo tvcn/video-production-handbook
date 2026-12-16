@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/rough-cut.webp
 diagram: /images/diagrams/zh/rough-cut.svg
 diagram_alt: 粗剪决策图：一句话故事检验镜头目的，重复镜头进入删除或保留判断，每次修改记录源时间码与新时间线位置。
 diagram_caption: 先问镜头是否提供因果或新信息，再决定保留、裁剪、移动或删除；每次删改都写清源时间码，避免用转场掩盖结构缺口。
@@ -94,6 +93,8 @@ verified: 2026-11-28
 <tr><td>S08 公交车开走，结果与代价</td><td>00:01:04:00–00:01:20:00</td><td>裁入点与出点</td><td>00:01:07:00–00:01:17:00</td><td>00:00:47:00–00:00:57:00</td><td>−6 秒</td></tr>
 </tbody></table></div>
 <p>核算：80−3−7−4−3−6=57 秒。S03 删除是因为它重复“钥匙不在”且没有改变人物行动；S05 裁掉进门前的等待和问话后的迟疑；S08 保留车开走的后果，裁去进站过程。若弟弟推钥匙的反应承担犹豫，应保留并缩短其他镜头；若删除后观众看不懂他为何交出钥匙，则恢复 S04 的视线或手部动作。</p>
+
+复算：80 秒组装版删到 57 秒结构版，逐镜核对源入出点与 V1 时间线入出点，变化量相加应为 −23 秒；8 个镜头中每个保留镜头都要能说出新增信息，删掉后动作与空间仍连续。
 
 <h2>删镜头决策</h2>
 <div class="table-scroll"><table class="data-table"><caption>保留、裁剪、移动、删除还是补拍</caption><thead><tr><th>现场情况</th><th>优先动作</th><th>替代动作</th><th>验证方法</th></tr></thead><tbody>

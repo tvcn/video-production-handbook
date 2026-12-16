@@ -19,7 +19,6 @@ format: short-film
 tools: [edit, output]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/subtitles.webp
 diagram: /images/diagrams/zh/subtitles.svg
 diagram_alt: "字幕决策流程：从锁定母版和计数规则开始，按意思压缩与断行，计算停留速度，再检查安全区、导出和目标播放器。"
 diagram_caption: "先确认字幕服务哪一种语言与观看任务，再按意思断行；超速时优先压缩、拆分或调整停留，不缩小字号，最后用目标播放器复验。图中为 TVCN 原创流程图，不是平台审核规则。"

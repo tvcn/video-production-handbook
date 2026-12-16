@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1026 个 Markdown，513 对中英内容，8 个内容站，1026 篇 published，1026 个图解引用（580 个 SVG）。
-> 1026 Markdown files, 513 bilingual pairs, 8 content sites, 1026 published, 1026 diagram references (580 SVG files).
+> 1026 个 Markdown，513 对中英内容，8 个内容站，1026 篇 published，1026 个图解引用（595 个 SVG）。
+> 1026 Markdown files, 513 bilingual pairs, 8 content sites, 1026 published, 1026 diagram references (595 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -774,9 +774,9 @@
 | [Delivery Risk: From Master to Client Sign-Off](main/en/deep-delivery-risk.md) | 文章 / Article | /en/article/deep-delivery-risk/ | [deep-delivery-risk.md](main/en/deep-delivery-risk.md) |
 | [Client career: career, first client, quote](main/en/deep-client-career.md) | 文章 / Article | /en/article/deep-client-career/ | [deep-client-career.md](main/en/deep-client-career.md) |
 | [First film: first film, first idea, career](main/en/deep-first-film.md) | 文章 / Article | /en/article/deep-first-film/ | [deep-first-film.md](main/en/deep-first-film.md) |
-| [Shoot, generate or mix: pass this gate first](main/en/ai-shoot-decision.md) | 文章 / Article | /article/ai-shoot-decision/ | [ai-shoot-decision.md](main/en/ai-shoot-decision.md) |
-| [Delivery factory: one master, six files](main/en/delivery-gate.md) | 文章 / Article | /article/delivery-gate/ | [delivery-gate.md](main/en/delivery-gate.md) |
-| [Role handoff: who gives whom what, and how it is checked](main/en/role-handoff.md) | 文章 / Article | /article/role-handoff/ | [role-handoff.md](main/en/role-handoff.md) |
+| [Shoot, generate or mix: pass this gate first](main/en/ai-shoot-decision.md) | 文章 / Article | /en/article/ai-shoot-decision/ | [ai-shoot-decision.md](main/en/ai-shoot-decision.md) |
+| [Delivery factory: one master, six files](main/en/delivery-gate.md) | 文章 / Article | /en/article/delivery-gate/ | [delivery-gate.md](main/en/delivery-gate.md) |
+| [Role handoff: who gives whom what, and how it is checked](main/en/role-handoff.md) | 文章 / Article | /en/article/role-handoff/ | [role-handoff.md](main/en/role-handoff.md) |
 | [The Actor Is Stiff](main/en/method-actor-stiff.md) | 模板 / Template | /en/article/method-actor-stiff/ | [method-actor-stiff.md](main/en/method-actor-stiff.md) |
 | [AI Character and Shot Consistency](main/en/method-ai-consistency.md) | 模板 / Template | /en/article/method-ai-consistency/ | [method-ai-consistency.md](main/en/method-ai-consistency.md) |
 | [AI Asset and Commercial-Rights Checks](main/en/method-ai-rights.md) | 模板 / Template | /en/article/method-ai-rights/ | [method-ai-rights.md](main/en/method-ai-rights.md) |
@@ -841,9 +841,9 @@
 | [Vertical series case: twelve episodes in one room](main/en/case-vertical-series-composite.md) | 案例 / Case | /en/article/case-vertical-series-composite/ | [case-vertical-series-composite.md](main/en/case-vertical-series-composite.md) |
 | [Travel Vlog Case: One Discovery Only](main/en/case-vlog.md) | 案例 / Case | /en/article/case-vlog/ | [case-vlog.md](main/en/case-vlog.md) |
 | [Wedding Case: Vows Cannot Be Reshot](main/en/case-wedding.md) | 案例 / Case | /en/article/case-wedding/ | [case-wedding.md](main/en/case-wedding.md) |
-| [Project spine: a 5-minute course video](main/en/spine-course-5m.md) | playbook / playbook | /article/spine-course-5m/ | [spine-course-5m.md](main/en/spine-course-5m.md) |
-| [Project spine: make a 75-second film on a phone in 7 days](main/en/spine-phone-75s.md) | playbook / playbook | /article/spine-phone-75s/ | [spine-phone-75s.md](main/en/spine-phone-75s.md) |
-| [Project spine: a 15-second vertical product ad](main/en/spine-product-15s.md) | playbook / playbook | /article/spine-product-15s/ | [spine-product-15s.md](main/en/spine-product-15s.md) |
+| [Project spine: a 5-minute course video](main/en/spine-course-5m.md) | playbook / playbook | /en/article/spine-course-5m/ | [spine-course-5m.md](main/en/spine-course-5m.md) |
+| [Project spine: make a 75-second film on a phone in 7 days](main/en/spine-phone-75s.md) | playbook / playbook | /en/article/spine-phone-75s/ | [spine-phone-75s.md](main/en/spine-phone-75s.md) |
+| [Project spine: a 15-second vertical product ad](main/en/spine-product-15s.md) | playbook / playbook | /en/article/spine-product-15s/ | [spine-product-15s.md](main/en/spine-product-15s.md) |
 
 ### 故事与编剧 · Story & Screenwriting（48 篇）
 

@@ -116,6 +116,12 @@ Recompute: in a 60-second interview shoot 30 seconds of the person working befor
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Interview Template: Person, Question, Scene checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) sideways.
 

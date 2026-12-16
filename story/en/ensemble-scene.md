@@ -78,6 +78,11 @@ Conditions: In an ensemble scene everyone has a task;
 | 2 | Fill one page before rolling so nobody stands empty in the background | At least two actions interfere and a relationship becomes visible. |
 | 3 | Let the actions interfere so relationships appear | Remove any one action and the space visibly empties. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 4 minute scene with 5 characters averages 48 seconds each; block 2 hours for 6 setups.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

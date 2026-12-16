@@ -78,6 +78,9 @@ Conditions: Shoot the chart under scene light before the take;
 | 2 | Reshoot for every scene or color-temperature change; one chart cannot cover the day | It fills about a third of frame with no glare on patches |
 | 3 | Match cameras first, then add the look. The style LUT goes after the match | Post matching uses the chart, not memory. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 50, 60, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,6 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Shoot the chart at the start.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Color Checker: Shoot It Before the Scene checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.

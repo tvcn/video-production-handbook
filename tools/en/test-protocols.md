@@ -128,6 +128,10 @@ These ten protocols are for people with gear, not a lab score sheet
 
 <!-- P5_EXTRA_START -->
 
+- Apply the Test Protocol Library: Ten Reproducible On-Set Tests check to one new case and write down the evidence.
+- Log the inputs, observations, and result for the Test Protocol Library: Ten Reproducible On-Set Tests exercise so another person can repeat it.
+- State one case where Test Protocol Library: Ten Reproducible On-Set Tests does not apply and name the method to use instead.
+
 ## Reusable output
 
 <a href="../../assets/templates/test-protocols-record.en.md" download>Download the test protocols work record (Markdown)</a>

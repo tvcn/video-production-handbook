@@ -78,6 +78,11 @@ Conditions: A sequence board does not illustrate every line;
 | 2 | Fill the middle shots so information releases in order | Middle shots fill by information order, not line count. |
 | 3 | Board information, not one panel per line | A third person can repeat the release order from the board |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 6 minutes sequence across 4 boards gives 90 seconds per board; each board holds 8 shots at 11 seconds each.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -128,6 +128,8 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)，横向读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)。
 
+- 能用「数字影院：胶片退场」的判断处理一个新案例，并写下依据。
+
 ## 参考与延伸阅读
 
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

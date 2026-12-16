@@ -92,6 +92,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 
 Failure contrast: if the cloud copy is one file short of N at step 3, return to 3 copies completed the same day with matching file counts. Restore only that missing file, then count all 3 again. Do not format the card while one copy is short, and do not count the LTO archive as the third copy: restoring 1 TB from LTO takes hours and cannot stand in for a copy usable today.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 2, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

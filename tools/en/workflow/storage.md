@@ -20,7 +20,6 @@ format: workflow
 tools: [media, output, budget]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/storage.webp
 diagram: /images/diagrams/en/storage.svg
 diagram_alt: "A card is copied to a work drive, offline drive and off-site copy before verification and restore tests authorise card formatting"
 diagram_caption: "Read the release gate on the right: format the card only after verification and restore both pass; otherwise keep the card and rebuild the copies. Original TVCN process diagram, not a photograph."

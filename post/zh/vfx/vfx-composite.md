@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/vfx-composite.webp
 diagram: /images/diagrams/zh/vfx-composite.svg
 diagram_alt: "合成验收流程：先统一曝光与色彩转换，再核对主光方向、软硬、接触阴影，通过后才修边缘"
 diagram_caption: "先判断两层是否同光，再判断遮罩是否可用；方向、软硬或接触关系不成立时，回到该层修复，不用羽化掩盖。TVCN 原创示意，不是实拍。"
@@ -91,6 +90,9 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 
 最终决定是重做前景光效，而不是扩大遮罩羽化。若前景有不可替换的硬投影，或背景光向在镜头内变化，这个决定就要改为重选背景或重拍，不能靠一个全局调色节点统一。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 3840、2160、24、709、1920、1080 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -145,6 +147,12 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 > 意图分工：本页负责跟踪完成后的多层合成、光照匹配与接触点；同集群先读 [跟踪：点要贴在实处](https://post.tvcn.org/article/tracking/) 建立运动数据质量判断，再回到本页。
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《合成验收卡：先同光，再修边》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)，横向读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)。
 

@@ -30,7 +30,6 @@ source_kind: experience
 test_context: "Copy and formula review only: no audience study, platform upload or device playback test was performed. The 24 characters, 2 seconds, 12 CPS project workline and revisions are teaching assumptions, not regional law, platform rules or measured reading performance."
 known_failures: "Known limits: CPS is an average and does not capture visual load, names, numbers, language proficiency or display devices. Platform counting and time bases can differ, and the calculator's 9/15 hints are not compliance certification."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -147,6 +146,12 @@ The template covers the project workline, regional/platform source, counting rul
 - The 12 CPS project workline and the calculator's 9/15 hints are teaching or generic cues here, not regional law, platform rules or a universal industry standard.
 - 24 characters, 2 seconds and the three revision options are teaching assumptions. This page contains no audience test, platform upload or measured performance data.
 - Final acceptance checks project readability and the recipient's current written delivery specification separately; missing either check prevents a compliance claim.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Subtitle CPS: A Project Workline Is Not a Platform Rule checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.

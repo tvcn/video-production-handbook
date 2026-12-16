@@ -89,6 +89,9 @@ Failure contrast: if in step 3 the 3D asset will not enter the target renderer, 
 
 Final decision: choose software by the weak step; when the team is fluent and the project is small, keep the pipeline and fix 1 weakness instead of replacing all 3 workflows.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 1, 1, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -137,6 +140,12 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 - It excludes software pricing, version differences, plugin compatibility and machine performance ceilings; check official specs and tests.
 - The five-second sample and "fastest to watchable" vary with project type and team fluency; this page offers a comparison method.
 - Verify against playback and the delivery standard on the target project.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Animation Software: 2D, 3D, Stop Motion checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) upstream, [The 3D Pipeline: Blockout to Render](https://animation.tvcn.org/en/article/3d-pipeline/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.

@@ -78,6 +78,11 @@ Conditions: and photograph the gear;
 | 2 | Power up each unit and test color temperature and output | Every unit was powered up and tested for color temperature and output |
 | 3 | Video the condition and accessories; compare before returning | Condition and accessories are videoed and checked before return. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: renting 2 lights at 300 yuan per day for 4 days costs 2400 yuan; a 10% weekend surcharge adds 240 yuan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

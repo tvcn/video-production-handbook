@@ -78,6 +78,11 @@ Conditions: Rolling shutter comes from slow readout and fast motion;
 | 2 | Use a faster-readout camera or a global shutter | A faster-readout camera or global shutter is used. |
 | 3 | Reduce fast whips; use locked-off shots and slow pans | Fast whips are reduced; locked-off shots and slow pans replace them |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 24 fps pan crossing 90 degrees in 1 second reads as 24 degrees per frame; halve the pan to 45 degrees for 2 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

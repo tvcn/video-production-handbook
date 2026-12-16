@@ -139,6 +139,12 @@ source_kind: experience
 - 上传、渲染、下载与重跑是三类独立成本，本页分别计入，不把其中一段的结论套用到另一段。
 - 带宽、计价方式与迭代频次会改变临界值；最终以目标项目上的实测计时与预算验收。
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《云渲染：成本与传输》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：命名、版本与回执](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)。
 

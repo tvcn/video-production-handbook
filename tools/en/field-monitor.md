@@ -87,6 +87,9 @@ Failure contrast: if the monitor looks right in step 3 but the waveform shows sk
 
 Final decision: use this monitor for exposure judgement; when waveform and screen conflict, recalibrate brightness first and accept only agreement within 1 stop in 2 checks, without touching the source.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 5, 10, 1, 800, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

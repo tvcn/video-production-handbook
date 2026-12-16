@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Each right is
 
 Failure contrast: if the final cut carries conflicting notes from 2 approvers in step 4, return to "acceptance standard and one approver" and name 1 approver while turning the other note into the next revision round. Do not treat "cleared" said aloud as clearance; a missing column out of 3 means it is not cleared.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 2, 1, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

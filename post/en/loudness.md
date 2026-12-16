@@ -95,6 +95,9 @@ Conditions: a composite drill of a 60-second web delivery at -14 LUFS, true peak
 Failure contrast: if step 3 slams the limiter to 0 dBTP, music flattens dialogue. Return to the -14 LUFS mix, leave 0.5-1 dB of margin and export 1 new master.
 Final decision: 2 reads within 1 LUFS of -14, 2 true-peak readings at or below -1 dBTP, 0.5-1 dB of margin and no more than 1 dB of limiter reduction; otherwise remix before delivery.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 14, 1, 0.5, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -127,7 +130,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Loudness is not turning the volume up. It is making dialogue survive the platform, headphones, and a phone speaker.</p>
 ### LUFS is not a volume knob
-<p>LUFS is the average loudness of the whole film, not a single second. Platforms often target -14 to -16 LUFS with true peak near -1 dB; check the platform’s current spec.</p><p>Make dialogue hold first, then add music and ambience. If music makes you push dialogue up, the final mix will be loud and unintelligible.</p>
+<p>LUFS is the average loudness of the whole film, not a single second. Platforms often target -14 to -16 LUFS with true peak near -1 dB; check the platform's current spec.</p><p>Make dialogue hold first, then add music and ambience. If music makes you push dialogue up, the final mix will be loud and unintelligible.</p>
 ### Check in this order
 <p>Listen to dialogue alone, then with music, then with ambience. Play it on a phone speaker, headphones, and a laptop. A meter gives numbers; a line you cannot understand still needs a re-cut.</p><p>Mark the quietest line and the loudest line, and jump straight to both before delivery. If the extremes hold, the middle usually holds too.</p>
 ### A phone speaker is the final exam

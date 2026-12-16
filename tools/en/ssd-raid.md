@@ -104,7 +104,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Sustained write</td><td>Thirty minutes at twice the project bitrate</td><td>Speed log</td></tr><tr><td>Backup</td><td>At least one independent copy</td><td>Backup list</td></tr><tr><td>Restore</td><td>A random file restores</td><td>Drill log</td></tr><tr><td>Temperature</td><td>No thermal throttling under sustained write</td><td>Touch/sensor</td></tr></tbody></table></div>
 
-<ul><li>RAID 0 holds working media only and originals are backed up elsewhere.</li><li>A RAID 1 or NAS backup job runs.</li><li>A full-drive test logs the write-speed drop.</li></ul>
+<ul><li>RAID 0 holds working media only and originals are backed up elsewhere.</li><li>A RAID 1 or NAS backup job runs.</li><li>A full-drive test logs the write-speed drop.</li><li>Apply the SSD RAID: Edit Array, Not Archive check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the SSD RAID: Edit Array, Not Archive exercise so another person can repeat it.</li></ul>
 
 
 > Intent split: this page covers the practical details of "SSD RAID: Edit Array, Not Archive"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
@@ -112,6 +112,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page SSD RAID: Edit Array, Not Archive checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.

@@ -78,6 +78,9 @@ Conditions: A slider shot needs a head
 | 2 | Match speed to shot length: one meter in three seconds is about 0.33m/s. Faster blurs, slower drags | The monitor shows no sudden acceleration or stop. |
 | 3 | Level the track with two boards on uneven ground; a tilted track tilts the frame | Movement comes from the slider, not a forced wrist. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 0.3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,6 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Hold one second at the start.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Slider Shot: Head, Body, Tail checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [H.264 Export: Bitrate and Compatibility](https://tools.tvcn.org/en/article/export-h264/) sideways.

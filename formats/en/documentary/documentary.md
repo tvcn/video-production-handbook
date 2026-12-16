@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/documentary.webp
 diagram: /images/diagrams/en/documentary.svg
 diagram_alt: "Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location."
 diagram_caption: "Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change."
@@ -53,7 +52,7 @@ Follow these six stages to take "Documentary Short: Capture a Change" from idea 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can be generated and label generated shots.
 
@@ -118,7 +117,7 @@ AI route:[AI route](https://ai.tvcn.org/en/deliver/export/) — decide what can 
 <tr><td>Interview check</td><td>05:40–07:20</td><td>Use only details about specific actions, with no advance result</td><td>Context is added without replacing location evidence</td></tr>
 <tr><td>Aftermath</td><td>07:20–08:00</td><td>Return to the protected boxes and continued packing</td><td>Life continues without a slogan summary</td></tr>
 </tbody></table></div>
-<p>Runtime arithmetic: 35＋45＋50＋50＋80＋80＋100＋40＝480 seconds, or eight minutes. Keep the continuous evidence of refusal, blockage, request and cooperation. If the request exists only in an interview, remove that causal claim. If no choice occurs across three nights, end the project or change subjects rather than inventing one in narration.</p>
+<p>Runtime arithmetic: 35+45+50+50+80+80+100+40=480 seconds, or eight minutes. Keep the continuous evidence of refusal, blockage, request and cooperation. If the request exists only in an interview, remove that causal claim. If no choice occurs across three nights, end the project or change subjects rather than inventing one in narration.</p>
 
 <h2>Decision table</h2>
 <div class="table-scroll"><table class="data-table"><caption>Choices when footage cannot prove change</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>

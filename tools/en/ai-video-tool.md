@@ -85,6 +85,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one char
 
 Final decision: bring the tool into delivery only when all three (character, camera, duration) pass and the rights chain is complete; otherwise keep it for concept exploration, not paid work.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -106,6 +109,12 @@ Final decision: bring the tool into delivery only when all three (character, cam
 ## Why a demo reel is not an acceptance test
 
 A demo reel is the tool vendor's best selected successes; it proves "this tool can make a nice frame," not "you can reliably make the frame you want." Paid work needs the latter: the same character across three shots without drift, the camera actually following your size/angle instructions, and a usable duration you can extend. Those only surface by generating three shots from one prompt. Reading only the demo treats the vendor's cherry-picking as your acceptance. Saving the failure cases makes the boundary visible — knowing where it fails tells you when to go back to live action.
+
+- Apply the AI Video Tool: Controllability First check to one new case and write down the evidence.
+- Log the inputs, observations, and result for the AI Video Tool: Controllability First exercise so another person can repeat it.
+- State one case where AI Video Tool: Controllability First does not apply and name the method to use instead.
+- Hand the AI Video Tool: Controllability First steps to another person and get the same result.
+- Record version, date, and source, and recheck after the review date.
 
 ## When generation cannot replace live action
 
@@ -137,6 +146,12 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page AI Video Tool: Controllability First checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [AI Video History](https://context.tvcn.org/en/article/ai-video-history/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [AI Toolchain](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.

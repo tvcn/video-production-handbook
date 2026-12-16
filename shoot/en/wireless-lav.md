@@ -91,6 +91,9 @@ Conditions: a composite drill of 1 clean channel, a capsule 10 centimetres below
 Failure contrast: if step 5 listens only at the mark for 30 seconds, the signal drops near the window. Walk the actor through a full lap, listen for 30 seconds again and confirm both tracks.
 Final decision: 10-centimetre hide, 2 tracks, 0 dropouts over 1 full lap and 0 rub or static in 30 seconds; the transmitter never goes in a pocket.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 10, 2, 1, 30, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

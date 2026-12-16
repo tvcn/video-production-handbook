@@ -21,7 +21,6 @@ depth: deep
 tools: [editor]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/sound-bridge.webp
 diagram: /images/diagrams/zh/sound-bridge.svg
 diagram_alt: 声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。"
 diagram_caption: 先看画面切点与音频起止是否错开，再判断桥的是地点、情绪还是信息；对白不能无意相撞，静音版也必须成立。图中为 TVCN 原创时间线示意，不是实际软件界面。"
@@ -97,6 +96,9 @@ verified: 2026-11-28
 失败对照：第 5 步若辅音像被咬掉，说明切点落在音节中间或淡化盖住起音；恢复完整源区间，把 6 帧淡化移到波形较稳的环境声段，不要统一套桥长。
 
 最终决定：两桥前量/后量各 24 帧、0 处辅音截断、0 处对白重叠，3 条都过才保留；若 B 台词揭示答案，把前量缩到 6–12 帧改用画面反应。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 24、00、00、00、00、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Every take op
 
 Failure contrast: if lips drift during full playback in step 5, return to "use claps and timecode, not waveform guessing" and rebuild the sync from the 3 claps at the head of the take. Do not nudge the waveform back 1 time to fake it; that only pushes the second half further out.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 3, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

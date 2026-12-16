@@ -93,6 +93,11 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 | 3 | Platform library scope is confirmed | Use, media, territory, term are written. |
 | 4 | Adaptation/paid/overseas checked separately | Composition and master cleared separately. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 60 second track used in 3 videos for 12 months at 500 yuan per video totals 1500 yuan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

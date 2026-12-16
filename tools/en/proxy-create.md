@@ -82,6 +82,9 @@ Conditions: Generate proxies to match timeline and delivery;
 | 2 | Add _proxy to the filename; do not change reel names. Relink against the original media path | Timeline and proxy names map back to originals. |
 | 3 | Keep originals separate from the proxy project. Never grade the proxy as final | After relink, timecode and framing match the proxy cut. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 108, 264, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

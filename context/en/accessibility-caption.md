@@ -93,6 +93,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | 2 | Write key sounds as [door slam], [footsteps approaching] | [ ] At least three key sounds are bracketed |
 | 3 | Keep under nine characters per second and mark tone in words | [ ] Rate stays under nine characters per second and tone is written |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 11, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -128,6 +131,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [SDH: More Than Dialogue](https://post.tvcn.org/en/article/sdh/) downstream and [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) sideways.
+
+- Apply the Accessible Captions: Let People Who Cannot Hear Follow check to one new case and write down the evidence.
 
 ## References and further reading
 

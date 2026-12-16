@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Tech Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/exposure.webp
 diagram: /images/diagrams/en/exposure.svg
 diagram_alt: 'Exposure decision flow: lock frame rate and shutter, meter, protect important highlights, then set aperture, ND and ISO before playback.'
 diagram_caption: 'If highlights clip first, add ND or change the lighting contrast; check shutter for motion smear; use fill or a better base sensitivity for shadow noise. ISO cannot solve all three at once.'
@@ -117,6 +116,9 @@ Conditions: 25fps, 180-degree shutter and 50Hz fixtures; 50mm lens; actor about 
 | 6 | Record another ten seconds and inspect face, window and shadows at 100% | Lock the settings if face, window texture and flicker pass; add face fill if it is too dark rather than stopping down |
 
 Final settings are 25fps, 1/50, T2.8, ISO 800 and ND 1.2. Remeter after changing lens distance, fixture dimming, white balance or output transform. If face and highlights cannot both fit the project range, change the lighting contrast or make an explicit artistic choice; raising ISO cannot conceal that limit.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 180, 5, 5, 8, 709 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

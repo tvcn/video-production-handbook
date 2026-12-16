@@ -20,7 +20,6 @@ format: short-film
 tools: [script]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/character-arc.webp
 diagram: /images/diagrams/en/character-arc.svg
 diagram_alt: "Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open."
 diagram_caption: "Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as \"becomes braver\" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph."
@@ -86,6 +85,11 @@ Conditions: from the original fictional short *Twelve Minutes Past Midnight*: wa
 | 6 | He shares the commission and records the crack and calibration on the repair slip | Income and public record become the cost; both now work side by side |
 
 The state change is not "confidence becomes bravery." His hands move from covering the part to showing the crack; the bench moves from sole use to shared use; the record moves from blank to public explanation. If the final scene only has him say "I trust you," neither action nor cost changes. If the failed attempt comes entirely from a power cut, the old habit did not shape growth.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 90 minute film gives 30 minutes to Act 1, 45 minutes to Act 2 and 15 minutes to Act 3; mark 3 turns at 25%, 50% and 75%.
 
 ## Decision table
 

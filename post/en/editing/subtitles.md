@@ -20,7 +20,6 @@ format: short-film
 tools: [edit, output]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/subtitles.webp
 diagram: /images/diagrams/en/subtitles.svg
 diagram_alt: "Subtitle workflow: lock the master and counting rules, compress and break by meaning, calculate reading speed, check safe placement, export and verify in the target player."
 diagram_caption: "Confirm the language and viewing task before breaking lines by meaning; compress, split or retime overloaded cues rather than shrinking type, then verify in the target player. Original TVCN process diagram, not a platform rule."

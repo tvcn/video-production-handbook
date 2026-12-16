@@ -159,6 +159,12 @@ After the plan passes, enter shoot execution and the seven post-production gates
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Producing & Management checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 11 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Story, Script and Boards](https://tvcn.org/en/article/path-story/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Overrun](https://tvcn.org/en/article/method-budget-overrun/) sideways.
 

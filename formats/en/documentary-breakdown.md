@@ -102,6 +102,9 @@ Conditions: An eight-beat breakdown of a three-minute documentary: action
 | 3 | 0:30–0:55 | Picture: a concrete result wanted; the object is visible. Sound: action close. Job: establish want. Steal: want is something filmable. Do not copy: want is an abstract ideal | Want is filmable, not abstract. |
 | 4 | 0:55–1:30 | Picture: obstacle appears: time, money, body, relationships; do not resolve quickly. Sound: room tightens, no music. Job: make waiting cost something. Steal: let obstacle happen. Do not copy: manufacture conflict | Obstacle happens naturally, no fake conflict. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 10, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

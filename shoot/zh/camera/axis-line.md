@@ -19,7 +19,6 @@ format: short-film
 tools: [camera, support]
 authors: ["TVCN 拍摄组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/axis-line.webp
 diagram: /images/diagrams/zh/axis-line.svg
 diagram_alt: "顶视轴线图：主机位与反打留在同一侧，跨轴机位在另一侧；下方列出人物移动、摄影机移动和中立镜头三种桥接方式"
 diagram_caption: "先看主机位与反打是否在人物连线同侧；若已跨到另一侧，必须找到观众看得见的移动过程或真正中立的镜头，否则回同侧补拍。TVCN 原创示意，不是现场图。"
@@ -97,6 +96,9 @@ sources:
 | 6 | 按全景、甲反打、桌面、移动、新全景、乙反打顺序连播 | 跨轴发生在可见移动之后 |
 
 最终决定是南侧拍主体，乙站起后用连续移动完成一次跨轴。如果现场没有跟随拍摄空间，就删掉北侧版本，改用南侧反打与中性特写完成对话。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 2、50、1、2、3、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

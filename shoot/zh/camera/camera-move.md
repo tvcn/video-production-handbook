@@ -19,7 +19,6 @@ format: short-film
 tools: [camera, gimbal]
 authors: ["TVCN 拍摄组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/camera-move.webp
 diagram: /images/diagrams/zh/camera-move.svg
 diagram_alt: "运镜决策图：先判断运动要改变信息还是情绪，再从跟随、揭示、压迫中选一种，最后安排启动、移动和停止。"
 diagram_caption: "看左侧三种运动分别改变什么，再看右侧的时间轴；一个镜头只选一种主运动，启动和停止都要留余量。若运动没有改变信息或情绪，改用固定机位。"
@@ -142,6 +141,12 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 > 意图分工：本页负责运镜理由、路径、时间与停止；同集群先读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/) 建立运动方式与执行判断，再回到本页。
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《运镜：先问为什么动，再问怎么动》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [算法推荐：为什么你总看到同一种](https://context.tvcn.org/article/algorithm-feed/)，下游读 [二维运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
 

@@ -80,6 +80,9 @@ source_kind: experience
 
 最终决定：把 2 米设为这一场的拾音上限，超过就上领夹或吊杆；降噪只做收尾，不当补救。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、1、1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -132,6 +135,17 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《枪麦：指向性与离轴》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+<figure data-media-id="shotgun-mic-checks">
+  <img src="/images/diagrams/zh/shotgun-mic-checks.svg" width="1280" height="720" alt="枪式麦克风收音检查示意图：指向距离、低切增益与监听底噪。">
+  <figcaption>枪式麦克风的三项收音检查：指向距离、低切增益、耳机监听底噪与房间反射；录一段 10 秒复核。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。

@@ -20,7 +20,6 @@ format: short-film
 tools: [edit, sound]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/edit-pacing.webp
 diagram: /images/diagrams/en/edit-pacing.svg
 diagram_alt: "Pacing decision diagram: map questions, answers and new questions, remove repetition, cut on action, then hold purposeful reactions and compare identical sound versions."
 diagram_caption: "Ask what each shot raises and answers before deciding to cut, hold or remove it; follow short-shot clusters with a reaction and keep sound identical in A/B versions. Original TVCN decision diagram, not an actual editing interface."

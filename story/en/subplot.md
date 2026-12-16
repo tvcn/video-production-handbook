@@ -78,6 +78,11 @@ Conditions: A subplot is not extra noise;
 | 2 | Every appearance adds pressure the main line cannot ignore | Each subplot appearance makes the main choice harder. |
 | 3 | If removing it leaves the main line unchanged, cut it | Remove it and the main line loses pressure; it does not stay unchanged |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 90 minute film with a 15 minutes subplot gives it 5 scenes at 3 minutes each; it should touch the main plot in 3 of 5 scenes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

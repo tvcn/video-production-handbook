@@ -90,6 +90,9 @@ Conditions: a composite drill of a 15-second ending, 2 shots (action plus reacti
 Failure contrast: if step 3 picks version B with 10 extra seconds, 2 of 3 viewers say the ending loses force. Return to A, stop on the keys and hold the reaction for 3 seconds.
 Final decision: 15 seconds in 2 shots, 3 viewers naming the choice, 0 explanatory lines and 0 second twists; an open ending is still an ending.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 15, 2, 10, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

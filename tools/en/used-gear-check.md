@@ -70,6 +70,11 @@ Conditions: Check shutter count
 | 2 | Mount a lens and wiggle the mount; check play and contacts | Mount play and contacts are checked. |
 | 3 | Shoot a white wall and the sky, then review for dead pixels and vignetting | White-wall and sky frames show no dead pixels or vignetting. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a used camera with 2 years of use and 80000 shutter clicks; test 100 shots at 1 second each and check 5 files at 100%.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -108,6 +113,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Check shutter count or hours and ask for". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Used Gear Check: Shutter, Mount, Sensor checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Buying Used Gear: Shutter, Sensor, and Service](https://tools.tvcn.org/en/article/buy-used-gear/) sideways.

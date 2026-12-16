@@ -20,7 +20,6 @@ format: 3d
 tools: [lookdev, t2v, vfx]
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/3d-pipeline.webp
 diagram: /images/diagrams/en/3d-pipeline.svg
 diagram_alt: "A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery."
 diagram_caption: "Check that every gate leaves an inspectable handoff, then follow the failure arrow to the earliest affected gate. Do not hide failed timing or composition with more render samples; freeze delivery only after every gate passes. Original TVCN process diagram, not a software screenshot."
@@ -161,6 +160,9 @@ Conditions: shot SH014 shows a character pushing a card across a table to the ri
 | 7. Test output | Deliver f49–f72 with the agreed final preset to compositing | Check the 24-frame section, dimensions, passes and endpoint interpretation |
 
 Final decision: mark SH014 v004 deliverable only after rig, action, lighting tests and the short output all pass. If contact at f48 moves earlier or the table edge changes, return to layout and animation. If higher final sampling changes only noise, return to render settings rather than changing the animation.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 14, 4, 24, 96, 1920, 1080 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

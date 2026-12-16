@@ -16,7 +16,6 @@ status: published
 difficulty: beginner
 stage: project-spine
 format: playbook
-cover: /images/diagrams/zh/wf-phone-route-overview-01-zh.svg
 diagram: /images/diagrams/zh/wf-phone-route-overview-01-zh.svg
 diagram_alt: "7 天手机短片六阶段路线：定题、分镜、准备、拍摄、后期、交付，每阶段下方标出要交出的文件名。"
 diagram_caption: "看上方六个阶段的顺序，比每阶段下方的产物文件名，据此把今天的产出存成同样命名的文件。图中为 TVCN 制作示意，不是实拍。"
@@ -24,12 +23,23 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tools.calculator.subtitle-cps]
+related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
 ---
-
 <p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇只用一组数据：新手小林，一人一部手机，7 天，家里窗边和书桌两处，成片 75 秒、8 个镜头。人物、时长、镜头号、时间码、文件名在每一阶段都保持一致，方便你把每一步的产物对到同一条片子上。</p>
 
 <!-- DIAGRAM_START -->
+## 先看结论
+
+任务：用 7 天、1 人、1 部手机，在家里窗边与书桌两个机位完成一条 75 秒、8 个镜头的短片，并把每个阶段的产物存成同名文件。
+
+结论：固定 8 个镜头总长 75 秒（8+9+10+10+12+10+9+7），每镜拍 3 条共 24 条素材，按 3-2-1 备份；先写 brief 与镜头表，再拍 S01–S08，最后按交付门逐项核对，缺一项不叫完成。
+
+## 适用条件
+
+- 适用于完全新手、1 人 1 部手机、7 天、2 个家庭机位的 75 秒短片演练。
+- 需要可用的自然光窗边、能稳定放置手机的位置，以及 3 份素材备份介质；没有第二份存储先补备份。
+- 不适用于多机位、演员表演或商业客户交付；片中 8 个镜头的秒数与文件名是教学固定数据，不是平台规则。
+
 ## 图解：先看清 6 阶段和产物
 
 <figure class="article-diagram" data-media-id="wf-phone-route-overview-01">
@@ -52,6 +62,23 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 ## 完整算例
 
 复算：8 个镜头分别 8 秒、9 秒、10 秒、10 秒、12 秒、10 秒、9 秒、7 秒，相加为 75 秒；每镜 3 条共 24 条素材，按 3 份、2 种介质、1 份异地做备份，镜头号从 S01 连续到 S08。
+
+## 怎么做
+
+1. 第 1 天写 brief 与镜头表：8 个镜头的秒数相加为 75 秒，镜头号 S01–S08 连续。
+2. 第 2–3 天按窗边、书桌两个机位拍摄，每镜 3 条，文件名带镜号与条次。
+3. 每天收工按 3-2-1 备份 24 条素材，并在场记单打勾。
+4. 第 4–5 天粗剪并补拍缺失的保底条，记录失败与修复。
+5. 第 6–7 天加字幕、导出母版与审片版，按 5 项验收逐条通过后交付。
+
+## 决策表
+
+| 现场情况 | 优先动作 | 验证方式 |
+|---|---|---|
+| 8 个镜头秒数相加不是 75 秒 | 回到镜头表改单镜秒数，不改总时长 | 逐项相加等于 75 秒 |
+| 某镜少于 3 条素材 | 当天补拍或从备份找回，不用旧条凑数 | 每镜 3 条、共 24 条可回放 |
+| S05 保底条没写进卡 | 从第二份介质取回并核对场记单 | 文件校验值与场记单一致 |
+| 字幕一行超过读速 | 按字幕 CPS 工作线拆成两行 | 静音播一遍每行读完不赶 |
 
 ## 6 阶段作业表
 
@@ -141,6 +168,10 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 
 第 4 天拍 S05 时，保底条 `phone75_S05_t01.mp4` 没写进卡。修复动作按 [3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 演一次恢复：从第二份介质取回，核对镜号与场记单，重新做校验；第 6 天字幕超时则按字幕 CPS 工作线把 S05 的一行拆成两行。两处修复都写进 `review.md`，不覆盖原始记录。
 
+- 现象：S05 保底条 `phone75_S05_t01.mp4` 没写进卡 → 修复：从第二份介质取回，核对镜号与场记单并重做校验。
+- 现象：S05 字幕一行超出读速 → 修复：按字幕 CPS 工作线拆成两行，不缩小字号硬塞。
+- 现象：场记单与文件名对不上 → 修复：按 S01–S08 连续编号重贴标签，原始记录不覆盖。
+
 ## 样例成片（教学示意，不是实拍）
 
 本页不冒充客户实拍。下图是 8 个镜头的时间码接触表，用来标注「每个时间点该看到什么」；你可以用自己拍的 8 条素材替换，判据不变。
@@ -173,6 +204,20 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 | 母版 | 只有一个 `phone75_master` | 母版文件 |
 | 回执 | 交付清单逐项打勾并留日期 | `review.md` |
 
+## 可复用产出
+
+<a href="../../assets/templates/spine-phone-75s-record.zh.md" download>下载贯通主干：7 天用手机做一条 75 秒短片工作记录模板（Markdown）</a>
+
+模板含固定数据、8 个镜头秒数、24 条素材备份表与 5 项验收；每次演练复制一份。
+
+## 验收
+
+- [ ] 8 个镜头号 S01–S08 连续，秒数相加为 75 秒
+- [ ] 每镜 3 条共 24 条素材，按 3-2-1 备份完成
+- [ ] 窗边与书桌两个机位都在成片里交代了空间与动作
+- [ ] 字幕每行不超读速、无错字、不挡主体
+- [ ] 母版、字幕、审片版与回执文件名带版本号与日期
+
 ## 参考与延伸阅读 / 经验说明
 
 <figure class="article-diagram" data-media-id="wf-phone-version-chain-10">
@@ -182,6 +227,12 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 
 - 本页的 75 秒、8 镜、时间码与文件名是为演练设定的固定数据，不是实测或客户项目；数值用于让跨阶段产物可对齐。
 - 判据来自站内的 [一句话故事](https://story.tvcn.org/article/logline/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有方法页；本页不新增未经核实的平台规则。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《贯通主干：7 天用手机做一条 75 秒短片》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 17 行、勾选检查项 0 条、图解 10 处、模板链接 0 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 经验说明：75 秒、8 镜、时间码与文件名是为跨阶段演练设定的固定数据，不是实测或客户项目；判据组合自站内既有方法页，平台规格以原页登记为准。

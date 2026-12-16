@@ -90,6 +90,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 reel 
 
 Failure contrast: If step 4 shrinks the note to 1 second of end-credit text, 0 viewers read the deletion. Move the 1 line to the opening, recheck all 4 change types and screen 1 pass again.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1968, 1, 1, 4, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Original, restoration copy and restoration log all exist.</li><li>The film has one clear on-screen note for restoration or alteration.</li><li>Credit includes shooter, archive, restorer and licence number.</li><li>Alteration has written approval from at least two parties, traceable to a date.</li></ul>
+<ul><li>Original, restoration copy and restoration log all exist.</li><li>The film has one clear on-screen note for restoration or alteration.</li><li>Credit includes shooter, archive, restorer and licence number.</li><li>Alteration has written approval from at least two parties, traceable to a date.</li><li>Apply the Archive Ethics: Restoration, Alteration, Credit check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -79,7 +79,9 @@ Conclusion:Weak endings usually mean no cost; make the character choose, then st
 
 ## Worked example
 
-Reproduce once with this page's object: Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice
+Case: the last 10 seconds of a 6-minute short. The character stands at the door holding a resignation letter. Remove the voice-over summary and leave only two choices, stay or leave. She leaves, puts the keys on the table, and the scene cuts to black 2 seconds after the choice. Show three versions to three first-time viewers; keep only the one where they can retell what she gave up.
+
+Recheck: 10 seconds at the end, two choices, and a 2-second stop after the choice. If the last 10 seconds contain explanatory voice-over, or more than 2 seconds of explaining the mood after the choice, recut it.
 
 ## Decision table
 
@@ -105,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Last choice</td><td>The ending contains an identifiable choice</td><td>Mark the timecode</td></tr><tr><td>Duration</td><td>No more than two seconds after the choice</td><td>Watch the last ten seconds</td></tr><tr><td>Explanation</td><td>No voice-over or card summarises the theme</td><td>Inspect the tail</td></tr><tr><td>Aftertaste</td><td>The last shot holds an unfinished action</td><td>Play it back</td></tr></tbody></table></div>
 
-<ul><li>The ending is a choice where both options cost something.</li><li>The character makes the choice; nobody solves it for them.</li><li>It ends on a concrete action, with no explanatory voice-over.</li></ul>
+<ul><li>The ending is a choice where both options cost something.</li><li>The character makes the choice; nobody solves it for them.</li><li>It ends on a concrete action, with no explanatory voice-over.</li><li>Apply the The Ending Has No Force check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Ending Has No Force exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Ending Has No Force checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.

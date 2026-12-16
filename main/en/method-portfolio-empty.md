@@ -111,6 +111,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 thirt
 
 Failure contrast: If step 2 uses a different parameter set for each film, quality swings. Standardise on 1 set, reshoot 1 of the 3 as a sample, then complete 3 teardown pages.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 1, 4, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -137,7 +140,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li></ul>
+<ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li><li>Apply the You Have No Portfolio check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Have No Portfolio exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

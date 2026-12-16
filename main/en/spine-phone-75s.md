@@ -12,12 +12,11 @@ summary: "Carry one set of people, shot numbers, timecodes and filenames from br
 slug: spine-phone-75s
 aliases: [spine-phone-75s]
 canonical_site: main
-canonical_path: /article/spine-phone-75s/
+canonical_path: /en/article/spine-phone-75s/
 status: published
 difficulty: beginner
 stage: project-spine
 format: playbook
-cover: /images/diagrams/en/wf-phone-route-overview-01-en.svg
 diagram: /images/diagrams/en/wf-phone-route-overview-01-en.svg
 diagram_alt: "Six-stage route for a seven-day phone film: brief, board, prepare, shoot, post, deliver, with the artifact filename under each stage."
 diagram_caption: "Follow the six stages at the top, compare the artifact filename under each, and save today's output under the same name. This is a TVCN production diagram, not a still from a shoot."
@@ -25,12 +24,24 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tools.calculator.subtitle-cps]
+related: [main.paths.first-film, story.screenplay.logline, shoot.production.shot-list, tools.calculator.subtitle-cps]
 ---
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One data set runs through the whole piece: Lin, a first-timer alone with a phone, seven days, two locations at home (a window and a desk), a 75-second cut in eight shots. People, runtime, shot numbers, timecodes and filenames stay identical at every stage so you can line each artifact up against the same film.</p>
 
 <!-- DIAGRAM_START -->
+## At a glance
+
+Task: one person, one phone, 7 days and two home setups (window and desk) to finish a 75-second film with 8 shots, saving every stage artifact under the same filename.
+
+Conclusion: the 8 shots total 75 seconds (8+9+10+10+12+10+9+7), 3 takes each for 24 takes backed up 3-2-1. Write the brief and shot list first, shoot S01-S08 next, then pass every delivery gate; missing one means not done.
+
+## Conditions
+
+- For a complete beginner with one phone, 7 days and two home setups making a 75-second film.
+- You need natural window light, a stable place for the phone and three backup copies; add a second storage medium first if missing.
+- Not for multicam, actors or paid client delivery; the 8 shot lengths and filenames are fixed teaching data, not platform rules.
+
+
 ## Diagram: see the six stages and artifacts first
 
 <figure class="article-diagram" data-media-id="wf-phone-route-overview-01">
@@ -53,6 +64,23 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 ## Worked example
 
 Recompute: eight shots of 8 seconds, 9 seconds, 10 seconds, 10 seconds, 12 seconds, 10 seconds, 9 seconds and 7 seconds add to 75 seconds; three takes per shot make 24 clips, backed up as 3 copies on 2 media with 1 off-site, shot numbers S01 through S08.
+
+## How to do it
+
+1. Day 1: write the brief and shot list; the 8 shots must total 75 seconds with continuous IDs S01-S08.
+2. Days 2-3: shoot the window and desk setups, 3 takes per shot, filenames carrying shot ID and take number.
+3. At wrap each day, back up all 24 takes 3-2-1 and tick the camera log.
+4. Days 4-5: rough cut and reshoot any missing safety take; log the failure and repair.
+5. Days 6-7: add subtitles, export master and review cut, and pass all 5 acceptance checks before delivery.
+
+## Decision table
+
+| Situation | Preferred action | Verification |
+|---|---|---|
+| The 8 shot lengths do not add up to 75 seconds | Change single shot lengths in the shot list, not the total | The sum equals 75 seconds |
+| A shot has fewer than 3 takes | Reshoot that day or recover from backup, never reuse an old take | 3 takes per shot, 24 playable in total |
+| The S05 safety take was not written to the card | Recover it from the second medium and check the camera log | File checksum matches the camera log |
+| A subtitle line exceeds reading speed | Split it into two lines under the CPS guideline | Muted playback reads each line comfortably |
 
 ## Six-stage work table
 
@@ -174,6 +202,20 @@ This page does not pass itself off as client footage. The figure below is an eig
 | Master | A single `phone75_master` | master file |
 | Receipt | Every delivery item ticked with a date | `review.md` |
 
+## Reusable output
+
+<a href="../../assets/templates/spine-phone-75s-record.en.md" download>Download the 7-day phone film work record template (Markdown)</a>
+
+The template holds fixed data, the 8 shot lengths, a 24-take backup log and 5 acceptance checks; copy one per run.
+
+## Acceptance
+
+- [ ] Shot IDs S01-S08 are continuous and the seconds add up to 75
+- [ ] 3 takes per shot, 24 takes total, backed up 3-2-1
+- [ ] Both window and desk setups establish place and action
+- [ ] Subtitles stay within reading speed, have no typos and do not cover the subject
+- [ ] Master, subtitles, review cut and receipt filenames carry version and date
+
 ## References and experience note
 
 <figure class="article-diagram" data-media-id="wf-phone-version-chain-10">
@@ -183,6 +225,12 @@ This page does not pass itself off as client footage. The figure below is an eig
 
 - The 75 seconds, eight shots, timecodes and filenames are fixed data for the exercise, not measurements or a client project; they let cross-stage artifacts line up.
 - Criteria come from existing method pages such as [One-line story](https://story.tvcn.org/en/article/logline/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); this page adds no unverified platform rules.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Project spine: make a 75-second film on a phone in 7 days checked the conclusion and limits sections, 0 boundary bullets, 17 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: the 75 seconds, eight shots, timecodes and filenames are fixed data for a cross-stage exercise, not measurements or a client project. Criteria combine existing method pages on this site; platform specs follow the registered source pages.

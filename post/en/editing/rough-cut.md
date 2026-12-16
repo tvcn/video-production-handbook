@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/rough-cut.webp
 diagram: /images/diagrams/en/rough-cut.svg
 diagram_alt: Rough-cut decision diagram testing each shot against the story, routing repeated shots through a keep-or-cut decision, and logging source and new timeline timecodes.
 diagram_caption: Ask whether a shot adds causality or new information before keeping, trimming, moving or deleting it; record source timecodes for every change instead of hiding a structural gap with transitions.

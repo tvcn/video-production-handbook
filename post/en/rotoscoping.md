@@ -113,6 +113,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Rotoscoping: One Frame at a Time checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Keying: Edge First, Color Second](https://post.tvcn.org/en/article/keying/) sideways.
 

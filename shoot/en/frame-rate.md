@@ -92,6 +92,9 @@ Conditions: a composite drill of a 25p project, 1 two-times slow beat (50p / 25p
 Failure contrast: if step 3 lays the 50p take onto a 25p timeline as normal speed, the two-times beat plays at real speed and drops frames. Reset the 50 / 25 = 2 interpretation and shoot 1 more take at 50p / 1/100.
 Final decision: 25p timeline, 50p / 1/100 for two-times slow motion, 0 flicker in 2 reviews and 1 two-second beat; no post retiming is allowed.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 1, 5, 2, 1, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

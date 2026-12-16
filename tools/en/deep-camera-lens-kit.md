@@ -87,6 +87,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 
 Failure contrast: if the recording stops around minute twenty at step 1, return to a thirty-minute 4K 25p run logging temperature or warnings. Log the stop time and settings, change one variable such as format or recording interval, then run the full 30 min again. Do not move on to lens testing after merely surviving minute twenty, or every later comparison rests on an unreliable body.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 6, 30, 1, 2, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,6 +128,11 @@ Failure contrast: if the recording stops around minute twenty at step 1, return 
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
+
+<figure data-media-id="deep-camera-lens-kit-checks">
+  <img src="/images/diagrams/en/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="Camera and lens kit diagram: mount coverage, focal assignment, and weight backup.">
+  <figcaption>Three camera and lens kit checks: mount and coverage, focal lengths by task, and total weight with a backup plan.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.

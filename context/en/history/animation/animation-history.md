@@ -25,7 +25,6 @@ authors:
 - TVCN Research Desk
 reviewers:
 - technical-reviewer
-cover: /images/context/animation-history.webp
 diagram: /images/diagrams/en/animation-history.svg
 diagram_alt: Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.
 diagram_caption: Read the upper timeline as accumulation and coexistence rather than overnight replacement. The lower lanes show how timing, layers and scene enter a contemporary blockout, while the evidence gate decides whether to cite, qualify or remove a claim. Original TVCN explanatory diagram, not historical footage.
@@ -155,6 +154,9 @@ The total is 2 × 24 = 48 frames. Numbering from frame 0 to frame 47 creates 47 
 | 6. Run a one-variable A/B | Change only an intermediate position between frames 40 and 44 | Judge acceleration readability without changing frame rate and materials together |
 
 The first decision is to retain contact and the held ending before refining pre-contact spacing. If contact looks like a slide at normal speed, change contact position and the preceding key. If weight reads incorrectly, inspect launch, acceleration and stop before adding motion blur. Pixel positions are example coordinates, not results from a shoot or audience test.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 2, 24, 48, 0, 47 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -94,6 +94,9 @@ Conditions: a composite drill of 1 kitchen breakup scene, 3 pages of dialogue wi
 Failure contrast: if step 4 puts 10 props on the table to carry meaning, viewers cannot tell which cup matters. Keep 1 cup, remove 9 decorations and restage the 2 actions.
 Final decision: 1 centre object, 1 active use per character, 1 visible change and 1 final position; background still comes from scene and dialogue.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,7 +117,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The prop is actively used by at least one character, and the use changes where the dialogue goes.</li><li>The prop changes once in a visible way.</li><li>The prop remains in frame at the end without being explained in dialogue.</li><li>The deleted explanatory line can be reconstructed from the action by a viewer.</li></ul>
+<ul><li>The prop is actively used by at least one character, and the use changes where the dialogue goes.</li><li>The prop changes once in a visible way.</li><li>The prop remains in frame at the end without being explained in dialogue.</li><li>The deleted explanatory line can be reconstructed from the action by a viewer.</li><li>Apply the Object Storytelling: Let a Prop Carry the Line check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

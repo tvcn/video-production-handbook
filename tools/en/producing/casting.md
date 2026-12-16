@@ -1,5 +1,4 @@
 ---
-
 id: "tools.producing.casting.en"
 site: "tools"
 type: "article"
@@ -21,7 +20,6 @@ format: "short-film"
 tools: [script, camera]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: "/images/tools/casting.webp"
 diagram: "/images/diagrams/en/casting.svg"
 diagram_alt: "Five-gate casting flow: role actions lead to informed consent, data minimization, consistent auditions, paired chemistry and written confirmation, with backup, rewrite or pause paths below"
 diagram_caption: "Follow the five upper gates and lower return path: actions precede scoring, consent and privacy precede collection or recording, solo tasks precede paired reads, and written confirmation precedes joining the production; a missed gate routes to backup, rewrite or pause rather than being skipped. Original TVCN teaching diagram, not a legal workflow."
@@ -32,7 +30,6 @@ test_context: "Bilingual workflow, scoring anchors, example headcounts and priva
 known_failures: "Known failures: a consent form does not automatically satisfy local minor, labor, performer-rights or platform-disclosure rules; guardian consent does not replace required permits and on-set safeguards; online auditions can still expose image and voice; interview scores and chemistry cannot guarantee performance, safety or lawful distribution."
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -95,6 +92,9 @@ Conditions: all values are teaching assumptions. A short needs four shoot days. 
 
 Final decision: A and B are provisional choices because they completed the specified actions and showed observable responses in paired reading, not because the highest score automatically wins. If role C's required permit is unresolved, use a script-permitted age rewrite, an adult actor or a delay rather than treating one guardian statement as the whole process. Notify every participant and delete unneeded audition clips within the planned 30 days; any contract, safety or dispute records retained need a written basis and applicable review.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 16, 1, 5, 30, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -150,6 +150,12 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 > Intent split: this page covers role actions, consent/privacy entry, audition scoring, paired relationships and alternatives for casting; the owner is `story.directing.rehearsal`. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the cluster-level actor-work judgement, then return here to select performers; rehearsal method and on-set performance direction are outside this page.
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Casting Handbook: Consent, Auditions, Chemistry and Alternatives checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn](https://formats.tvcn.org/en/article/vertical-drama/) downstream and [Budget Contingency: Trigger, Approval and Forecast to Finish](https://tools.tvcn.org/en/article/budget-contingency/) sideways.

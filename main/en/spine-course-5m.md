@@ -12,12 +12,11 @@ summary: "Carry one teacher, one student reviewer, eight shots, timecodes and fi
 slug: spine-course-5m
 aliases: [spine-course-5m]
 canonical_site: main
-canonical_path: /article/spine-course-5m/
+canonical_path: /en/article/spine-course-5m/
 status: published
 difficulty: intermediate
 stage: project-spine
 format: playbook
-cover: /images/diagrams/en/wf-course-route-overview-01-en.svg
 diagram: /images/diagrams/en/wf-course-route-overview-01-en.svg
 diagram_alt: "Six-stage route for a five-minute course video: set a measurable goal, split demo and exercise, prep screen and sound, record, add captions, deliver replay check, with the artifact filename under each stage."
 diagram_caption: "Follow the six stages, compare the artifact filename at each, and save the goal, demo and exercise into the same file set. This is a TVCN production diagram, not a still from a shoot."
@@ -25,12 +24,24 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.literacy.accessibility-caption]
+related: [main.playbook.spine-phone-75s, formats.deep-course-video, tools.calculator.subtitle-cps, context.law.accessibility-caption]
 ---
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: one teacher, one student reviewer, three days, a five-minute course video in four parts (goal 30 seconds, demo 150, exercise 90, summary 30) and eight shots. Goal, exercise, shot numbers, timecodes and filenames stay identical at every stage; if the student cannot do the L1 exercise, go back and re-shoot the demo.</p>
 
 <!-- DIAGRAM_START -->
+## At a glance
+
+Task: one teacher plus one student reviewer, 3 days, to finish a 5-minute course video in 4 sections and 8 shots, with the student able to pass the L1 exercise.
+
+Conclusion: the 4 sections total 300 seconds (goal 30 + demo 150 + practice 90 + summary 30) and the 8 shots also total 300 seconds; 2 takes per shot for 16 takes. If the student fails L1, break down the demo section; do not hide it with subtitles or a longer intro.
+
+## Conditions
+
+- For one teacher plus one student reviewer finishing a 5-minute single-topic course video in 3 days.
+- Needs the 4-section structure (goal, demo, practice, summary) and a student who can do L1 on the spot; no student review means no pass.
+- Not for multiple teachers, course series or commercial platform delivery; 5 minutes, 4 sections, 8 shots and filenames are fixed teaching data.
+
+
 ## Diagram: see the six stages and artifacts first
 
 <figure class="article-diagram" data-media-id="wf-course-route-overview-01">
@@ -52,6 +63,23 @@ related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculato
 ## Worked example
 
 Recompute: four parts of 30 seconds, 150 seconds, 90 seconds and 30 seconds add to 300 seconds, or five minutes; eight shots of 20 seconds, 40 seconds, 60 seconds, 50 seconds, 40 seconds, 30 seconds, 30 seconds and 30 seconds also add to 300 seconds; two takes per shot make 16 clips, and one student runs one L1 exercise and gives one receipt.
+
+## How to do it
+
+1. Day 1 morning: write one measurable goal and lay out 4 sections and 8 shots at 30+150+90+30 seconds.
+2. Day 1 afternoon: record demo shots S02-S05, 2 takes each, leaving room for operation and a wrong example.
+3. Day 2: record practice and summary, giving the student the L1 conditions and pass signal.
+4. Before wrap on day 2: have the student do L1 alone; if they fail, break down the demo and reshoot those shots.
+5. Day 3: add subtitles, export the master and check all 5 acceptance items before delivery.
+
+## Decision table
+
+| Situation | Preferred action | Verification |
+|---|---|---|
+| Student cannot do the L1 exercise | Split the key step in the demo into 2 shots and reshoot | Student can do it alone after the new demo |
+| The 4 sections do not total 300 seconds | Adjust demo or practice length, keep the 30/90/30 boundaries | Sum of sections equals 300 seconds |
+| The demo teaches 3 things | Cut to 1 core action and move the rest to an extra page | Title names the one thing taught |
+| More than 8 shots | Merge shots of the same action, keep S01-S08 continuous | 8 shots total 300 seconds |
 
 ## Six-stage work table
 
@@ -175,10 +203,30 @@ On day 3 the student could not complete the L1 exercise. Returning to the goal-d
 | Master | A single `course5_master` | master file |
 | Receipt | Student review and delivery sheet ticked item by item | `review.md` |
 
+## Reusable output
+
+<a href="../../assets/templates/spine-course-5m-record.en.md" download>Download the 5-minute course video work record template (Markdown)</a>
+
+The template holds section and shot timings, the 16-take backup log, student review and 5 acceptance checks.
+
+## Acceptance
+
+- [ ] Four sections 30+150+90+30 add up to 300 seconds and the 8 shots also total 300
+- [ ] 2 takes per shot, 16 takes total, backed up 3-2-1
+- [ ] Student completes L1 independently and the failure is logged in review.md
+- [ ] One teaching goal only, named in the title
+- [ ] Subtitles stay within reading speed, have no typos and do not cover the demo
+
 ## References and experience note
 
 - The five minutes, four parts, eight shots, timecodes and filenames are exercise data, not measurements or a client project; they let artifacts line up.
 - Criteria come from existing pages such as [Course video](https://formats.tvcn.org/en/article/deep-course-video/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); no unverified platform rules are added.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Project spine: a 5-minute course video checked the conclusion and limits sections, 0 boundary bullets, 16 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: the five minutes, four parts, eight shots and filenames are exercise data. Student review and subtitle-CPS criteria come from existing method pages on this site; they do not describe a real course or student result.

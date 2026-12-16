@@ -84,6 +84,9 @@ Failure contrast: if you expect 32-bit float to rescue a line swallowed by wind 
 
 Final decision: use float as level headroom and keep 3 things, mic distance, wind protection and monitoring; missing 1 means no reliable recording.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 3, 32, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -134,6 +137,12 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 > Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Field Recorder: 32-Bit Is Not Magic checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.

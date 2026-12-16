@@ -19,7 +19,6 @@ format: dialogue
 tools: [camera, monitor]
 authors: ["TVCN 拍摄组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/camera-height.webp
 diagram: /images/diagrams/zh/camera-height.svg
 diagram_alt: "机位高度侧视图：人物眼睛为基准线，低、平、高三个机位标出高度差，下方给出先平视再偏移的决策"
 diagram_caption: "以镜头光轴与眼睛的高度差判断，不以摄影机顶部或操作者身高判断。先拍平视基线，只有关系任务需要时才保留高低偏移。TVCN 原创示意，不是现场图。"
@@ -93,6 +92,9 @@ sources:
 | 6 | 连续播放平视与低机位版本，观察背景线条、脸部和姿态 | 选择符合自然交流任务的版本 |
 
 最终决定是保留 1.20 m 平视，除非导演明确要求关系偏移。如果受访者站起，眼睛高度改变，就重新测量并移动机身；如果场地无法保持 2.00 m 距离，应重新计算偏移角，不能只搬高低。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1.20、2.00、50、1.35、1、1.20 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

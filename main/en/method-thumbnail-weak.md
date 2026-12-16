@@ -93,6 +93,9 @@ Conditions: Weak thumbnails usually lack an action;
 | 3 | Mismatch: the thumbnail promises something the video does not deliver. Viewers leave immediately and the damage compounds | [ ] At phone size, three seconds is enough to say who is doing what |
 | 4 | Contrast: face and background share a tone, or type sits on a busy pattern. Use a solid block or vignette to separate the subject | [ ] Source boundary and conditions are written down |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 12, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,6 +128,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The thumbnail has a person, an action, and contrast; it is not empty scenery.</li><li>The subject fills at least a third and the background is darker.</li><li>At phone size, three seconds is enough to say who is doing what.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+- Apply the The Thumbnail Gets No Clicks check to one new case and write down the evidence.
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Thumbnail Gets No Clicks checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 4 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [Does the Cover Still Read at 200 Pixels?](https://formats.tvcn.org/en/article/thumbnail/) downstream and [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) sideways.

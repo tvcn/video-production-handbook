@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-continuity-break.en"
 site: "main"
 type: "template"
@@ -25,7 +24,7 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [main.method.method-axis-jump, main.method.method-sound-bridge, main.method.method-one-location]
+related: [main.method.method-axis-jump, post.editing.sound-bridge, main.method.method-one-location]
 source_kind: "experience"
 test_context: "This page uses an original fictional teaching setup. People, shot numbers, timecodes, movement ranges, prop states and repair outcomes are worked assumptions, with no real project, client footage or audience test."
 known_failures: "Photographs record visible states, not movement or sound; proxy workflows and editing software may display different timecodes. A missing reference or an intentional story-time jump can make mechanical matching wrong."
@@ -64,7 +63,7 @@ Use this for sequential dialogue and simple action by a one-person or two-to-thr
 1. **Define shared time.** State the story interval between the outgoing and incoming shots, such as "0.5 seconds; the character does not stand." If the interval is unclear, ask the director before comparing photographs.
 2. **Choose an end-frame reference.** Play the outgoing shot, freeze its final frame and record shot number, timecode, prop hand, costume and eyeline target. Photograph the restored state from a comparable angle.
 3. **Split the check into five columns.** Record limb start and end under action; position, orientation and remaining amount under props; collar, cuffs and buttons under wardrobe; gaze direction and target under eyeline; off-screen events and room tone under sound. Each cell needs an observable fact.
-4. **Mark the first divergence.** Start at the incoming shot’s first frame and mark each cell "same," "changed" or "not visible." Not visible is not the same as correct; use "unknown" when there is no evidence.
+4. **Mark the first divergence.** Start at the incoming shot's first frame and mark each cell "same," "changed" or "not visible." Not visible is not the same as correct; use "unknown" when there is no evidence.
 5. **Test whether the change has a reason.** A hand movement completed inside the cut, a deliberate new target or an off-screen event may justify a change. Write the reason before deciding whether to undo it.
 6. **Reshoot the smallest unit.** Restore a shot or action fragment rather than the whole scene. Place the performer from the reference photo and monitor the sound carried over from the previous shot.
 7. **Handle what cannot be restored.** Cover the conflict with a matching hand insert, prop detail or reaction shot. If off-screen sound breaks, check the cut point first; do not hide the problem by adding music.
@@ -133,10 +132,16 @@ Download the [five-column continuity record (Markdown)](../../../assets/template
 - A deliberate time jump, costume change or dream sequence may break realistic continuity, but the narrative intent must support it.
 - Final acceptance uses the actual cut, target display and headphones. Stunts and high-risk actions require the appropriate safety and action leads.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Continuity Broke checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Cleanup: Remove the Mistake, Keep the Information](https://post.tvcn.org/en/article/cleanup/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
 
 ## Experience note
 
-This page uses an original fictional teaching example to explain a continuity-checking order. It contains no real project review, audience test, external experiment or source ID. The original page’s project-count claim is not used as evidence here; people, values and outcomes are teaching assumptions. The method does not cover synchronised multi-camera work, fight choreography, stunts or high-risk sets.
+This page uses an original fictional teaching example to explain a continuity-checking order. It contains no real project review, audience test, external experiment or source ID. The original page's project-count claim is not used as evidence here; people, values and outcomes are teaching assumptions. The method does not cover synchronised multi-camera work, fight choreography, stunts or high-risk sets.
 <!-- SOURCES_END -->

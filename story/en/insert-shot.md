@@ -77,6 +77,11 @@ Conditions: An insert can replace a line: a shaking hand
 | 2 | Cut one in one to two seconds before the key line | It runs one to two seconds and cuts before the key line |
 | 3 | Do not add explanation; let the detail speak | Remove it and information goes missing, proving it replaced a line |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 30 second scene with 3 inserts needs 4 shots total; each insert runs 2 seconds and costs 15 minutes to light.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

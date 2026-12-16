@@ -21,7 +21,6 @@ depth: deep
 tools: [script]
 authors: ["TVCN 故事组"]
 reviewers: [technical-reviewer]
-cover: /images/story/dialogue-table.webp
 diagram: /images/diagrams/zh/dialogue.svg
 diagram_alt: "对白决策图：双方欲望通过第三件事交锋，听者反应引出转折，最后以代价判断台词是否成立。"
 diagram_caption: "从左看双方想要什么，再看台词表面在谈什么、听者因哪一句改变动作；没有反应或代价的句子应重写。图中为 TVCN 原创流程示意，不是实拍。"

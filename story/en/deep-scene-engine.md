@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 3 scenes each
 
 Failure contrast: if the plot still runs after deleting a scene in step 3, that scene did not change a condition; add 1 condition line and re-run 1 deletion test. Backstory cannot replace a present stake: viewers need what the character wants now.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 1, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

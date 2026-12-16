@@ -91,6 +91,11 @@ Conditions: Layout locks camera
 | 3 | Mark foot contact with the ground; floating feet are the most common layout failure | Animation does not change the camera and the final shot matches layout |
 | 4 | Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other | Camera, character scale, and asset version are locked and versioned. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 1920 by 1080 frame with 40 pixels margin leaves 1840 by 1000 pixels; 3 layers move at 24 fps.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

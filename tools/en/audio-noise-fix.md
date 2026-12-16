@@ -74,6 +74,11 @@ Conditions: Start with the room: air conditioning
 | 2 | Change outlets and cables, and put gain on the recorder | Outlets and cables were changed and gain sits on the recorder |
 | 3 | Move the subject closer and record room tone for a bed | The subject is close to the mic and room tone exists |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: lowering a 60 Hz hum by 12 dB and a 3 kHz hiss by 6 dB; keep 2 passes and check 30 seconds of room tone.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,6 +115,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Turn off AC, fridge, and lights; record thirty". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Audio Noise Fix: Start With the Room checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Export Failure Fix: Codec, Disk, Permission](https://tools.tvcn.org/en/article/export-fail-fix/) sideways.

@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 3 section tim
 
 Failure contrast: if the chorus only raises volume in step 3, return to a repeatable gesture and perform it once in each of 2 spaces on the beat. Do not illustrate lyrics line by line; muted verse then loses its space.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

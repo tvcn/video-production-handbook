@@ -93,6 +93,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 3 sections ea
 
 Failure contrast: if the closing question has no evidence in the first minute at step 6, add 1 planted detail in 35-60 and rewind to second 40 once. Do not add a character for every plot hole; past 3 setup items viewers lose track of who is who.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 2, 3, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

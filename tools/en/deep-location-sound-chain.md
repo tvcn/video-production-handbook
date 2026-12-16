@@ -91,6 +91,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. One repeated li
 
 Failure contrast: if wind still covers the words with protection fitted at step 4, return to a wind test proving float cannot rescue wind-eaten dialogue. Change either mic angle or the lav, one variable only, and record the same line again. Do not pass the take just because the 32-bit file did not clip.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 12, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

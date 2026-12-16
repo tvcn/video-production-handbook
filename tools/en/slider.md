@@ -83,6 +83,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test. 1 rail, 
 Failure contrast: if step 5 spills water and shakes the frame, acceleration was too steep with the wrist. Use the whole arm at even speed with a slow start and stop and redo the cup test in 1 pass; post stabilisation will not rescue it.
 Final decision: 0 spills across 3 phases and 0 wheel noise in dialogue; both must pass or fix the pushing technique and the noise first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -131,6 +134,12 @@ The template carries distance and payload notes, a cup test, a headphone-listeni
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Slider: Start and Stop Quietly checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.

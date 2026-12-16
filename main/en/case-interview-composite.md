@@ -156,6 +156,12 @@ Download and duplicate the [interview question-chain, privacy and edit-permissio
 - A pre-release withdrawal stops further use in this project, but copies already saved or reposted by third parties may be impossible to remove completely.
 - Final acceptance uses actual files, permission versions, privacy logs, response records and target playback. This page has no real client data, client quotations, audience feedback or success rate.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Interview case: question chain, privacy and two cameras checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) sideways.
 

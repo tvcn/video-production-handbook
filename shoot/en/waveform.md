@@ -91,6 +91,9 @@ Conditions: a composite drill of a face at 55-65 IRE, sky or window below 95 IRE
 Failure contrast: if step 5 leaves the trace on the ceiling and plans to fix it later, 0 highlight detail can be recovered. Cut 1 stop or add ND, then review twice for 0 clips before shooting.
 Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0 clips in 2 reviews; backlit silhouettes are judged by playback.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 55, 65, 95, 95, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

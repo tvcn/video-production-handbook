@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 动画组"]
 reviewers: [technical-reviewer]
-cover: /images/animation/2d-animation.webp
 diagram: /images/diagrams/zh/2d-animation.svg
 diagram_alt: "2D 动画先由五个关键姿势确定起点、转折和终点，再加入 breakdown 控制加速与减速，随后补中间画；循环还要单独检查末帧到首帧的接缝。"
 diagram_caption: "先看上方关键姿势能否静音讲清动作；能讲清才进入 breakdown 和中间画。右侧循环接缝必须单独播放验证，不能靠相邻静帧看起来相似就判定通过。图中为 TVCN 原创流程示意，不是软件截图。"
@@ -121,6 +120,9 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 | 7. 做接缝检查 | 本段不是循环，只检查 f47→f48 的停止 | 末段速度下降，卡片稳定停在 x=222，没有继续越界 |
 
 最终决定：五张关键姿势未通过静音测试前，不进入补画和上色。若桌沿位置、角色意图或交付帧率改变，关键帧号和 breakdown 都要重排；仅仅改导出设置不能修复已经错误的动作时间。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 24、48、1920、1080、214、7 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

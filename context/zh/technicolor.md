@@ -92,6 +92,9 @@ source_kind: sourced
 | 2 | 选红色衣服和肤色两个区域对比 | [ ] 红色衣服和肤色被分别取样对比 |
 | 3 | 判断颜色是被当成奇观，还是被当成真实 | [ ] 能判断该片把颜色当奇观还是当真实，并举一个镜头 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -127,6 +130,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [二级校正：只改一块颜色](https://post.tvcn.org/article/secondary-correction/)，横向读 [流媒体：观看从频道变成列表](https://context.tvcn.org/article/streaming/)。
+
+- [ ] 能用「特艺彩色：颜色变成卖点」的判断处理一个新案例，并写下依据。
+- [ ] 在「特艺彩色：颜色变成卖点」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

@@ -87,6 +87,9 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 | 2 | Inspect Star Wars optical printer traces, such as matte lines | [ ] One optical-printer artifact in Star Wars is identified |
 | 3 | Log one problem each era could not solve and the next one did | [ ] Each era names a problem unsolved then and solved later |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -122,6 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
+
+- Apply the VFX History: From Glass Paintings to CG check to one new case and write down the evidence.
 
 ## References and further reading
 

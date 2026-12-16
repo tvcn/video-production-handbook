@@ -91,6 +91,9 @@ Conditions: a composite drill of a 5-lesson photography course at 12 minutes eac
 Failure contrast: if step 1 says "understand exposure," the learner still cannot name the button after watching. Rewrite it as the 1 action of opening the waveform and adjusting 1 stop, then verify with 3 rows; do not prove teaching with slide counts.
 Final decision: a doable goal, in-video practice and judgeable acceptance in 3 checks; if any fails, stop and redo that item instead of lecturing all 5 lessons and assigning homework.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 12, 1, 1, 10, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -111,7 +114,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li></ul>
+<ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li><li>Apply the Course Video: Make Them Learn, Not Just Finish check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

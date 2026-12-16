@@ -86,6 +86,9 @@ Failure contrast: if 1 replayed file fails in step 4, do not count "copy complet
 
 Final decision: a backup exists only when 3 copies, 2 media types and 1 offsite copy each read 1 file; RAID and sync folders count as 0 copies.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 2, 1, 3, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

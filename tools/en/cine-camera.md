@@ -86,6 +86,9 @@ Failure contrast: if the mount is too hot to grip after 5 minutes, drop 1 format
 
 Final decision: pass 3 checks in 2 tests and the camera enters the rental shortlist; an overheating mount or unacceptable wobble means change the model or use a mirrorless with an external recorder.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 5, 6, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

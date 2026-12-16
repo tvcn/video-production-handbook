@@ -101,7 +101,7 @@ Final decision: switch on only when power, heat, fall and load each keep a margi
 
 ## Check
 
-<ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li></ul>
+<ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li><li>Apply the Lighting Safety: Power, Heat, Falls, Load check to one new case and write down the evidence.</li></ul>
 
 ## Reusable output
 
@@ -120,6 +120,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p>A stand by the door, arm over the walkway, no sandbag. Three people pass, the stand wobbles three times, nobody steadies it because everyone is busy. The fourth time it falls, hits the monitor, injures nobody, and stops the shoot for two hours.</p><p>The problem is not the fourth time; it is the first three. Make a rule that anyone can stop: if you see a wobbling stand, a cable across the path or a hot strip, call stop without the director's approval. Safety is not one person's job; it is a system that can be stopped.</p>
 ### Reusable model
 <p><strong>Power → heat → fall → load.</strong> Power decides whether it can go on; heat decides how long; fall decides who it hits; load decides whether it holds. Do them in order: power first, then hang. Do not hang first and look for power after.</p><p>Walk the set for sixty seconds before call: strips, cables, stands, sandbags, people under arms. If any item is uncertain, stop; do not "finish the shot first". Safety is not the opposite of efficiency; it is the precondition.</p>
+<figure data-media-id="deep-lighting-safety-checks">
+  <img src="/images/diagrams/en/deep-lighting-safety-checks.svg" width="1280" height="720" alt="Lighting power safety diagram: load margin, grounding protection, and heat and cable checks.">
+  <figcaption>Three lighting power safety checks: load margin, grounding and RCD protection, and heat clearance with cable condition.</figcaption>
+</figure>
+
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.

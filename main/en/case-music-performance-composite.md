@@ -103,6 +103,9 @@ All conditions are teaching assumptions: 25 fps, three cameras at 100 Mb/s each,
 
 The final decision is to keep the full wide as the sound and narrative spine, using close-ups only for information. If clearance permits internal screening only, the master cannot be published. If B's measured offset changes from two to five frames on retest, repeat the sync test instead of reusing the old record.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 25, 100, 48, 24, 192, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

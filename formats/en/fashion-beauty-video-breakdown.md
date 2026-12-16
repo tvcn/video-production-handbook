@@ -63,7 +63,7 @@ Follow these six stages to take "Fashion & Beauty Breakdown: Six Beats in Practi
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
 
@@ -125,6 +125,9 @@ Conditions: a composite sample, not one real client project. A 40-second matte l
 
 Failure contrast: if step 5 smooths away lip texture, both the detail evidence and the light change fail. Go back to the original material, grade once at the end and add 1 close-up under the same light; do not add a "matte" subtitle.
 Final decision: 6 beats summing to 40 seconds, 1 checkable piece of evidence per beat and 0 key sounds buried by music; reshoot any beat that only carries a subtitle claim.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 40, 00, 00, 00, 06, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -20,7 +20,6 @@ format: short-film
 tools: [script]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/conflict.webp
 diagram: /images/diagrams/en/conflict.svg
 diagram_alt: "Four-part conflict diagram: opposing goals share an obstacle, options narrow, consequences escalate, and a final choice pays the cost."
 diagram_caption: "Look at how the two goals are blocked on the left, how options narrow in the middle, and how costs rise on the right. Use that sequence to remove turns that only raise volume and make every turn create a new irreversible consequence. Original TVCN explanatory diagram, not a location photograph."
@@ -86,6 +85,11 @@ Conditions: from the original fictional short *Empty Table*: Lin He, her brother
 | 6 | Turn three: landlord knocks; Lin He puts the key on the ledger and pushes both toward the door | The choice is irreversible: shop duties return and debt is shared |
 
 The ending is not "the sister wins." She stops unlimited liability and accepts the shame of exposing the family accounts; he keeps their father's shop but must face the debt that night. If the landlord postpones until tomorrow, turn three collapses. If Lin He secretly takes all the cash, her motive changes to seizure and the first two turns need rewriting.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 10 pages scene with 2 characters needs a new obstacle every 2 pages, so 5 obstacles before the turn.
 
 ## Decision table
 

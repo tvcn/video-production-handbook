@@ -87,6 +87,9 @@ Conditions: this teaching setup is a 90-second product film with three scenes, n
 
 The decision is to derive the website version only after the master passes, rather than changing platform parameters inside the master. If the target becomes 60 seconds, reopen the structure gate and recheck sound and graphics. If dialogue cannot be repaired, record a pickup or rewrite the subtitles instead of masking it with music. If the platform requires 29.97 fps, confirm the conversion and inspect motion and lip sync.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 108, 5, 1, 2, 112 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

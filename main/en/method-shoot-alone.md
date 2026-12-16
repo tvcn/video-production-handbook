@@ -99,6 +99,9 @@ This is a **substitution calculation, not a measured sample or client case**. Co
 
 The final decision is a locked camera with preset focus, not an unattended second camera. If rehearsal shows a long reach for the cup, a need to press record during the action or a focus plane that cannot cover the route, shorten the route, change the position or add an operator. The 500-frame result is arithmetic, not a device-performance measurement or an autofocus guarantee.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 2, 1, 0, 4, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

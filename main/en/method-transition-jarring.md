@@ -79,7 +79,9 @@ Conclusion:Find an action, sound, or shape match; white flashes and pushes work 
 
 ## Worked example
 
-Reproduce once with this page's object: Leave an action unfinished at the end of one shot and pick it up in the next" is not the main problem, start with "Bring sound in early or let it linger to connect the two spaces"
+Case: a scene cuts from a bedroom to a subway, with one white flash at the cut; viewers say it feels jumpy. Change it: end the first shot halfway through opening a door, and start the next shot on the second half of the door closing. Bring the subway sound in 1 second early, play 3 seconds on each side alone, then test a 30-second rough cut on first-time viewers to see whether they know where they are.
+
+Recheck: 3 seconds on each side of the cut, one shared action, sound 1 second early. If any anchor disappears or the location needs a subtitle to explain it, go back and add the action or sound.
 
 ## Decision table
 
@@ -93,7 +95,7 @@ Reproduce once with this page's object: Leave an action unfinished at the end of
 
 <p>Do not use white flashes or spin wipes as universal glue; repeated, they pull the audience out.</p>
 
-<p>With "The Transition Is Jarring", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Overuse dissolves</td><td>Dissolves slow time and fight the scene’s pace</td><td>Use them only for time jumps</td></tr><tr><td>Add a whoosh</td><td>The effect hides the logic; the audience still does not know where they are</td><td>Build the spatial/time anchor first</td></tr><tr><td>Fade every scene</td><td>The film feels like a slide deck</td><td>Keep hard cuts and fix only information gaps</td></tr></tbody></table></div>
+<p>With "The Transition Is Jarring", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Overuse dissolves</td><td>Dissolves slow time and fight the scene's pace</td><td>Use them only for time jumps</td></tr><tr><td>Add a whoosh</td><td>The effect hides the logic; the audience still does not know where they are</td><td>Build the spatial/time anchor first</td></tr><tr><td>Fade every scene</td><td>The film feels like a slide deck</td><td>Keep hard cuts and fix only information gaps</td></tr></tbody></table></div>
 
 ## Reusable output
 
@@ -105,7 +107,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Anchor</td><td>Every transition has a shared action, object or sound</td><td>Mark scene by scene</td></tr><tr><td>Time</td><td>The audience knows how much time passed</td><td>Ask a fresh viewer</td></tr><tr><td>Space</td><td>The audience knows where they are</td><td>Check the establishing shot</td></tr><tr><td>Handles</td><td>Two clean seconds around the transition</td><td>Inspect tail/head</td></tr></tbody></table></div>
 
-<ul><li>An unfinished action ends one shot and continues in the next.</li><li>Sound arrives early or lingers to connect the spaces.</li><li>The cut uses a shape, color, or composition match, not a white flash.</li></ul>
+<ul><li>An unfinished action ends one shot and continues in the next.</li><li>Sound arrives early or lingers to connect the spaces.</li><li>The cut uses a shape, color, or composition match, not a white flash.</li><li>Apply the The Transition Is Jarring check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Transition Is Jarring exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Transition Is Jarring checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.

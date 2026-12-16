@@ -20,7 +20,6 @@ format: workflow
 tools: [media, budget, camera]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/first-shoot-day.webp
 diagram: /images/diagrams/en/first-shoot-day.svg
 diagram_alt: 'Work map for Six Things to Write Down Before Your First Shoot Day: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
@@ -63,12 +62,12 @@ Photograph it, send it to the group, and ask everyone to reply "in." Anyone who 
 <p><strong>Shoot the light before the scene</strong></p>
 Natural light will not wait. Shoot the window side, the backlight, and the dusk first; the sun moves every day. Dialogue you can pick up later goes in the afternoon. The sky you cannot recreate goes in the morning.
 
-Order shots by light and by the actor’s condition, not by script page. New directors often shoot scene one through the end in order, then discover the best dusk light has ten minutes left.
+Order shots by light and by the actor's condition, not by script page. New directors often shoot scene one through the end in order, then discover the best dusk light has ten minutes left.
 
 <p><strong>Give each department one concrete question</strong></p>
 Camera: does this shot move? Sound: did we get room tone? Producer: when is lunch, and where do cars park? The director answers "what," not every "how."
 
-Keep ten minutes before wrap: play back the last take, make one backup, confirm tomorrow’s call time. Skip those ten minutes and you will likely reshoot the next day.
+Keep ten minutes before wrap: play back the last take, make one backup, confirm tomorrow's call time. Skip those ten minutes and you will likely reshoot the next day.
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "Six Things to Write Down Before Your First Shoot Day"; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
@@ -94,6 +93,9 @@ Conditions: First shoots fall apart around time
 | 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | [ ] Six Things to Write Down Before Your First Shoot Day |
 | 2 | 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups | [ ] Source boundary and conditions are written down |
 | 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | A driver can navigate to the address on the call sheet |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 2, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

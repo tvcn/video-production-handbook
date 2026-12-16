@@ -102,6 +102,9 @@ All conditions are teaching assumptions: 25 fps, 1/50-second shutter, 100 Mb/s a
 
 Budget: equipment ¥1,200; location ¥600; sound ¥800; media ¥300; post 10 hours × ¥180 = ¥1,800; reserve ¥300; total ¥5,000. The final choice is the passed C retake. If C exceeds duration or path tolerance, discard the whole take and repeat it rather than faking a controlled result by speeding up the edit. If window light cannot be stabilised, make light a new controlled variable and redesign every repetition instead of replacing C alone.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 240, 25, 1, 50, 100, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

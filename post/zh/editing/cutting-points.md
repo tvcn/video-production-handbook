@@ -19,7 +19,6 @@ format: workflow
 tools: [edit]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/cutting-points.webp
 diagram: /images/diagrams/zh/cutting-points.svg
 diagram_alt: "剪辑点决策流程：先确认新镜头的信息，再依次尝试动作、视线和声音依据，最后播放切口前后并记录结论。"
 diagram_caption: "先看新镜头是否带来信息，再从动作、视线、声音寻找交接依据；三类依据都不成立时保留原切口并复盘素材。"
@@ -139,6 +138,12 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 - 12 秒、24 fps、8 帧声音桥和前后各 2 秒都是本例教学设定，不是所有语速、动作或平台的统一标准。
 - “动作中点更稳”“画右看画左”等说法只作为候选判断；若损失信息或破坏空间，应放弃。
 - 示例为虚构时间线演算，未进行观众理解率、设备或软件实测；最终按参考画面、声音和目标交付版本验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《剪辑点：信息、动作、视线与声音的交接》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [声音先走：J-cut 与 L-cut](https://post.tvcn.org/article/sound-bridge/)。

@@ -103,6 +103,9 @@ All values are teaching settings: 4K25 at 100 Mb/s, six shooting hours a day, 48
 
 The final plan uses three dressing stages, one fixed key and one moving accent lamp. Days 1-4 complete three episodes each. If one master runs long, remove repeated reactions before proof or handoff. If removing proof makes the relationship change unintelligible, shorten another reaction; do not rewrite the facts.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 100, 48, 24, 120, 60 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Field situation | Preferred action | Alternative action | Verification |
@@ -146,8 +149,8 @@ Download and duplicate the [vertical-series episode structure, character-continu
 |---|---|---|
 | Relationship | A holds the key and controls the decision | A still holds it; B cannot take it without action |
 | Information | Both have seen the receipt | Neither may credibly pretend otherwise |
-| Body | A has a wet right shoulder; B’s coat is dry | Wet area and dry state remain |
-| Object | Key in A’s right hand; receipt on the table’s right side | Same object, hand and position |
+| Body | A has a wet right shoulder; B's coat is dry | Wet area and dry state remain |
+| Object | Key in A's right hand; receipt on the table's right side | Same object, hand and position |
 
 ## Boundaries
 
@@ -155,6 +158,12 @@ Download and duplicate the [vertical-series episode structure, character-continu
 - The six-block structure creates episode checkpoints; it does not guarantee season retention or character growth. No audience testing is reported here.
 - Batching saves time and multiplies errors. Every state conflict returns to the master and adjacent episodes; it cannot be hidden inside the summary alone.
 - Final acceptance is based on actual masters, summaries, character-state records and the current preview of the target account. This page contains no client data, client quotations or performance statistics.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Vertical series case: twelve episodes in one room checked the conclusion and limits sections, 4 boundary bullets, 43 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) sideways.

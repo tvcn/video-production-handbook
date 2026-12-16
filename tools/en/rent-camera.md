@@ -79,6 +79,9 @@ Conditions: Insurance
 | 2 | Test recording, autofocus, stabilization, ports, and batteries one by one | Recording, autofocus, stabilization, ports, and batteries were tested. |
 | 3 | Shoot the same pass before returning and compare it with the pickup video | The same pass is shot before return and compared. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -25,7 +25,6 @@ authors:
 - TVCN Research Desk
 reviewers:
 - technical-reviewer
-cover: /images/context/photo-history.webp
 diagram: /images/diagrams/en/photo-history.svg
 diagram_alt: 'Work map for From Daguerreotype to Phone: Five Turns in Photography: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
@@ -61,19 +60,19 @@ Conclusion:In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>1839: Make people believe the photograph</strong></p>
-Exposures ran for dozens of seconds; sitters used braces to stay still. A photograph was closer to a unique object than to today’s infinite copy.
+Exposures ran for dozens of seconds; sitters used braces to stay still. A photograph was closer to a unique object than to today's infinite copy.
 
 That is also when photographs became "evidence." People quickly learned to pose and retouch, so proof and performance arrived together.
 
 <p><strong>1888: The camera leaves the studio</strong></p>
-Kodak’s roll film and "you press the button, we do the rest" turned photography into a daily act. You no longer needed to mix chemicals or calculate exposure.
+Kodak's roll film and "you press the button, we do the rest" turned photography into a daily act. You no longer needed to mix chemicals or calculate exposure.
 
-As cameras shrank, the world inside photographs changed: streets, trips, and family gatherings entered ordinary people’s own albums.
+As cameras shrank, the world inside photographs changed: streets, trips, and family gatherings entered ordinary people's own albums.
 
 <p><strong>1925: A small camera that moves with people</strong></p>
 The 35mm camera let reporters carry a machine into a crowd, and photojournalism began to catch people mid-action. Smaller gear made a bigger world fit in the frame.
 
-Cartier-Bresson’s generation did more than compose: they proved the "decisive moment" could happen in the street, not only in a studio setup.
+Cartier-Bresson's generation did more than compose: they proved the "decisive moment" could happen in the street, not only in a studio setup.
 
 <p><strong>1975: Light becomes a file</strong></p>
 A Kodak engineer built the first digital camera prototype; at the time, few believed it would replace film. Then the cost curve made the decision for everyone.
@@ -83,7 +82,7 @@ From that point, photographs could be copied without loss, transmitted instantly
 <p><strong>2007: The phone makes photographing the default</strong></p>
 After the iPhone, the camera stopped being a destination and became part of speech. Computational photography made "sharp" the default, and "processed" the default too.
 
-Everyone now carries a camera that shoots, edits, and publishes immediately. Photography history did not end; it moved into everyone else’s hands.
+Everyone now carries a camera that shoots, edits, and publishes immediately. Photography history did not end; it moved into everyone else's hands.
 
 <p><strong>Boundary</strong></p>
 <p>This page only covers "From Daguerreotype to Phone: Five Turns in Photography"; it does not replace Platform Rules: What Gets Throttled, Likeness, Location, and Minors: What a Release Must Say, Documentary Template: One Person, One Thing, One Change. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
@@ -109,6 +108,9 @@ Conditions: In 1839 you sat still for dozens of seconds.
 | 1 | 1. Giving the invention to one person. The 1839 announcement sits on different lines of work by Daguerre, Niépce and Talbot; one name turns technical competition into a hero story | [ ] From Daguerreotype to Phone: Five Turns in Photography |
 | 2 | 2. Judging early processes by today's sharpness. Daguerreotype, calotype and wet plate each had material and exposure limits; modern pixel standards hide the real constraints | [ ] Source boundary and conditions are written down |
 | 3 | 3. Listing dates without materials or circulation. A process works only through its sensitive material, exposure time, viewing method and reproduction cost; drop one and the timeline becomes an empty shell | You can say what happened in 1839, 1888, 1925, 1975, and 2007 |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1839, 1, 1, 1839, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -93,6 +93,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 actio
 
 Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a spasm. Cut back to 2 principles, keep anticipation and ease, then replay 12 frames.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 12, 5, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -92,6 +92,9 @@ Conditions: A six-minute wedding film with two cameras
 | 3 | Schedule: one shoot day plus four post days | Is the officiant mic'd? |
 | 4 | Budget range: RMB 8,000–20,000 | Did a big light flatten the room? |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 8, 000 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -113,6 +116,12 @@ Conditions: A six-minute wedding film with two cameras
 <a href="../../assets/templates/case-wedding-record.en.md" download>Download the case wedding work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Wedding Case: Vows Cannot Be Reshot checked the conclusion and limits sections, 0 boundary bullets, 11 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) downstream and [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) sideways.

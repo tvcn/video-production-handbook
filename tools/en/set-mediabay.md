@@ -73,6 +73,11 @@ Conditions: Offload
 | 2 | Verify checksum after copying | Every card copy gets a checksum verification. |
 | 3 | Name by scene and shot | Media is named by scene and shot and needs no later sorting |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 10 TB project drive at 500 MB per second copies 1 TB in about 33 minutes; verify 3 files by checksum before wiping cards.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -90,6 +90,9 @@ Conditions: Blurring is not politeness;
 | 2 | Cover reflections and water mirroring, not just the subject | [ ] Reflections and mirrored surfaces are covered too |
 | 3 | Play back after treatment to confirm nothing readable remains | [ ] Playback reveals no readable sensitive information |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,6 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) sideways.
+
+- Apply the Privacy and Blurring: When It Is Required check to one new case and write down the evidence.
 
 ## References and further reading
 

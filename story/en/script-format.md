@@ -91,6 +91,9 @@ Conditions: a composite drill of 3 scenes with 3 header fields each, action bloc
 Failure contrast: if step 3 leaves hesitation in dialogue, the actor has 0 filmable actions. Replace it with picking up the keys and putting them back, then read once more for 0 interior states.
 Final decision: 3 complete scene headers, action blocks under 4 lines, 3 markable sound cues and 0 missing items in 3 department reads.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 4, 3, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

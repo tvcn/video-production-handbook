@@ -1,5 +1,4 @@
 ---
-
 id: "tools.producing.budget-contingency.en"
 site: "tools"
 type: "article"
@@ -21,7 +20,6 @@ format: "workflow"
 tools: [budget, output]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: "/images/tools/budget-contingency.webp"
 diagram: "/images/diagrams/en/budget-contingency.svg"
 diagram_alt: "Contingency loop: risks enter an existing allowance or reserve, triggers pass tiered approval, actual spending reduces the balance, and daily forecast to finish returns to the budget gate"
 diagram_caption: "Follow the risk entry, approval gate and forecast-to-finish positions: covered risks use their original line first, only uncovered uncertain spending enters contingency, approved actual amounts reduce the balance, and EAC returns to the budget gate daily. Original TVCN teaching diagram, not real accounts."
@@ -30,9 +28,8 @@ review_due: '2027-05-28'
 source_kind: "experience"
 test_context: "Arithmetic and de-duplication reviewed on 2026-11-28 for a 90000 baseline, 9000 contingency, 4200 location invoice and 88500 forecast to finish. Every amount, 10%, approval limit and two-hour rain trigger is a teaching assumption; no market quote, real contract, tax position or project account was checked."
 known_failures: "Known failures: 10% cannot guarantee coverage; probability and impact are planning assumptions, not predictions; refundable deposits are not costs and commitments must not duplicate invoices; safety stops cannot wait for signatures but require retrospective approval; this page does not replace accounting, insurance or legal review."
-related: [tools.producing.budget-map, tools.producing.budget-quote, tools.producing.cashflow]
+related: [tools.producing.budget-map, tools.guide.budget-quote]
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -46,7 +43,7 @@ related: [tools.producing.budget-map, tools.producing.budget-quote, tools.produc
 
 Contingency is not "another 10% on the total"; it is **authorized capacity outside the approved baseline for identified uncertain risks**. Ask whether weather, location, people or equipment already have a dedicated line. Use that line first and evaluate contingency only for the uncovered portion. No trigger, evidence or approver means no draw.
 
-At daily wrap, update actual cost, committed amounts due, remaining-work estimate ETC and forecast contingency draw R, then calculate **EAC=actual＋ETC＋R**. In the teaching case, total authorization is 99000 and EAC is 88500, leaving 10500 total headroom; unspent contingency cannot be consumed early. Trigger, approval, balance and forecast-to-finish form the loop that determines whether to add budget, change scope or reduce risk.
+At daily wrap, update actual cost, committed amounts due, remaining-work estimate ETC and forecast contingency draw R, then calculate **EAC=actual+ETC+R**. In the teaching case, total authorization is 99000 and EAC is 88500, leaving 10500 total headroom; unspent contingency cannot be consumed early. Trigger, approval, balance and forecast-to-finish form the loop that determines whether to add budget, change scope or reduce risk.
 
 ## When to use it
 
@@ -70,11 +67,11 @@ For productions with named approvers, versioned budgets and daily cost records. 
 3. Estimate contingency only for uncovered risk. Probability×impact or scenario amounts can rank teaching examples, but a weighted value is not freely spendable cash.
 4. Set one C0 from the authorized base. Here B0=90000 and the teaching 10% gives C0=9000, so T=B0+C0=99000. Apply base and rate once.
 5. Write trigger, proof, first action, per-item and cumulative authority, and reporting deadline. Teaching matrix: producer approves up to 2000; above that needs director and financier; stop work for safety.
-6. Keep a balance ledger: available=C0−approved draws＋valid returns. Approval is not actual cost; log commitments, invoices, payments and refundable deposits separately.
-7. Daily, update actual A, ETC and forecast contingency draw R; EAC=A＋ETC＋R. Do not duplicate a risk inside ETC or add the whole uncommitted balance to EAC.
+6. Keep a balance ledger: available=C0−approved draws+valid returns. Approval is not actual cost; log commitments, invoices, payments and refundable deposits separately.
+7. Daily, update actual A, ETC and forecast contingency draw R; EAC=A+ETC+R. Do not duplicate a risk inside ETC or add the whole uncommitted balance to EAC.
 8. If EAC exceeds T, balance is insufficient or a trigger exceeds authority, submit a change: reduce risk, cut scope, defer work or raise authorization. Settle actuals and release unused funds at completion with the approval trail intact.
 
-De-duplicate before authorization because "existing allowance＋contingency" easily charges the same risk twice. Forecast to finish before reading the balance because money on paper does not prove remaining work is affordable.
+De-duplicate before authorization because "existing allowance+contingency" easily charges the same risk twice. Forecast to finish before reading the balance because money on paper does not prove remaining work is affordable.
 
 ## Worked example
 
@@ -85,12 +82,12 @@ Conditions: all values are teaching assumptions. Production baseline B0 is 90000
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1 | Freeze the baseline excluding contingency | B0=90000, including 3000 rain location and 1800 cast standby |
-| 2 | Apply teaching contingency once: 90000×10% | C0=9000; T=90000＋9000=99000 |
+| 2 | Apply teaching contingency once: 90000×10% | C0=9000; T=90000+9000=99000 |
 | 3 | Rain exceeds 2 hours; added location invoice is 4200 | Use existing 3000 first; only uncovered 1200 goes to approval |
 | 4 | Replacement rental final bill is 650; refundable deposit is 800 | Contingency draw is 650; deposit is a refundable asset, not cost |
 | 5 | Contingency balance=9000−1200−650 | 7150; approval, commitment, invoice and payment states logged separately |
-| 6 | Daily actual A=60000, ETC=28000, forecast reserve draw R=500 | A＋ETC=88000; R covers only identified risk absent from ETC |
-| 7 | EAC=60000＋28000＋500 | 88500; total headroom=99000−88500=10500 |
+| 6 | Daily actual A=60000, ETC=28000, forecast reserve draw R=500 | A+ETC=88000; R covers only identified risk absent from ETC |
+| 7 | EAC=60000+28000+500 | 88500; total headroom=99000−88500=10500 |
 | 8 | Completion check: actual contingency draw 1850, unused 7150 | If other baseline lines hold, release unused 7150; reconcile deposit refund separately |
 
 Final decision: the rain event does not duplicate the 3000 allowance, and the equipment deposit does not inflate cost. EAC 88500 is below authorization 99000, but the 500 is forecast and cannot be spent early. If R rises to 2500, EAC becomes 90500, still below authorization. If a separate 10000 approved-work omission is found in ETC, EAC becomes 98500 and total headroom is only 500; check the omission and risk overlap before seeking more authorization instead of claiming "another 10% remains."
@@ -111,10 +108,10 @@ Final decision: the rain event does not duplicate the 3000 allowance, and the eq
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Total already includes 10%, then risk lines are added | Base and risk counted twice | Return to B0＋C0 and label every source |
+| Total already includes 10%, then risk lines are added | Base and risk counted twice | Return to B0+C0 and label every source |
 | Rain deducts both 3000 and 4200 | Existing allowance and added invoice not de-duplicated | Use 3000 allowance and approve only uncovered 1200 |
 | Refundable 800 deposit raises EAC | Deposit confused with cost | Reclassify as refundable asset and reconcile return |
-| EAC equals actual＋ETC＋entire balance | Unspent reserve treated as certain cost | Add only forecast draw R; show available balance separately |
+| EAC equals actual+ETC+entire balance | Unspent reserve treated as certain cost | Add only forecast draw R; show available balance separately |
 | Balance looks adequate but month-end overruns | ETC omissions or rising impact | Re-estimate tasks, commitments and R; update EAC |
 | On-set spending is split into small items | Approval limit is being bypassed | Aggregate related items, retrospectively review and address control failure |
 | Remainder is moved at wrap | Closeout and release approval missing | Freeze balance, settle actuals and obtain sign-off |
@@ -146,6 +143,12 @@ The template covers risk de-duplication, base and authorization, trigger approva
 - Probability and scenario values support ranking and discussion; they do not guarantee likelihood, insurance recovery or final cost.
 - EAC requires consistent commitment, invoice, payment and deposit treatment; this page does not replace accounting, tax, insurance or contract review.
 - Final acceptance combines the authorized budget version, daily forecasts, settled accounts and signed release of unused funds.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Budget Contingency: Trigger, Approval and Forecast to Finish checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.

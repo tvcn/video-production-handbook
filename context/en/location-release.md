@@ -88,6 +88,9 @@ Conditions: A location release states hours
 | 2 | State allowed disruption, such as how many passages may be closed | [ ] Disruption has numbers, such as passages closed |
 | 3 | State damage liability, footage use, and an on-site contact | [ ] Damage liability, footage use, and an on-site contact are present |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -123,6 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) sideways.
+
+- Apply the Location Release: What the Paper Says check to one new case and write down the evidence.
 
 ## References and further reading
 

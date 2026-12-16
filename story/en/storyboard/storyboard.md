@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Editorial"]
 reviewers: [technical-reviewer]
-cover: /images/story/storyboard.webp
 diagram: /images/diagrams/en/storyboard.svg
 diagram_alt: "Eight-shot storyboard flow: one sentence becomes information order, five fields and coverage checks, then space, goal, obstacle, reaction, action, cost, aftermath and close."
 diagram_caption: "Read how the sentence becomes eight panels across the top, then check the five fields and coverage on the right; resequence any panel that adds no information or cannot be shot. Original TVCN process diagram, not a set photograph."
@@ -106,7 +105,7 @@ One-sentence story: on a rainy night, Lin finds a key her mother left, opens the
 | 07 | Close-up, locked | Lamp switch and Lin's hand | She presses the switch and the lamp lights | 5 sec | Deliver the key result | Switch click; the sound cues the light change |
 | 08 | Medium, locked | Lin beside the workbench, lamp light on her face | She smiles and places the envelope on the bench | 5 sec | Show aftermath and changed relationship | Music may be added later; this is a reaction shot |
 
-Calculation: 4＋4＋5＋4＋5＋6＋5＋5＝38 seconds. Shots 01 and 06 establish space; 04 and 08 carry reactions; 02, 05 and 07 are close-ups. Framing includes extreme wide, close-up, medium close and medium.
+Calculation: 4+4+5+4+5+6+5+5=38 seconds. Shots 01 and 06 establish space; 04 and 08 carry reactions; 02, 05 and 07 are close-ups. Framing includes extreme wide, close-up, medium close and medium.
 
 Coverage decision:
 

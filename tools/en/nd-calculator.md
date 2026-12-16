@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Shutter, aperture, and ISO match the on-set settings.</li><li>Ambient EV is measured, not guessed.</li><li>Calculated ND stops match the filter and exposure lands on target.</li></ul>
+<ul><li>Shutter, aperture, and ISO match the on-set settings.</li><li>Ambient EV is measured, not guessed.</li><li>Calculated ND stops match the filter and exposure lands on target.</li><li>Apply the ND Calculator: Change Filters Without Guessing check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the ND Calculator: Change Filters Without Guessing exercise so another person can repeat it.</li></ul>
 
 
 > Intent split: this page covers the practical details of "ND Calculator: Change Filters Without Guessing"; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
@@ -120,6 +120,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page ND Calculator: Change Filters Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.

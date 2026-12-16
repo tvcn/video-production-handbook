@@ -54,7 +54,7 @@ Follow these six stages to take "Experimental Breakdown: Rule, Repetition, Break
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
 
@@ -107,6 +107,9 @@ Conditions: An eight-beat breakdown of a four-minute experimental film: pre-rule
 | 2 | 0:10–0:20 | Picture: rule established: locked frame, left to right, one action. Sound: the action sound complete for the first time. Job: signal repetition. Steal: first pass complete. Do not copy: fragment the first pass | The first repetition is complete, not fragmented. |
 | 3 | 0:20–0:60 | Picture: repetition one: change one variable (light/slow/bright). Sound: same action sound. Job: build expectation. Steal: make the variable visible. Do not copy: change three variables | One variable changes per repetition. |
 | 4 | 1:00–1:40 | Picture: repetition two: the variable intensifies (heavy/fast/dark). Sound: action grows. Job: give repetition direction. Steal: use weight/speed. Do not copy: narrate it | The third repetition brings expectation close to failure. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 10, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

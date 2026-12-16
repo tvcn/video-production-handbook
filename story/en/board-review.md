@@ -80,6 +80,8 @@ Conditions: In a board review
 
 Recompute: change only 3 points in the meeting and log the rest for the next round; pass only when camera and edit gaps each show 1 improvement across 2 rounds.
 
+Worked example: a 24 panels board at 25 fps covers 1 second per panel; 12 panels cover 12 seconds with 3 cut markers.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

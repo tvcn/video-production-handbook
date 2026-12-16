@@ -20,7 +20,6 @@ format: short-film
 tools: [camera, gimbal]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/camera-move.webp
 diagram: /images/diagrams/en/camera-move.svg
 diagram_alt: "Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop."
 diagram_caption: "Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off."
@@ -149,6 +148,12 @@ This method applies when a path can be rehearsed and a complete action can be re
 > Intent split: this page covers movement purpose, path, timing and stopping. Read [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) first for the cluster-level movement method, then return here.
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Camera Movement: Ask Why Before How checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Algorithm Feed: Why the Same Thing Again?](https://context.tvcn.org/en/article/algorithm-feed/) upstream, [2D Camera: Pan and Multiplane](https://animation.tvcn.org/en/article/2d-camera/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
 

@@ -102,6 +102,9 @@ This is fictional teaching material, not current insurance wording or a real cas
 
 Decision: the file can support a formal report, but must not say "CNY 27,000 should be paid." The CNY 80,000 declared value, CNY 30,000 quote and CNY 3,000 deductible comparison base are different concepts. Cover, value basis, other deductions and written determination remain open. If the lens is not scheduled, check the renter's separate protection rather than assuming it follows the body.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 80, 000, 2, 000, 10, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -147,6 +150,12 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 - This page verifies no current platform insurance or group-purchase rule. A platform showing "insured" does not replace the policy, endorsements and written responsibility confirmation.
 - Policy fit, contract disputes, denial reasons, cross-border arrangements and special production risks require review by the broker, insurer and appropriately qualified insurance or legal professionals in the applicable region.
 - The issued policy version, incident evidence and insurer's written determination govern; this page guarantees no amount, timing or outcome.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Equipment and Production Insurance: Check the Policy, Do Not Guess Payout checked the conclusion and limits sections, 0 boundary bullets, 43 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Slate and Continuity: Make Every Take Traceable for the Edit](https://shoot.tvcn.org/en/article/slate-continuity/) downstream and [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) sideways.

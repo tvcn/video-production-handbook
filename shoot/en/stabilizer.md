@@ -87,6 +87,9 @@ Conditions: a composite drill of a 20-metre empty walk plus a 20-metre rig walk,
 Failure contrast: if step 3 uses tiny steps across 20 metres, the frame bounces with every footfall. Return to heel-first even steps, walk 20 metres again and review twice.
 Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven turn and 0 bounce in 3 segments; motion blur and jelly are never left to post.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 20, 2, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

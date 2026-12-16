@@ -1,5 +1,4 @@
 ---
-
 id: "tools.guide.buy-monitor-hdr.en"
 site: "tools"
 type: "article"
@@ -27,12 +26,11 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [tools.guide.scope-monitor, tools.guide.delivery-specs, tools.guide.color-checker]
+related: [tools.capability.scope-monitor, tools.delivery.delivery-specs, tools.tutorial.color-checker]
 source_kind: "experience"
 test_context: "Purpose separation, PQ/HLG and metadata QC workflow, and teaching-budget arithmetic reviewed on 2026-11-28. No monitor, signal generator, probe or platform was instrument-tested; 1000nit, D65, 30-minute warm-up, 10% brightness and the 29100 budget are teaching assumptions, not quotes or product findings."
 known_failures: "Known failures: visual samples reveal functional problems but cannot certify luminance, gamut, EOTF or ΔE; correct PQ/HLG tags do not prove the transform; local dimming, panel finish, firmware, ambient light and calibration drift affect judgement. Rental terms, prices, warranty and availability require supplier confirmation."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -96,7 +94,7 @@ Conditions: all values are teaching assumptions. The project will finish and sig
 | 5 | Check mapping and sustained display with 100, 400 and 1000nit patterns | Record actual instrument values; never mark "pass" by eye alone |
 | 6 | Teaching limits: |Δx| and |Δy|≤0.005; EOTF and gamut use report limits | Report must give measured values, limits, instrument and date or it fails |
 | 7 | Separately check PQ, source gamut, white point and target-peak metadata in the file and with a controlled signal | Tags, transport recognition and actual display transform agree |
-| 8 | Budget: panel 18000＋calibration 2500＋shading 2000＋mount/cables 1500＋two later calibrations 3600＋teaching reserve 1500 | Total 29100; 900 unallocated; not a market quote |
+| 8 | Budget: panel 18000+calibration 2500+shading 2000+mount/cables 1500+two later calibrations 3600+teaching reserve 1500 | Total 29100; 900 unallocated; not a market quote |
 
 Final decision: the teaching case reaches purchase approval only when all five purpose groups have evidence and the total stays under 30000. If it supports only on-set monitoring, rent mastering and delivery services instead of also charging rental to the panel purchase. Missing calibration reports, metadata or delivery specifications mean a pause regardless of claimed peak. A mastering monitor does not replace recipient automated QC, just as file inspection does not replace display checks in the target environment.
 

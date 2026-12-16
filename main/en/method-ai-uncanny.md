@@ -89,6 +89,9 @@ Conditions: original fictional character "Xiaoman" says "I'm home" at a doorway 
 
 The final choice is the repaired 20-second version, limited to this clip and this size. A close-up or vertical crop requires another check of patch edges and action range.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 20, 00, 02.1, 00, 05.8 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

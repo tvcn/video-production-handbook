@@ -79,6 +79,11 @@ Conditions: Cool it
 | 2 | Open the battery door or add a heat sink; keep the body out of direct sun | The battery door or heat sink is handled and the body is out of direct sun |
 | 3 | Stop for five minutes every twenty and shoot in shorter blocks | The camera stops five minutes every twenty and shoots in blocks |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: recording at 4K for 20 minutes raises body temperature by 8 degrees; add 10 minutes of cooldown and lower the room by 5 degrees.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

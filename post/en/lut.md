@@ -51,7 +51,7 @@ Task:Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion
 Conclusion:A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.
 
 <p><strong>Kinds of LUT</strong></p>
-<p>Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer). A technical LUT belongs at the front of colour management; a creative LUT comes after the primary grade. Do not stack all three in one node.</p><p>Confirm the LUT’s input colour space and cube size. Put a Rec.709 LUT on Log footage and black level and highlights will be wrong.</p>
+<p>Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer). A technical LUT belongs at the front of colour management; a creative LUT comes after the primary grade. Do not stack all three in one node.</p><p>Confirm the LUT's input colour space and cube size. Put a Rec.709 LUT on Log footage and black level and highlights will be wrong.</p>
 
 <p><strong>Node order</strong></p>
 <ol><li>Convert to the working colour space first; do not apply a creative LUT to camera-native Log.</li><li>Do the primary grade: exposure, white balance and black level. Bring the plate back to neutral.</li><li>Apply the LUT at controlled strength; then fix black level, highlights and skin with curves or wheels.</li><li>Finish with output transform and legalisation; check the waveform and scopes.</li></ol>

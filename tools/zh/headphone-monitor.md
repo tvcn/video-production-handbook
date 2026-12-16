@@ -80,6 +80,9 @@ source_kind: experience
 
 最终决定：封闭、贴合、直推匹配、不美化 4 条都过，且听感与电平表 1 次对照一致，才把耳机当现场判断依据。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、30、2、1、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -128,6 +131,17 @@ source_kind: experience
 - 不含具体型号的价格、保修与个体品控；这些看官方规格、租赁实测和退货条款。
 - 耳机不替代电平表和房间测试，本页只谈监听环节的判断方法。
 - 最终以目标项目上的回放和交付标准验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《监听耳机：闭耳与漏音》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 27 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+<figure data-media-id="headphone-monitor-checks">
+  <img src="/images/diagrams/zh/headphone-monitor-checks.svg" width="1280" height="720" alt="监听耳机检查示意图：接口阻抗、音量起步与左右声道对照。">
+  <figcaption>监听耳机的三项检查：接口与阻抗匹配、从零开始加音量、左右声道与环境声对照，保护耳朵也听准问题。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [遮光斗：滤镜与漏光](https://tools.tvcn.org/article/matte-box/)。

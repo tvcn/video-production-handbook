@@ -111,6 +111,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. A 0-yua
 
 Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot finish. Cut back to 1–2 scenes and 1–2 people, keep 1 key prop and walk the process once more.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 0, 3, 1, 2, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -137,7 +140,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li></ul>
+<ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li><li>Apply the Your Budget Is Zero check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Your Budget Is Zero exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

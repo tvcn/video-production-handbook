@@ -19,7 +19,6 @@ format: workflow
 tools: [budget, rights]
 authors: ["TVCN 工具组"]
 reviewers: [technical-reviewer]
-cover: /images/tools/location-scout.webp
 diagram: /images/diagrams/zh/location-scout.svg
 diagram_alt: "勘景六项条件流程图：许可、电力、噪声、通道、天气与替代场地逐项产生证据，任何关键项失败就修复或停拍。"
 diagram_caption: "先看左侧六项条件，再看中间的证据与负责人，最后看右侧通过、修复或停拍；缺证据的条件不能直接开机。"

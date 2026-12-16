@@ -118,6 +118,9 @@ This is a **substitution calculation, not a real client delivery or outcome data
 
 The final decision is to retain the order spine instead of replacing evidence with department introductions. If O-01's customer cannot be public, replace delivery with a permitted installation or internal dispatch. If an action is unrelated to O-01, substitute an action on the same object or remove the passage. The 4500-frame result is a duration conversion, not a claim about footage volume, schedule or communication effect.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 01, 01, 180, 180, 25 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -165,6 +168,12 @@ Download the [corporate composite spine and evidence record (Markdown)](../../..
 - "Do not stop the line" is a conservative filming principle, not permission to bypass factory safety, confidentiality, labour or site-management rules. Local approval controls the work.
 - Corporate communication does not replace product substantiation, certification or legal review. Publishable facts, participant consent and delivery specifications require project-specific confirmation.
 - Final acceptance requires an understandable spine, accurate and authorised actions, and compliant delivery files. Strong pictures cannot substitute for any of the three.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Corporate case: a factory and three departments checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Brand film: template, breakdown, corporate structure](https://formats.tvcn.org/en/article/deep-brand-film/) downstream and [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) sideways.

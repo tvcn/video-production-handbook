@@ -70,6 +70,9 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 50, 1, 125, 10, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |

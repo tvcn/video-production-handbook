@@ -75,6 +75,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | Repeat training | At least one primary shot per beat. |
 | 4 | Breaking point | Result has before/after or third party. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 60 second match recap with 12 shots averages 5 seconds per shot; replay the scoring play for 4 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

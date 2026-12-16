@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The 3 layers 
 
 Failure contrast: if all 3 layers share 1 offset in step 2 and the edges move together, return to 1:2:4 and pan again. Moving the whole image as 1 piece gives a 10-second clip that looks like a pasted picture, and nobody can say which layer moves first at hand-off.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 2, 4, 10, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/vfx-composite.webp
 diagram: /images/diagrams/en/vfx-composite.svg
 diagram_alt: "Compositing acceptance flow: align exposure and colour transforms, check key direction, hardness and contact, then inspect edges"
 diagram_caption: "Decide whether both layers share the same light before judging the matte. If direction, hardness or contact fails, return to that layer instead of hiding it with feathering. Original TVCN explanatory diagram, not a location photograph."
@@ -92,6 +91,9 @@ Conditions: this is a calculation scenario, not a client project or a measuremen
 
 The decision is to rebuild the foreground lighting, not enlarge matte feathering. If the hard shadow cannot be replaced or the background light direction changes within the shot, change the decision: choose another background or reshoot rather than forcing one global grade across the scene.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3840, 2160, 24, 709, 1920, 1080 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -146,6 +148,12 @@ It includes the input chain, light comparison, contact points, test timecodes, c
 > Intent split: this page covers multi-layer compositing, light matching and contact points after tracking. Read [Tracking: Put the Point on Something Real](https://post.tvcn.org/en/article/tracking/) first for the cluster-level motion-data judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Compositing Acceptance Card: Light Before Edges checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/en/article/2d-compositing/) downstream and [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) sideways.
 

@@ -11,7 +11,7 @@ summary: Delivery is not one export. From one locked master, deliver landscape, 
 slug: delivery-gate
 aliases: [delivery-gate]
 canonical_site: main
-canonical_path: /article/delivery-gate/
+canonical_path: /en/article/delivery-gate/
 status: published
 diagram: /images/diagrams/en/delivery-gate.svg
 diagram_alt: Flow from one master to six delivery files.
@@ -27,7 +27,6 @@ verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
-
 ## At a glance
 
 Task: turn a locked film into a file package a client can use. Conclusion: lock the master first, then derive landscape, vertical, thumbnail, captions, review copy and a receipt; each must state which version it came from and who checks it.
@@ -49,6 +48,29 @@ Task: turn a locked film into a file package a client can use. Conclusion: lock 
 | Captions | Dialogue script and shot timecodes | Each line within the working line, speakers labelled | Watch once with sound off |
 | Review copy | Master with watermark and version date | Versioned, commentable, not usable as master | Filename carries v1/v2 and date |
 | Receipt | Completed delivery checklist | File names, specs, checksums and time | Receiver confirms, then archive |
+
+## How to do it
+
+1. Lock the master timeline with a version name and export the uncompressed or high-bitrate master.
+2. Derive the vertical cut, cover, subtitles, review cut and receipt from that same master; do not start a new project.
+3. Run each acceptance action: three-point playback for the master, phone-size check for vertical, 200 px check for the cover, muted read-through for subtitles.
+4. Put version and date in every filename; watermark the review cut and mark it review.
+5. Fill the receipt with filenames, specs, checksums and time, then archive after the recipient confirms.
+
+## Decision table
+
+| Situation | Preferred action | Do not |
+|---|---|---|
+| Client wants the vertical cut before the timeline is locked | Lock the v2 master first, then derive the vertical cut | Start a separate vertical project and change content |
+| Platform UI covers subtitles after compression | Re-lay subtitles inside the vertical safe area and re-export | Rename the file or let the platform crop it |
+| Review cut gets forwarded to a public group | Add a visible watermark and name it review-v2-date | Name the review cut final |
+| Delivery filenames are a mess | Use project_version_aspect_date and fill the receipt | Rely on chat history to remember the final version |
+
+## Reusable output
+
+<a href="../../assets/templates/delivery-gate-record.en.md" download>Download the Delivery Factory work record template (Markdown)</a>
+
+The template holds master version, the six-deliverable list, acceptance actions and a receipt; copy one per delivery.
 
 ## Worked example
 
@@ -79,10 +101,17 @@ Recompute: derive 6 deliverables from 1 master, pass 3 replay points, verify 2 a
 - [ ] Every file carries a version and source version
 - [ ] The receipt includes checksums and is archived
 - [ ] The next person can find each version by filename
+- [ ] Master passes three-point playback and vertical subtitles clear platform UI at phone size
 
 ## Limits
 
 This six-file package helps one person or a small team hand off a single master. It does not replace a platform encoding spec and does not make rights decisions for you. When a platform changes its specs or a client supplies a delivery sheet, follow the written requirement and keep only the versioning and receipt practice from this page.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Delivery factory: one master, six files checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: the six deliverables and their checks combine existing delivery-risk, subtitle and accessibility methods on this site, turning a single export into an inspectable file package. Filenames, version fields and receipts are teaching conventions, not one client workflow or a claim about platform specs.

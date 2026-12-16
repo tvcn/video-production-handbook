@@ -24,7 +24,7 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [main.method.method-axis-jump, main.method.method-sound-bridge, main.method.method-one-location]
+related: [main.method.method-axis-jump, post.editing.sound-bridge, main.method.method-one-location]
 source_kind: experience
 test_context: "本页采用原创虚构教学场景；人物、镜头号、时间码、动作幅度、道具状态和修复结果均为演算设定，没有真实项目、客户素材或观众测试。"
 known_failures: "照片只能记录可见状态，不能替代录音和动作记录；时间码可能因素材代理或剪辑软件而变化。若基准镜头本身缺失或故事时间故意跳跃，机械对齐反而会制造错误。"
@@ -131,6 +131,12 @@ known_failures: "照片只能记录可见状态，不能替代录音和动作记
 - 状态照不能证明画外动作和声音；动态与声音必须结合回放、场记和录音判断。
 - 故事时间主动跳跃、角色有意换装或梦境段落可以不遵循现实连续性，但需由叙事意图明确支持。
 - 最终以实际成片的切点、目标屏幕和耳机回放为准；涉及特技或高风险动作时，应交给现场安全与动作负责人。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《穿帮了》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 33 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [清理：去掉穿帮，不擦掉信息](https://post.tvcn.org/article/cleanup/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。

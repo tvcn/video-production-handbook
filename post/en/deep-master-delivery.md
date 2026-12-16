@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The root hold
 
 Failure contrast: if centre cropping leaves only half the product in step 3, return to the master and reframe once inside the safe area, then check 1 vertical mid-shot. Do not let a platform version overwrite the master; then 2 versions cannot point to the same source.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 1, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

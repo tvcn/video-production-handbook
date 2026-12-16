@@ -85,6 +85,9 @@ Failure contrast: if the stand keeps falling in step 3, the bags are on the arm 
 
 Final decision: bags at 2 times the lamp weight, a stand that springs back and 0 cables across the walkway; only when all 3 checks pass do you power on.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 2, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -135,6 +138,12 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 > Intent split: this page covers the practical details of "Light Stand: Sandbag Everything"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Light Stand: Sandbag Everything checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.

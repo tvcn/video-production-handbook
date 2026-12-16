@@ -79,6 +79,8 @@ Conditions: Hard light is not ugly;
 
 Recompute: move the lamp or actor by 10cm only, and pass only when 2 playback runs keep the shadow off the eyes and mouth; if step 3 fails, reset the light instead of hiding it behind a softbox.
 
+Worked example: moving a hard light from 2 meters to 3 meters drops exposure by about 1.2 stops; close the barn doors to cut spill by half.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -79,6 +79,11 @@ Conditions: Carry an action
 | 2 | Or a shared object: cup picked up, then set down | The time jump reads without a title card. |
 | 3 | Use sound arriving early or late to bridge the spaces without a card | Remove the card and the audience can still say how much time passed or where they are |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 90 pages script has about 45 scenes at 2 pages each; plan 1 transition per 4 scenes, about 11 transitions.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

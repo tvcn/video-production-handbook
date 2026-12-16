@@ -20,7 +20,6 @@ format: dialogue
 tools: [audio, edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/mix-dialogue.webp
 diagram: /images/diagrams/en/mix-dialogue.svg
 diagram_alt: "Dialogue premix flow: lock a reference line, repair intelligibility, preserve natural dynamics, resolve music and ambience masking, then cross-check three device types."
 diagram_caption: "First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim."
@@ -88,6 +87,9 @@ Conditions: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines
 
 Keep the natural loud and soft moments, move the problem music passage and rebuild automation. Do not use master gain to compensate every device. If D06 has no clearer source, or every device needs a large dialogue boost, record a pickup/ADR or change the music rather than compressing further.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 60, 24, 48, 2, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -140,6 +142,12 @@ Download the dialogue premix and device-check record. It places the reference li
 - Clip gain, 6 dB music attenuation, 20/250 ms timing and half phone volume are teaching assumptions for this example—not standards, defaults or platform requirements.
 - Cross-device listening exposes faults in the tested paths; it does not certify every phone, headphone, laptop or listening environment.
 - The example claims no audience comprehension rate, specific software rerun or loudness certification; accept against target devices, reference picture and the recipient's written specification.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity, Natural Dynamics and Masking checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.

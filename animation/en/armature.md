@@ -92,6 +92,11 @@ Conditions: A stop-motion puppet must stand
 | 3 | Save a screenshot of every extreme pose as the rig acceptance record. "It works" is not evidence | Ten frames of one pose show no positional drift. |
 | 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The puppet stands ten seconds without wobble and the feet are weighted |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 15 cm puppet arm with a 3 cm upper link and 2 cm forearm needs a 25 mm joint for a 10 degrees bend.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

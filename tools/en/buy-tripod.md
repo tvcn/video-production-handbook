@@ -46,7 +46,7 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying a Tripod: Payload, Torsion, and Height from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: A tripod’s payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: A tripod's payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 

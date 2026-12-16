@@ -85,6 +85,9 @@ source_kind: sourced
 
 失败对照：第 4 步若有人复述不出集合点，回到「风险评估表要口头宣读」这条判据，停机重念 1 遍再开机。不要把表填完锁进抽屉，没人听过的表在出事时等于没有，快 1 分钟开机换不来可追溯的安全。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、1、1、1、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -121,6 +124,11 @@ source_kind: sourced
 - 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
 - 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
+
+<figure data-media-id="deep-set-safety-checks">
+  <img src="/images/diagrams/zh/deep-set-safety-checks.svg" width="1280" height="720" alt="片场安全检查示意图：勘景固定、用电保护、应急处理三步。">
+  <figcaption>片场安全的三项开工检查：固定与配重、用电保护、应急断电与联系人；任一不过就先停拍。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)。

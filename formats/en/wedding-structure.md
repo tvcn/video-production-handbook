@@ -89,6 +89,9 @@ Conditions: composite samples and public cases, not one real client project. A 9
 Failure contrast: if step 2 puts vows into slow motion with music over them, viewers cannot hear what was said. Restore the 40 seconds at normal speed with original sound and duck the music 1 stop; do not use slow motion as a substitute for emotion.
 Final decision: two-camera coverage with 0 gaps, 40 seconds of audible vows and 1 real reaction shot; reshoot missed ceremony coverage before styling it.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 1, 1, 40, 1, 13 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -123,17 +126,17 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 7 minutes.</strong> A wedding film is not a timeline of the day. Protect the ceremony, then find one quiet moment that shows the relationship.</p>
 ### Protect the ceremony
-<p>Vows, rings, and parents’ reactions cannot be missed. Do not stand in the aisle; step back and use a long lens. Walk the order of service with the officiant and know the one second you cannot change a card.</p><p>Sound fails faster than image: one lav on each partner plus a recorder at the front. The vows need a backup. Do not rely on the on-camera mic.</p>
+<p>Vows, rings, and parents' reactions cannot be missed. Do not stand in the aisle; step back and use a long lens. Walk the order of service with the officiant and know the one second you cannot change a card.</p><p>Sound fails faster than image: one lav on each partner plus a recorder at the front. The vows need a backup. Do not rely on the on-camera mic.</p>
 ### Find one quiet moment
 <p>The ten minutes before and after the ceremony usually hold the real material: one person fixing a collar, finding a ring, wiping a tear, breathing at the door. Do not pose them smiling at the camera.</p><p>The quiet moment needs an action and a relationship: who cares for whom, who waits, who lets go first. Once you have it, do not drown it in music; let the room breathe for three seconds.</p>
 ### Structure
 <p>Preparation, ceremony, quiet moment, after. Three to eight minutes. Keep preparation under a third of the film, preserve the full vows, and close with two actions afterward.</p><p>Music never covers the vows; if the vows are unclear, the film is only atmosphere. Do not end with slow motion and a subtitle summary. Let the last action speak.</p>
 ### Five-minute drill: ten seconds each for vows, rings, parents
-<p>Cut ten seconds each from existing wedding footage: one complete vow line, the ring going on, one parent’s reaction. All three must be audible without music covering them.</p><p>Then play the three together and ask the couple which feels most like them. The answer is often the quietest reaction, not the prettiest shot. Put that one near the end.</p>
+<p>Cut ten seconds each from existing wedding footage: one complete vow line, the ring going on, one parent's reaction. All three must be audible without music covering them.</p><p>Then play the three together and ask the couple which feels most like them. The answer is often the quietest reaction, not the prettiest shot. Put that one near the end.</p>
 ### When it is done
 <p>Show the couple the cut and ask which moment feels most like them and which line must stay. If they can point to one quiet reaction and explain why, the film is done. If they only praise the shots, you captured a schedule, not these two people.</p>
 ### Ten wedding-film checks
-<ul><li>Vows recorded complete</li><li>Ring exchange covered</li><li>Parents’ reactions captured</li><li>Camera not blocking the aisle</li><li>One lav per partner</li><li>Independent recorder at the front</li><li>One quiet moment found</li><li>That moment has action and relationship</li><li>Preparation under one third</li><li>Music never covers vows</li></ul><p>A wedding film does not prove how much you covered; it proves you saw how two people care for each other.</p>
+<ul><li>Vows recorded complete</li><li>Ring exchange covered</li><li>Parents' reactions captured</li><li>Camera not blocking the aisle</li><li>One lav per partner</li><li>Independent recorder at the front</li><li>One quiet moment found</li><li>That moment has action and relationship</li><li>Preparation under one third</li><li>Music never covers vows</li></ul><p>A wedding film does not prove how much you covered; it proves you saw how two people care for each other.</p>
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->

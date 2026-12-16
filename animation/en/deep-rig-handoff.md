@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Each of 3 joi
 
 Failure contrast: if 1 added bone leaves the collapse unchanged in step 2, return to weights, remove the bone and edit 1 weight group before testing 10 frames again. Extra bones cannot cover a weight fault, and the next person will find a skeleton that does not match the versioned file.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 10, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -89,6 +89,9 @@ Conditions: Disclose sponsorship before the recommendation
 | 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line repeat it |
 | 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed the content |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
+
+- Apply the Sponsorship Disclosure: Make the Ad Visible check to one new case and write down the evidence.
 
 ## References and further reading
 

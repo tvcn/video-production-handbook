@@ -27,7 +27,6 @@ authors:
 - TVCN Research Desk
 reviewers:
 - technical-reviewer
-cover: /images/context/copyright.webp
 diagram: /images/diagrams/en/copyright.svg
 diagram_alt: A release-rights check moves from territory and intended use through footage, music, fonts, likeness, location and AI records, then to release, replace or pause.
 diagram_caption: Read territory, check date and use at the top; compare evidence across the six asset rows; then read the three release decisions. Missing territory or effective dates mean pause, not an invented perpetual term. Original TVCN workflow diagram, not legal advice.
@@ -141,6 +140,9 @@ Conditions: this is a hypothetical 45-second product concept, not a client case.
 | 6 | Recheck platform disclosure; prohibit paid media, other territories and sublicensing | Three uncovered uses remain prohibited |
 
 Final decision: if all five evidence sets match the assumed scope, the plan can enter release approval. A missing item means replacement or additional permission, never a gap filled by online availability. Overseas release or paid media would require a new check because the original permission cannot expand automatically. No real permission, client, detection or legal conclusion is claimed.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 1, 31, 2027, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

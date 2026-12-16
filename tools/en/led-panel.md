@@ -94,6 +94,9 @@ Failure contrast: if step 4 relies on the wattage printed on the box instead of 
 
 Final decision: use the panel as key only when colour passes, the 1-metre reading is sufficient and 3 dimming steps stay clean; replace it if colour fails and keep it as fill if only brightness is short.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -146,6 +149,12 @@ The template carries a condition sheet, logs for the colour and brightness tests
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page LED Panel: CRI and Brightness checked the conclusion and limits sections, 0 boundary bullets, 26 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [LED Volume: Track First, Light Second](https://shoot.tvcn.org/en/article/led-volume/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.

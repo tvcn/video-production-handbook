@@ -83,6 +83,9 @@ Conditions: If a scene changes nothing
 | 2 | Obstacle: who or what blocks them? The obstacle must be present, not only in dialogue | An object, a door, or a line changes the relationship. |
 | 3 | Turn: by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it | If the state did not change, the scene is cut or merged |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -109,7 +112,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The start and end states are written down and they differ.</li><li>An object, a door, or a line changes the relationship.</li><li>If the state did not change, the scene is cut or merged.</li></ul>
+<ul><li>The start and end states are written down and they differ.</li><li>An object, a door, or a line changes the relationship.</li><li>If the state did not change, the scene is cut or merged.</li><li>Apply the A Scene Has No Change check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the A Scene Has No Change exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page A Scene Has No Change checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.

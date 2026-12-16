@@ -86,7 +86,9 @@ The background the actor must see is worth a wall
 
 ## Worked example
 
-Reproduce once with this page's object: The background the actor must see is worth a wall
+Case: a one-day car commercial in a studio. Lower the LED wall 2 stops against the foreground, match the actor's fill light to the wall at 5600K, and have camera tracking record focal length and lens distortion. Push in once to check whether the background edge looks pasted on; sync wall refresh with the camera shutter and confirm reflections and skin match on 3 monitors.
+
+Recheck: wall lowered 2 stops, color temperature 5600K, one push-in, 3 monitors. Review each condition in the same order; if one is off, background and foreground light separate and post cannot fix it.
 
 ## Decision table
 | Situation | Preferred action | Alternative | Verification |

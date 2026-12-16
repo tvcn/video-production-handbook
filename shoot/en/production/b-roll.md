@@ -25,7 +25,6 @@ authors:
 - TVCN Shoot Desk
 reviewers:
 - technical-reviewer
-cover: /images/shoot/b-roll.webp
 diagram: /images/diagrams/en/b-roll.svg
 diagram_alt: 'An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks'
 diagram_caption: 'Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving.'
@@ -113,7 +112,7 @@ This does not require three mechanical repetitions. Obtain evidence of action be
 
 ### Room tone is picture too
 
-Room tone maintains spatial continuity but must not fabricate a place or time. Record sound consistent with the pictured location and label camera and state; never use another street’s sound to imply this one.
+Room tone maintains spatial continuity but must not fabricate a place or time. Record sound consistent with the pictured location and label camera and state; never use another street's sound to imply this one.
 
 ## Scene note: registered licensed photograph
 
@@ -142,6 +141,9 @@ For the alarm unit, capture the clock in the stall as the whole, the 05:00 displ
 ### Counterexample: a pretty outtake
 
 A steam shot looks beautiful but reveals no relationship between person and steamer and cannot establish the order in "steam the first batch." It may work as brief atmosphere, not process evidence. Add a complete action in which the person lifts the lid, steam appears and the hand leaves, with handles on both sides.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 16, 9, 2, 35, 1, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

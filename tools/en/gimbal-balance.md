@@ -91,6 +91,9 @@ Failure contrast: if the motor hums continuously in step 4, step 3 left 1 axis u
 
 Final decision: all 3 axes hold at 45 degrees and the motor is silent for 10 seconds after power-on; only then is the gimbal ready to shoot.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 45, 2, 10, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

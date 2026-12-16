@@ -88,6 +88,9 @@ Conditions: a composite drill of 1 sequence split into 3 scenes, 1 from-to sente
 Failure contrast: if scene 3 only repeats scene 1, removing it leaves the story intact. Add 1 choice that truly changes the next scene and repeat the deletion test.
 Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 deletion tests and 0 caption joins; delete atmosphere-only scenes first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 2, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -120,7 +123,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 6 minutes.</strong> One scene pushes one change. Three scenes together make a sequence.</p>
 ### One scene answers one question
-<p>Who wants what, what blocks them, what choice do they make? When those three are answered, the scene is over. Save the extra information for the next one.</p><p>If the character’s situation is the same at the end as at the start, the scene repeated itself. Cut it; the audience will not lose the story.</p><p>Keep one main question per scene. Subplots can appear, but they should not fight for the same answer in the same scene.</p>
+<p>Who wants what, what blocks them, what choice do they make? When those three are answered, the scene is over. Save the extra information for the next one.</p><p>If the character's situation is the same at the end as at the start, the scene repeated itself. Cut it; the audience will not lose the story.</p><p>Keep one main question per scene. Subplots can appear, but they should not fight for the same answer in the same scene.</p>
 ### Three scenes, one line of change
 <p>Scene one establishes the norm, scene two breaks it, scene three forces a choice. Every ending changes the conditions of the next scene.</p><p>At the end of one, the audience knows how he usually lives. At the end of two, why the old way fails. At the end of three, which new way he chose.</p><p>Do not jump time with a title card; link the change with a repeated prop, a repeated line, or the same action.</p>
 ### A sequence is not three synonyms

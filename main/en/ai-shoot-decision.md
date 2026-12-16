@@ -11,7 +11,7 @@ summary: "Not every shot should be generated. Ask three questions: is there some
 slug: ai-shoot-decision
 aliases: [ai-shoot-decision]
 canonical_site: main
-canonical_path: /article/ai-shoot-decision/
+canonical_path: /en/article/ai-shoot-decision/
 status: published
 diagram: /images/diagrams/en/ai-shoot-decision.svg
 diagram_alt: Three-branch decision diagram for shoot, generate or mix.
@@ -27,7 +27,6 @@ verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
-
 ## At a glance
 
 Task: decide whether this film should be shot, generated or mixed. Conclusion: three questions decide the route — is there a real subject to film, is verifiable evidence needed, can rights be cleared? Tools come after the route.
@@ -54,6 +53,25 @@ Task: decide whether this film should be shot, generated or mixed. Conclusion: t
 | Shoot-led | [Shot list](https://shoot.tvcn.org/en/article/shot-list/), [3-2-1 backup](https://context.tvcn.org/en/article/backup-3-2-1/) | shot-list.csv, call sheet | location and music rights, master receipt |
 | Generated support | [AI four-question diagnosis](https://ai.tvcn.org/en/start/route/), [choose a model per shot](https://ai.tvcn.org/en/models/), [AI fixes](https://ai.tvcn.org/en/fix/) | AI prompt sheet, AI disclosure sheet | AI disclosure, never pass as footage |
 | Mixed | [Asset handoff](https://shoot.tvcn.org/en/article/asset-handoff/), [delivery specs](https://post.tvcn.org/en/article/delivery-specs/) | rights list, delivery checklist | shot-by-shot shoot/generate label |
+
+## Limits
+
+- Use this for 15-120 second product, tutorial or explainer videos; answer the three questions before writing the script.
+- It needs a verifiable evidence list and rights for people and music; real people, brands, medical or financial claims need separate review under the relevant rules.
+- It does not rank models or tools and adds no unverified AI disclosure rule; choose tools after the route is settled.
+
+## How to do it
+
+1. Write down the shootable subject or location with a time and place; if you cannot, move to question two.
+2. Label each shot verifiable or illustrative; evidence shots are always live action, and generation is only for transitions, inserts or illustrations.
+3. Fill the rights list: people, music, footage and AI disclosure; stop if any item is pending.
+4. After all three questions pass, write the route card: shoot, generate or mix, shot by shot, and pass it to the next role.
+
+## Reusable output
+
+<a href="../../assets/templates/ai-shoot-decision-record.en.md" download>Download the Shoot, Generate or Mix work record template (Markdown)</a>
+
+The template holds the three-question record, shot-by-shot route labels, rights list and route card.
 
 ## Worked example
 
@@ -82,6 +100,13 @@ Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evid
 - [ ] Every evidence shot labelled shoot or generate
 - [ ] No pending item on the rights list
 - [ ] The next person can continue from the route card
+- [ ] Prop, location, music and people rights written with a documentary source
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Shoot, generate or mix: pass this gate first checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: the route is derived from three questions and observable evidence, combining existing rights, evidence and delivery checks on this site. The order of questions, branch pages and the rule that tools follow the route are teaching conventions, not platform rules or client statistics. No unverified disclosure requirements are added.

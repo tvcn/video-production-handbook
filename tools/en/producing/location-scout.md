@@ -20,7 +20,6 @@ format: workflow
 tools: [budget, rights]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/location-scout.webp
 diagram: /images/diagrams/en/location-scout.svg
 diagram_alt: "Six-condition location workflow: permission, power, noise, access, weather and fallback each produce evidence; a failed critical condition means fix or stop."
 diagram_caption: "Read the six conditions on the left, evidence and owners in the middle, and pass, fix or stop on the right; a condition without evidence cannot open the shoot."

@@ -97,6 +97,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | 2 | Check that the image is inverted and measure its size | [ ] Image size is measured and related to hole distance |
 | 3 | Double the pinhole and observe the trade between brightness and sharpness | [ ] Doubling the hole brightens but softens the image, and the trade is recorded |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 11, 1, 0.5, 15, 0, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -132,6 +135,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
+
+- Apply the Camera Obscura: The Image Learned to Stand Upside Down check to one new case and write down the evidence.
 
 ## References and further reading
 

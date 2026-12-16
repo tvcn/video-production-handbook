@@ -25,7 +25,7 @@ authors:
 - TVCN Camera Team
 last_verified: '2026-11-30'
 review_due: '2027-05-30'
-related: [shoot.camera.frame-rate, shoot.camera.exposure, post.color.mastering]
+related: [shoot.camera.frame-rate, shoot.camera.exposure, post.delivery.mastering]
 source_kind: experience
 ---
 <p>Time-lapse is not video played fast. You shoot one frame every so often and play them back at normal speed. Work out the clip length first, then lock exposure; auto exposure changing frame by frame will ruin the result when the light shifts.</p>
@@ -100,11 +100,17 @@ The template carries a condition table, the interval/duration/frame-rate sums, a
 
 ## Verification
 
-<p>Judge this page on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The log carries interval, shooting duration and clip seconds together, and the sum recomputes (here 7200 / 2 / 25 = 144 seconds).</li><li><strong>2.</strong> Exposure and white balance are manual, with no brightness or colour jump across 20 frames.</li><li><strong>3.</strong> Battery and storage margin is planned from total duration, with no mid-run swap or card-full stop.</li></ul>
+<p>Judge this page on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The log carries interval, shooting duration and clip seconds together, and the sum recomputes (here 7200 / 2 / 25 = 144 seconds).</li><li><strong>2.</strong> Exposure and white balance are manual, with no brightness or colour jump across 20 frames.</li><li><strong>3.</strong> Battery and storage margin is planned from total duration, with no mid-run swap or card-full stop.</li><li><strong>4.</strong> One 30-frame sample is replayed at delivery size and frames do not flicker.</li><li><strong>5.</strong> The log notes the camera, interval, resolution and date, so another operator can repeat it.</li></ul>
 
 ## Extension
 
 <p><strong>10-minute exercise:</strong> shoot a 30-frame sample at a fixed camera, 2-second interval; one version with auto exposure and one with manual lock, compare brightness frame by frame, and keep the one that can be delivered directly.</p>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Time-lapse: Set the Interval, Lock Exposure checked the conclusion and limits sections, 0 boundary bullets, 19 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Animation history: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) upstream (sampling frame by frame then playing continuously is the concept behind time-lapse), [Mastering: set one unique version before delivery](https://post.tvcn.org/en/article/mastering/) downstream and [Frame rate: action and slow motion](https://shoot.tvcn.org/en/article/frame-rate/) sideways.

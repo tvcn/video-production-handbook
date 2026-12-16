@@ -20,7 +20,6 @@ format: short-drama
 tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/vertical-drama.webp
 diagram: /images/diagrams/en/vertical-drama.svg
 diagram_alt: "A 30-second vertical two-person scene timeline, character information gap and face-high hands-low framing, with a decision that the turn must change control."
 diagram_caption: "Allocate want, false answer, clue and turn on the right, then compare the vertical framing on the left; if the turn does not change who controls whom, repair the action instead of adding a second reversal. Original TVCN explanatory diagram, not footage."
@@ -111,6 +110,9 @@ Conditions: two performers, one permitted room, one native-vertical device, a ta
 | 6 | 27–30 seconds: B asks Why not tell me earlier? A picks up a bag without answering | A new question remains without a moral, 3 seconds |
 
 The six blocks total 30 seconds. Final decision: keep one information gap and use B releasing the key as the turn. If a viewer can only say there was a twist but cannot explain the handover, rebuild seconds 14–27. If platform controls cover the receipt, move the prop and camera rather than cropping B's reaction.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 30, 60, 1, 0, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

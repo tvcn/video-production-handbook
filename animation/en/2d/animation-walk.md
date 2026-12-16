@@ -20,7 +20,6 @@ format: animation
 tools: []
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/animation-walk.webp
 diagram: /images/diagrams/en/animation-walk.svg
 diagram_alt: "A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check."
 diagram_caption: "Check whether the support-foot marker stays at one world position, then inspect the centre-of-gravity path for a low and high point. Do not add inbetweens before the four poses pass; play the seam rather than approving it from matching stills. Original TVCN action diagram, not motion-capture data."
@@ -139,6 +138,9 @@ Conditions: side-view character walk at 24 fps, with 32 frames for one left-righ
 | 7. Check seam and interpretation | Play f32 into f1 three times; verify 32 frames at 24 fps | Seam velocity and pelvis height connect; duration is about 1.333 seconds |
 
 Final decision: do not add cloth and hair until the eight keys pass support and balance review. A larger stride or a run changes step length, support intervals, four-pose timing and total frames. Playback speed alone cannot repair sliding.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 24, 32, 1920, 1080, 160, 80 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

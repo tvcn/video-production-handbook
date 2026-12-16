@@ -96,6 +96,9 @@ Conditions: a composite drill of 3 cameras of 4K originals, quarter-resolution p
 Failure contrast: if step 5 relinks only 1 of 3 shots before export, 2 shots stay soft in the finished file. All 3 sampled shots must return to 4K before mastering.
 Final decision: 3 proxy sets map one-to-one, 3 streams play with 0 drops, 3 sampled shots return to 4K and 0 master links point to proxies; never deliver proxies in place of originals.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 1, 3, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

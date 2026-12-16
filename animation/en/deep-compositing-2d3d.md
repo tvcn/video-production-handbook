@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Each of 4 lay
 
 Failure contrast: if only 3 layers remain at step 2 because the shadow is baked into the character, the old position keeps a residual shadow; split the shadow and re-run the 1-body-width shift. Do not hide a broken shape match with a white flash: if 1 edge does not align once the flash is gone, the transition is unfinished.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 50, 1, 1, 4, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -110,6 +110,12 @@ source_kind: experience
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《遮罩：一笔一笔跟》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 15 行、勾选检查项 0 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [场景发动机：欲望、障碍、转折](https://story.tvcn.org/article/deep-scene-engine/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)。
 

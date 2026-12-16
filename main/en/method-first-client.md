@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-first-client.en"
 site: "main"
 type: "template"
@@ -94,6 +93,9 @@ Conditions: all teaching assumptions, not a client case or measurement. 1 café 
 
 Failure contrast: If step 4 folds the 3 out-of-scope notes into round 2 for free, round 2 grows from 9 notes to 12 and hours have no boundary. Return to step 4, move the 3 notes into 1 change quote and limit round 2 to the 9 in-scope fixes.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 45, 1, 1, 1, 7 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -144,6 +146,12 @@ Download and duplicate the [first-client scope, contract points and stop-conditi
 - This page gives no legal advice. Contract, tax, deposit, rights transfer and dispute terms require applicable rules or professional review.
 - The template cannot guarantee payment, satisfaction or referrals; delay, payment and permission risks follow the real contract.
 - Every project, amount, duration and result is a teaching assumption; final acceptance uses signed documents, actual payment and playable deliverables.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page How to Get the First Client checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) sideways.

@@ -87,6 +87,9 @@ Failure contrast: if step 4 cannot locate the file's volume, the write had no ca
 
 Final decision: the 1 TB restore fits the cycle, the catalogue locates 1 file and 2 off-site copies exist; only when all 3 checks pass is LTO used for cold storage. Otherwise use drives plus cold cloud.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 12, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

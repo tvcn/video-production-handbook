@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/stop-motion.webp
 diagram: /images/diagrams/en/stop-motion.svg
 diagram_alt: "Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production."
 diagram_caption: "Check whether the four locks on the left share one settings record, then reproduce each travel segment on the right with a ruler. After a failed test, change one variable and reshoot; do not replace on-set diagnosis with post stabilisation. Original TVCN process diagram, not location footage."

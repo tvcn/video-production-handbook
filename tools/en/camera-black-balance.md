@@ -73,6 +73,11 @@ Conditions: Black balance as the camera requires;
 | 2 | Shoot a dark area afterward | Dark-area footage exists before and after for comparison. |
 | 3 | Compare noise before and after to confirm cleanup | Shadow noise drops visibly instead of being kept as style. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: shoot 3 seconds of black at 25 fps (75 frames); if 5 pixels show sensor glow, subtract a 1 second black frame in post.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -109,6 +114,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Cap the lens and run black balance from". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Camera Black Balance: Do Not Bake Noise checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.

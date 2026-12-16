@@ -30,7 +30,6 @@ source_kind: experience
 test_context: "Copy and geometry review only: no real footage, platform preview or sharpness test was used. The 3840×2160 source, 9:16 target, 1080×1920 delivery size and subject positions are teaching assumptions."
 known_failures: "Known limits: maximum inscribed crop ignores subject position, action margin, subtitles, secondary platform crop, pixel aspect ratio, anamorphic processing and output scaling. Integer rounding can also create small differences in retained proportions."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -145,6 +144,12 @@ The template covers effective source size, target ratio, retained pixels, crop p
 - 3840×2160, 9:16 and 1080×1920 are teaching assumptions. This page contains no real-footage, platform-preview or sharpness test.
 - The model does not handle pixel aspect ratio, anamorphic lenses, stabilization, additional crop, secondary crop or non-proportional output; inspect the real file and effects stack.
 - Final acceptance uses the target delivery file, target-aspect playback and recipient preview; sufficient maximum pixels are only one condition.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.

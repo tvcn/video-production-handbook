@@ -91,6 +91,9 @@ Conditions: a composite drill of a 45-second scene with 3 action points (door op
 Failure contrast: if step 2 scores all 45 seconds, 0 breaths remain and the audience hears mood instead of action. Return to 3 points with 1 change each and keep a 3-4 second passage unscored.
 Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words, 1 breath of 3-4 seconds and 0 edit points moved after replacement; if music has to explain an action, recut the action first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 3, 1, 3, 4, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

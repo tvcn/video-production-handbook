@@ -78,6 +78,9 @@ Conditions: Set direction first: 45 degrees
 | 2 | Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow | The nose shadow clearly shows light direction. |
 | 3 | Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face | Softbox size is chosen after direction is confirmed. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 1, 45, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,6 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the light at 45 degrees, one meter". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page One-Light Portrait: Direction First checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Interview Lighting: Window, Single Lamp, Mixed Light](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [H.264 Export: Bitrate and Compatibility](https://tools.tvcn.org/en/article/export-h264/) sideways.

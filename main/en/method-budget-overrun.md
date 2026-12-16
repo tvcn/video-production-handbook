@@ -128,7 +128,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Spending is split into incurred and pending; pending nonessentials are cut.</li><li>The scope change is named: locations, days, or revision rounds.</li><li>The addition is quoted to the client, not absorbed.</li></ul>
+<ul><li>Spending is split into incurred and pending; pending nonessentials are cut.</li><li>The scope change is named: locations, days, or revision rounds.</li><li>The addition is quoted to the client, not absorbed.</li><li>Apply the The Budget Is Over check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Budget Is Over exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Budget Is Over checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Your Budget Is Zero](https://tvcn.org/en/article/method-no-budget/) sideways.

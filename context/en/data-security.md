@@ -89,6 +89,9 @@ Conditions: Data security covers drives
 | 2 | Do not forward raw files in chat; send controlled links | [ ] Raw files are not forwarded in chat; controlled links are used |
 | 3 | Treat rushes and backups as client-private too | [ ] Rushes and backups follow the same privacy rules as the final cut |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.tvcn.org/en/article/directing-nonactors/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
+
+- Apply the Data Security: Client Privacy and Leaks check to one new case and write down the evidence.
 
 ## References and further reading
 

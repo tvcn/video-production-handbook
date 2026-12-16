@@ -113,6 +113,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 goal 
 
 Failure contrast: If step 2 puts pacing and structure in the same 1 round, round 3 keeps overturning rounds 1 and 2. Split the 3 rounds into 3 note categories, take 1 per round and rerun the comparison.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 1, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -139,7 +142,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The brief contains one line: "makes whom do what," confirmed by both sides.</li><li>Notes arrive in rounds, one category per round.</li><li>Extra rounds are quoted; revisions are not unlimited.</li></ul>
+<ul><li>The brief contains one line: "makes whom do what," confirmed by both sides.</li><li>Notes arrive in rounds, one category per round.</li><li>Extra rounds are quoted; revisions are not unlimited.</li><li>Apply the The Client Keeps Revising check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Client Keeps Revising exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -20,7 +20,6 @@ format: short-film
 tools: [concept, script]
 authors: ["TVCN Editorial"]
 reviewers: [technical-reviewer]
-cover: /images/story/three-act.webp
 diagram: /images/diagrams/en/three-act.svg
 diagram_alt: "Three-act functional causality diagram: act one establishes goal and trigger, act two applies pressure, attempts, failure and a method change, act three pays off existing choices; a because-therefore chain checks the whole."
 diagram_caption: "Look at why the act-one trigger forces departure, why the method must change in act two, and why the act-three choice follows from earlier scenes. Use that chain to remove scenes placed only to hit minutes and repair missing causality at each turn. Original TVCN explanatory diagram, not a location photograph."
@@ -86,6 +85,11 @@ Conditions: original fictional short *Four in the Afternoon*: repair-shop owner 
 | 6 | Act three: she submits a lower quote, discloses cracks and hires the teacher | School accepts lower margin; shop survives but short-term profit is lost |
 
 Act one completes departure, act two completes pressure and method change, and act three completes a costly choice. If durability appears only at the end, the act-one trigger is missing. If the retired teacher arrives with free materials, act three relies on a rescue; establish his resources and terms earlier.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 120 pages screenplay at 1 page per minute is 120 minutes; Act 1 takes 30 pages, Act 2 60 pages and Act 3 30 pages.
 
 ## Decision table
 

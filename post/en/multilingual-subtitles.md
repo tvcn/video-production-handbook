@@ -78,6 +78,9 @@ Conditions: Do not stack two languages in one line;
 | 2 | Use selectable tracks or two independent versions | Tracks switch independently, or each version is complete on its own |
 | 3 | Check type size and line count; do not squeeze bilingual text into two tiny lines | Type size and line count remain readable on a phone without shrinking for both languages |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

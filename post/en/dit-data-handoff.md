@@ -78,7 +78,9 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 ## Worked example
 
-Reproduce once with this page's object: Three copies are not three drives in one bag.
+Case: a 2-day location shoot with four 128GB cards. For each card, the DIT computes checksums and makes 3 copies: two kept apart on location and one carried back to the office the same day. Proxy paths and camera notes go into one handover report. Before wrap on day 1, restore one random file from backup: it takes 30 seconds and matches the checksum. Only then may card 2 be formatted.
+
+Recheck: 4 x 128GB = 512GB of camera originals, 3 copies of at least 1.5TB total, one file restored in 30 seconds. Check file counts and capacity on the handover sheet with the same formula; if they disagree, do not sign.
 
 ## Decision table
 
@@ -100,7 +102,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Use software that verifies and generate an MD5/xxHash manifest. Do not judge by file count; run the checksum. If it fails, copy again; do not "try once more and hope." Keep the card’s original folder structure; do not rename during copy.</p><p>Rename after copy: project_date_camera_card_clip. Log the rename so it stays traceable. Keep the original card until wrap; do not reuse early.</p>
+<p>Use software that verifies and generate an MD5/xxHash manifest. Do not judge by file count; run the checksum. If it fails, copy again; do not "try once more and hope." Keep the card's original folder structure; do not rename during copy.</p><p>Rename after copy: project_date_camera_card_clip. Log the rename so it stays traceable. Keep the original card until wrap; do not reuse early.</p>
 
 <p>Low: camera assistant doubles as DIT, two SSDs plus checksum software, ¥1,000–3,000/day. Mid: dedicated DIT, three copies, proxies, report, ¥3,000–8,000/day. High: multicam, on-set grade/comp, LTO archive, ¥8,000–20,000/day.</p>
 

@@ -89,6 +89,9 @@ Conditions: composite samples and public cases, not one real client project. A 3
 Failure contrast: if step 3 turns every lyric into an illustration and cuts every 2 seconds regardless of the beat, actions stop following the music. Return to the single rule of 1 action per 4 beats and count cuts at 120 BPM; do not use lyric subtitles as the memory point.
 Final decision: 3 marked boundaries, 1 long take in the verse and 1 repeatable action in the chorus; if any section relies on subtitles, recut it.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 0, 30, 1, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

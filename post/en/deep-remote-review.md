@@ -91,6 +91,9 @@ Conditions: a composite drill of a 6-minute brand film with 3 decision makers (b
 Failure contrast: if step 2 screenshots lack TC and the editor cannot tell 2:10 from 2:14, the wrong place is cut. Turn TC on, require 1 timecode on every screenshot and return uncoded notes for resubmission.
 Final decision: unique versions, 1 TC per note, 1 consolidated sheet and 1 turnaround sheet; stop at any missing item before the next version.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 6, 3, 1, 20261126, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -105,7 +108,7 @@ Final decision: unique versions, 1 TC per note, 1 consolidated sheet and 1 turna
 
 ## Check
 
-<ul><li>Each review has one read-only link with version and date in the filename.</li><li>Every note maps to a timecode and a version.</li><li>There is one consolidated table signed off by a decision owner.</li><li>The turnaround table marks each note fixed, not fixed or why, with the next review time.</li></ul>
+<ul><li>Each review has one read-only link with version and date in the filename.</li><li>Every note maps to a timecode and a version.</li><li>There is one consolidated table signed off by a decision owner.</li><li>The turnaround table marks each note fixed, not fixed or why, with the next review time.</li><li>Apply the Remote Review: Versions, Notes, Turnaround check to one new case and write down the evidence.</li></ul>
 
 ## Reusable output
 

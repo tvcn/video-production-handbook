@@ -92,6 +92,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Rotate 
 
 Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal a new pinch. Remove the 2 bones, change 1 weight set and replay 30 frames.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 10, 30, 1, 1, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -83,6 +83,9 @@ Conditions: Anticipation tells the audience what is coming;
 | 2 | The anticipation is smaller than the main action and moves the other way. Equal size turns it into two main actions | The body goes back before forward and the direction is predictable |
 | 3 | In a fast cut, skip the anticipation and use sound or a glance instead | Remove anticipation and the action feels sudden, proving it worked. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

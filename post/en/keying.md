@@ -46,7 +46,7 @@ Task:Do not force one keyer on glass, gauze and smoke. Split layers
 Conclusion:Keying checks edges before color. If the edge is mush, grading cannot save it.
 
 <p><strong>Keying node order</strong></p>
-<ol><li>Do a primary grade first and even out the screen’s brightness and colour cast. Do not key a badly underexposed plate.</li><li>Key coarse to fine: get the large matte, then fix edges, hair and transparent objects.</li><li>Add 1–2px edge blur, then spill suppression; finish with light wrap so background light returns to the edge.</li></ol><p>Do not force one keyer on glass, gauze and smoke. Split layers; keep the practical element when you can.</p>
+<ol><li>Do a primary grade first and even out the screen's brightness and colour cast. Do not key a badly underexposed plate.</li><li>Key coarse to fine: get the large matte, then fix edges, hair and transparent objects.</li><li>Add 1–2px edge blur, then spill suppression; finish with light wrap so background light returns to the edge.</li></ol><p>Do not force one keyer on glass, gauze and smoke. Split layers; keep the practical element when you can.</p>
 
 <p><strong>Keying log</strong></p>
 <p>For every green-screen setup log screen type, subject distance, shutter, ISO, edge-light position, keyer and edge blur. After a screen or lens change, shoot a 10-second test before the take.</p>
@@ -119,6 +119,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Check hair, fingers, and a transparent glass edge.". Note one timecode and one difference before keeping it.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Keying: Edge First, Color Second checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Rotoscoping: One Frame at a Time](https://post.tvcn.org/en/article/rotoscoping/) sideways.

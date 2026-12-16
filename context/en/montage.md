@@ -98,6 +98,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | 2 | Pair opposite directions and see whether causality reads | [ ] A pair of opposing directions is identified and causality explained |
 | 3 | Do not watch only the violence; watch how editing organizes it | [ ] Analysis focuses on edit organization, not just violence |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 11, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -112,7 +115,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Only the total shot count is kept with no duration or direction | Conditions were simplified with no per-shot record | Log each shot’s duration and movement, not just the total |
+| Only the total shot count is kept with no duration or direction | Conditions were simplified with no per-shot record | Log each shot's duration and movement, not just the total |
 | Saying "hard cut" without naming a pair of opposite directions | The note stays at an impression with no checkable causality | Mark a pair of reverse-direction shots and explain how viewers read cause |
 | Only the violent scene is described, not the editing organisation | The note stops at content with no observable organisation | Put the analysis on the editing organisation, then discuss the scene |
 
@@ -133,6 +136,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [Digital Cinema: Film Left the Projector](https://context.tvcn.org/en/article/digital-cinema/) sideways.
+
+- Apply the Montage: Shots Learned to Mean check to one new case and write down the evidence.
 
 ## References and further reading
 

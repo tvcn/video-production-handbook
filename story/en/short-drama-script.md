@@ -119,6 +119,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Short Drama: A Hook Every Thirty Seconds checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) sideways.
 

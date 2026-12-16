@@ -84,7 +84,9 @@ Platform and HDR standard are written down
 
 ## Worked example
 
-Reproduce once with this page's object: Platform and HDR standard are written down
+Case: a night scene delivers both HDR10 and SDR. Preserve 2 stops of window highlights when shooting. Grade the HDR master against a PQ 1000-nit anchor: white card peaks at 1000 nits and black sits near 0 nits. Derive the SDR 100-nit version from that same master. Check neon and skin: HDR highlights keep detail and faces are not overbright; SDR must not clip to white.
+
+Recheck: 2 stops of highlight, HDR at 1000 nits, SDR at 100 nits. Compare both deliverables against the same anchor; if midtones get noticeably brighter or highlights clip, return to the master.
 
 ## Decision table
 

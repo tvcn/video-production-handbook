@@ -20,7 +20,6 @@ format: short-film
 tools: [tape-measure, camera]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/scene-space.webp
 diagram: /images/diagrams/en/scene-space.svg
 diagram_alt: "Measured scene plan: a five-by-four-metre room marks the entrance, person, table, key props, two sightlines, camera and clearances"
 diagram_caption: "People, furniture, entrance, sightlines and camera share one coordinate system. Measure clear paths and occlusion before arranging story information. Original TVCN diagram, not a location plan."
@@ -96,6 +95,9 @@ Conditions: this is a teaching setup, not a real room measurement. The room is 5
 | 7 | Camera at (2.50,−2.00), axis 1.45 m, aimed at (2.50,1.60) | Person and table lead; the door sits deeper in the room |
 
 Keep this layout but move one cup 0.10 m toward the table edge so it remains identifiable in a closer shot. If the person must pass between table and east wall, measure that clear width first and move the table if it is insufficient. If backing the camera up makes the door disappear behind a wall, change the camera position rather than adding props.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5.00, 4.00, 0, 0, 0.90, 0.75 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

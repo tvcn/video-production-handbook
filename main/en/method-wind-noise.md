@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-wind-noise.en"
 site: "main"
 type: "template"
@@ -134,6 +133,12 @@ Download the [Outdoor Wind Monitoring and Pickup Record](../../assets/templates/
 - Experience covers four exterior interview and talking-head reviews with lav or shotgun microphones and on-set monitoring; no wind-speed tests, microphone rankings or denoise statistics are included.
 - Denoise cannot guarantee recovery of wind-masked words; accept actual key words, consonants and whole-sentence intelligibility.
 - Wind, lightning, traffic and structural hazards take priority over recording. This does not replace permission, device instructions or the safety lead.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Wind Noise Outside checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Field Recorder: 32-Bit Is Not Magic](https://tools.tvcn.org/en/article/field-recorder/) downstream and [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) sideways.

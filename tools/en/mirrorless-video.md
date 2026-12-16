@@ -136,6 +136,12 @@ The template has a condition sheet, a log for the three tests, failure attributi
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Mirrorless for Video: Heat, Rolling Shutter, Crop checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Video Assist: Playback on Set](https://tools.tvcn.org/en/article/video-assist/) sideways.
 

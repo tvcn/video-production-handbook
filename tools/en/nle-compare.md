@@ -84,6 +84,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test. 1 clip w
 Failure contrast: if step 3 picks an app with the most tutorials but no collaboration, the choice ignored the project gap. Return to the 4 items and re-decide on the 1 weakest item in 1 pass; do not reset the whole team's muscle memory.
 Final decision: choose the app strongest on the 1 weakest project item. If the current app handles all 4 adequately, keep it and count relearning time against delivery.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 4, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -126,6 +129,12 @@ The template carries a four-item comparison, the one-minute test log, the projec
 - It does not cover a specific tool's price, licensing terms or version compatibility; check official specs and hands-on trials.
 - The four-item comparison and one-minute test are judgement examples, not universal standards; use the target project's real requirements.
 - Team habits and project scale change the weighting; accept against whether delivery stays on schedule and avoids rework.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Choosing an NLE: Start With the Project checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) sideways.

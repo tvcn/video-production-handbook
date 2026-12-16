@@ -77,6 +77,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 Recompute: split 60 seconds into 6 beats with 1 master shot and 1 clear question each; beat one carries 0 logos, and the result needs 1 before-after contrast to pass.
 
+Worked example: a 120 seconds corporate film across 6 beats gives 20 seconds per beat; a 30 second cut uses 5 seconds per beat.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

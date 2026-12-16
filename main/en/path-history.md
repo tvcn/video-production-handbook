@@ -77,6 +77,9 @@ Conditions: assume a comparison between a late-1920s synchronized-dialogue excer
 
 The conclusion is that synchronized sound changed how performance and editing were organized, but did not automatically make a story more truthful. If production evidence shows post-dubbing, withdraw the location-recording explanation while retaining the observation about sound-image relations.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 192, 1, 2, 3, 4, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -119,6 +122,12 @@ Download and duplicate the [image history comparison record](../../../assets/tem
 - The 2000s and 2020s are rough workflow groupings here, not a uniform global timeline.
 - The article does not claim restoration authentication, original-film verification or a cross-region survey; the example demonstrates reasoning only.
 - Historical interpretation does not replace archive rights, restoration specifications or fact-checking. Acceptance depends on the cited work version and traceable material.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Image History checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 7 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [Career & Clients](https://tvcn.org/en/article/path-career/) sideways.

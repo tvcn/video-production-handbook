@@ -20,7 +20,6 @@ format: workflow
 tools: [budget, sheet]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/budget-map.webp
 diagram: /images/diagrams/en/budget-map.svg
 diagram_alt: 'Work map for Budget: Four Buckets, One Decision: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
@@ -87,6 +86,8 @@ Conditions: A budget is not a column of numbers.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Budget: Four Buckets, One Decision | [ ] Budget: Four Buckets, One Decision |
+
+Worked example: a 50000 yuan budget with 40% above-the-line is 20000 yuan; keep 10% (5000 yuan) as contingency and 15% (7500 yuan) for post.
 
 ## Decision table
 

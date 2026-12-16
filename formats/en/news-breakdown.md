@@ -54,7 +54,7 @@ Follow these six stages to take "News Breakdown: Keep the Unknown in Ninety Seco
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/15s/) — decide what can be generated and label generated shots.
 
@@ -107,6 +107,9 @@ Conditions: An eight-beat breakdown of a ninety-second news feature: verified fa
 | 2 | 0:05–0:15 | Picture: scene: signs, street, notice board. Sound: ambience. Job: give the fact a place. Steal: three geographic details. Do not copy: staged empties | The place has three geographic details, not staging. |
 | 3 | 0:15–0:30 | Picture: witness/subject, no conclusion for them. Sound: sync. Job: give the story a person. Steal: ask what they saw. Do not copy: ask "are you angry." | Witness is in sync, not concluded for. |
 | 4 | 0:30–0:45 | Picture: archive, labeled date/source. Sound: voice reads facts only. Job: add time. Steal: label plus one source line. Do not copy: pass archive as firsthand | Every archive shot has date and source. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 05, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

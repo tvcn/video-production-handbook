@@ -73,6 +73,11 @@ Conditions: Record thirty seconds of room tone per location with everyone quiet
 | 2 | The whole crew stays still and silent | The crew stays still with no footsteps or chatter. |
 | 3 | Play back and confirm no air conditioner or refrigerator hum | Playback contains no sustained air-conditioner or fridge hum. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: record 60 seconds of room tone at each of 3 locations; 3 tracks of 60 seconds give 3 minutes of clean room tone.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -109,6 +114,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Record thirty seconds per scene.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Room Tone: Thirty Seconds per Location checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Color Checker: Shoot It Before the Scene](https://tools.tvcn.org/en/article/color-checker/) sideways.

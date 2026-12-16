@@ -92,6 +92,9 @@ Conditions: a composite drill of a 60-second web cut exported as v1, v2 and v3, 
 Failure contrast: if step 4 leaves v1, v2 and v3 together under a name like latest, 0 people can tell which is the master after 3 months. Keep v3 and v2, archive v1 and attach 1 log with 3 rows.
 Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 archive and 0 wrong files opened; 10 versions in a day with no reasons recorded equal 0 versions.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 3, 1, 20261122, 6, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,7 +127,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Version control is not saving more files; it is knowing three months later which one can ship and which was a draft.</p>
 ### Set the naming rule first
-<p>Project_date_version_status: tvcn_20261121_v03_review. Never use final, final2, or really-final; those words lie eventually.</p><p>Multiple versions in one day get letters, v03a and v03b, and never overwrite. Overwrite once and the client’s "previous version" is gone forever.</p>
+<p>Project_date_version_status: tvcn_20261121_v03_review. Never use final, final2, or really-final; those words lie eventually.</p><p>Multiple versions in one day get letters, v03a and v03b, and never overwrite. Overwrite once and the client's "previous version" is gone forever.</p>
 ### Lock and change
 <p>After picture lock, every change goes into a change log: who asked, what changes, which shots are affected. A verbal change becomes triple work in post.</p><p>Put client approval in email or a document, not just a call. A record is not distrust; it makes everyone responsible to the same version.</p>
 ### The delivery package

@@ -80,6 +80,8 @@ Conclusion:In a rewrite, delete the explanation and add a visible action; often 
 
 Reproduce once with this page's object: Search for "because," "so," and "feels"; delete every hit.
 
+Worked example: a 4 minute draft cut to 3 minutes removes 25% of runtime; a 90 pages script trimmed by 2 pages across 10 scenes saves 20 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

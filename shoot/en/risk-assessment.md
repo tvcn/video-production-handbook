@@ -78,6 +78,11 @@ Conditions: One page before rolling: who can get hurt
 | 2 | Read it aloud before rolling and assign an owner to each risk | Every risk has a named owner and crew can state their own item |
 | 3 | Update it when the set changes and confirm at wrap that nothing was missed | The sheet was updated after set changes and checked again at wrap |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 5 people for 3 days is 15 person-days of cover; a 2 hours storm delay costs 10 hours of schedule.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

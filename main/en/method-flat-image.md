@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-flat-image.en"
 site: "main"
 type: "template"
@@ -25,7 +24,7 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [main.method.method-line-flat, main.method.method-lens-distance, main.method.method-no-light]
+related: [main.method.method-line-flat, shoot.camera.lens-distance, main.method.method-no-light]
 source_kind: "experience"
 test_context: "This page uses an original fictional teaching setup. People, objects, camera heights, focal lengths, distances, exposures and comparison outcomes are teaching assumptions, with no real project, audience blind test or equipment performance test."
 known_failures: "Perspective, light and layers can affect perceived depth together, and automatic exposure may disturb a one-variable test. Displays, viewing distance and room conditions alter judgements of contrast and sharpness."
@@ -88,6 +87,9 @@ This is a **fictional worked comparison, not a real camera test**. Original char
 
 Not every frame needs a foreground. If the table edge already runs diagonally, or the project seeks graphic flatness, keep the frontal composition. If the new camera position loses the action, repair layers or light instead. A 50 mm lens does not guarantee depth; here it is only a fixed test variable.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1.5, 1, 50, 1.4, 3.2, 1.5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -131,6 +133,12 @@ Download the [five-category flat-image comparison sheet (Markdown)](../../../ass
 - The page provides no illuminance, colour-temperature, distortion or display-calibration measurement, and no single cue predicts audience response.
 - Graphic, documentary or other styles may intentionally seek flatness; confirm intent before repairing it.
 - Final acceptance uses raw material, the target display and delivery size. Precise lighting, lens testing and calibration require specialist methods.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Image Looks Flat checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) sideways.

@@ -89,6 +89,9 @@ Conditions: Separate scene
 | 2 | Find a second independent source, the original uploader, and the time and place | [ ] A second independent source, original uploader, time, and place were sought |
 | 3 | Mark unverified images as unverified and do not attach a definite conclusion | [ ] Unverified images are marked unverified with no definite conclusion |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
+
+- Apply the News Video: Scene, Secondhand Source, Verification check to one new case and write down the evidence.
 
 ## References and further reading
 

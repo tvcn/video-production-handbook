@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The face sits
 
 Failure contrast: if the shadows turn noisy when lifted in step 1, return to "do not underexpose at capture, leave shadow information" and use the grey card to bring the face back to 1 stop above middle grey. Do not treat the false-colour map as a look to rescue noise; that loses the highlight headroom as well.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -77,6 +77,11 @@ Conditions: A treatment does not decorate a script;
 | 2 | One idea per page | Three reference frames show look and tone. |
 | 3 | By the last page the client can say what the film looks like, what is delivered, and what is excluded | The client can repeat deliverables, dates, price, and exclusions. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 3 pages treatment with 1 page of references fits a 90 second film; add 30 seconds of interview clips and cut 2 paragraphs.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

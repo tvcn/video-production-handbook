@@ -91,6 +91,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is s
 
 Failure contrast: if one camera's timecode has drifted by the afternoon check at step 5, return to all cameras still matching in the afternoon. Add a continuous timecode generator to that camera alone and check again. Do not simply reset the timecode once and shoot through to wrap, because the drift will appear again in the afternoon.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 30, 1, 2, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

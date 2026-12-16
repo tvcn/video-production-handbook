@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/shot-list.webp
 diagram: /images/diagrams/en/shot-list.svg
 diagram_alt: 'Work map for Write a Shot List Someone Else Can Run: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
@@ -55,7 +54,7 @@ Conclusion:A shot list says what comes first, how long it takes, and what happen
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Order by camera and light</strong></p>
-Order by camera and light instead. Keep shots facing the same way and using the same kit together. Put wardrobe continuity and the location’s time window in the header.
+Order by camera and light instead. Keep shots facing the same way and using the same kit together. Put wardrobe continuity and the location's time window in the header.
 
 I write three lines at the top: three shots we must get today, three we can push, three we can lose. With those lines on the page, the day can fall apart and we still know where the floor is.
 
@@ -87,6 +86,8 @@ Conditions: A shot list says what comes first
 |---|---|---|
 | 1 | Write a Shot List Someone Else Can Run | [ ] Write a Shot List Someone Else Can Run |
 
+Worked example: a 12 shots day at 25 fps plans 3 takes per shot; 1 minute average per take is 36 minutes of raw footage.
+
 ## Decision table
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
@@ -96,6 +97,8 @@ Conditions: A shot list says what comes first
 
 ## Failure and fix
 
+| Symptom | Real cause | Fix action |
+|---|---|---|
 | The list runs in script order and the crew cannot find the next shot after a camera move | Shots were numbered by story order instead of grouped by camera and light | Group rows by camera setup, shoot same-light shots together, and check against the list at wrap |
 | One line per shot and the day stops when a backup actor or bad weather appears | No fallback was written, so any change voids the block | Add one replaceable action or size per row and state which backup to take when something is missing |
 | The person holding the list still asks how big the shot is and what is needed | Descriptions use style words instead of size, duration and a pass line | Write size, action, duration and one pass line per row so someone else can run it |

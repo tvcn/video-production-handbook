@@ -91,6 +91,9 @@ Conditions: a composite drill of 1 unspoken theme, 1 A-over-B choice, 2 actions 
 Failure contrast: if step 3 lets the character say the theme, viewers hear a conclusion instead of reading a choice. Delete the line, keep the reach and the stop, then ask 3 viewers again.
 Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repeated twice and 3 viewers reading it; the theme is proved by structure, not summary.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,7 +132,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Answer with an action at the end
 <p>Do not end with a speech. Put him in the same situation and let him choose differently; the theme lands by itself.</p><p>At the start he races home; at the end he chooses to stay late. Same dinner hour, different action, and the audience sees the change.</p><p>Do not explain "this is growth." Let the next action carry the conclusion.</p>
 ### Let the counter-theme win sometimes
-<p>Give the counter-theme one real win; do not make it only do wrong things. When it wins, the protagonist’s choice has pressure.</p><p>The counter-theme pays for that win, but the cost should not cancel it immediately. The audience must see the benefit before they understand the temptation.</p><p>Do not use score to tell the audience what to feel. Let action and silence speak. Push the music and the theme becomes a commercial.</p>
+<p>Give the counter-theme one real win; do not make it only do wrong things. When it wins, the protagonist's choice has pressure.</p><p>The counter-theme pays for that win, but the cost should not cancel it immediately. The audience must see the benefit before they understand the temptation.</p><p>Do not use score to tell the audience what to feel. Let action and silence speak. Push the music and the theme becomes a commercial.</p>
 ### Five-minute drill: three proofs and one counter
 <p>Write one theme sentence, three actions that prove it, and one counterexample. If the counterexample is weak, the theme is a slogan.</p><p>Place the three actions across three scenes, not one; repetition across time is what makes the audience believe it.</p>
 ### Ten theme checks

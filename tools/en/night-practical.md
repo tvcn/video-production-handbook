@@ -89,6 +89,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor nigh
 Failure contrast: if step 3 shows blocks or flicker in the shadows, latitude is too low. Add 1 stop of ambient or switch modes and replay 10 seconds; do not lift shadows in post, which amplifies noise with the blocks.
 Final decision: the practical holds 30 percent without clipping, 10 seconds of playback show 0 blocks and 0 flicker, and the background stays dark; all 3 checks must pass.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 30, 1, 10, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

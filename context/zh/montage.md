@@ -95,6 +95,9 @@ source_kind: sourced
 | 2 | 把方向相反的镜头配对，看观众是否读出因果 | [ ] 能指出一对方向相反的镜头，并解释观众如何读出因果 |
 | 3 | 不要只看血腥，先看剪辑怎么组织 | [ ] 分析落在剪辑组织上，不只描述血腥场面 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 11、1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -130,6 +133,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [动画 QC：从镜头到资产](https://animation.tvcn.org/article/deep-animation-qc/)，横向读 [数字影院：胶片退场](https://context.tvcn.org/article/digital-cinema/)。
+
+- [ ] 能用「蒙太奇：镜头开始有因果」的判断处理一个新案例，并写下依据。
+- [ ] 在「蒙太奇：镜头开始有因果」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

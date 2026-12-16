@@ -19,14 +19,13 @@ format: brand-film
 tools: [script, lookdev, budget]
 authors: ["TVCN 片型组"]
 reviewers: [technical-reviewer]
-cover: /images/formats/brand-film.webp
 diagram: /images/diagrams/zh/brand-film.svg
 diagram_alt: "品牌片证据链：主张经过可拍性、人物动作、阻力与代价、产品证据、结果核验和权利检查，最后落到一个动作；任何一环缺失就退回重写或补证。"
 diagram_caption: "看顶部从主张到证据的五个环节，再看底部三个退出条件；主张不能变成动作、结果没有来源或权利不清时，不加口号掩盖，而是回到对应环节。"
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
-related: [formats.brand.brand-film-breakdown, formats.brand.brand-film-template, story.directing.actor-adjustment]
+related: [formats.brand-film.brand-film-breakdown, formats.brand-film.brand-film-template, story.directing.actor-adjustment]
 depth: deep
 deep_minutes: 7
 sources:
@@ -121,6 +120,8 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 失败对照：第 4 步若把产品放画面中心、每个镜头都用特写切断动作，说明把产品当主角；删掉纯摆拍，让产品在修理或交接中进入 1 次真实使用，不要靠 logo 时长证明主张。
 
 最终决定：6 段时长相加恰好 90 秒、每段 1 处可指认证据且无量化承诺时，才保留这条完整证据链；任一段只有字幕主张就补拍该段动作。
+
+复算：全片 90 秒按 12+16+20+22+12+8 六段相加核对；每个主张至少对应 1 个动作、1 个阻力与 1 个可见结果，任意一项无画面证据就回到证据矩阵补拍，不加字幕掩盖。
 
 <h2>决策表</h2>
 <div class="table-scroll"><table class="data-table"><caption>证据不足或现场变化时的选择</caption><thead><tr><th>现场情况</th><th>优先动作</th><th>替代动作</th><th>验证方法</th></tr></thead><tbody>

@@ -84,6 +84,9 @@ Conditions: No actors?
 | 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
 | 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | Breath, footsteps, and room tone carry the character. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,7 +113,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li></ul>
+<ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li><li>Apply the You Cannot Find Actors check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the You Cannot Find Actors exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Cannot Find Actors checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.

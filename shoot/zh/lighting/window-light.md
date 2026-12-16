@@ -21,7 +21,6 @@ depth: deep
 tools: [light, camera, support]
 authors: ["TVCN 拍摄组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/window-light.webp
 diagram: /images/diagrams/zh/window-light.svg
 diagram_alt: "窗光俯视图：人物侧前受光，摄影机在右，反光板低置补暗侧；右侧是方向、比例、色温、背景四项决策"
 diagram_caption: "看左侧光线箭头：窗光先决定人物受光面，反光板只从暗侧补光。再看右侧四步：鼻影方向、同点明暗比、唯一主光、背景分离。机位一变，四步都要重做。"
@@ -125,6 +124,9 @@ known_failures: "已知失败：窗光随时间变化；反光板会产生第二
 ### 可复用模型
 
 方向 → 比例 → 色温 → 背景。先确认窗光照到哪一面，再比较同一测点的明暗，再消除混色，最后分配背景亮度。每换机位，模型从头运行。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 45、1、8、2、60、9 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

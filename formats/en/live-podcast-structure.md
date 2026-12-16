@@ -76,6 +76,9 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | One story | At least one primary shot per beat. |
 | 4 | One counterexample | Result has before/after or third party. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -86,7 +89,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Upload the whole stream</strong>: late viewers cannot follow and no cuttable unit exists. Split the topic into one question every 3–5 minutes. <strong>2. Story without counter-example</strong>: the conclusion becomes a one-sided claim. Write a real objection and answer it. <strong>3. No next hook</strong>: the unit is complete but ends nowhere. Add one question the next episode will answer.</p>
+<ul>
+<li><strong>1. Upload the whole stream</strong>: late viewers cannot follow and no cuttable unit exists. Split the topic into one question every 3–5 minutes.</li>
+<li><strong>2. Story without counter-example</strong>: the conclusion becomes a one-sided claim. Write a real objection and answer it.</li>
+<li><strong>3. No next hook</strong>: the unit is complete but ends nowhere. Add one question the next episode will answer.</li>
+</ul>
 
 ## Reusable output
 

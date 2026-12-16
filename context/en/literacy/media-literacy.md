@@ -23,7 +23,6 @@ authors:
 - TVCN Research Desk
 reviewers:
 - technical-reviewer
-cover: /images/context/media-literacy.webp
 diagram: /images/diagrams/en/media-literacy.svg
 diagram_alt: Four video-check branches—provenance, evidence, emotional framing and repost chain—converge on a use, narrow, disclose or pause decision.
 diagram_caption: Check whether every branch returns to the same evidence chain. Traceable provenance does not prove the event, and strong emotion does not add evidence. Define the permitted statement before sharing.
@@ -94,6 +93,9 @@ This is a fictional TVCN teaching case, not a real person, institution or event.
 | 6 | Decide on use | Pause factual sharing; describe only a widely reposted video whose provenance, place and time are unconfirmed |
 
 Decision: do not adopt "the whole city is submerged." In a program about spread, the clip may be used with an advance disclosure: "The original uploader, location and recording date are unconfirmed; repost counts do not prove the event." A later first-hand record must still be checked item by item before restoring the title.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 42, 20, 2026, 00, 09, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

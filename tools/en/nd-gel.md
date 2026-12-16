@@ -84,6 +84,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. 1 window and 
 Failure contrast: if skin turns too yellow in step 2, too much gel was added at once. Step back to 1/4 and shoot 1 more frame after white balance; do not stack more gel.
 Final decision: keep the smallest combination that hits the target with 2 layers or fewer, 0 cast and 0 vignette; more than 2 layers means 1 strong ND.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 4, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

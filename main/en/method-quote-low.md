@@ -137,7 +137,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Break-even is calculated: days times day rate plus gear, location, post, and tax.</li><li>Ten to twenty percent risk is added, with revision rounds and overtime stated.</li><li>Three tiers let the client choose scope; the rate is not cut.</li></ul>
+<ul><li>Break-even is calculated: days times day rate plus gear, location, post, and tax.</li><li>Ten to twenty percent risk is added, with revision rounds and overtime stated.</li><li>Three tiers let the client choose scope; the rate is not cut.</li><li>Apply the Your Quote Is Too Low check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Your Quote Is Too Low exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

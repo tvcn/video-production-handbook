@@ -79,6 +79,9 @@ Conditions: Secondary correction changes one area: skin
 | 2 | Feather the qualifier 10 to 20 pixels and keep the change under five percent | Feathering looks natural with no halo, jagged edge, or patch. |
 | 3 | Toggle the node and check for halo or color patch at the edge | With the node off, the audience cannot tell which area was isolated |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 10, 20, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

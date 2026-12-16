@@ -20,7 +20,6 @@ format: short-film
 tools: [light-meter, camera]
 authors: ["TVCN Tech Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/ratio.webp
 diagram: /images/diagrams/en/ratio.svg
 diagram_alt: "Lighting-ratio workflow: measure key and fill incident illuminance at one face position, use reflected measurement separately, then adjust distance with the inverse-square relationship"
 diagram_caption: "Do not mix incident and reflected readings. Lock the point and surface, measure key and fill separately, calculate the ratio, then verify shadow detail with a matched test take. Original TVCN diagram, not a measured setup."

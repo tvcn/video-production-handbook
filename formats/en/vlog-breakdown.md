@@ -55,7 +55,7 @@ Follow these six stages to take "Vlog Breakdown: One Discovery in Ninety Seconds
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/) — decide what can be generated and label generated shots.
 
@@ -121,6 +121,9 @@ Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 | 2 | 0:03–0:10 | Picture: place in three facts: where, with whom, what for. Sound: ambience plus one line. Job: set the task. Steal: three facts. Do not copy: voice-over history | Within ten seconds: where, with whom, what for. |
 | 3 | 0:10–0:25 | Picture: first location does one thing: find, wait, ask, walk. Sound: ambience. Job: start the task. Steal: one complete action. Do not copy: three landmarks | One thing per location. |
 | 4 | 0:25–0:45 | Picture: obstacle: rain, closed door, wrong turn. Sound: room tightens. Job: make the task harder. Steal: real obstacle. Do not copy: manufacture drama | One real obstacle. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 03, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

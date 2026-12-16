@@ -94,6 +94,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | 2 | Remove absolute and promise-based claims; replace them with something testable | [ ] Absolute and promise-based claims are replaced with testable statements |
 | 3 | Drop like-and-comment bait, and mask or explain sensitive images | [ ] Engagement bait is gone and sensitive images are masked or explained |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 11, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,6 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Algorithm Feed: Why the Same Thing Again?](https://context.tvcn.org/en/article/algorithm-feed/) sideways.
+
+- Apply the Platform Rules: What Gets Throttled check to one new case and write down the evidence.
 
 ## References and further reading
 

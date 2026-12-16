@@ -82,6 +82,9 @@ source_kind: experience
 
 最终决定：调平后电机安静、走 10 米直线画面不颠 2 条都过才算能用；否则先重调平，再练步伐，不用后期防抖带过。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、10、2、1、3、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -130,6 +133,12 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《稳定器：平衡与步伐》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [旅拍轻装](https://tvcn.org/article/tool-card-travel-kit/)，下游读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。

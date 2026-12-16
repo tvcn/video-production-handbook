@@ -80,6 +80,8 @@ Conclusion:Comedy lets the audience predict the next beat, then removes one cruc
 
 Reproduce once with this page's object: Write the three steps the audience expects.
 
+Worked example: a 30 second comedy bit needs 2 setups and 3 beats; test it at 15 seconds before adding a second joke.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

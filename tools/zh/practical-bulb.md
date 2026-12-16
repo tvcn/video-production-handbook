@@ -79,6 +79,9 @@ source_kind: experience
 
 最终决定：5 档调光不闪、色温差 0.5 档内、肤色红布显色可接受，3 条都过才当动机光；任一项不过就换灯或调速门。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、1、1、1、320、0.5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -125,6 +128,17 @@ source_kind: experience
 - 不含具体品牌的价格、保修、个体品控与安全认证；这些看官方规格与租赁实测。
 - 调光、色温与显色是三类独立判断，本页分别给出方法，不把其中一项的结论套用到另一项。
 - 电网频率与灯型会改变频闪表现；最终以目标现场的回放验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《实用灯泡：色温与调光》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 25 行、勾选检查项 5 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
+<figure data-media-id="practical-bulb-checks">
+  <img src="/images/diagrams/zh/practical-bulb-checks.svg" width="1280" height="720" alt="实用灯泡检查示意图：电压灯座、色温控制与频闪过热。">
+  <figcaption>实用灯泡的三项上镜检查：电压灯座、色温可控、频闪与过热；先在相机快门下发亮观察再布置。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。

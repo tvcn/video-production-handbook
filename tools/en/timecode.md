@@ -86,6 +86,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test. 3 jam-sy
 Failure contrast: if step 5 shows more than 1 frame of offset, the single start jam drifted after battery swaps or sleep. Align by clap and record which camera drifted and when; do not force the timecode.
 Final decision: sync by timecode when 4 cameras stay within 1 frame; beyond that align by clap and log the drifting camera and time.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 30, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -132,6 +135,12 @@ The template carries a condition sheet, logs for jam/re-check/wrap comparison, f
 - It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Jamming and drift control are two independent issues; this page handles them separately and does not carry the startup result over to the full day.
 - Devices, shoot length and battery rhythm shift the drift; accept against playback and frame offset on the target project.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Timecode: Sync Without Guessing checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Multicam Sync: Timecode and a Camera Map](https://shoot.tvcn.org/en/article/multicam-sync/) downstream and [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) sideways.

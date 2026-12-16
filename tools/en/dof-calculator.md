@@ -30,7 +30,6 @@ source_kind: experience
 test_context: "Copy and formula review only: no camera, lens or distance-measuring test was performed. The 35mm, f/2.8, 3m, CoC 0.03mm and blocking values are teaching assumptions, not a device test or production report."
 known_failures: "Known limits: the simplified geometric model omits lens aberrations, diffraction, recording format, viewing size and subject motion. A wrong circle of confusion, mixed units or measuring from the lens front while modelling the sensor plane will distort the result."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -145,6 +144,12 @@ The template covers parameter sources, distance reference, near/far limits, bloc
 - CoC 0.03mm is a teaching value for reproducing this page, not an industry rule for every sensor, lens, resolution and viewing distance.
 - 35mm, f/2.8, 3m and the 2.8–3.4m move are teaching assumptions. This page contains no equipment tests, market data or platform specifications.
 - Final acceptance is recorded-image sharpness with the real lens, recording format and target viewing size; formula values only support blocking and option comparison.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Depth of Field Calculator: Plan Blocking Before Aperture checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.

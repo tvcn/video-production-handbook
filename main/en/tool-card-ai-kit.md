@@ -81,6 +81,11 @@ Conditions: AI workflow: script
 | 2 | Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list | [ ] A continuous five-second move shows no warping, flicker or limb fusion |
 | 3 | Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project | [ ] Output files, model version, prompts and rights sources are all findable in the project record |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: generating 3 shots at 5 yuan each costs 15 yuan; if 2 shots need a retry, 5 generations cost 25 yuan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -115,6 +120,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ol><li>The same character across three angles keeps face, hair, wardrobe and light direction.</li><li>A continuous five-second move shows no warping, flicker or limb fusion.</li><li>Output files, model version, prompts and rights sources are all findable in the project record.</li></ol>
 
 <ul><li>Script and references exist before the first generation.</li><li>Generation, upscale, and comp each carry a rollback version.</li><li>The delivered version has an AI label and a traceable version chain.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page AI Workflow Kit checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 4 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) downstream and [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) sideways.

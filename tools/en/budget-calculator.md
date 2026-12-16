@@ -161,6 +161,12 @@ The template covers the total basis, bucket limits, line items, completion forec
 - The model does not automatically handle exchange rates, taxes, staged cash flow, financing costs, backend participation or complex damages.
 - Final acceptance uses the signed quote or contract, real invoices and change orders. The calculator supports estimates and discussion only.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Budget Calculator: Four Buckets checked the conclusion and limits sections, 0 boundary bullets, 39 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
 

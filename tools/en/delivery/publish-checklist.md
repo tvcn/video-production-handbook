@@ -20,7 +20,6 @@ format: checklist
 tools: [output, rights, cover]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/publish-checklist.webp
 diagram: /images/diagrams/en/publish-checklist.svg
 diagram_alt: "Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence"
 diagram_caption: "Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph."
@@ -126,6 +125,9 @@ Conditions: a hypothetical 90-second product film for a 16:9 platform, exported 
 | Publishing 4 | Upload privately and review on a phone | Ratio, subtitles, sound and cover pass; approval precedes public release |
 
 Decision: publish only when all 12 items have evidence. If item 7 reveals an unintended 12-frame black section, pause, fix the export and repeat technical items 1–4. Re-uploading the same file without that retest is not a fix.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 16, 9, 108, 25, 16 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

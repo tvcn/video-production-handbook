@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The list has 
 
 Failure contrast: if 1 cell still runs 9 seconds without action at step 3, set seconds first and split it into 2 shots, then review once. Drawing a pretty board before timing leaves angles the crew cannot reach and an order nobody can retell.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 2, 2, 1, 1, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

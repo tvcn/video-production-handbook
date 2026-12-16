@@ -95,6 +95,9 @@ Failure contrast: if quiet speech at 1 metre is still all hiss in step 3, do not
 
 Final decision: bring the interface only when acceptable noise and enough gain for quiet speech both pass; with just 1 lavalier into the camera, drop the box.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 30, 70, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

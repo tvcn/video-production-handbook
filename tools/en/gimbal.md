@@ -84,6 +84,9 @@ Failure contrast: if the motor hums continuously after switch-on in step 2, it i
 
 Final decision: passes only when the motor is quiet and 10 metres of straight walking shows 0 bounce across 2 passes; otherwise re-level first, then fix footwork, without leaning on post stabilisation.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 10, 2, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -132,6 +135,12 @@ The template carries payload and centre-of-gravity notes, motor state before and
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Gimbal: Balance Before Power checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.

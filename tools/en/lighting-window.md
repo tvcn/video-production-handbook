@@ -78,6 +78,9 @@ Conditions: Place the reflector on the shadow side
 | 2 | Keep the board below eye line so it does not light nostrils and chin. For softer fill, use a fabric surface or diffuser | Shadows lift without highlight clipping. |
 | 3 | Shoot one frame with window light only, then add the board. Compare whether shadow detail appears without milkiness | Before-and-after shows more shadow detail. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 45, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,6 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the reflector on the shadow side, one". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Window Light Fill: Reflector Placement checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.

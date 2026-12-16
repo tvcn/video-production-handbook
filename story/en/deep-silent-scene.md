@@ -94,6 +94,9 @@ Conditions: a composite drill of a 2-minute short, 8 narration lines cut to 0, 3
 Failure contrast: if step 3 shows 3 box moves that change nothing, the actions are procedure. Make the lunchbox get taken once and let him try again.
 Final decision: 0 lines, 1 filmable want, 1 visible obstacle, 4 sound types and 1 viewer naming the want after one pass; dense explanation still needs dialogue.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 8, 0, 3, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,7 +117,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>A stranger can say what the character wants after one viewing.</li><li>At least one visible obstacle exists, and the character tries twice.</li><li>The ending has a change in action, not an emotional summary.</li><li>The information still works with sound off; with sound on, room tone completes the space.</li></ul>
+<ul><li>A stranger can say what the character wants after one viewing.</li><li>At least one visible obstacle exists, and the character tries twice.</li><li>The ending has a change in action, not an emotional summary.</li><li>The information still works with sound off; with sound on, room tone completes the space.</li><li>Apply the The Silent Scene: Tell It Without Dialogue check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

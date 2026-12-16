@@ -80,6 +80,9 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 
 Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -117,6 +120,12 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - This page only covers "Interview Two-Camera Kit"; it does not replace One-Light Kit, Live Streaming Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Interview Two-Camera Kit checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.

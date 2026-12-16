@@ -86,6 +86,9 @@ Conditions: A budget is not one total.
 | 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The risk reserve is at least 15% and has not been scheduled away |
 | 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | There are at least three payment milestones, each tied to an inspectable deliverable |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 10, 15, 3, 70 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -106,7 +109,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Every variable on the quote has a unit price and a clear included/excluded note.</li><li>The risk reserve is at least 15% and has not been scheduled away.</li><li>There are at least three payment milestones, each tied to an inspectable deliverable.</li><li>The most recent change has a signed change order.</li></ul>
+<ul><li>Every variable on the quote has a unit price and a clear included/excluded note.</li><li>The risk reserve is at least 15% and has not been scheduled away.</li><li>There are at least three payment milestones, each tied to an inspectable deliverable.</li><li>The most recent change has a signed change order.</li><li>Apply the Budget Control: Quote, Reserve, Overrun check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

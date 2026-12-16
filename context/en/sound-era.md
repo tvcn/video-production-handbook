@@ -99,6 +99,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. Watch T
 
 Failure contrast: If step 2 treats the word "sound" in the title as nonstop dialogue, 2 title-card passages go unrecorded. Return to 2 timecodes, recount the passages, then state the 1927 technical limit.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 2, 1, 2, 1927, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -119,7 +122,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li></ul>
+<ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li><li>Apply the Sound Era: The Voice Arrived check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Sound Era: The Voice Arrived exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">

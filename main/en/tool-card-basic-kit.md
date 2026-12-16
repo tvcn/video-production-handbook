@@ -75,6 +75,9 @@ Conditions: Minimum kit: a camera
 | 2 | Working: add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style | Storage and batteries take about 20 percent of budget. |
 | 3 | Backup: a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link | Every missing item has a workable substitute. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 24, 7, 30, 2, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -101,7 +104,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li></ul>
+<ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li><li>Apply the Minimum Kit check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the Minimum Kit exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Minimum Kit checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) upstream, [Camera and lens kit: one body, three lenses](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.

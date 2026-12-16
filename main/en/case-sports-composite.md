@@ -103,6 +103,9 @@ All conditions are teaching assumptions: 4K25, two cameras at 100 Mb/s each, a t
 
 The final decision excludes aerial footage from the main story; fixed ground cameras and post-event interviews fill four minutes. If ridge haze makes the athlete unreadable, use route plates, breathing and an interview stating that the pass was not filmed. If only an unofficial transliteration exists and cannot be confirmed, keep the picture but remove the name.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 100, 240, 52, 1, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -153,6 +156,12 @@ Download and duplicate the [unrepeatable sports moment, telephoto and safety rec
 - Distances of 25/40/30 m and a 30-second call demonstrate scouting and signalling, not universal safety distances or timing guarantees.
 - Telephoto, wind protection and post repair have limits; unidentified, unlicensed or unsafe material must be rejected rather than concealed in the edit.
 - Final acceptance uses on-site approval, actual picture and sound, official identity records and target devices. This page has no real client data, client quotations or effectiveness statistics.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Sports case: unrepeatable moments, telephoto and safety checked the conclusion and limits sections, 4 boundary bullets, 41 table rows, 8 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Buying Batteries: Capacity, Communication, and Safety](https://tools.tvcn.org/en/article/buy-batteries/) downstream and [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) sideways.

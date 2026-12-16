@@ -103,6 +103,9 @@ All conditions are teaching assumptions: 4K25 phone capture at 100 Mb/s, six sho
 
 The final choice is native vertical phone capture with a locked master and close-up reverse coverage, not dolly or crane hire. Rain covers about one square metre, and performers complete no more than three episodes a day. If an opening needs captions to be understood, reshoot the first shot. If platform controls cover the receipt, move the receipt instead of cropping the evidence.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 100, 1, 3, 75, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

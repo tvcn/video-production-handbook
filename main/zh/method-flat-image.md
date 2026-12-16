@@ -24,7 +24,7 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [main.method.method-line-flat, main.method.method-lens-distance, main.method.method-no-light]
+related: [main.method.method-line-flat, shoot.camera.lens-distance, main.method.method-no-light]
 source_kind: experience
 test_context: "本页采用原创虚构教学场景；人物、桌面物件、机位高度、焦距、距离、曝光与对照结果均为教学设定，没有真实项目、观众盲测或摄影器材性能测试。"
 known_failures: "透视、光线和层次常同时影响空间感，单变量对照也可能受构图与自动曝光影响；监视器、观看距离和房间环境会改变对平锐与反差的判断。"
@@ -87,6 +87,9 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 
 本例的决定不是所有画面都加前景。若桌沿本身已经是斜线，或作品追求平面图形感，就保留正面构图；若移动机位会让动作出画，应改层次或光线，而不是强求汇聚。50毫米也不保证立体，它只是本次对照中的固定项。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1.5、1、50、1.4、3.2、1.5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -130,6 +133,12 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 - 本页没有照度、色温、镜头畸变或显示校准实测；观众感受也不由单一空间线索决定。
 - 平面图形、纪实或特定风格可以有意追求“平”，应先确认创作意图再修复。
 - 最终以原始素材、目标设备和交付尺寸验收；精确灯光、镜头测试或显示校准需使用相应专业方法。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《画面很平》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)。

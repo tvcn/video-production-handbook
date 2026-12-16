@@ -19,7 +19,6 @@ format: workflow
 tools: [media, output, budget]
 authors: ["TVCN 工具组"]
 reviewers: [technical-reviewer]
-cover: /images/tools/storage.webp
 diagram: /images/diagrams/zh/storage.svg
 diagram_alt: "素材卡复制到工作盘、离线盘和异地副本后，先通过校验与恢复测试，才允许格式化素材卡"
 diagram_caption: "看右侧放行条件：校验和恢复都通过才格式化素材卡；任一失败就保留原卡并重做副本。图中为 TVCN 原创流程示意，不是实拍。"

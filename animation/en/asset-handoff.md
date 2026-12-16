@@ -79,6 +79,11 @@ Conditions: Handoff states names
 | 2 | Deliver to a shared drive with a dependency list and cache path | The shared drive holds a dependency list and cache path. |
 | 3 | Have the next person open it once before taking over | The next person opens the asset from the list without asking the original artist |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 3 layers exported as 6 files at 24 fps for 5 shots; check 2 versions before handoff.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

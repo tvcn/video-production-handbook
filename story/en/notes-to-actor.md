@@ -46,7 +46,7 @@ Task:For "Notes to Actors: One Executable Sentence", check three directions firs
 Conclusion:One executable sentence is enough for an actor; three suggestions add up to none.
 
 <p><strong>Three causes</strong></p>
-<p>For "Notes to Actors: One Executable Sentence", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too many adjectives</td><td>"More natural" or "more pain" leaves the actor guessing</td><td>Replace with one verb and one object</td></tr><tr><td>Three notes at once</td><td>The actor fixes one and loses the others</td><td>Give one note, shoot, then give the next</td></tr><tr><td>Negative notes</td><td>"Don’t do that" does not say what to do</td><td>Say what to do instead</td></tr></tbody></table></div>
+<p>For "Notes to Actors: One Executable Sentence", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too many adjectives</td><td>"More natural" or "more pain" leaves the actor guessing</td><td>Replace with one verb and one object</td></tr><tr><td>Three notes at once</td><td>The actor fixes one and loses the others</td><td>Give one note, shoot, then give the next</td></tr><tr><td>Negative notes</td><td>"Don't do that" does not say what to do</td><td>Say what to do instead</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Ask the actor to repeat the note; if they cannot, it is too abstract.</li><li>In playback, ask what they were doing before giving the note.</li><li>Compress the note into one verb sentence: put the cup down, then look at him.</li></ol>
@@ -117,6 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Write the next take as one change: walk" and "Or eyes go to the cup first, then". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Notes to Actors: One Executable Sentence checked the conclusion and limits sections, 0 boundary bullets, 10 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) sideways.

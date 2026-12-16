@@ -88,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a measurement. Show an acti
 
 Failure contrast: if the subject only says "I changed" in step 4 and the picture shows nothing, return to "1 visible change occurs" and reshoot 2 time points around an object handover or a space change. Do not open on historical background; the person has not appeared and 30 seconds cannot say who is where doing what.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 10, 30, 2, 1, 1, 10 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

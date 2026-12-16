@@ -83,6 +83,9 @@ Failure contrast: if the edge is still hard after 1 diffusion layer in step 3, d
 
 Final decision: adopt the setup only when edge, fan noise and space all pass 3 checks; if 1 fails, change the plan instead of pushing a bare light harder.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 90, 1, 50, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -137,6 +140,17 @@ The template has a condition sheet, a light-test log, failure attribution and a 
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page COB Light: One Source, One Soft Box checked the conclusion and limits sections, 0 boundary bullets, 28 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="cob-light-checks">
+  <img src="/images/diagrams/en/cob-light-checks.svg" width="1280" height="720" alt="COB light check diagram: power and dimming, colour check, and modifier hot spot.">
+  <figcaption>Three COB light checks: power and dimming, colour temperature and rendering, and the hot spot after adding a modifier.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Night Interior: One Practical Can Carry a Room](https://shoot.tvcn.org/en/article/night-interior/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.

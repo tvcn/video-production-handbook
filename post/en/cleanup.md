@@ -77,6 +77,9 @@ Conditions: Cleanup removes the mistake
 | 2 | Erase only the error object, not the background texture | The patch disappears at 100 and 50 percent and texture connects |
 | 3 | Review at 100 and 50 percent to confirm the patch disappears | A before-and-after shows what was removed rather than a full repaint |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 100, 50, 3, 100 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

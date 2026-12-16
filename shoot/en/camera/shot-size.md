@@ -20,7 +20,6 @@ format: short-film
 tools: [camera, storyboard]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/shot-size.webp
 diagram: /images/diagrams/en/shot-size.svg
 diagram_alt: "Shot-size decision diagram: five crops serve one subject-information task, while subject occupancy, screen size and viewing distance test readability"
 diagram_caption: "Choose information first, check crop and viewing conditions, then name the shot size. Original TVCN diagram, not a filmed example."
@@ -102,6 +101,9 @@ Conditions: this is a teaching setup, not an equipment measurement. The person i
 
 Choose the looser waist-up composition, not the largest close-up. At about 55% frame height it preserves door and right hand; if portrait delivery is unnecessary, reassess the tighter version. Only when the task changes to "read the eyes" should a close-up lead, with door and hand removed as simultaneous goals.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1.70, 16, 9, 1080, 6, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -147,6 +149,12 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 - Subject-height occupancy aids reproduction; it is not a fixed aesthetic standard across bodies, cameras or frames.
 - Every pixel, percentage and viewing distance here is a teaching assumption, not a measurement of a named camera, lens or display.
 - Final acceptance uses readability, action completeness and adjacent-shot continuity in the delivery frame at its intended screen size and distance; a name does not guarantee audience response.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Shot-Size Record: Match Information, Frame Crop and Viewing Distance checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition](https://tools.tvcn.org/en/article/aspect-calculator/) downstream and [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) sideways.

@@ -94,6 +94,9 @@ Conditions: a composite drill of a 10 pm street with 2 people talking, 1 sodium 
 Failure contrast: if step 3 pushes ISO to 12800, the face brightens but colour and detail break apart. Return to ISO 3200 and use 1 light-box plus 1 small LED to recover half a stop.
 Final decision: shadows at 10-20 IRE, ISO 3200, shutter no slower than 1/40 and all 4 test points passing; if action is unreadable, move the camera or add a practical first.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 10, 2, 1, 1, 3200, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,7 +117,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Highlights have detail; signs and car windows are not clipped.</li><li>Face noise is acceptable and shadow noise does not pull attention.</li><li>Hands and feet do not smear when people walk.</li><li>At least one practical carries direction; the scene does not depend entirely on an added lamp.</li></ul>
+<ul><li>Highlights have detail; signs and car windows are not clipped.</li><li>Face noise is acceptable and shadow noise does not pull attention.</li><li>Hands and feet do not smear when people walk.</li><li>At least one practical carries direction; the scene does not depend entirely on an added lamp.</li><li>Apply the Low-Light Shooting: Noise, Shutter, Practicals check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

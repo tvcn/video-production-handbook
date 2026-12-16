@@ -89,6 +89,9 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 | 2 | Check whether they describe the same thing and whether the evidence supports the promise | [ ] They describe the same thing and the evidence supports the promise |
 | 3 | If the title promises A and the body gives B, it is clickbait | [ ] You can name where the title promises A and the body gives B |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
+
+- Apply the Clickbait: What the Title Promises, What the Body Gives check to one new case and write down the evidence.
 
 ## References and further reading
 

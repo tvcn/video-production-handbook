@@ -20,7 +20,6 @@ format: short-film
 tools: [script, audio]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/voice-over.webp
 diagram: /images/diagrams/en/voice-over.svg
 diagram_alt: "Voice-over decision diagram: watch the picture silently, separate visible information, unavailable facts and character judgment, then delete, rewrite or retain and verify speaker and recording version."
 diagram_caption: "Start with the silent picture on the left. Delete what it already shows, add only necessary missing facts and retain judgments tied to a speaker. Then check who speaks, when and which recording version to use. Do not narrate what can be filmed."

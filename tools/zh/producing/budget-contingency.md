@@ -19,7 +19,6 @@ format: workflow
 tools: [budget, output]
 authors: ["TVCN 工具组"]
 reviewers: [technical-reviewer]
-cover: /images/tools/budget-contingency.webp
 diagram: /images/diagrams/zh/budget-contingency.svg
 diagram_alt: 预备金闭环图：风险先进入已有额度或预备金，触发后分级审批，实际支出扣减余额，每天的完工预测回到风险与预算判断
 diagram_caption: 看风险入口、审批门和完工预测三个位置：已有专门额度的风险先走原科目，只有未覆盖的不确定支出才进入预备金；审批后的实际金额才扣余额，EAC 每天回到预算门。图中为 TVCN 原创教学示意，不是真实账目。
@@ -28,9 +27,8 @@ review_due: '2027-05-28'
 source_kind: experience
 test_context: "2026-11-28 复核 90000 元基线、9000 元预备金、4200 元场地账单及 88500 元完工预测的算术与去重逻辑。全部金额、10%、审批权限与雨天两小时均为教学设定；未核对市场报价、真实合同、税务或任何项目账目。"
 known_failures: "已知失败：10% 不保证覆盖所有风险；概率与影响只是规划假设，不能预测真实事故；可退押金不是成本，承诺与发票口径必须一致；紧急安全停工不能因未签批而延误，事后补记仍需审批；本页不替代会计、保险或法律审查。"
-related: [tools.producing.budget-map, tools.producing.budget-quote, tools.producing.cashflow]
+related: [tools.producing.budget-map, tools.guide.budget-quote]
 ---
-
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -144,6 +142,12 @@ related: [tools.producing.budget-map, tools.producing.budget-quote, tools.produc
 - 概率与情景金额用于排序和沟通，不保证风险发生概率、保险赔付或最终成本。
 - EAC 依赖一致的承诺、发票、付款和押金口径；本页不替代会计、税务、保险或合同审查。
 - 最终以授权预算版本、每日预测、实结账目和未用额度释放签收共同验收。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《预算预备金：先触发，再审批，每天预测完工》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算表：把钱分成四块](https://tools.tvcn.org/article/budget-map/)。

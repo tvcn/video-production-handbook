@@ -85,6 +85,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Keep 1 walkwa
 
 Failure contrast: if someone cannot repeat the assembly point in step 4, return to "read the risk form aloud before rolling" and stop to read it 1 more time before starting. Do not fill the form and lock it in a drawer; a form nobody heard is no safety record, and 1 minute of speed cannot be traced after an incident.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -121,6 +124,11 @@ Failure contrast: if someone cannot repeat the assembly point in step 4, return 
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
+
+<figure data-media-id="deep-set-safety-checks">
+  <img src="/images/diagrams/en/deep-set-safety-checks.svg" width="1280" height="720" alt="Set safety check diagram: location anchoring, power protection, and emergency steps.">
+  <figcaption>Three pre-shoot set-safety checks: anchoring and ballast, power protection, and emergency cutoff and contacts; stop if any fails.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) sideways.

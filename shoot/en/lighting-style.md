@@ -95,6 +95,9 @@ Conditions: a composite drill of 3 references reduced to 1, 1 key direction, 3 i
 Failure contrast: if step 3 turns on 3 lamps at once, the 3 stills lose a shared direction and no facial structure can be compared. Switch off 2 lamps and shoot 3 intensities from 1 key.
 Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 ratio changes from a second camera; colour can wait for post but light direction cannot.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

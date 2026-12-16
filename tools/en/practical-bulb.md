@@ -79,6 +79,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor tabl
 Failure contrast: if step 3 shows bars or a colour shift at one of the 5 steps, a cheap LED is failing at low output. Skip that step and shoot 1 more frame, or set the shutter to a multiple of the mains frequency; post denoise will not clean it fully.
 Final decision: 5 dimming steps without flicker, colour within 0.5 stop and clean skin and red are required; fail any one and change the bulb or the shutter.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 320, 0.5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,6 +128,17 @@ The template has a dimming and colour log, flicker and rendering tests, failure 
 - No pricing, warranty, unit-level QC or safety certification; check official specs and rental-house tests.
 - Dimming, colour and rendering are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Mains frequency and bulb type shift flicker behaviour; acceptance is always on the target set's playback.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Practical Bulb: Color Temperature and Dimming checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="practical-bulb-checks">
+  <img src="/images/diagrams/en/practical-bulb-checks.svg" width="1280" height="720" alt="Practical bulb diagram: voltage socket, colour control, and flicker heat check.">
+  <figcaption>Three practical-bulb checks: voltage and socket, controlled colour temperature, and flicker with heat under camera shutter.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.

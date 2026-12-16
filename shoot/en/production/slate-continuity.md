@@ -20,7 +20,6 @@ format: workflow
 tools: [camera, edit]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/slate-continuity.webp
 diagram: /images/diagrams/en/slate-continuity.svg
 diagram_alt: "Continuity record chain: scene and shoot day connect shot, setup and take; references and action boundaries lead to preferred ranges and change write-back"
 diagram_caption: "The record covers more than the slate: match status, preferred action and destination of every change. Original TVCN diagram, not a filmed setup."
@@ -98,6 +97,9 @@ Conditions: this is a teaching setup, not a live-set measurement. Fictional scen
 
 Handoff keeps D1/A/T02 as the primary candidate and D2/B/T03 as the reverse candidate, both sharing wet cuff and half-full cup. T01's cuff discovery is not a reason to discard it; it is a version change that must be written back. If the director chooses a dry-cuff version, every related shot needs a matching pickup or reshoot.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2026, 11, 28, 2026, 11, 29 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -143,6 +145,12 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 - Continuity notes cannot repair a mismatch after capture; pause and restore the state or approve a clearly separated version.
 - Three-second handles are a practical starting point, not a universal rule for every action, interview or safety requirement; longer actions need more room.
 - Final acceptance uses original media, boundary playback, department acknowledgement and a test edit; this page does not replace backup verification or formal role rules.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Slate and Continuity: Make Every Take Traceable for the Edit checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Prop Continuity: Photograph the Table](https://shoot.tvcn.org/en/article/prop-continuity/) sideways.

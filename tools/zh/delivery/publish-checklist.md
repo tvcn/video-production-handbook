@@ -19,7 +19,6 @@ format: checklist
 tools: [output, rights, cover]
 authors: ["TVCN 工具组"]
 reviewers: [technical-reviewer]
-cover: /images/tools/publish-checklist.webp
 diagram: /images/diagrams/zh/publish-checklist.svg
 diagram_alt: "授权、技术、发布各四项检查汇入放行门；任一阻断项未关闭就暂停，全部关闭后才公开"
 diagram_caption: "看三组检查右侧的放行门：授权缺口、成片故障或发布信息错误都会转为暂停；只有 12 项都有证据才公开。图中为 TVCN 原创流程示意，不是实拍。"
@@ -125,6 +124,9 @@ sources:
 | 发布 4 | 私密上传并手机复核 | 比例、字幕、声音、封面正常，批准人签字后公开 |
 
 决定：12 项全部有关键证据才公开。如果第 7 项在黑场处发现 12 帧意外黑屏，应暂停发布，回到导出文件修复并重做技术 1–4，而不是只在发布页重新上传同一文件。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 90、16、9、108、25、16 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

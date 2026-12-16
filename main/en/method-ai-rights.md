@@ -139,6 +139,12 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 > Intent split: this page covers the evidence chain for assets, people, voice, terms, commercial scope and disclosure, not tool selection. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge traceability, then return here for pre-use rights checks.
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page AI Asset and Commercial-Rights Checks checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](https://context.tvcn.org/en/article/insurance-equipment/) upstream, [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
 

@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-subtitle-bad.en"
 site: "main"
 type: "template"
@@ -88,6 +87,9 @@ Teaching conditions: a 25 fps sequence starts at 01:00:00:00. Speech begins at 0
 | 8 | Review actual export in the target player | No drift or double captions |
 
 If only the ending error grows, it is not a uniform offset; continue checking variable frame rate, proxies and export conversion.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 25, 01, 00, 00, 00, 01 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

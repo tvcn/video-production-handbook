@@ -88,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The lamp star
 
 Failure contrast: if the bulb blows to a white block in step 4 and the face has no light, return to "practical is shape only, add a separate fill" and drop the bulb 1 stop while lighting the face with 1 weak fill. Do not swap in a larger softbox before the shadow direction is confirmed; that erases the hard shadow and the style change cannot be traced.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 10, 1, 1, 45, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

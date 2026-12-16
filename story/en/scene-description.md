@@ -91,6 +91,9 @@ Conditions: a composite drill of 1 scene page, 1-2 actions per paragraph, 1 stat
 Failure contrast: if step 3 leaves he is anxious on the page, the actor has 0 actions to play. Replace it with a bouncing leg and a look at the door, then read once more for 0 interior states.
 Final decision: 1 visible-and-audible page, 1-2 actions per paragraph, 2 objects with a use each and 2 departments marking setups and sounds; the theme is never spoken.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 1, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

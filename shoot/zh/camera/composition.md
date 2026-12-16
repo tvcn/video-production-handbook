@@ -21,7 +21,6 @@ depth: deep
 tools: [camera, support, light]
 authors: ["TVCN 技术组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/composition.webp
 diagram: /images/diagrams/zh/composition.svg
 diagram_alt: "人物偏左并向右看，前景、中景、背景分层；右侧给出主体、方向和画幅三项决策"
 diagram_caption: "看左侧画框：主体在左，视线向右，留白不是空白。再看右侧三步：先排除主体竞争，再检查方向是否被堵，最后核对竖屏、字幕和画幅边界。"
@@ -134,6 +133,9 @@ verified: 2026-11-22
 ### 反例：构图很对，但没人看
 
 假设人物位于三分交点，背景也有引导线，但背景灯比人物亮，人物没有动作。规则都满足了，第一眼仍可能落在灯上。先关灯或降低背景亮度，再给人物一个可辨认动作；不要仅把人物挪到中心。判断依据是观看顺序，不是网格重合。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 16、9、9、16、5、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

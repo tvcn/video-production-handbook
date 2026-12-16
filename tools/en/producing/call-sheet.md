@@ -20,7 +20,6 @@ format: workflow
 tools: [budget]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/call-sheet.webp
 diagram: /images/diagrams/en/call-sheet.svg
 diagram_alt: "A call sheet combines arrival information, time blocks and version changes; every change returns to the current version and reaches affected people."
 diagram_caption: "Check whether the left-hand arrival block gets a first-timer to the correct entrance, whether each middle time block has an owner and requirements, and whether the right-hand version record keeps everyone on one plan; repair the missing block. Original TVCN explanatory diagram, not a location photograph."

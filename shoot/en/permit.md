@@ -77,6 +77,11 @@ Conditions: A permit is not paper;
 | 2 | Put the answers and permit contact in the call sheet and mark restricted areas | The call sheet lists the permit contact, valid hours, and restricted areas |
 | 3 | If one answer is unclear, change the shot or the plan; do not wing it on the day | If one item was denied, the shot or plan changed instead of being forced on location |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 6 hours street shoot with 4 crew at 200 yuan per hour totals 4800 yuan; add 2 days for the permit reply.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

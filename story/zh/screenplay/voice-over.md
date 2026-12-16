@@ -19,7 +19,6 @@ format: short-film
 tools: [script, audio]
 authors: ["TVCN 故事组"]
 reviewers: [technical-reviewer]
-cover: /images/story/voice-over.webp
 diagram: /images/diagrams/zh/voice-over.svg
 diagram_alt: "旁白决策图：先静音看画面，区分可见信息、不可见事实和人物判断，再决定删除、改写或保留，并核对说话者与录音版本。"
 diagram_caption: "从左侧静音画面进入三项判断：画面已经说清的删除，画面缺少事实的补事实，人物有立场的保留判断；最后核对谁在说、何时说、用哪一版录音。能拍出来的内容不要用旁白复述。"

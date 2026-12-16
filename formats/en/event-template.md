@@ -116,6 +116,12 @@ Recompute: split a 60-second event film into 3 parts with the result in the firs
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Event Template: Open, Live, Close checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Event Breakdown: Make a Live Event Clear in Ninety Seconds](https://formats.tvcn.org/en/article/event-breakdown/) sideways.
 

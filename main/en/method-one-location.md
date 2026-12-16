@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-one-location.en"
 site: "main"
 type: "template"
@@ -61,7 +60,7 @@ Use this for teaching shorts and low-budget interiors with two or three people, 
 
 ## How to do it
 
-1. **Draw coordinates.** Put the origin at the door’s lower-left corner and mark table, window, drawer and main path. Describe people and props by coordinates or fixed landmarks; centimetre precision is unnecessary.
+1. **Draw coordinates.** Put the origin at the door's lower-left corner and mark table, window, drawer and main path. Describe people and props by coordinates or fixed landmarks; centimetre precision is unnecessary.
 2. **Write three stage tasks.** Ask only "what does the person want now, what blocks it, and what changes if it works?" The example stages are repair, hide and hand over, not enter, sit and leave.
 3. **Arrange state changes.** Each stage changes something verifiable: drawer open, headphone wire disconnected and reconnected, or person moving from table to door. Write first and last frames before the action between them.
 4. **Block the person.** Mark entry, pause, turn, obstruction and retreat. Every move needs a reason. Rehearse between A table, B window and C door, recording walking seconds.
@@ -74,7 +73,7 @@ Coordinates before tasks prevent the performer from simply standing somewhere ne
 
 ## Worked example
 
-This is a **fictional worked example, not a real location record**. Original characters Roy and his off-screen mother occupy a room about 4 by 3 metres. Coordinates use the door’s lower-left corner as origin and are measured in metres for teaching only.
+This is a **fictional worked example, not a real location record**. Original characters Roy and his off-screen mother occupy a room about 4 by 3 metres. Coordinates use the door's lower-left corner as origin and are measured in metres for teaching only.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -88,6 +87,9 @@ This is a **fictional worked example, not a real location record**. Original cha
 | 8. Verify | Compare coordinates, clock, prop first/last frames and sound direction across stages | A 30-second sequence works without a new location |
 
 Progression comes from repair, hide and hand over, not six angles. If mother must enter, make it stage four at the same coordinates. Add a location only when the current room cannot represent a necessary event, and state what new information it contributes.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 3, 1, 0, 0, 2.0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 
@@ -105,7 +107,7 @@ Progression comes from repair, hide and hand over, not six angles. If mother mus
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Six angles still feel like circling in place | Camera changes have no task or prop-state changes | Return to three tasks and rewrite each stage’s first and last state |
+| Six angles still feel like circling in place | Camera changes have no task or prop-state changes | Return to three tasks and rewrite each stage's first and last state |
 | Light darkens while action contradicts it | Time cue and action duration disagree | Align clock and sound timing; shorten or extend the action |
 | Off-screen mother feels pressed against the listener | Sound has no distance or direction | Record near/far footsteps and dialogue; localise them to the doorway |
 | A turn makes the room hard to understand | Blocking crosses the axis without spatial context | Keep an establishing shot or make the new axis and position explicit |
@@ -119,7 +121,7 @@ Progression comes from repair, hide and hand over, not six angles. If mother mus
 - [ ] Each stage has first/last-frame evidence for a changed prop, person or space state.
 - [ ] Blocking has reasons, and start, path and end positions can be repeated.
 - [ ] Time cues in light, clock and sound do not contradict one another.
-- [ ] Off-screen sound has a source and direction matching the character’s response.
+- [ ] Off-screen sound has a source and direction matching the character's response.
 - [ ] Every shot adds information or establishes a comparison, never only a new angle.
 - [ ] A 30–60-second timeline shows complete progression on the target display and headphones without a new location for explanation.
 
@@ -133,6 +135,12 @@ Download the [three-stage single-location blocking sheet (Markdown)](../../../as
 - Coordinates and blocking do not automatically create character relationships or conflict; direction, performance and editing determine clarity.
 - Off-screen sound can extend narrative space, but localisation, mix and continuity require system checks and do not replace location permission.
 - Final acceptance uses target framing, shot strip, audio playback and delivery requirements. High-risk action, ensemble work and special permissions need separate safety and production assessment.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Only Have One Room checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) sideways.

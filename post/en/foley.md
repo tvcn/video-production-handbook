@@ -96,6 +96,9 @@ Conditions: a composite drill of a 30-second hallway scene with 3 visible action
 Failure contrast: if step 3 lays cloth rub under the whole 30 seconds, dialogue loses words in the midrange. Pull it back to 12-18 dB under dialogue and keep 1 layer only on visible movement.
 Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry take with 0 reverb and 2 checked lines with 0 lost words; delete sounds for actions the picture never shows.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 3, 1, 12, 18, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -130,7 +133,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Lay the room tone first
 <p>Record thirty seconds of empty room per scene and fill the floor under dialogue. Without room tone, cuts sound like vacuum and the picture appears to jump.</p><p>Room tone must match the location; kitchen and bedroom cannot share. Size, surface softness, and distant noise all have to agree.</p>
 ### Footsteps and cloth
-<p>Footsteps have three layers: sole, surface, cadence. Wood, concrete, and carpet sound different; read the picture before choosing.</p><p>Rub a small cloth near the mic for fabric instead of pasting a library effect. A library cloth always sounds like someone else’s coat.</p>
+<p>Footsteps have three layers: sole, surface, cadence. Wood, concrete, and carpet sound different; read the picture before choosing.</p><p>Rub a small cloth near the mic for fabric instead of pasting a library effect. A library cloth always sounds like someone else's coat.</p>
 ### Sync is not one frame
 <p>Match the start of the action, then listen for weight. Two frames off feels light; five frames off feels fake. Numerical sync is not felt sync.</p><p>Watch the picture while recording, not just the waveform; Foley is performance. Get the performance right and the waveform follows.</p>
 ### How to record Foley

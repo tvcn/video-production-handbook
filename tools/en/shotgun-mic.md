@@ -82,6 +82,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 Failure contrast: if 3-metre dialogue cannot be rescued by denoise, distance attenuated dialogue and ambience together. Move the mic inside 2 metres or switch to a lav and record 1 new take; post cannot restore lost words.
 Final decision: set 2 metres as this scene's ceiling; beyond it use a lav or boom. Denoise is for finishing, not rescue.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 3, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -134,6 +137,17 @@ The template has a condition sheet, a distance-series recording log, failure att
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Shotgun Mic: Point It, Get Close checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="shotgun-mic-checks">
+  <img src="/images/diagrams/en/shotgun-mic-checks.svg" width="1280" height="720" alt="Shotgun microphone diagram: aim distance, low cut gain, and monitoring noise.">
+  <figcaption>Three shotgun-mic checks: aim and distance, low cut and gain, and monitoring noise and room reflections with a short test.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.

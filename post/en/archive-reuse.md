@@ -87,7 +87,9 @@ Reuse value is defined before archiving
 
 ## Worked example
 
-Reproduce once with this page's object: Reuse value is defined before archiving
+Case: a brand client wants a recut 3 years later and the original editor has left. The archive has 5 parts: project, original media, LUT and grading project, rights documents, and handover sheet. Run a restore test on one machine that has never seen the old drives: within 30 minutes it must open the project, find one original clip and export a 10-second sample. Proxies without originals fail the test immediately.
+
+Recheck: reuse after 3 years, 5 parts, restore within 30 minutes, 10-second sample. Tick each item on the same sheet; if one is missing, mark the archive "not reusable" and restore it from the originals.
 
 ## Decision table
 

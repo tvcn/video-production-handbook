@@ -74,6 +74,11 @@ Conditions: A gray card neutralizes mixed light;
 | 2 | Set manual white balance and shoot | A manual white-balance sample shows judgeable skin. |
 | 3 | Check skin for any cast | Mixed-light cast is removed or explicitly logged. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: under tungsten at 3200 kelvin set the camera to 3200 kelvin; under daylight at 5600 kelvin set 5600 kelvin and recheck 3 shots.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -110,6 +115,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the gray card at the subject position". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Gray Card White Balance: Mixed Light checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.

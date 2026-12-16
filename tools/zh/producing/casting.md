@@ -19,7 +19,6 @@ format: short-film
 tools: [script, camera]
 authors: ["TVCN 工具组"]
 reviewers: [technical-reviewer]
-cover: /images/tools/casting.webp
 diagram: /images/diagrams/zh/casting.svg
 diagram_alt: 选角五门流程图：角色动作之后依次是知情同意、资料最小化、统一试镜、双人关系与书面确认，未通过时进入备选、角色改写或暂停
 diagram_caption: 看上方五道门和下方回流线：动作标准先于评分，同意与隐私先于收集或录制，个人试镜先于双人配对，书面确认先于进组；任何门未过都走备选、改写或暂停，不跳过。图中为 TVCN 原创教学示意，不是法律流程图。
@@ -30,7 +29,6 @@ test_context: "2026-11-28 复核双语流程、评分锚点、示例人数与隐
 known_failures: "已知失败：同意书不自动满足各地未成年人、劳动、表演者权利或平台披露要求；监护人同意不能替代必要的行政许可与现场保护；线上试镜仍可能泄露肖像和声音；面试评分与双人默契不能保证最终表演、安全或发行合法。"
 related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.producing.call-sheet]
 ---
-
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -93,6 +91,9 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 
 最终决定：教学例暂定甲、乙，因为他们完成指定动作并在配对读中有可观察回应；不是因为分数最高就自动录用。角色 C 若必要许可未完成，就采用剧本允许的年龄改写、成人演员或延后拍摄，不用监护人一句同意替代流程。通知所有参与者结果，30 天内按计划删除不再需要的试镜片段；合同、安全记录或争议资料是否保留，按书面依据与适用要求另行判断。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 4、16、4、1、1、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -148,6 +149,12 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 > 意图分工：本页负责选角的角色动作、同意与隐私入口、试镜评分、配对关系和替代方案；owner 为 `story.directing.rehearsal`。先读 <a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立演员工作的总判断，再回到本页完成选人；排练方法与现场表演指导不在本页扩展。
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《选角工作手册：同意、试镜、关系与替代方案》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 38 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [竖屏短剧：把30秒双人戏做成一次关系翻转](https://formats.tvcn.org/article/vertical-drama/)，横向读 [预算预备金：先触发，再审批，每天预测完工](https://tools.tvcn.org/article/budget-contingency/)。

@@ -89,6 +89,9 @@ Failure contrast: if all 4 corners darken at one polarizer angle in step 4, the 
 
 Final decision: 0 leaks after sealing and 0 clipped corners at the widest setting; only when both hold does the rig go on set. Otherwise remove a filter, switch to thin rings or use a lens hood.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 2, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -135,6 +138,11 @@ The template carries a condition sheet, logs for both tests, failure attribution
 - It does not cover a specific model's price, warranty, mount/firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Leaks and vignetting are two independent failures; this page tests them separately and does not carry a conclusion from one over to the other.
 - Devices, focal lengths and team habits shift the thresholds; accept against playback and delivery standards on the target project.
+
+<figure data-media-id="matte-box-checks">
+  <img src="/images/diagrams/en/matte-box-checks.svg" width="1280" height="720" alt="Matte box setup diagram: adapter fit, flag edges, and vignetting glare check.">
+  <figcaption>Three matte box setup checks: diameter and adapter, flag intrusion in frame, and vignetting or filter glare at the wide end.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) sideways.

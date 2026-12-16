@@ -94,6 +94,9 @@ Conditions: Video tape freed television from live-only and made recording
 | 2 | Log each hard cut | [ ] Every hard cut has a logged position |
 | 3 | Look for tape artifacts in old programs, such as wobble and color edges | [ ] At least one tape artifact is named, such as wobble or color edging |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,6 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Vlog Template: Go, Meet, Change](https://formats.tvcn.org/en/article/vlog-template/) downstream and [Camera Obscura: The Image Learned to Stand Upside Down](https://context.tvcn.org/en/article/camera-obscura/) sideways.
+
+- Apply the Video Tape: Television Could Replay check to one new case and write down the evidence.
 
 ## References and further reading
 

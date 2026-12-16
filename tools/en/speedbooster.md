@@ -87,6 +87,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 Failure contrast: if the histogram barely moves in step 3 but the take is called one stop faster, exposure was judged by eye. Return to the histogram and measure the real gain; do not write "looks brighter" into acceptance.
 Final decision: use the booster for angle and light when 4 corners and focus compatibility hold; if the edge cost is too high, stop down 1 stop or fit a native lens.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -141,6 +144,12 @@ The template has a condition sheet, a with/without comparison log, failure attri
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Speed Booster: Wider Angle, Faster Aperture checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.

@@ -87,6 +87,9 @@ Conditions: a composite drill of 5 shots with 4 columns, shots 1/3/5 filled firs
 Failure contrast: if step 3 leaves 3 departments holding 3 versions, the set is worse off than with no sheet. Delete old copies, keep 1 shared version and recite it once before roll.
 Final decision: 5 shots with 4 columns each, 0 shots over 8 seconds, 3 departments on 1 version and a third person reciting all 5 shots correctly.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 4, 1, 3, 5, 8 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -127,7 +130,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### The last three minutes before wrap
 <p>Go back through the sheet and confirm every action has a wide, a close, and an insert. Pick up the missing one now; tomorrow it is gone. Letter the pickups, do not memorize them.</p><p>Photograph the completed sheet and one wide of the set. Send copies to script, edit, and director so nobody relies on memory tomorrow.</p>
 ### Ten things your shot sheet needs before call time
-<ul><li>One main action per row</li><li>Five columns: number, size, action, position, duration</li><li>Every group has wide, medium, close, and insert</li><li>Group by setup, not story order</li><li>Draw a line and estimate time at every setup change</li><li>Letter pickups instead of reusing old numbers</li><li>Note props needed for each shot</li><li>Mark blocking and eyeline</li><li>Leave a column for actual takes</li><li>Photograph it at wrap and send to script and edit</li></ul><p>The sheet is not for other people; it is for tomorrow’s you, who will not remember why one shot was skipped.</p>
+<ul><li>One main action per row</li><li>Five columns: number, size, action, position, duration</li><li>Every group has wide, medium, close, and insert</li><li>Group by setup, not story order</li><li>Draw a line and estimate time at every setup change</li><li>Letter pickups instead of reusing old numbers</li><li>Note props needed for each shot</li><li>Mark blocking and eyeline</li><li>Leave a column for actual takes</li><li>Photograph it at wrap and send to script and edit</li></ul><p>The sheet is not for other people; it is for tomorrow's you, who will not remember why one shot was skipped.</p>
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->

@@ -87,6 +87,11 @@ Conditions: Platforms are not neutral containers.
 | 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Platform rules are written as conditions, not as style. |
 | 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | At least one long-tail version exists, not only the feed cut |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 90 second clip at 8 Mbps is 90 MB; at 4 Mbps it is 45 MB, saving 50% of the upload.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -107,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li></ul>
+<ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li><li>Apply the Platform History: From Channels to Feeds check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

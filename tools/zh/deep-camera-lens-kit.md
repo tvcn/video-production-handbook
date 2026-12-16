@@ -89,6 +89,9 @@ source_kind: sourced
 
 失败对照：第 1 步若在第 20 分钟左右停机，回到「连续 30 分钟 4K 25p 有温度记录或警告记录」。记下停机时刻与当时设置，只改一个变量（例如录制格式或间隔）再录满 30 分钟；不要在过了 20 分钟没停机的情况下直接进入镜头测试，否则后面的对比都建立在不可靠的机身上。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 2、6、30、2、1、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -127,6 +130,11 @@ source_kind: sourced
 - 本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。
 - 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
+
+<figure data-media-id="deep-camera-lens-kit-checks">
+  <img src="/images/diagrams/zh/deep-camera-lens-kit-checks.svg" width="1280" height="720" alt="相机镜头套装核对示意图：卡口像场、焦段分配与重量备份。">
+  <figcaption>相机镜头套装的三项核对：卡口与像场、焦段任务分配、整套重量与备份，避免到了现场才发现不匹配。</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)，下游读 [动画 QC：从镜头到资产](https://animation.tvcn.org/article/deep-animation-qc/)，横向读 [AI 工具链：生成、配音、渲染](https://tools.tvcn.org/article/deep-ai-toolchain/)。

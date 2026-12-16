@@ -102,6 +102,9 @@ All conditions are teaching assumptions: 25 fps, 100 Mb/s, four shoot hours, a 1
 
 The 15-second vertical derivative uses pour 3 seconds, stir 5, plate 5 and hero 2, always cut from complete source actions rather than a new shoot. Choose one action from each batch only when state and colour pass. If a batch releases water, remove the whole batch from final-film candidates instead of hiding it with saturation or sharpening.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 25, 100, 16, 9, 9 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

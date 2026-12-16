@@ -79,6 +79,11 @@ Conditions: Stop-motion blur comes from double exposure or post compositing
 | 2 | Move the moving part two to three millimeters on the second pass | The blended blur has direction matching the motion. |
 | 3 | Blend the two frames in post for directional blur | No fake blur comes from a lower frame rate. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 12 fps puppet move over 2 seconds needs 24 shots at 1/24 second per exposure.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

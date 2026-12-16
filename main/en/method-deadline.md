@@ -113,6 +113,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 time 
 
 Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage loses 1 backup copy and editing runs on bad media. Return to step 3, cut only nice-to-have shots, restore the 3 fixed blocks and reschedule 5 nodes.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 5, 2, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -133,7 +136,7 @@ Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage lose
 
 ## Check
 
-<ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li></ul>
+<ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li><li>Apply the There Is No Time check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the There Is No Time exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -77,6 +77,11 @@ Conditions: The boom follows action
 | 2 | Stop when the actor stops and keep the tip above the head through turns | Dialogue level stays stable as the actor walks and turns. |
 | 3 | Review for the boom entering frame and dialogue masked by cloth or breath | The pole does not pump on every line and the voice does not shift direction |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 2 meters boom pole held 1.5 meters from the actor keeps the mic 20 cm above the frame line; a 3 meters pole needs 2 meters clearance.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

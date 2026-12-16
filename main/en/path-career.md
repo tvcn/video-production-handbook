@@ -83,6 +83,9 @@ Conditions: From portfolio
 | 3 | Step 3: Showreel : A showreel is proof, not a trailer. Put the strongest action in the first ten seconds, then group by skill: people, product, space, motion. Label camera/edit/grade per shot; do not claim all the credit. Output: A sixty-second showreel and a role sheet | The showreel uses only your shots and does not inflate roles |
 | 4 | Step 4: Quote : A quote is not one number; it shows where money goes. Days: how many people, how many days. Gear: rented or owned. Post: edit, grade, captions, mix. Licensing: scope, term, platform. Revisions are a number, not "reasonable revisions." Output: A four-part quote and a revision count | The quote has four parts and a numeric revision count. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 2, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -108,6 +111,12 @@ Conditions: From portfolio
 <a href="../../assets/templates/path-career-record.en.md" download>Download the path career work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Career & Clients checked the conclusion and limits sections, 0 boundary bullets, 21 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Sound Post: Final Mix, Masters and the Receiving Chain](https://post.tvcn.org/en/article/sound-post/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.

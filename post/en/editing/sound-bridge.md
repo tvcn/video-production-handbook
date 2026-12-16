@@ -22,7 +22,6 @@ depth: deep
 tools: [editor]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/sound-bridge.webp
 diagram: /images/diagrams/en/sound-bridge.svg
 diagram_alt: "Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone."
 diagram_caption: "Inspect how picture cuts relate to audio starts and ends, then decide whether the bridge carries place, emotion or information; dialogue must not collide accidentally and the muted picture must work. Original TVCN timeline diagram, not an actual software interface."
@@ -97,6 +96,9 @@ Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 0
 
 Failure contrast: if step 5 clips a consonant, the audio cut landed mid-syllable or the fade covered the attack. Restore the full source range and move the 6-frame fade to stable ambience; do not apply one bridge length everywhere.
 Final decision: 24-frame lead and tail, 0 clipped consonants and 0 dialogue overlap; if B's line reveals the answer, shorten the lead to 6-12 frames and use a picture reaction instead.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 24, 00, 00, 00, 00, 12 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

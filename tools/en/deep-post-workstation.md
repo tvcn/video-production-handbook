@@ -91,6 +91,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The object is o
 
 Failure contrast: if subtitles shift after relinking at step 5, return to proxies and export matching subtitle positions. Recheck 1 subtitle position on the originals and log the offset. Do not keep exporting from proxies, because the shift appears as soon as you relink to originals.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 10, 3, 3, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

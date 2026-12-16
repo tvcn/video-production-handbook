@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The same walk
 
 Failure contrast: if the 24mm take in step 3 drifts beyond 2 percent of frame height, return to "knees absorb step rise, elbows against ribs" and walk 10 seconds of three steps on body power with the gimbal off. Do not reach for a more expensive gimbal to hide short steps; switching focal length only makes the drift larger.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 5, 10, 1, 2, 10 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

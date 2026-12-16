@@ -20,7 +20,6 @@ format: short-film
 tools: [edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/transitions.webp
 diagram: /images/diagrams/en/transitions.svg
 diagram_alt: "Transition decision tree: test the hard cut, then judge whether time, place or character relationships are clear; choose a dissolve, sound bridge, fade or picture repair only for a stated task."
 diagram_caption: "Keep the hard cut when it explains time, place and people; test a dissolve only when time must stretch, a sound bridge when space needs an audible link, and a fade only at a section boundary. Original TVCN decision diagram, not an effect preset."
@@ -135,6 +134,12 @@ Download the transition decision record. It captures the hard-cut baseline, chan
 > Intent split: this page covers cut points, transition tasks and sound bridges. Read [Fine Cut: Remove the Rough Edges](https://post.tvcn.org/en/article/fine-cut/) first for the cluster-level pacing judgement within and between shots, then return here.
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Transitions: Mark Time, Do Not Hide It checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) sideways.
 

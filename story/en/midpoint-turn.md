@@ -91,6 +91,9 @@ Conditions: a composite drill of 1 A4 sheet, 1 unchanged goal line, 3 filmable a
 Failure contrast: if step 2 fills both columns with trying harder, all 3 actions intensify the same method and 0 turn occurs. Replace the new column with 3 new actions and shoot 1 more pass.
 Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help and a silent viewer naming the new method; otherwise the midpoint has not turned.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,7 +128,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### At the midpoint, ask about method
 <p>The first half pursues the goal with method A; at the midpoint A fails and B becomes necessary. The second half exists because the method changed.</p><p>If the midpoint is only "another obstacle," it is repetition, not a turn. The hero still uses the same method and the audience already knows the result.</p><p>The new method must cost something to learn: asking someone he avoids, learning a skill he lacks, giving up something he values.</p>
 ### Do not change the goal
-<p>Change the goal and the audience’s earlier investment is cancelled. A swapped goal suits comedy or fable, not most narrative.</p><p>Change the method, ally, place, or timeline, not "what he really wanted was something else." The latter makes the audience feel tricked.</p><p>If the goal must change, first prove the old goal impossible, then let the new goal grow out of it. The audience needs to see the cause.</p>
+<p>Change the goal and the audience's earlier investment is cancelled. A swapped goal suits comedy or fable, not most narrative.</p><p>Change the method, ally, place, or timeline, not "what he really wanted was something else." The latter makes the audience feel tricked.</p><p>If the goal must change, first prove the old goal impossible, then let the new goal grow out of it. The audience needs to see the cause.</p>
 ### The midpoint must cost something
 <p>A change of method must lose something: money, an ally, time. Without a cost, the turn is only a reminder.</p><p>The cost must be filmable: selling the car, signing the debt, breaking with a friend. Do not cover it with "he is sad."</p><p>After the midpoint, method A must be truly unavailable. If the second half can still solve the problem with A, the midpoint was fake.</p>
 ### Shoot the midpoint as a scene

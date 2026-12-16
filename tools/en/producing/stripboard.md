@@ -20,7 +20,6 @@ format: workflow
 tools: [budget, sheet]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/stripboard.webp
 diagram: /images/diagrams/en/stripboard.svg
 diagram_alt: "Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals."
 diagram_caption: "Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime."
@@ -138,6 +137,12 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 - Pages, shot count and duration have no universal conversion. Action complexity, cast, equipment and venue require timed tests or measurements.
 - This page replaces no contract, labour rule, insurance, venue permit or specialist safety plan. Children and hazardous actions need separate confirmation.
 - Every project, amount, duration and result is a teaching assumption; final acceptance uses the locked call sheet, site actuals and delivery list.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Stripboard: group scenes and define daily completion checked the conclusion and limits sections, 0 boundary bullets, 40 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.

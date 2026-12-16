@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Each of 4 roo
 
 Failure contrast: if 1 original disappears after cache deletion in step 3, a rebuildable cache was treated as the only copy; restore from backup and rebuild. Media left on the desktop cannot be found inside the 4 root folders after a system reinstall.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 4, 1, 20, 1, 1, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

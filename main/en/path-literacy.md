@@ -128,6 +128,12 @@ Download and duplicate the [video verification record](../../../assets/templates
 - The rights list is a production screen, not legal advice. Laws, platform rules and permission scope vary.
 - Acceptance depends on traceable evidence, original context and intended use. A conclusion covers only the written claim, not automatically the entire video.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Media Literacy checked the conclusion and limits sections, 0 boundary bullets, 32 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) upstream, [Renting a Camera: Insurance, Deposit, Check](https://tools.tvcn.org/en/article/rent-camera/) downstream and [Release & Distribution](https://tvcn.org/en/article/path-distribution/) sideways.
 

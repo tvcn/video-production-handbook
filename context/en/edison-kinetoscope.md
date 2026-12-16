@@ -90,6 +90,9 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 | 2 | Keep the film around twenty seconds and loop it | [ ] The film runs about twenty seconds and loops |
 | 3 | Admit one viewer at a time and record the reaction | [ ] It differs from projection: no screen and no collective audience |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -125,6 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) sideways.
+
+- Apply the Edison''s Kinetoscope: Cinema for One check to one new case and write down the evidence.
 
 ## References and further reading
 

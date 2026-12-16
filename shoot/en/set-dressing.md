@@ -78,6 +78,11 @@ Conditions: Set dressing is not shopping for pretty objects;
 | 2 | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Wide and detail photos match and props do not drift between setups |
 | 3 | Remove props that neither move the action nor explain the character | At least one non-action decoration was removed so the frame reads more clearly |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: dressing 4 walls with 12 items takes 6 hours; photographing 8 angles for continuity adds 2 hours (30 minutes each).
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

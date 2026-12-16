@@ -20,7 +20,6 @@ format: dialogue
 tools: [audio]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/room-tone.webp
 diagram: /images/diagrams/en/room-tone.svg
 diagram_alt: "Room-tone workflow: confirm permission and matched recording, inspect the shared floor at cuts, design the scene transition, then review audio-only."
 diagram_caption: "First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post."
@@ -88,6 +87,9 @@ Conditions: fictional 40-second, 24 fps, 48 kHz sequence with two office convers
 
 The final choice keeps RT01 under the office material, uses a 12-frame bridge to establish the corridor, then hands over to RT02. If the early door sound reveals offscreen information too soon, remove the bridge. If corridor tone contains a private conversation, mark it unusable and obtain permission again or find a compliant alternative—do not use noise reduction to "clean" an ethical problem.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 40, 40, 24, 48, 1, 30 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -140,6 +142,12 @@ Download the ambience match and scene-transition record. It keeps matched record
 - The 30/18-second recordings, 6-frame crossfade, 12-frame bridge and 24 fps are teaching assumptions; recording length and transition method depend on location and material.
 - Continuity does not mean filling every second: time jumps, subjective breaks and purposeful gaps may stop the bed when the change is intentional and legible.
 - The example includes no field recording, legal determination, audience test or platform measurement. Confirm permission under local and venue rules; accept against reference picture, sound and recipient specifications.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Room Tone: Match the Recording, Hold the Cut, Shape the Transition checked the conclusion and limits sections, 0 boundary bullets, 37 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Sound Post: The Order from Dialogue to Final Mix](https://post.tvcn.org/en/article/sound-post-workflow/) sideways.

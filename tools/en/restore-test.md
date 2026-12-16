@@ -78,6 +78,11 @@ Conditions: Restore one random file from backup;
 | 2 | Restore to a machine without the original; never overwrite in place | Restore goes to another machine, not the original path. |
 | 3 | Check size, hash and that it opens. Log the time; over two hours means change the plan | The file opens and plays; failures trigger a redo log. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: restore 100 GB from a 4 TB drive; a 20 minutes test at 5 GB per minute recovers 100 GB in 20 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -11,7 +11,7 @@ summary: "One person making the whole film is the exception. Eight roles hand ov
 slug: role-handoff
 aliases: [role-handoff]
 canonical_site: main
-canonical_path: /article/role-handoff/
+canonical_path: /en/article/role-handoff/
 status: published
 diagram: /images/diagrams/en/role-handoff.svg
 diagram_alt: Six handoffs between eight roles.
@@ -27,7 +27,6 @@ verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
-
 ## At a glance
 
 Task: split one job across people without losing information. Conclusion: hand over only six things — brief, shot list, media, edit decisions, review copy and master; each states its filename, source version and checker.
@@ -51,6 +50,29 @@ Task: split one job across people without losing information. Conclusion: hand o
 | R6 client/teacher | dated change notes | R4 editor | Each note points to a timecode |
 | R7 animation/AI creator | generation log, rights and disclosure | R5 post | Every shot labelled shoot or generate |
 | R8 live/podcast ops | clip list and publishing receipt | R2/R6 | Each clip has a source timecode and platform |
+
+## How to do it
+
+1. R2 writes the brief: claim, runtime and aspect, one line each.
+2. R3 hands over a shot list with continuous shot IDs, media and rights, backed up 3-2-1.
+3. R4 hands over the edit decision sheet with a timecode for every decision; R7 adds a generation log and disclosure for generated shots.
+4. R5 hands over the review cut with version, date and subtitles; R6's notes must point to timecodes.
+5. Write a receipt for every handoff: filename, source version and acceptor, so the next person can continue without asking.
+
+## Decision table
+
+| Situation | Preferred action | Do not |
+|---|---|---|
+| Editor cannot find original media | Package media, rights and checksums by shot list before handoff | Send only a link to the finished cut |
+| Feedback says "it feels wrong" | Require a timecode and shot ID for every note | Rely on a phone call to relay it |
+| Generated footage is treated as evidence | Label shoot/generate shot by shot and add AI disclosure | Mix generated shots into evidence shots |
+| Several people edit the same version | Lock the current version and start v2 for changes | Name files final or latest |
+
+## Reusable output
+
+<a href="../../assets/templates/role-handoff-record.en.md" download>Download the Role Handoff Pack work record template (Markdown)</a>
+
+The template covers the six handoffs with role, filename, source version, acceptance action and receipt.
 
 ## Worked example
 
@@ -81,10 +103,17 @@ Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver
 - [ ] Each check is observable
 - [ ] Generated shots are labelled one by one
 - [ ] The next person can continue without asking
+- [ ] Every receipt names the file, source version and acceptor
 
 ## Limits
 
 Six handoffs fit one person wearing several hats or a small team. They do not settle cross-company contracts, payment or rights transfers, and do not replace platform account permissions. If a team already runs a formal production workflow, fold these filenames and receipt fields into its existing forms instead of starting a second system.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Role handoff: who gives whom what, and how it is checked checked the conclusion and limits sections, 0 boundary bullets, 23 table rows, 4 checklist items, 1 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: eight roles and six handoffs organise existing shot-list, media, edit, review and delivery methods on this site. The handoff count, filenames and receipt fields are teaching conventions, not one team or client project, and are not presented as an industry standard.

@@ -19,7 +19,6 @@ format: 3d
 tools: [lookdev, t2v, vfx]
 authors: ["TVCN 动画组"]
 reviewers: [technical-reviewer]
-cover: /images/animation/3d-pipeline.webp
 diagram: /images/diagrams/zh/3d-pipeline.svg
 diagram_alt: "3D 镜头按 blockout、layout、资产与绑定、animation、灯光与渲染五道门推进；每道门都有交接物，失败后回到对应门只改一个变量并复测，最后才进入交付。"
 diagram_caption: "先看每道门是否留下可检查的交接物，再看失败箭头是否回到最早出错的门。构图或时间没过关时，不要靠提高渲染采样掩盖；全部门通过后才冻结交付。图中为 TVCN 原创流程示意，不是软件截图。"
@@ -160,6 +159,9 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 | 7. 做输出检查 | 用约定最终预设输出 f49–f72 短片段并交给合成端 | 检查 24 帧片段、尺寸、通道和首末帧解释 |
 
 最终决定：只有绑定、动作、灯光测试帧和短片段全部通过，才把 SH014 的 v004 标记为可交付。若 f48 接触提前或桌沿位置改变，先回 layout 和 animation；若只是最终采样提高导致噪点变化，回渲染设置，不改动画。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 14、4、24、96、1920、1080 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

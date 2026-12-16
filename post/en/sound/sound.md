@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/sound.webp
 diagram: /images/diagrams/en/sound.svg
 diagram_alt: "Sound workflow: repair dialogue intelligibility, sustain ambience, approve the no-music version, then add music and run three playback checks."
 diagram_caption: "Check whether dialogue works without subtitles before adding space and music; if music masks consonants or ambience drops out, return to that layer. Original TVCN process diagram, not a measured interface."
@@ -88,6 +87,9 @@ Conditions: fictional kitchen dialogue, 45 seconds, 24 fps non-drop-frame, 48 kH
 | 6 | Compare A/B with identical picture, dialogue and ambience; the only variable is music bus on or off | If B is less clear, remove or re-automate the music without also changing denoise or picture |
 
 Calculation: 6 frames ÷ 24 fps = 0.25 seconds. This verifies timeline length and placement, not a universal denoise setting or music level. The decision is to restrict music to the areas around 18 and 41 seconds and keep two voice-free spaces. If D04 has no complete alternate, or the delivery specification rejects the current loudness, return to dialogue repair and final mixing as separate jobs.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 45, 24, 48, 00, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table: judge which layer to revisit
 

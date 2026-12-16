@@ -94,6 +94,9 @@ Conditions: a composite drill of 1 door mark, 1 chair, 1 camera at 2 metres, 2 a
 Failure contrast: if step 4 poses the actors like a poster for the frame, the 2-second hold looks neat but 0 relationship changes. Return to the 0.5-metre stop and action path and confirm with 1 wide review.
 Final decision: 3 floor marks, a 0.5-metre stop, a 2-second hold and the same relationship from 2 cameras; if dialogue has to explain it, restage the blocking.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 2, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

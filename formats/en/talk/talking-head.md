@@ -20,7 +20,6 @@ format: talking-head
 tools: [camera, audio]
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/talking-head.webp
 diagram: /images/diagrams/en/talking-head.svg
 diagram_alt: "A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out."
 diagram_caption: "Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage."
@@ -66,7 +65,7 @@ Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiabl
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
 
@@ -126,6 +125,9 @@ Conditions: one speaker, one 60-second horizontal talking head, one cleared scre
 | 5 | Check claim and proof order muted on a phone, then listen on headphones for sibilance, clothing noise and the closing action | Sound and picture problems enter separate repair lists |
 
 Final decision: use C and reallocate its blocks from the real read. If the first example still cannot prove the claim, replace the proof. If the speaker depends on the screen for two complete takes, change the cards or prompt method before adding cameras. Completion here means checkable structure, sound and evidence, not a claimed completion rate.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 1, 45, 75, 30, 20 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

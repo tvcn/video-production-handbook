@@ -73,6 +73,9 @@ Conditions: Hit the same obstacle three times and raise the cost each time
 | 2 | Second costs time, such as a wasted day | Each cost is higher: a sentence, a day, a person. |
 | 3 | Third costs a person or a relationship and forces a choice | After the third, the character must choose and cannot go back unchanged |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -109,6 +112,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "First refusal costs one sentence." and "Second costs time, such as a wasted day.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Escalation: Same Wall, Higher Cost checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) sideways.

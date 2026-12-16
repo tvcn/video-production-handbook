@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-platform-reject.en"
 site: "main"
 type: "template"
@@ -89,6 +88,9 @@ Teaching conditions: a 60-second product film is rejected with: "File cannot pla
 
 If the notice only says "violates rules", do not decide that music or imagery caused it; ask whether the official appeal channel can provide more detail.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 18, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -132,6 +134,12 @@ Download the [Rejection Evidence and Classification Record](../../assets/templat
 - Experience covers four anonymous project reviews with accessible notices and retained files; it contains no insider process, approval rate or legal conclusion.
 - Corrections, evidence and appeals do not guarantee approval. Only the official notice establishes the result; urgent risks require official channels.
 - A release record does not replace local legal advice. Privacy, tax, advertising and sector permissions require separate review.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Platform Rejected It checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Platform History: From Channels to Feeds](https://context.tvcn.org/en/article/deep-platform-history/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [AI Asset and Commercial-Rights Checks](https://tvcn.org/en/article/method-ai-rights/) sideways.

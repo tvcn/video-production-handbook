@@ -77,6 +77,11 @@ Conditions: Cut what you cannot shoot
 | 2 | Rewrite with one room, two people, one prop | The rewrite uses one room, two people, and one prop. |
 | 3 | Confirm the conflict still holds, then add detail instead of scale | The conflict stays clear and the character becomes more specific, not smaller |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 10 minutes short with 3 locations and 4 people costs 20000 yuan; cutting to 2 locations saves 2 days and 6000 yuan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

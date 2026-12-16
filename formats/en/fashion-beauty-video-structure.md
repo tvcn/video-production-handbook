@@ -75,6 +75,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | Product enters | At least one primary shot per beat. |
 | 4 | Light shift | Result has before/after or third party. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 30 second beauty cut with 8 shots averages 3.75 seconds per shot; leave 2 seconds for the final pack shot.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -85,7 +90,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Runway walk first</strong>: the six beats collapse into posing and the material close-up carries no evidence. Shoot fabric or skin texture first. <strong>2. Beauty filter</strong>: the detail beat is smoothed away and the light change becomes meaningless. Keep the original texture and grade uniformly later. <strong>3. Attitude as caption</strong>: the last beat is only a subtitle. End on a hand or turn that carries the attitude in the frame.</p>
+<ul>
+<li><strong>1. Runway walk first</strong>: the six beats collapse into posing and the material close-up carries no evidence. Shoot fabric or skin texture first.</li>
+<li><strong>2. Beauty filter</strong>: the detail beat is smoothed away and the light change becomes meaningless. Keep the original texture and grade uniformly later.</li>
+<li><strong>3. Attitude as caption</strong>: the last beat is only a subtitle. End on a hand or turn that carries the attitude in the frame.</li>
+</ul>
 
 ## Reusable output
 

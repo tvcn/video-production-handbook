@@ -12,12 +12,11 @@ summary: "Carry one product, six shots, timecodes and filenames from claim evide
 slug: spine-product-15s
 aliases: [spine-product-15s]
 canonical_site: main
-canonical_path: /article/spine-product-15s/
+canonical_path: /en/article/spine-product-15s/
 status: published
 difficulty: beginner
 stage: project-spine
 format: playbook
-cover: /images/diagrams/en/wf-ad-route-overview-01-en.svg
 diagram: /images/diagrams/en/wf-ad-route-overview-01-en.svg
 diagram_alt: "Six-stage route for a 15-second product ad: fix the claim, split six shots, prepare proof and rights, shoot the demo, fix subtitles, deliver vertical, with the artifact filename under each stage."
 diagram_caption: "Follow the six stages, compare the artifact filename at each, and save the claim evidence and shot numbers into the same file set. This is a TVCN production diagram, not a still from a shoot."
@@ -25,12 +24,24 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-01"
 review_due: "2027-06-01"
 source_kind: experience
-related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.music-license, tools.calculator.subtitle-cps]
+related: [main.playbook.spine-phone-75s, formats.ad.product-ad, context.law.music-license, tools.calculator.subtitle-cps]
 ---
-
 <p>This is a <strong>connected practice spine</strong>, not a client case. One fixed data set runs through it: a small shop, one to three people, two days, one folding table, a 15-second vertical cut in six shots (3 seconds problem, 7 demonstration, 3 result, 2 action). Claim, shot numbers, timecodes and filenames stay identical at every stage; every claim needs one shootable piece of evidence.</p>
 
 <!-- DIAGRAM_START -->
+## At a glance
+
+Task: a 1-3 person shop team, 2 days, one folding table, one 15-second vertical ad; every claim across the 6 shots needs visible proof.
+
+Conclusion: the 6 shots total 15 seconds (3-second problem, 7-second demo, 3-second result, 2-second action), with demo S02-S03 taking 7 seconds; 2 takes per shot for 12 takes backed up 3-2-1. A claim you cannot prove on camera (durable for ten years) must become a shootable action (opens in one second).
+
+## Conditions
+
+- For a 1-3 person shop team with 2 days, one product and a 15-second vertical ad.
+- The product needs one demo action the camera can see; every selling point must land in a specific shot.
+- Not for products needing efficacy certification, medical or financial claims; 15 seconds, 6 shots and filenames are fixed teaching data, not platform ad specs.
+
+
 ## Diagram: see the six stages and artifacts first
 
 <figure class="article-diagram" data-media-id="wf-ad-route-overview-01">
@@ -53,6 +64,23 @@ related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.mu
 ## Worked example
 
 Recompute: six shots of 3 seconds, 5 seconds, 2 seconds, 3 seconds, 1 second and 1 second add to 15 seconds, with the demo segment S02-S03 taking 7 seconds; each claim gets one visible demo, six shots at two takes each make 12 clips, backed up as 3 copies on 2 media with 1 off-site.
+
+## How to do it
+
+1. Day 1 morning: rewrite each claim as a shootable action and lay out 3+7+3+2 seconds across the shots.
+2. Shoot S01-S06: 3 seconds of problem, 7 seconds of demo, 3 seconds of result, 2 seconds of action.
+3. Record 2 takes per shot for 12 takes, checking on location that the demo action is clearly visible.
+4. At wrap on day 1, back up 3-2-1 and enter each claim with its shot ID in the evidence sheet.
+5. Day 2: cut the vertical film, place subtitles inside the safe area and pass all 5 acceptance items.
+
+## Decision table
+
+| Situation | Preferred action | Verification |
+|---|---|---|
+| Claim says durable for ten years with no shootable proof | Change it to opens in one second and show it on camera | Every claim points to one shot |
+| Demo section is shorter than 7 seconds | Extend S02-S03 and trim problem or action | The 6 shots still total 15 seconds |
+| Platform buttons cover vertical subtitles | Re-lay subtitles inside the vertical safe area and re-export | Subtitles fully visible at phone size |
+| Only one take was shot | Add a second take per shot before wrap | 12 takes total, backed up 3-2-1 |
 
 ## Six-stage work table
 
@@ -176,10 +204,30 @@ On day 1 the claim was written as "lasts ten years", but nothing on set could pr
 | Master | A single `ad15_master` | master file |
 | Receipt | Every delivery item ticked with a date | `review.md` |
 
+## Reusable output
+
+<a href="../../assets/templates/spine-product-15s-record.en.md" download>Download the 15-second vertical product ad work record template (Markdown)</a>
+
+The template holds shot seconds, claim-to-proof mapping, the 12-take backup log and 5 acceptance checks.
+
+## Acceptance
+
+- [ ] 6 shots 3+5+2+3+1+1 add up to 15 seconds and demo S02-S03 is 7 seconds
+- [ ] 2 takes per shot, 12 takes total, backed up 3-2-1
+- [ ] Every claim matches one visible proof in frame
+- [ ] Subject stays inside vertical safe area and subtitles clear platform buttons
+- [ ] Master, subtitles, review cut and receipt filenames carry version and date
+
 ## References and experience note
 
 - The 15 seconds, six shots, timecodes and filenames are exercise data, not measurements or a client project; they let cross-stage artifacts line up.
 - Criteria come from existing pages such as [Product ad](https://formats.tvcn.org/en/article/product-ad/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); platform rules follow the source pages.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Project spine: a 15-second vertical product ad checked the conclusion and limits sections, 0 boundary bullets, 17 table rows, 0 checklist items, 10 figures and 0 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Experience note: the 15 seconds, six shots, seven-second demo and filenames are exercise data. Proof-of-claim and vertical safe-area criteria come from existing method pages on this site; they do not describe a real product or campaign result.

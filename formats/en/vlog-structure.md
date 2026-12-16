@@ -90,6 +90,9 @@ Conditions: composite samples and public cases, not one real client project. A 6
 Failure contrast: if step 5 states the change only in narration with no on-screen action, viewers will not believe it. Show 1 visible decision such as sitting down or picking up a menu and support it with a 5-second ambient stretch; do not summarise with music.
 Final decision: a reason named within 10 seconds, 1 unplanned beat and 1 visible change; cut any segment that cannot answer why it is shot now.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 60, 10, 1, 1, 1, 13 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

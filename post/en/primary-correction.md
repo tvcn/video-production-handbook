@@ -96,6 +96,9 @@ Conditions: a composite drill of 2 cameras and 4 shots in one scene, black at 0-
 Failure contrast: if step 5 uses the LUT to hide a color cast, skin lines from 2 cameras land in 2 regions. Reset white balance on the chart and bring 4 lines into 1 region before adding style.
 Final decision: black 0-5, white at or below 100, 4 shots within 2 IRE and the image holding with the LUT off; different lens sizes may differ in brightness but the base has 0 drift.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 4, 0, 5, 100, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

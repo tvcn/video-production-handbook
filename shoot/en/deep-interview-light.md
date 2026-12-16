@@ -94,6 +94,9 @@ Conditions: a composite drill of 1 small room, a west window at 3 pm, 1 subject,
 Failure contrast: if step 4 uses a 3200K table lamp as fill, half the face turns blue and half yellow. Switch it off, use 1 bounce board, or match both sources to 5600K and shoot 10 more seconds.
 Final decision: 1 stable catchlight, a face 1.5-2 stops above background, 0 stop difference between sources and catchlight present in 3 checks; otherwise relight before rolling.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 2, 90, 1.5 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -114,7 +117,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>There is a stable catchlight in the eyes that does not disappear over ninety minutes.</li><li>The face is 1.5–2 stops above the background, and the background still has detail.</li><li>Skin highlights are not clipped; forehead and nose are not pure white.</li><li>The subject says they look like themselves, not like someone on television.</li></ul>
+<ul><li>There is a stable catchlight in the eyes that does not disappear over ninety minutes.</li><li>The face is 1.5–2 stops above the background, and the background still has detail.</li><li>Skin highlights are not clipped; forehead and nose are not pure white.</li><li>The subject says they look like themselves, not like someone on television.</li><li>Apply the Interview Lighting: Window, Single Lamp, Mixed Light check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

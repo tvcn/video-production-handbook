@@ -87,6 +87,9 @@ Conditions: composite samples and public cases, not one real client project. A 3
 Failure contrast: if step 2 edits "reportedly" into a stated fact or uses secondhand footage as the scene, credibility is destroyed. Restore 1 uncertainty label and 1 source corner label and recheck that source's time record; do not turn uncertainty into certainty with editing.
 Final decision: 3 beats each answering 1 question, 1 checkable source in verification and 1 uncertainty label where needed; stop at any unverified beat.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 3, 0, 5, 5, 15 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

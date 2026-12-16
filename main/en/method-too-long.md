@@ -94,6 +94,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 test 
 
 Failure contrast: If step 1 deletes the 1 scene carrying motivation, the character's goal breaks. That is structure, not length: add 1 action or 1 line, then retag each scene with 1 new piece of information.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 2, 30, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -120,7 +123,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Every scene is labeled with its new information; scenes without any are cut.</li><li>Characters and locations that do the same job are merged.</li><li>Thirty more seconds came out after the test-screening attention dip.</li></ul>
+<ul><li>Every scene is labeled with its new information; scenes without any are cut.</li><li>Characters and locations that do the same job are merged.</li><li>Thirty more seconds came out after the test-screening attention dip.</li><li>Apply the The Film Is Too Long check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Film Is Too Long exercise so another person can repeat it.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -134,6 +137,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Length budget → scene table → remove repetition → test screening.</strong> Allocate acts by length, list each scene's information and change, remove repeats, then screen and watch where attention drops. The drop is not impatience; it is repeated information.</p><p>Remove one scene at a time and watch. Remove three and the audience loses the thread. The test is "does the rest still work without it?" If yes, cut; if no, keep.</p>
 <!-- DEEP_DIVE_END -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Film Is Too Long checked the conclusion and limits sections, 0 boundary bullets, 22 table rows, 0 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) sideways.

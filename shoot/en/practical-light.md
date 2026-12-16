@@ -77,6 +77,9 @@ Conditions: A lamp in frame must actually turn on
 | 2 | Light the face with a separate small lamp; the practical motivates the background | A separate lamp shapes the face while the practical motivates the background |
 | 3 | Check that the bulb does not clip and does not light the whole room | Turn the practical off and the face is still supported by its key |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 20, 30, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

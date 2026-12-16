@@ -91,6 +91,9 @@ Conditions: Use key
 | 3 | Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them | HDRI stays at 20 to 30 percent and does not take over |
 | 4 | Check 10% gray and skin, not "brightness"; expose for the midtones | With HDRI off, the key already defines form. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 20, 30, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

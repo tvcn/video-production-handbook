@@ -125,6 +125,9 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [复试：用同一段动作对比](https://story.tvcn.org/article/casting-callback/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)。
 
+- [ ] 能用「算法推荐：为什么你总看到同一种」的判断处理一个新案例，并写下依据。
+- [ ] 在「算法推荐：为什么你总看到同一种」的练习里留下输入、观察与结果记录，别人能照着复核。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看观众看完没有，再看平台推不推」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

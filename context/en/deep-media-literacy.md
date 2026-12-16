@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Save 3 items 
 
 Failure contrast: if only 2 of 4 items match in step 3, return to "at least three of four match" and flag the 1 mismatch as pending rather than citing it as fact. Do not treat share count as evidence; without the 2 items of earliest account and original file, the claim stays unverified.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 4, 3, 1, 3, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

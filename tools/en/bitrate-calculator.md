@@ -1,5 +1,4 @@
 ---
-
 id: "tools.calculator.bitrate-calculator.en"
 site: "tools"
 type: "calculator"
@@ -25,12 +24,11 @@ authors:
 - TVCN Tools Desk
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
-related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.guide.delivery-specs]
+related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.delivery.delivery-specs]
 source_kind: "experience"
 test_context: "Formula, defaults and bilingual wording reviewed on 2026-11-28: 10 minutes and decimal 4GB recalculate to 53.333…Mbps. No real clips were recorded or uploaded; 5%–10%, two copies and 20GB free space are teaching assumptions, not platform rules, market quotes or measurements."
 known_failures: "Known failures: the calculator derives only average bitrate from decimal GB and total seconds; it does not identify audio, containers, proxies, GiB, VBR peaks, encoder buffers, card speed, network throughput or changing platform limits. If target size includes every track, 53.3Mbps overstates the pure-video average."
 ---
-
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -146,6 +144,12 @@ The template covers budget boundaries, default formula checks, average and peak,
 - The calculator derives only average bitrate and excludes audio, container, subtitles, proxies and metadata; 10% is a teaching allowance, not a universal measured overhead.
 - Actual VBR file size is determined by total bits; peak supports encoder, buffer and link checks. No device or platform was tested here.
 - Final acceptance uses the target encoder's actual files, the recipient's written spec, independent-media verification and full uploaded playback.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Bitrate Calculator: Set the Average, Then Plan Capacity checked the conclusion and limits sections, 0 boundary bullets, 38 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.

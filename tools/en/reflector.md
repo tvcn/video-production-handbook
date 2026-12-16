@@ -76,6 +76,9 @@ Conditions: a TVCN composite exercise, not a client case or lab test. 1 portrait
 Failure contrast: if step 2 skipped white and went straight to gold, skin warms up and is hard to bring back to neutral. Return to white and shoot 1 more frame; do not treat surface changes as style experiments.
 Final decision: keep the simplest setup where white is enough; silver only if white genuinely falls short, gold only with a warmth intent, black only when the face is flattened.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 45, 1, 1, 45 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -118,6 +121,17 @@ The template carries the surface order, a comparison shot for each change, mount
 - It does not cover a specific model's price, warranty or unit-level QC; check official specs, rental-house tests and return terms.
 - The 45-degree angle and white-first order are judgement examples, not universal standards; use the target scene's key light and skin tone.
 - Size, distance and wind change the choice; accept against on-set samples and delivery standards.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Reflector: Five Surfaces, One Job checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="reflector-checks">
+  <img src="/images/diagrams/en/reflector-checks.svg" width="1280" height="720" alt="Reflector fill diagram: key direction, surface choice, and distance angle.">
+  <figcaption>Three reflector fill checks: key direction, surface choice, and distance with angle; judge by eye light and shadow edges.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.

@@ -79,6 +79,11 @@ Conditions: Parallel editing is not back-and-forth;
 | 2 | Cross when the audience starts calculating, not every ten seconds | The cross happens at rising pressure, not at even intervals. |
 | 3 | After the cross, let the lines share an object, sound, or action | After the cross, the lines share an element instead of running separately |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: splitting a 10 minute cut between 2 editors saves 3 hours; each editor handles 5 minutes and one handoff of 30 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

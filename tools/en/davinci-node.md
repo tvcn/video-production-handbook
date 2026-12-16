@@ -88,6 +88,9 @@ Failure contrast: if switching off 1 node in step 3 changes nothing, that node i
 
 Final decision: keep the chain of 5 nodes with 5 single jobs that can each be switched off; if 1 step of 5 steps cannot be attributed, rebuild it rather than stacking more nodes.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 1, 5, 5, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -142,6 +145,12 @@ The template has a condition sheet, a node-order and toggle-verification log, fa
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page DaVinci Nodes: Nodes Are Not Filters checked the conclusion and limits sections, 0 boundary bullets, 27 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.

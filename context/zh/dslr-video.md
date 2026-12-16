@@ -123,6 +123,9 @@ source_kind: sourced
 <!-- SOURCES_START -->
 上游读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [爱迪生 Kinetoscope：一个人看的电影](https://context.tvcn.org/article/edison-kinetoscope/)。
 
+- [ ] 能用「单反拍视频：电影感下沉」的判断处理一个新案例，并写下依据。
+- [ ] 在「单反拍视频：电影感下沉」的练习里留下输入、观察与结果记录，别人能照着复核。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

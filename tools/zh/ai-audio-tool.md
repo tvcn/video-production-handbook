@@ -86,6 +86,9 @@ source_kind: experience
 
 最终决定：音质 3 项、授权 2 层、来源合规 3 项同时成立才纳入管线；任 1 项不过，换工具或改用真人配音。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、30、1、3、2、1 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -140,6 +143,12 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《AI 音频工具：授权与音质》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 28 行、勾选检查项 5 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。

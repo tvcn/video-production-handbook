@@ -89,6 +89,9 @@ Conditions: TVCN-written drill, not a client case or a measurement. The idea is 
 
 Failure contrast: if the 3 shots lose causality when muted in step 2, return to "cut together without voice-over" and reshoot the 1 middle shot at another location. Do not write backstory and world-building first; that leaves 1 shootable scene at roll time.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 1, 60, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -140,6 +140,12 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 - Upload, render, and download-and-rerun are three independent costs; this page counts them separately and does not carry a conclusion from one over to another.
 - Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Cloud Render: Cost and Transfer checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 2 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Render Budget](https://animation.tvcn.org/en/article/deep-render-budget/) sideways.
 

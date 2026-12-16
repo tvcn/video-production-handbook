@@ -89,6 +89,9 @@ Conditions: a TVCN exercise, not a client case or a measurement. The light stays
 
 Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4, return to confirming colour temperature with white first and re-shoot the same frame with white. Do not swap in a larger softbox before direction is settled, trying to hide a colour problem with softness.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 45, 0.8, 1.5, 1, 45, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

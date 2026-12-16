@@ -87,6 +87,9 @@ source_kind: sourced
 | 2 | 聊天记录不转发原片，只发受控链接 | [ ] 聊天里没有直接转发原片，只用受控链接 |
 | 3 | 废片和备份同样按客户隐私管理 | [ ] 废片和备份与正片执行同一套隐私规则 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -122,6 +125,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [拍不演戏的人：别让他演，给他一件事做](https://story.tvcn.org/article/directing-nonactors/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
+
+- [ ] 能用「素材安全：客户隐私与泄露」的判断处理一个新案例，并写下依据。
+- [ ] 在「素材安全：客户隐私与泄露」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

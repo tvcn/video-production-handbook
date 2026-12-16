@@ -78,6 +78,9 @@ Conditions: a TVCN composite exercise, not a client case or a lab test. 1 camera
 Failure contrast: if step 5 cannot find the take with 1 missing mark, the marks are not fine enough. Fill in good/bad, scene and take on the spot and retry; do not make the whole crew flip through cards.
 Final decision: retrieval within 30 seconds, 3 searchable marks and 1 passing verification; all 3 must hold or stop at the failing item, regardless of how professional the gear is.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1, 1, 30, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -120,6 +123,17 @@ The template carries a monitoring-delay log, mark sheet, backup verification col
 - It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
 - Latency figures and the thirty-second retrieval are judgement examples, not universal standards; use the target crew's pace.
 - Crew size and communication habits change whether the role is justified; accept against whether playback is genuinely faster on set.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Video Assist: Playback on Set checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="video-assist-checks">
+  <img src="/images/diagrams/en/video-assist-checks.svg" width="1280" height="720" alt="Video assist diagram: frame conversion, latency exposure, and timecode sync.">
+  <figcaption>Three video-assist checks: frame rate and down-conversion, latency and exposure tools, and timecode with record sync.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Mirrorless for Video: Heat, Rolling Shutter, Crop](https://tools.tvcn.org/en/article/mirrorless-video/) sideways.

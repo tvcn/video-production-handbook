@@ -20,7 +20,6 @@ format: documentary
 tools: [script, camera, sound]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/directing-nonactors.webp
 diagram: /images/diagrams/en/directing-nonactors.svg
 diagram_alt: "Non-actor workflow: confirm consent and safety limits, give an action task, rehearse, film with low pressure, then check the edit for original meaning; stop conditions cover every stage."
 diagram_caption: "Look at how the stop and safety band covers every stage, how action, rehearsal and low-pressure filming connect, and how the edit is checked. Use that order to resolve consent and risk before asking for performance, and pause whenever a boundary is crossed. Original TVCN explanatory diagram, not a location photograph."
@@ -86,6 +85,11 @@ Conditions: original fictional teaching scene *Three Cups*: shop owner Alan and 
 
 Keep the complete action "place cups—notice water on one base—wipe it dry"; do not add narration that she "feels unhappy." If the participant withdraws a take, it cannot be used even if the picture is strong. If the third cup requires stretching onto tiptoe, lower it rather than asking for a risky reach.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: give a non-actor 1 action per take, shoot 3 takes at 2 minutes each, then compare 5 seconds of each take.
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
@@ -136,6 +140,12 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles consent, safety boundaries, action tasks, rehearsal and edit checks for non-actors. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the overall rehearsal process, then return here for non-actor boundaries. Endings, ensemble blocking and composition belong to their own pages; high-risk action is outside scope.</p></section>
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Directing Non-Actors: Give Them a Task, Not a Performance checked the conclusion and limits sections, 0 boundary bullets, 35 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
 

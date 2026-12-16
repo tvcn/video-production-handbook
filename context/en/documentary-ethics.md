@@ -89,6 +89,9 @@ Conditions: Ask three things: does he know the consequence
 | 2 | State in writing that they can withdraw at any time | [ ] Withdrawal is written and available at any time |
 | 3 | Predict possible harm after release; if unclear, do not shoot | [ ] At least one potential harm and response are written |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
+
+- Apply the Documentary Ethics: Filming Vulnerable People check to one new case and write down the evidence.
 
 ## References and further reading
 

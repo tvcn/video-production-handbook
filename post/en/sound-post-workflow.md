@@ -83,7 +83,9 @@ Dialogue is clear without captions
 
 ## Worked example
 
-Reproduce once with this page's object: Dialogue is clear without captions
+Case: a 3-minute interview mixed on 4 tracks: dialogue DX, ambience AMB, effects FX and music MX. Clean dialogue first, with peaks near -12 dBFS; keep room tone continuous; sit music about 12 dB under dialogue (around -24 dBFS) so every sentence stays clear; deliver at -16 LUFS.
+
+Recheck: before summing the 4 tracks, read each one: dialogue -12 dBFS, music -24 dBFS, master -16 LUFS. Listen again in the same order; if any line is unclear with subtitles off, return to the dialogue track.
 
 ## Decision table
 

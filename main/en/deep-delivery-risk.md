@@ -90,6 +90,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 uniqu
 
 Failure contrast: If step 3 exports 3 versions from the old `final_v4` project, they trace to the master in 0 places. Return to step 1, keep 1 master, derive 3 files again and rebuild 1 manifest.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 3, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -104,7 +107,7 @@ Failure contrast: If step 3 exports 3 versions from the old `final_v4` project, 
 
 ## Check
 
-<ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just "received".</li><li>The package has a manifest, checksums and an expiry.</li></ul>
+<ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just "received".</li><li>The package has a manifest, checksums and an expiry.</li><li>Apply the Delivery Risk: From Master to Client Sign-Off check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

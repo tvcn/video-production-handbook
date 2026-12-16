@@ -96,6 +96,9 @@ This is a **substitution calculation, not a measured sample**. Assume one side w
 
 The decision here is "side window light with a small amount of bounce," not that 45°, one metre or one stop fits every room. If B cannot be colour-corrected, or dark detail can only be bought by clipping the bright side, change the shot. If a lit face is mandatory and cannot be produced safely, stop and change location or add compliant lighting equipment.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 2, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

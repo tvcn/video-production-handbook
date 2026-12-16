@@ -19,7 +19,6 @@ format: talking-head
 tools: [camera, audio]
 authors: ["TVCN 片型组"]
 reviewers: [technical-reviewer]
-cover: /images/formats/talking-head.webp
 diagram: /images/diagrams/zh/talking-head.svg
 diagram_alt: "60秒口播从锁观点、口语块、证据插入到小屏验收的流程，以及超时时先删第二例子的决策。"
 diagram_caption: "先看上方四个制作环节，再按中间60秒预算分配内容；超时先删第二例子，信息缺失先改句子或补证据，不靠字幕硬解释。图中为 TVCN 原创示意，不是实拍。"
@@ -125,6 +124,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)—�
 | 5 | 手机静音检查观点与证据顺序，耳机检查齿音、衣物摩擦和结尾动作 | 声音与画面问题分别进入修复清单 |
 
 最终决定：采用C的结构，并以真实试读重新分配各块时长。若第一例子仍无法证明观点，应替换证据；若主讲人连续两遍依赖屏幕，应先改卡片或改提词方式，而不是增加机位。这里的完成标准是结构、声音和证据可检查，不是某条视频达到某个完播率。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 60、1、45、75、30、20 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

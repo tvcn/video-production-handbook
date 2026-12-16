@@ -84,6 +84,9 @@ Conditions: Live kit: camera
 | 2 | Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping | [ ] A complete local recording exists alongside the stream |
 | 3 | Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched | [ ] The disconnect drill logs switchover and recovers within ten seconds |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 15, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -116,6 +119,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 - [ ] Source boundary and conditions are written down
 
 <ul><li>The stream runs wired and the backup hotspot is speed-tested.</li><li>A complete local recording exists alongside the stream.</li><li>The disconnect drill logs switchover and recovers within ten seconds.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+- Apply the Live Streaming Kit check to one new case and write down the evidence.
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Live Streaming Kit checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 4 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/video-tape/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.

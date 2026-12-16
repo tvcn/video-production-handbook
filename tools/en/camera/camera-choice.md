@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/camera-choice.webp
 diagram: /images/diagrams/en/camera-choice.svg
 diagram_alt: "Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them."
 diagram_caption: "Check the sources for the six constraints at the top, then pass delivery, shooting-day and system-cost gates in the middle; compare candidates at the bottom only after all gates pass, and change the plan when any hard condition fails. Original TVCN explanatory diagram, not a location photograph."
@@ -107,6 +106,9 @@ Conditions: this teaching setup requires 4K25, 10-bit, 4:2:2 interview delivery,
 | 7 | Repeat codec writing, audio, backup and weight tests on candidate A | File parameters are correct and the system remains operable after a full simulated day, so choose A |
 
 The final decision is to rent candidate A for the project rather than buy immediately. If delivery changes to 4K60, reopen format, thermal, media and budget conditions. For a 12-hour interview, revalidate power and heat. If the owned lenses do not fit, include adapters or replacement lenses in system cost instead of judging the body alone.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 10, 4, 2, 2, 90 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

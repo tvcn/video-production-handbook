@@ -115,6 +115,11 @@ sources:
 <p>一个灯架在门口，横臂伸到过道，没有沙袋。三个人从旁边走过，灯架晃了三次，没人扶，因为“大家都在忙”。第四次，灯架倒了，砸到监视器，没人受伤，但拍摄停了两个小时。</p><p>问题不是最后一次，是前三次没人管。修法是设一个“谁都能停”的规则：任何人看到灯架晃、线缆横、插排烫，都可以喊停，不需要导演批准。安全不是一个人的责任，是一个可以叫停的系统。</p>
 ### 可复用模型
 <p><strong>电 → 热 → 坠 → 承重。</strong> 电决定能不能开，热决定能开多久，坠决定倒了会砸谁，承重决定挂不挂得住。四算按顺序做，先算电，再挂灯；不要先挂灯再找电。</p><p>开机前用 60 秒走一圈：插排、线缆、灯架、沙袋、横臂下的人。看到任何一项不确定，先停，不要“拍完再说”。安全不是效率的反面，是效率的前提。</p>
+<figure data-media-id="deep-lighting-safety-checks">
+  <img src="/images/diagrams/zh/deep-lighting-safety-checks.svg" width="1280" height="720" alt="灯光用电安全检查示意图：负载余量、接地漏保与散热线缆。">
+  <figcaption>灯光用电的三项安全检查：总功率余量、接地与漏保、散热距离与线缆；超载或破皮线直接停用。</figcaption>
+</figure>
+
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。

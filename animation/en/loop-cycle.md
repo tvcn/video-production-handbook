@@ -77,6 +77,11 @@ Conditions: The first and last frames must match
 | 2 | Fill eight to twelve frames between them | Eight to twelve frames fill the middle at an even rhythm |
 | 3 | Play on loop and check the last-to-first transition for a jump | Ten loops play with no hitch or stick at the seam |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 12 frames walk at 24 fps loops in 0.5 seconds; the last 2 frames return to the first pose.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

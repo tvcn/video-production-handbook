@@ -84,6 +84,9 @@ Failure contrast: if after desqueeze the circle turns oval in 1 of 2 images, sto
 
 Final decision: use the anamorphic setup only when ratio, flare and distortion pass 3 checks; if 1 fails, fall back to a normal lens with a crop.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 3, 1.3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -136,6 +139,17 @@ The template carries a condition sheet, logs for the three confirmations, failur
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Anamorphic: Wide Screen, Not a Crop checked the conclusion and limits sections, 0 boundary bullets, 26 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="anamorphic-checks">
+  <img src="/images/diagrams/en/anamorphic-checks.svg" width="1280" height="720" alt="Anamorphic lens test diagram covering squeeze, streak flare, and edge distortion.">
+  <figcaption>Three anamorphic test checks: squeeze and framing, backlit streak flare, and edge distortion with focus before committing.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Scope Monitor: Exposure and Color Together](https://tools.tvcn.org/en/article/scope-monitor/) sideways.

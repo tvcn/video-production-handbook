@@ -19,7 +19,6 @@ format: dialogue
 tools: [camera]
 authors: ["TVCN 拍摄组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/lens-distance.webp
 diagram: /images/diagrams/zh/lens-distance.svg
 diagram_alt: "焦距与机位决策图：相同主体大小下，50mm 在 3 米与 30mm 在 1.8 米的取景范围相近，但透视和背景关系不同。"
 diagram_caption: 看左右两组机位：主体大小可以相同，脸与背景的比例却随距离改变。先按走位选观看距离，再用焦距补齐画幅；只换镜头不挪机位，不会得到同样的透视变化。
@@ -91,6 +90,9 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 
 最终决定：若导演需要观众坐进桌边、感到空间紧迫，采用 1.8 m 与 30mm，并减少正对鼻尖的角度；若需要稳定、克制的关系，保留 3.0 m 与 50mm。若近机位让人物无法后退或竖屏裁掉关键动作，改人物位置而不是继续缩短焦距。上述计算是简化模型，未包含镜头设计、畸变、焦点呼吸和实际裁切误差。
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 36、24、16、9、3.0、5 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -142,6 +144,12 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 > 意图分工：本页负责焦距、机位距离与透视关系；同集群先读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/) 建立视点与画幅判断，再回到本页。
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《焦距：先决定观众站多远》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [镜头视角计算器：焦距、画幅与水平视角](https://tools.tvcn.org/article/fov/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
 

@@ -81,6 +81,9 @@ Conditions: Follow the chest
 | 2 | Move between lines, not during them. When the actor walks, reposition in the pause | Distance stays between forty and sixty centimeters. |
 | 3 | Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise | On a turn, the boom head stays out of frame. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 30, 6, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

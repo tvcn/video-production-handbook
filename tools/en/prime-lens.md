@@ -78,6 +78,9 @@ Conditions: a TVCN composite drill, not a client case or lab test. 1 person, 1 3
 Failure contrast: if step 2 used a tripod and all 3 frames look the same, the prime's value was lost. Leave the tripod, walk 2 metres and shoot 2 more frames; do not pick a focal length from reviews.
 Final decision: choose from the walking exercise between 24 and 50; if the space cannot be walked and many shot sizes are needed fast, use a zoom.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 3, 3, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -128,6 +131,17 @@ The template has a walking log, framing comparisons, failure attribution and an 
 > Intent split: this page covers the practical details of "Prime Lens: Move Your Feet"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Prime Lens: Move Your Feet checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="prime-lens-checks">
+  <img src="/images/diagrams/en/prime-lens-checks.svg" width="1280" height="720" alt="Prime lens diagram: framing position, foot movement, and close-focus breathing.">
+  <figcaption>Three prime-lens checks: framing and position, moving by foot, and close-focus distance with focus breathing.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.

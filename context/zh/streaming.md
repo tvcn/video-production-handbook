@@ -92,6 +92,9 @@ source_kind: sourced
 | 2 | 数片头 30 秒给了什么 | [ ] 片头 30 秒有明确钩子，不是演职员表 |
 | 3 | 看列表推荐如何改变第一集的开头 | [ ] 能指出列表推荐对开头结构的一个具体影响 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、30、30、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -127,6 +130,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [MV 拉片：歌的结构怎么变成画面](https://formats.tvcn.org/article/music-video-breakdown/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
+
+- [ ] 能用「流媒体：观看从频道变成列表」的判断处理一个新案例，并写下依据。
+- [ ] 在「流媒体：观看从频道变成列表」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

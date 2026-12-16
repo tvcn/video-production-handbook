@@ -116,6 +116,12 @@ Recompute: a 60-second wedding film opens with 1 action in the first 10 seconds,
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Wedding Template: Opening, Ceremony, Blessing checked the conclusion and limits sections, 0 boundary bullets, 15 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [Wedding Case: Vows Cannot Be Reshot](https://tvcn.org/en/article/case-wedding/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) sideways.
 

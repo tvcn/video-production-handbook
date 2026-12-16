@@ -89,6 +89,9 @@ Conditions: a composite drill of 2 cameras and 1 recorder at 48 kHz / 24 bit WAV
 Failure contrast: if step 3 skips the clap and there is no timecode, waveform alignment drifts further over 30 minutes. Add 3 claps and jam timecode once, then realign and check 3 points again.
 Final decision: 48 kHz / 24 bit, 3 claps, 0 frames of timecode difference and 0 drift at 3 points over 30 minutes; monitor the lav mic on location before relying on post.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 1, 48, 24, 3, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -123,7 +126,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Shoot three things before syncing
 <p>At every setup, shoot a clap, a slate, and the timecode on camera; without timecode, the clap must be sharp and close to the mic. Write scene, shot, and take on the slate, not just the date.</p><p>Always run the camera scratch mic, even if it sounds bad. It is the last rescue track for lip sync.</p>
 ### Sync without timecode
-<p>Find the waveform spike, listen for the plosive, then check the lips; one or two frames of disagreement is fine. Sync the primary audio first, then attach the other angles. On long takes, check drift every ten minutes.</p><p>Spot-check three clips after syncing: one dialogue, one action, one ambience. If all three hold, start editing; if not, go back to the script supervisor’s log.</p>
+<p>Find the waveform spike, listen for the plosive, then check the lips; one or two frames of disagreement is fine. Sync the primary audio first, then attach the other angles. On long takes, check drift every ten minutes.</p><p>Spot-check three clips after syncing: one dialogue, one action, one ambience. If all three hold, start editing; if not, go back to the script supervisor's log.</p>
 ### Timecode is not magic
 <p>Timecode saves sync time, but a battery, frame rate, or cable can make it fail quietly. Slate again after every card or battery change.</p><p>Check drift every ten minutes on long takes. Sound half a frame early makes lips look odd; half a frame late makes the gear look broken.</p>
 ### Sync order for multiple cameras

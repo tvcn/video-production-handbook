@@ -19,7 +19,6 @@ format: short-film
 tools: [edit]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/transitions.webp
 diagram: /images/diagrams/zh/transitions.svg
 diagram_alt: "转场决策树：先测试硬切，再判断时间、地点或人物关系是否清楚；不清楚时按任务选择叠化、声音桥、淡入淡出或回修画面。"
 diagram_caption: "先看硬切能否交代时间、地点和人物；能就保留硬切，只有时间需要拉长时试叠化，空间需要声音连接时试声音桥，段落边界才用淡入淡出。图中为 TVCN 原创决策图，不是效果预设。"
@@ -134,6 +133,12 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 > 意图分工：本页负责切换点、转场任务与声音桥；同集群先读 [细剪：把粗剪的毛边修掉](https://post.tvcn.org/article/fine-cut/) 建立镜头内部与镜头之间的节奏判断，再回到本页。
 
 <!-- INTENT_SCOPE -->
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《转场：不是遮住时间，是交代时间》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 34 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [图形转场：形状接形状](https://animation.tvcn.org/article/mg-transition/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
 

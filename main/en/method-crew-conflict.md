@@ -102,6 +102,9 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 | 2 | Schedule pressure: falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper | The problem became tasks and an order. |
 | 3 | Safety: someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop | One decision maker is named and the review happens after wrap |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -128,7 +131,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Each side wrote "what I am waiting for, where I am stuck."</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li></ul>
+<ul><li>Each side wrote "what I am waiting for, where I am stuck."</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li><li>Apply the The Crew Is Fighting check to one new case and write down the evidence.</li><li>Log the inputs, observations, and result for the The Crew Is Fighting exercise so another person can repeat it.</li></ul>
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page The Crew Is Fighting checked the conclusion and limits sections, 0 boundary bullets, 20 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) sideways.

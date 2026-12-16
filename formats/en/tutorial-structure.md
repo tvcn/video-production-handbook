@@ -110,6 +110,42 @@ Reproduce the recorded case: a tutorial of 5 minutes with 1 clip, cut from 8 min
 
 <p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The whole piece teaches one action named in the title"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The finished result appears before steps"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul>
 
+## Field note
+
+A five-minute software tutorial for one recorded screen and one narrator; the edit keeps one shortcut per step and an on-screen check after each step so the viewer knows it worked.
+
+## Three checks
+
+- One action only, named in the title.
+- The finished result appears in the first 10 seconds.
+- Every step ends with something the viewer can see as passed.
+
+## Field diagnosis
+
+If viewers pause at two minutes and cannot say what they are making, the opening showed menu items instead of the finished file. Replace the tour with the result, then walk back through three steps.
+
+## Fix
+
+Cut the introduction to ten seconds showing the exported file, reduce the menu walk-through to three steps with one shortcut each, and move side notes to a 30-second ending block.
+
+## Boundary
+
+Every step needs a pass signal the viewer can observe. Without it people guess; keep the error demo close to the step it belongs to and label the software version.
+
+## Alternative
+
+When the task cannot be shown in one pass, split it into separate tutorials, each with one checkable result, and link them instead of stacking chapters in one video.
+
+## 60-second self-test
+
+Say the one action out loud, show the final file in ten seconds, then name the pass signal for each of the three steps; if any step lacks a signal, fix it before recording.
+
+- Apply the Tutorial Structure: One Problem, One Skill check to one new case and write down the evidence.
+- Log the inputs, observations, and result for the Tutorial Structure: One Problem, One Skill exercise so another person can repeat it.
+- State one case where Tutorial Structure: One Problem, One Skill does not apply and name the method to use instead.
+- Hand the Tutorial Structure: One Problem, One Skill steps to another person and get the same result.
+- Record version, date, and source, and recheck after the review date.
+
 ## Check
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The whole piece teaches one action named in the title.</li><li><strong>2.</strong> The finished result appears before steps.</li><li><strong>3.</strong> No second topic such as grading or subtitles interrupts.</li></ul>

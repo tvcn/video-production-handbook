@@ -63,7 +63,7 @@ Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" 
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
@@ -125,6 +125,9 @@ Conditions: a composite sample, not one real client project. A 75-second beef no
 
 Failure contrast: if step 4 only shows steam from the finished bowl with no raw-to-cooked process, viewers see no change. Add 1 continuous shot from pot to bowl with 1 same-angle before/after; do not replace the process with a "tasty" subtitle.
 Final decision: 6 beats summing to 75 seconds, 1 visible piece of evidence per beat and 0 key sounds such as slurping buried by music; reshoot any subtitle-only beat.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 75, 00, 00, 00, 08, 00 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

@@ -29,7 +29,6 @@ source_kind: experience
 test_context: "文案与公式复算：未对存储卡、相机、读卡器或备份系统做写入实测；128GB、200Mbps、10% 预留及三份拷贝均为教学假设，不是市场数据或设备性能报告。"
 known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文件系统、额外音频、封装、可变码率、分段写入、卡速与过热；把 GiB 当 GB 再输入会重复扣容量，预留比例也不等于实测可用空间。"
 ---
-
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -148,6 +147,12 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 > 意图分工：本页负责「存储时长计算器：先分清 GB，再排卡」的单位换算、代入与现场核对；owner 为 `tools.guide.buy-storage`。先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立项目存储总判断，再回到本页计算单卡窗口；本页不替代存储采购决策。
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《存储时长计算器：先分清 GB，再排卡》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 37 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)，横向读 [码率体积计算器：先定平均码率，再排容量](https://tools.tvcn.org/article/bitrate-calculator/)。

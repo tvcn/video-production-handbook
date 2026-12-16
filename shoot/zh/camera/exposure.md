@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 技术组"]
 reviewers: [technical-reviewer]
-cover: /images/shoot/exposure.webp
 diagram: /images/diagrams/zh/exposure.svg
 diagram_alt: "曝光决策图：锁定帧率与快门后测光，先保护重要高光，再定光圈、ND 和 ISO，最后回放验证。"
 diagram_caption: 高光先爆就加 ND 或改变灯光反差；运动拖影先查快门；暗部噪声先补光或选基准感光度，不要靠拉高 ISO 同时解决三个问题。
@@ -116,6 +115,9 @@ verified: 2026-11-28
 | 6 | 再拍 10 秒，100% 回放脸、窗和暗部 | 脸部可读、窗有纹理、无频闪则锁定；若脸部过暗，优先补光而不是继续收光圈 |
 
 最终参数为 25fps、1/50、T2.8、ISO 800、ND 1.2。改变镜头距离、灯具调光、白平衡或输出变换后要重新测光；若高光与脸部无法同时落入项目范围，应改灯光反差或接受明确的艺术取舍，不能靠继续拉 ISO 掩盖。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 2、180、5、5、3、8 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

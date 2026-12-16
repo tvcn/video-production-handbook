@@ -91,6 +91,9 @@ Conditions: a composite drill of 20 minutes of blocking, 3 tape marks, 2 passes 
 Failure contrast: if step 4 leaves sound out of the walk, the mic gets blocked on the real take. Walk camera and sound together once and remark the 3 positions before rolling.
 Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 joint department walk and 0 rehearsal takes used; otherwise the rehearsal is not done.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 3, 2, 1, 3, 0 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -129,7 +132,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Shoot a rehearsal wide
 <p>Shoot one wide and play it back to check blocking, exits, and repeated paths. The wide is not for the film; it is a checking tool.</p><p>Run the last pass from the final camera position without rolling. Let the actor see where the camera is, instead of discovering it on set.</p>
 ### Rehearsal is not a performance for the director
-<p>Talk less in rehearsal. Let the actor walk it twice, then give one verb on the third pass. A body memory the actor finds is more reliable than a director’s instruction.</p><p>Put the phone away and do not record every pass; too much filming makes the actor play for the lens.</p><p>Run the last pass from the final camera position without makeup or rolling. Let the actor see where the camera is so they do not hide on the take. End with three notes: who is blocked, who exits frame, which action still feels unsafe.</p><p>If the actor asks what emotion to play, give an action, not an adjective.</p>
+<p>Talk less in rehearsal. Let the actor walk it twice, then give one verb on the third pass. A body memory the actor finds is more reliable than a director's instruction.</p><p>Put the phone away and do not record every pass; too much filming makes the actor play for the lens.</p><p>Run the last pass from the final camera position without makeup or rolling. Let the actor see where the camera is so they do not hide on the take. End with three notes: who is blocked, who exits frame, which action still feels unsafe.</p><p>If the actor asks what emotion to play, give an action, not an adjective.</p>
 ### The last action of rehearsal
 <p>Ask the actor to repeat the opening action without lines, body only. Then ask where the hands want to be. Their answer is usually more accurate than your diagram.</p><p>Write it on the blocking sheet; do not keep it in your head. On a new location the next day, half the body memory is gone.</p>
 ### Ten checks after rehearsal

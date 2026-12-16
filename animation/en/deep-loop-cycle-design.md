@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. First and las
 
 Failure contrast: if 1 of 10 loops jumps at the seam in step 4, return to the first/last overlay and redraw the 1 differing frame before playing 10 loops again. Do not treat a sliding foot as an arm problem; extra in-betweens cannot fix a contact foot that was never locked.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 8, 12, 2, 10, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

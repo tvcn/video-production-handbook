@@ -75,6 +75,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | One function | At least one primary shot per beat. |
 | 4 | One detail | Result has before/after or third party. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 13, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 90 second listing film with 7 rooms gives 12.8 seconds per room; hold 3 seconds on the floor plan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -85,7 +90,11 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Wide drone shot first</strong>: the viewer sees a building, not a resident. Replace beat one with a life problem at the door. <strong>2. Voiceover quotes floor area</strong>: circulation has no evidence and the number cannot be checked. Shoot one continuous walk through the space. <strong>3. Detail is just styling</strong>: the functional detail has nothing to do with living there. Film a place actually used, such as the key drop by the entry.</p>
+<ul>
+<li><strong>1. Wide drone shot first</strong>: the viewer sees a building, not a resident. Replace beat one with a life problem at the door.</li>
+<li><strong>2. Voiceover quotes floor area</strong>: circulation has no evidence and the number cannot be checked. Shoot one continuous walk through the space.</li>
+<li><strong>3. Detail is just styling</strong>: the functional detail has nothing to do with living there. Film a place actually used, such as the key drop by the entry.</li>
+</ul>
 
 ## Reusable output
 

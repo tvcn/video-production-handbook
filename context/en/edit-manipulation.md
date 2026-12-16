@@ -89,6 +89,9 @@ Conditions: Editing manipulation often removes one sentence;
 | 2 | Mark the removed premise, the opposing view, and the time gap | [ ] The removed premise, opposing view, and time gap are marked |
 | 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | [ ] You can say whether the conclusion changes without that line |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -124,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) downstream and [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) sideways.
+
+- Apply the Edit Manipulation: Which Sentence Was Cut? check to one new case and write down the evidence.
 
 ## References and further reading
 

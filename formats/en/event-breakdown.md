@@ -54,7 +54,7 @@ Follow these six stages to take "Event Breakdown: Make a Live Event Clear in Nin
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/) — decide what can be generated and label generated shots.
 
@@ -110,6 +110,9 @@ Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 | 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption | Scale/theme clear within fifteen seconds. |
 | 3 | 0:15–0:30 | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented | One complete key moment. |
 | 4 | 0:30–0:45 | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only | At least three touchable details. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 05, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

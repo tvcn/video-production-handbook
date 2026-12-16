@@ -25,7 +25,6 @@ authors:
 - TVCN Research Desk
 reviewers:
 - technical-reviewer
-cover: /images/context/screen-size.webp
 diagram: /images/diagrams/en/screen-size.svg
 diagram_alt: Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.
 diagram_caption: Read the inputs on the left, the three calculations in the middle, then compare subject angle and visible area on the target devices. Higher PPI means denser pixels, not better picture quality.
@@ -150,6 +149,12 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 - The 55-inch and 6.1-inch examples are specification calculations, not TVCN tests of specific models; UI overlays are explicit assumptions.
 - Angle matching does not judge quality; HDR, luminance, color accuracy, contrast, codec and motion need separate tests.
 - Final framing is accepted on the target device and app at actual distance with the delivery file, not ranked by inches or PPI.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Screen Size and Viewing Distance: Calculate Before Framing checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) sideways.

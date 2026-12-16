@@ -84,7 +84,9 @@ Every camera has one role, and at least one holds the wide
 
 ## Worked example
 
-Reproduce once with this page's object: Every camera has one role, and at least one holds the wide
+Case: a 2-hour industry forum with 3 cameras and 1 switcher. Before rolling, lock all 3 cameras to one timecode generator and record ISO on every camera; feed the switcher from 1 separate audio recorder. Rehearse Tally and return feeds once, then confirm all 3 pictures are in sync on the return monitor using the same count. If one camera's audio drifts 12 seconds, relink the edit to the independent recorder track.
+
+Recheck: 2 hours, 3 cameras, 1 timecode source, 1 independent recorder. Check the recorded files against these four conditions; any camera without locked timecode or ISO is not a multicam deliverable.
 
 ## Decision table
 | Situation | Preferred action | Alternative | Verification |

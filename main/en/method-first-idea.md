@@ -1,5 +1,4 @@
 ---
-
 id: "main.method.method-first-idea.en"
 site: "main"
 type: "template"
@@ -41,9 +40,9 @@ known_failures: "A goal sentence and three-shot test establish that a basic caus
 
 ## Start with the answer
 
-A vague notion does not need to become an outline first. Write one sentence answering "who must make which visible change to what object, by when?" Then add one obstacle that actually stops that outcome and the character’s first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
+A vague notion does not need to become an outline first. Write one sentence answering "who must make which visible change to what object, by when?" Then add one obstacle that actually stops that outcome and the character's first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
 
-The example turns "she wants to hold on to summer" into "Before the rains, Xu Tang must dry Grandmother’s blue cloth; low rain clouds block the drying, so she moves the cloth table to the window." Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.
+The example turns "she wants to hold on to summer" into "Before the rains, Xu Tang must dry Grandmother's blue cloth; low rain clouds block the drying, so she moves the cloth table to the window." Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.
 
 ## When to use it
 
@@ -79,14 +78,17 @@ This is a **fictional worked example, not a completed real short**. Xu Tang is a
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1. Keep the raw notion | "She wants to hold on to summer." | A person is implied, but "feeling" is not filmable |
-| 2. Replace the object | Substitute Grandmother’s blue cloth and name the person Xu Tang | The cloth becomes the shared object |
+| 2. Replace the object | Substitute Grandmother's blue cloth and name the person Xu Tang | The cloth becomes the shared object |
 | 3. Add goal and moment | "Xu Tang must dry the blue cloth before the rains." | Goal: wet to dry; deadline: before rain |
 | 4. Add a real obstacle | Rain clouds lower outside; with no indoor airflow, cloth dripped on a chair | The obstacle prevents drying rather than decorating the mood |
 | 5. Add the bypass action | She wipes the sill, pushes the cloth table to the window and opens a narrow gap | Action changes airflow and drying position |
 | 6. Shoot three shots | Establish wet cloth and Xu Tang; show chair dripping and nearby rain; show cloth by the window no longer dripping | Three comparable states of one object |
-| 7. Reduce to one sentence | "Before the rains, Xu Tang must dry Grandmother’s blue cloth; low clouds block the drying, so she pushes the table to the window." | One goal, one obstacle and one action are filmable |
+| 7. Reduce to one sentence | "Before the rains, Xu Tang must dry Grandmother's blue cloth; low clouds block the drying, so she pushes the table to the window." | One goal, one obstacle and one action are filmable |
 
 "No longer dripping" proves a state change, not dryness, and it does not prove the audience will be moved. If the window cannot open safely, change the obstacle to still indoor air and the action to fanning the cloth away from the chair. If the shots need explanation, keep deleting words instead of adding voice-over.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4, 5, 6 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 
@@ -96,7 +98,7 @@ This is a **fictional worked example, not a completed real short**. Xu Tang is a
 | The person wants two opposite outcomes | Keep the most filmable current goal | Move the second to a later scene | One active verb and one object remain |
 | The obstacle does not affect the goal | Replace it with a person, space or prop condition | Shrink the goal so the obstacle matters | Failure to act makes the goal unreachable |
 | The action is abstract | Write verb + object + path | Reduce it to one reach, push, opening or cover | A performer can execute it and leave evidence |
-| Three shots resemble a lighting demo | Return to one object’s state comparison | Connect them with one continuous sound | Side-by-side states show a difference |
+| Three shots resemble a lighting demo | Return to one object's state comparison | Connect them with one continuous sound | Side-by-side states show a difference |
 | Explanation is needed to understand it | Delete the earliest background material | Film the action rather than adding narration | An uninvolved viewer can retell the goal |
 
 ## Failures and fixes
@@ -131,6 +133,12 @@ Download the [one-goal three-shot record (Markdown)](../../../assets/templates/m
 - Passing the test establishes minimal filmable cause, not narrative completeness, natural performance or audience appeal.
 - The character, cloth, clouds and drip states are fictional teaching assumptions, with no weather, drying-speed or audience-effect measurement.
 - Final acceptance uses target-device playback and project intent. Professional performance, complex effects or permissions require their own production processes.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page You Only Have a Vague Idea checked the conclusion and limits sections, 0 boundary bullets, 34 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [You Only Have One Room](https://tvcn.org/en/article/method-one-location/) sideways.

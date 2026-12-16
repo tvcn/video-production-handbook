@@ -46,7 +46,7 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying a Cinema Camera: "Can Shoot" Is Not "Can Deliver" from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: A cinema camera’s price is not the body: cards, batteries, monitoring, rig, handles, cables, grading, and learning all count. Confirm the project needs RAW, timecode, SDI, and dual card, or a high-end video body is better value. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: A cinema camera's price is not the body: cards, batteries, monitoring, rig, handles, cables, grading, and learning all count. Confirm the project needs RAW, timecode, SDI, and dual card, or a high-end video body is better value. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 

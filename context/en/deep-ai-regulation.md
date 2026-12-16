@@ -88,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Sample 3 gene
 
 Failure contrast: if 1 implicit label field disappears after export in step 2, return to "implicit labels and metadata are retained" and re-export with the tags written back, keeping 2 screenshots to compare. Do not replace per-shot labels with one general disclaimer; sampling 3 shots would then find no matching record.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 4, 1, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -93,6 +93,9 @@ Conditions: Smartphone video made the camera wearable;
 | 2 | Watch HDR, stabilization, and night-mode algorithm traces | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
 | 3 | Do not copy large-format lighting; phones cannot hold that contrast | [ ] Phone lighting stays within its contrast range instead of copying cinema |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -128,6 +131,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [AI Video Prehistory: From Automatic Processing to Traceable Generation](https://context.tvcn.org/en/article/ai-video-history/) sideways.
+
+- Apply the Smartphone Video: Everyone Has a Camera check to one new case and write down the evidence.
 
 ## References and further reading
 

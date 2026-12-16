@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
-cover: /images/tools/audio-position.webp
 diagram: /images/diagrams/en/audio-position.svg
 diagram_alt: "Lavalier, boom and camera-top microphones sit at different distances from the mouth; choose around movement, test motion, record room tone and keep a second recording."
 diagram_caption: "Read the three positions on the left, then follow motion testing, room tone and a second recording on the right; favour a close, friction-free position for dialogue and use the camera-top mic only as reference. Original TVCN explanatory diagram, not a location photograph."
@@ -104,6 +103,9 @@ Conditions: this teaching setup is a two-person indoor interview. A stays mostly
 | 6 | Record 30 seconds of room tone and play back the camera reference and second recorder | All three paths have files for timing and content cross-checks |
 
 The final choice is B's chest-centre lavalier as primary, the boom for movement and backup, and camera sound only for sync reference. If B must walk and the costume cannot hide a lavalier, make the boom primary. If wind persists, change shelter and wind protection rather than moving closer again. If the primary suffers unrecoverable overload, use the independent backup and repeat the critical line.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 48, 24, 30, 3, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

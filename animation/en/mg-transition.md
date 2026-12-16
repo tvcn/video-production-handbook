@@ -78,6 +78,11 @@ Conditions: A graphic transition morphs one shape into another
 | 2 | Complete the morph in eight to twelve frames | The morph completes in eight to twelve frames at a readable speed |
 | 3 | Do not use a white flash; the information on both sides must connect | Without a white flash, information still connects and the audience knows where they are |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 1 second transition at 25 fps uses 25 frames; hold 5 frames in the middle and ease in 10 frames.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

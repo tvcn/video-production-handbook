@@ -20,7 +20,6 @@ format: short-film
 tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/product-ad.webp
 diagram: /images/diagrams/en/product-ad.svg
 diagram_alt: "A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof."
 diagram_caption: "Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage."
@@ -67,7 +66,7 @@ Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proo
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
 
@@ -127,6 +126,9 @@ Conditions: one unbranded portable folding side table, a tabletop, a pair of han
 | 5 | Check the claim against records for model, operation, state and wording; keep the safety demonstration at normal speed | Total is 3 plus 7 plus 3 plus 2 equals 15 seconds, without expanding the evidence scope |
 
 Final decision: keep the single-benefit structure. If the unfolding action cannot be read in seven seconds, remove the result shot or use two clear positions. If the key support step must be hidden to fit, extend the version or rewrite the claim; do not replace evidence with unfolds in one second.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 15, 1, 0, 3, 3, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

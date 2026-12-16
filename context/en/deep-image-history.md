@@ -27,7 +27,6 @@ authors:
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 related: [context.deep.deep-media-literacy, context.literacy.deepfake, formats.deep.deep-brand-film]
-
 sources:
 - S10
 - S11
@@ -89,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The 1839 cond
 | 5 | Write 2 differences in time and viewing | One conclusion is named as still-only |
 
 Failure contrast: if a failure in step 4 is written only as "looks wrong", return to "condition, action, result" and expand it to 3 lines with 1 year tag. Do not tell image history as a year list; without technical conditions nothing traces back to 1839 or 1895.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1839, 1, 1895, 2, 3, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

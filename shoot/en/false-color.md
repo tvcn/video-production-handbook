@@ -56,10 +56,10 @@ Conclusion:False color turns brightness into bands, so clipped skin or a dead sk
 <ol><li>Set the key light first and put the face in the skin-tone band. Do not raise ISO to brighten the background.</li><li>Then treat windows and practicals: add ND, change bulbs or draw curtains so highlights leave the red.</li><li>Check the shadows last: keep some texture in black clothing; do not crush the dark side to save the highlight.</li></ol><p>Without ND, change the light position or camera angle first. ISO is for the last third of a stop, not for rescuing three stops of overexposure.</p>
 
 <p><strong>False-colour misreads</strong></p>
-<ol><li>Treating red as a look: red is a warning, not a LUT. Lower the highlight first, then talk about tone.</li><li>Checking the face but not the window: the face is fine, the window is pure white and cannot be recovered.</li><li>Judging on the camera LCD: its brightness changes with the room. Use an external monitor or the waveform.</li><li>Assuming every camera maps colour the same: confirm each body’s false-colour scale.</li></ol>
+<ol><li>Treating red as a look: red is a warning, not a LUT. Lower the highlight first, then talk about tone.</li><li>Checking the face but not the window: the face is fine, the window is pure white and cannot be recovered.</li><li>Judging on the camera LCD: its brightness changes with the room. Use an external monitor or the waveform.</li><li>Assuming every camera maps colour the same: confirm each body's false-colour scale.</li></ol>
 
 <p><strong>Exposure log</strong></p>
-<p>One line per setup: body, EI, ND, key position, monitor model, brightest window reading and the face’s false-colour band. Recheck after a lens or window change; do not reuse the previous setup’s exposure.</p>
+<p>One line per setup: body, EI, ND, key position, monitor model, brightest window reading and the face's false-colour band. Recheck after a lens or window change; do not reuse the previous setup's exposure.</p>
 
 ## Conditions
 

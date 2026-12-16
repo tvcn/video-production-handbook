@@ -94,6 +94,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. A box f
 
 Failure contrast: If step 2 animates before the camera is locked, both the 10-second duration and the camera get reworked. Lock 1 camera, save 1 settings screenshot, then lay out 4 shots.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 10, 4, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

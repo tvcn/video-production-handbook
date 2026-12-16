@@ -87,6 +87,9 @@ Conditions: Most gear failures are not sudden.
 | 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded. |
 | 4 | Firmware and storage: firmware version, card health and dropped frames; do not discover a card error on set | Body, lens and cards have unique IDs that match the maintenance log |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 16, 3, 20, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -107,7 +110,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>The ten pre-call checks fit on one sheet and take under five minutes.</li><li>The sensor dust test is logged, with the last cleaning date.</li><li>Batteries are stored at 40–60%, with health recorded.</li><li>Body, lens and cards have unique IDs that match the maintenance log.</li></ul>
+<ul><li>The ten pre-call checks fit on one sheet and take under five minutes.</li><li>The sensor dust test is logged, with the last cleaning date.</li><li>Batteries are stored at 40–60%, with health recorded.</li><li>Body, lens and cards have unique IDs that match the maintenance log.</li><li>Apply the Gear Maintenance: Before Call, After Wrap, In Storage check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

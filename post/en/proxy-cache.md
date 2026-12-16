@@ -78,6 +78,11 @@ Conditions: Keep proxies and cache on a separate drive;
 | 2 | Keep twenty percent free on the system drive and never let the edit drive go red | The system drive keeps at least twenty percent free with no red warning |
 | 3 | When space runs out, clear cache first; never delete originals | After clearing cache, the project rebuilds and every original remains. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 4K footage at 400 Mbps transcoded to 40 Mbps proxies is 10% of the bitrate; a 2 hour shoot drops from 360 GB to 36 GB.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

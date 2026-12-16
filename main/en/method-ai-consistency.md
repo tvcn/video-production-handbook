@@ -88,6 +88,9 @@ Conditions: original fictional character "Alan" wears a dark blue coat, has a sm
 
 Use S01, S02, S04 and S06; shorten S03 and the path in S05. If the lens must change from 50mm to 35mm equivalent, establish new face-shape and space baselines instead of carrying over the close-up conclusion.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 24, 1, 5, 1, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

@@ -89,6 +89,9 @@ A workable shot plan is S1: the commuter enters with cold coffee, 4 seconds; S2:
 
 The original composite delivery record describes a 30-second, six-shot film in which the client changed one end-card line. That is not a conversion or temperature test. If the client insists on 92°C, the decision changes: obtain measurement records that meet their compliance requirements and put the test conditions through copy approval, or do not film the numeric claim.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 30, 92, 90, 92, 90, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

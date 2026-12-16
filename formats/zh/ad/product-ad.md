@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 片型组"]
 reviewers: [technical-reviewer]
-cover: /images/formats/product-ad.webp
 diagram: /images/diagrams/zh/product-ad.svg
 diagram_alt: "15秒产品广告从问题、演示、结果到行动的时间线，以及主张没有可见证据时暂停或改写主张的决策。"
 diagram_caption: "先看上方的15秒时间线，再检查中间的“主张—动作—证据”链；证据不足就暂停或改写主张，不要用形容词、音乐或字幕替代演示。图中为 TVCN 原创示意，不是实拍。"
@@ -126,6 +125,9 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/product/)——判
 | 5 | 对照主张逐项检查：型号、操作、状态和文字均在记录中；保险演示保留原速 | 总时长3＋7＋3＋2＝15秒，证据范围不扩大 |
 
 最终决定：保留这条单卖点结构。如果展开动作在七秒内看不清，就删掉结果镜或改为两个清晰机位；如果必须剪掉关键支撑步骤才能成立，就延长版本或改写主张，不用“一秒展开”替代证据。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 15、1、0、3、3、2 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

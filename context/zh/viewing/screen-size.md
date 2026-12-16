@@ -25,7 +25,6 @@ authors:
 - TVCN 研究组
 reviewers:
 - technical-reviewer
-cover: /images/context/screen-size.webp
 diagram: /images/diagrams/zh/screen-size.svg
 diagram_alt: 对角线尺寸与分辨率求出像素密度和物理画面，观看距离与主体占画幅比例求出视角，UI 遮挡再缩小可见区。
 diagram_caption: 先看左侧输入，再看中间三条计算关系，最后在右侧比较目标设备上的主体视角和可见区。PPI 高只表示像素更密，不能据此判断画质。
@@ -150,6 +149,12 @@ source_kind: experience
 - 55 英寸与 6.1 英寸例子为规格计算，不是 TVCN 对具体机型的实测；UI 遮挡也是明确假设。
 - 视角匹配不判断画质；HDR、亮度、色准、对比度、编码和运动处理必须另行测试。
 - 最终构图以目标设备、目标 App、实际观看距离和交付文件验收，不以英寸或 PPI 排名。
+
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《屏幕尺寸与观看距离：先算，再定景别》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
 
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)。

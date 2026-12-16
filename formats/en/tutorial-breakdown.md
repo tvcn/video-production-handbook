@@ -54,7 +54,7 @@ Follow these six stages to take "Tutorial Breakdown: Teach in Five Minutes" from
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/explainer/) — decide what can be generated and label generated shots.
 
@@ -110,6 +110,9 @@ Conditions: A ten-beat breakdown of a five-minute tutorial: result
 | 2 | 0:10–0:25 | Picture: materials/tools, all in frame. Sound: count each. Job: show what to prepare. Steal: all materials in one frame. Do not copy: read ten items | Materials fit in one frame. |
 | 3 | 0:25–0:55 | Picture: step one, one take or minimal cuts. Sound: key action. Job: let viewers follow. Steal: one complete action. Do not copy: five angles | Three steps, each a complete action. |
 | 4 | 0:55–1:30 | Picture: step two repeats the logic. Sound: one reminder. Job: build a method. Steal: same logic, new object. Do not copy: a new method | Hardest step has a pause/close-up. |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 10, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

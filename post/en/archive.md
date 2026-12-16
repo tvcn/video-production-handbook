@@ -79,6 +79,11 @@ Conditions: Archiving is not dragging files to a drive;
 | 2 | Document software versions, plugins, LUTs, and recovery steps | The notes list software, plugins, LUTs, and recovery steps. |
 | 3 | Restore one random file to another machine and open it | A random file restores on another machine and opens successfully. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 2 TB of footage mirrored on 2 drives uses 4 TB total; verify 1 file checksum per 100 GB, about 20 files.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -144,6 +144,12 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 - Equal angle does not mean equal perspective; camera position, subject distance and background distance all matter.
 - Final acceptance uses the target device, delivery frame and actual output. A calculator does not replace a test take.
 
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle checked the conclusion and limits sections, 0 boundary bullets, 33 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Focal Length: Decide How Close the Audience Stands](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Speed Booster: Wider Angle, Faster Aperture](https://tools.tvcn.org/en/article/speedbooster/) sideways.
 

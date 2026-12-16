@@ -79,6 +79,11 @@ Conditions: Log is not 'flat looks pro';
 | 2 | Keep highlights below the ceiling; do not blow the sky for a brighter face | A color chart was shot for every setup and post can apply one transform |
 | 3 | Shoot a color chart before rolling to give post a transform reference | You can state the exposure intent of the Log take instead of "we'll fix it later |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: 10 bit S-Log exposed at 2 stops keeps 2 additional stops of highlight detail; a 14 stops scene fits with 4 stops of latitude left.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

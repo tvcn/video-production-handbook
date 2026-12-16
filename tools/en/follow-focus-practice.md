@@ -81,6 +81,9 @@ Conditions: Three steps: mark the barrel
 | 2 | Rehearse by hand, watching the image, not the scale. On the take, trim by the marks | At least eight of ten reps stay within five centimeters. |
 | 3 | Watch edges: eyes and hairline tell the truth. The center can look sharp while the edge is soft | Focus follows the chest, not the mouth. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 3, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

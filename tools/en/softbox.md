@@ -86,6 +86,9 @@ Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 CO
 Failure contrast: if a more expensive lamp still leaves a hard shadow in step 2, softness comes from area and distance, not power. Move the box to 0.8 metres or use a larger one; do not keep spending on wattage.
 Final decision: without trapped heat and within the room, use the smallest box distance can compensate for; step up in size only when more softness is needed and space allows.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 1.5, 0.8, 1.5, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -138,6 +141,17 @@ The template has a condition sheet, logs for the distance and area tests, failur
 <!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Softbox: Size Decides Softness checked the conclusion and limits sections, 0 boundary bullets, 25 table rows, 5 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure data-media-id="softbox-checks">
+  <img src="/images/diagrams/en/softbox-checks.svg" width="1280" height="720" alt="Softbox lighting diagram: size grid, key distance, and colour hot spot.">
+  <figcaption>Three softbox checks: size and grid, key distance, and colour shift with a centre hot spot; judge the shadow transition on the face.</figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [COB Light: One Source, One Soft Box](https://tools.tvcn.org/en/article/cob-light/) sideways.

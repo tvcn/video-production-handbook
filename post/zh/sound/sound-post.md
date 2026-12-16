@@ -19,7 +19,6 @@ format: workflow
 tools: [audio, edit]
 authors: ["TVCN 后期组"]
 reviewers: [technical-reviewer]
-cover: /images/post/sound-post.webp
 diagram: /images/diagrams/zh/sound-post.svg
 diagram_alt: "终混交付链路：锁定预混，核对路由和声道，制作母版，测量响度与真峰值，派生编码文件，再检查接收端解码播放。"
 diagram_caption: "先看预混是否锁定、路由与声道是否符合 brief，再看母版测量和编码文件；接收端无声或失真时沿文件、解码、设备和播放路径逐段排查。"
@@ -88,6 +87,9 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
 | 8 | 若 brief 同时规定编码文件不超过 −2 dBTP，则从母版降低 0.3 dB 后重新编码并复测 | 得到 −18.4 LUFS、预测 −2.0 dBTP 的候选，必须实际复测后验收 |
 
 本例最终保留无损母版 V03，分发文件另行调整并实测，不用母版读数代替编码结果。若接收方把目标改为广播规范、5.1 布局或更严峰值，就必须改交付卡、路由与测量流程，不能沿用 −18 LUFS 和立体声假设。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 90、90、24、48、48、24 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

@@ -88,6 +88,9 @@ Conditions: TVCN-written drill, not a client case or a measurement. Open with an
 
 Failure contrast: if the ending relies on a slogan in step 4, return to "the ending lands on an action" and reshoot with 1 visible action such as pressing or handing over. Do not open on a logo or drone shot; the first 5 seconds would leave the viewer not knowing who is in the film and the 90-second world would never form.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 5, 90, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

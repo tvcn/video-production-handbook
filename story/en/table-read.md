@@ -91,6 +91,9 @@ Conditions: a composite drill of 3-colour notes, 3 acts with at most 3 notes eac
 Failure contrast: if step 3 rewrites 10 pages line by line in one night, everything is thrown out the next day. Return to 3 notes per act, fix 1 repeated issue and log the other 8.
 Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 repeat problems in a fresh read; a flat reading is not automatically a line problem.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 3, 3, 6, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

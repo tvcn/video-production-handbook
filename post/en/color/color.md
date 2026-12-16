@@ -20,7 +20,6 @@ format: short-film
 tools: [color, edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/color.webp
 diagram: /images/diagrams/en/color.svg
 diagram_alt: "Color decision diagram: verify input, display and delivery spaces, diagnose cast and luminance with a gray-card region, match shots, share one look node, then verify against targets."
 diagram_caption: "Inspect the pipeline first, then the gray card and scopes; return cast to white balance and luminance to exposure, and open the shared look only after matching. Original TVCN process diagram, not a measured image."
@@ -87,6 +86,9 @@ Conditions: a fictional rainy-night interior scene with four shots compared in o
 Calculation: B's channel range is 0.49−0.43=0.06, so it is not merely dark; its mean of 0.457 is 0.043 below A, so luminance still needs attention after balance. D's mean is only 0.003 below A but its channel range is 0.04, so simply brightening it cannot work. The +0.3, +0.2 and −0.1 stop values are starting control positions. Verification targets decide the result; control values are not measurement conclusions.
 
 After all four shots pass neutral, luminance and contrast matching, share one teaching look node: saturation 0.90 and contrast 1.05. Recheck skin, brand color, highlights and shadows across A–D. If one shot drifts because of source differences, return to its primary correction rather than applying another unique LUT.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 709, 0.02, 2, 0.50, 0.50, 0.50 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 
@@ -155,6 +157,12 @@ A shared LUT or look improves consistency but cannot repair a wrong input transf
 ### Hand off judgement, not only a preset
 
 Keep reference stills, node order, display notes and reasons for exception shots. Without them, the next colorist sees a result but cannot tell which differences are narrative choices and which remain unresolved.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Color: Match First, Style Second checked the conclusion and limits sections, 0 boundary bullets, 32 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) sideways.

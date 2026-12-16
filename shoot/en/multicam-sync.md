@@ -80,6 +80,8 @@ Conditions: Draw the camera map
 
 Recompute: give cameras A, B and C 3 distinct shot sizes, use 1 clap to align 3 feeds at 0-frame offset, and pass only when each feed adds different information.
 
+Worked example: 3 cameras at 25 fps for a 45 minute take is 67500 frames each; a 1 frame drift equals 0.04 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

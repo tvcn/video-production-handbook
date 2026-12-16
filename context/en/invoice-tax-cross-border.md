@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Make a one-page fact sheet: client location, contracting entity, place of service, crew/gear export, currency, tax inclusive, withholding, PE. Have tax confirm invoice type, rate/exemption filing, and contract terms. Include tax, transfer fees, and withholding in the quote; do not quote on "the client says no tax."</p>
 
 <p><strong>Common disputes: four blockers</strong></p>
-<p><strong>"Proforma first"</strong>: fine for quote/deposit, not for tax accounting. <strong>"Offshore service is exempt"</strong>: needs contract, travel records, deliverables, and payment evidence; not automatic. <strong>"Client withholds, we earn less"</strong>: if the contract is silent, it comes out of the producer’s margin. <strong>"HK company, no tax"</strong>: management and place of service matter; changing the payee is not enough.</p>
+<p><strong>"Proforma first"</strong>: fine for quote/deposit, not for tax accounting. <strong>"Offshore service is exempt"</strong>: needs contract, travel records, deliverables, and payment evidence; not automatic. <strong>"Client withholds, we earn less"</strong>: if the contract is silent, it comes out of the producer's margin. <strong>"HK company, no tax"</strong>: management and place of service matter; changing the payee is not enough.</p>
 
 <p><strong>Template: six cross-border clauses</strong></p>
 <p>Scope and place of delivery; entity and bank account; currency and FX; tax-inclusive/exclusive and withholding; invoice type and timing; tax/customs/visa/ATA responsibility. Attach the fact sheet and tax confirmation email.</p>
@@ -94,6 +94,11 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 | 2 | Invoice type/rate confirmed | [ ] Invoice type/rate confirmed |
 | 3 | Tax inclusive/exclusive and withholding are written | [ ] Tax inclusive/exclusive and withholding are written |
 | 4 | Transfer fees are in the quote | [ ] Transfer fees are in the quote |
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
+Worked example: a 50000 yuan invoice with 6% tax adds 3000 yuan; withholding 10% leaves 45000 yuan before 150 yuan of bank fees.
 
 ## Decision table
 

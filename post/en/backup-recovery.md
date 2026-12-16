@@ -89,6 +89,9 @@ Conditions: Backup is not finished when the copy ends;
 | 2 | Restore one random file to another machine | A random file restores on another machine and plays or relinks |
 | 3 | Open it, confirm playback or relink, and record the recovery time | Restore time, steps and checksum are logged; another person can repeat it |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 3, 2, 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

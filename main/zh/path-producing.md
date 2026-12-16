@@ -158,6 +158,12 @@ known_failures: "合同、劳动、税务、保险、许可、隐私与安全要
 
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《制片与项目管理》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 43 行、勾选检查项 11 条、图解 2 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [现场安全](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
 

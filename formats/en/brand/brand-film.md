@@ -20,14 +20,13 @@ format: brand-film
 tools: [script, lookdev, budget]
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
-cover: /images/formats/brand-film.webp
 diagram: /images/diagrams/en/brand-film.svg
 diagram_alt: "Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence."
 diagram_caption: "Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
-related: [formats.brand.brand-film-breakdown, formats.brand.brand-film-template, story.directing.actor-adjustment]
+related: [formats.brand-film.brand-film-breakdown, formats.brand-film.brand-film-template, story.directing.actor-adjustment]
 depth: deep
 deep_minutes: 7
 sources:
@@ -53,7 +52,7 @@ Follow these six stages to take "Brand Film: Make Them Believe One Sentence" fro
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
 

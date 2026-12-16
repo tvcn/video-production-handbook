@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. Each scene ha
 
 Failure contrast: if exposure breaks when the LUT is off in step 5, the LUT replaced primary correction; fix exposure and white balance before restyling. Placing the style node before primary correction tints the next 2 grading passes.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 2, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

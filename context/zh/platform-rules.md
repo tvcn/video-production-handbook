@@ -90,6 +90,9 @@ source_kind: sourced
 | 2 | 删绝对化和承诺性用语，改成可验证的说法 | [ ] 绝对化和承诺性用语删了，改成可验证说法 |
 | 3 | 去掉诱导点赞和评论，敏感画面做遮挡或加说明 | [ ] 诱导互动去掉，敏感画面做了遮挡或说明 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 11、1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -125,6 +128,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [算法推荐：为什么你总看到同一种](https://context.tvcn.org/article/algorithm-feed/)。
+
+- [ ] 能用「平台规则：什么会被限流」的判断处理一个新案例，并写下依据。
+- [ ] 在「平台规则：什么会被限流」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

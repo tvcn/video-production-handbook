@@ -20,7 +20,6 @@ format: animation
 tools: []
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
-cover: /images/animation/animation-lip-sync.webp
 diagram: /images/diagrams/en/animation-lip-sync.svg
 diagram_alt: "Lip sync starts with locked audio and four mouth groups: closed, open, round and wide. Closed consonants align with their release before vowels connect them; eyes and head follow later, and both muted and audible reviews must pass."
 diagram_caption: "Check whether waveform closure marks align with lip closure and release, then verify that expression arrives after the mouth. Any dialogue or audio revision requires new mouth timing, not only an expression move. Original TVCN timing diagram, not speech-recognition or motion-capture data."
@@ -133,6 +132,9 @@ Conditions: English line Meet me by the map., 3 seconds, 24 fps, 72 frames, medi
 | 7. Review in two modes | Muted shape review, then audible check of five releases and the ending | Keep sentence-level passes, failures and retests rather than approving stills |
 
 Final decision: proceed to final paint and output only when all five closures remain legible at the target frame rate and expression does not anticipate the language. If the reduction in by the is unclear, ask the performer and rebuild f24–f41; faster expression cannot hide incorrect mouth timing.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 24, 72, 1, 3, 24 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

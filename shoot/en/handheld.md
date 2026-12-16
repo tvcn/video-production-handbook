@@ -82,6 +82,9 @@ Conditions: Handheld is not random shake;
 | 2 | Walk three steps in ten seconds and let the body carry the camera, not the arms | Keep the head near the upper third; vertical drift under 2% of frame height |
 | 3 | Review: it should feel like breathing, not an earthquake | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 10, 2, 5, 2, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|

@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 编辑部"]
 reviewers: [technical-reviewer]
-cover: /images/story/storyboard.webp
 diagram: /images/diagrams/zh/storyboard.svg
 diagram_alt: "八镜分镜决策图：一句话故事经过信息顺序、五个字段和覆盖检查，展开为空间、目标、阻碍、反应、行动、代价、余波与收束。"
 diagram_caption: "先看上方一句话怎样展开为八格，再看右侧五字段和覆盖检查；任何一格缺少新增信息或无法拍摄，就在开拍前重排。图中为 TVCN 原创流程示意，不是实拍。"

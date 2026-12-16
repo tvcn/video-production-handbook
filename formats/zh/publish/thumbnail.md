@@ -19,7 +19,6 @@ format: short-film
 tools: []
 authors: ["TVCN 片型组"]
 reviewers: [technical-reviewer]
-cover: /images/formats/thumbnail.webp
 diagram: /images/diagrams/zh/thumbnail.svg
 diagram_alt: "封面决策图：先确认主体和正片承诺，再按 1280×720 母版计算小样，检查 16:9、1:1、9:16 裁切，最后记录两秒辨识测试与发布规格。"
 diagram_caption: "看左侧母版到 200 像素小样的比例，再看中间三种裁切是否保留主体；右侧测试只记录实际看到的内容，不把审美票当点击数据。"
@@ -102,6 +101,8 @@ verified: 2026-11-28
 失败对照：第 5 步若三种比例总有一个裁掉主体，说明只按 16:9 构图；算 1:1 与 9:16 裁切框的交集，把主体排进交集或分别设计，不要沿用 8% 参考边距当安全区。
 
 最终决定：主体在 1:1 与 9:16 裁切框内完整、小样 2 秒复述能说出主体与承诺，才交付；任一项不过先改构图。
+
+复算：1280×720 母版缩到 200 宽，缩放比 200÷1280=0.15625；主体 340×440 同比例变为约 53×69 像素，64 像素字号变为 10 像素，8% 边距约 102 与 58 像素，按这 4 组数字逐项复核。
 
 <h2>决策表</h2>
 <div class="table-scroll"><table class="data-table"><caption>根据观察结果选择下一步</caption><thead><tr><th>现场情况</th><th>优先动作</th><th>替代动作</th><th>验证方法</th></tr></thead><tbody>

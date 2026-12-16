@@ -20,7 +20,6 @@ format: workflow
 tools: [audio, edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
-cover: /images/post/sound-post.webp
 diagram: /images/diagrams/en/sound-post.svg
 diagram_alt: "Final-mix delivery chain: lock the premix, verify routing and channels, create the master, measure loudness and true peak, derive encoded files, then check receiver decoding and playback."
 diagram_caption: "First check that the premix is locked and routing/channels meet the brief, then inspect master measurements and encoded files. For silent or distorted receivers, isolate file, decoding, device and playback path."
@@ -89,6 +88,9 @@ Conditions: fictional 90-second film at 24 fps and 48 kHz. The recipient's teach
 | 8 | If the brief also caps the encode at −2 dBTP, lower the encode source by 0.3 dB and remeasure | Candidate becomes −18.4 LUFS with predicted −2.0 dBTP; actual remeasurement is mandatory |
 
 Keep lossless master V03 and adjust/retest the distribution encode separately. Do not reuse the master report. If the recipient changes the target to a broadcast specification, 5.1 or a stricter peak ceiling, update the delivery card, routing and measurement method instead of retaining −18 LUFS and stereo assumptions.
+
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 90, 24, 48, 48, 24 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
 
 ## Decision table
 

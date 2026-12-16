@@ -90,6 +90,9 @@ Conditions: a composite drill of 3 columns, 1 noun plus 1 action per cell, both 
 Failure contrast: if step 2 says he wants his dignity back, the actor has 0 actions to play. Replace it with a key and no way in tonight, then ask 1 reader to repeat it.
 Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1 scene and 1 reader naming the fear; scale must match the character.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 1, 1, 1, 2, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -126,7 +129,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Make the stake visible
 <p>Name what is lost: money, a relationship, status, time. Show the cost in the first scene, not in the last line.</p><p>A stake does not have to be life or death. A mother missing a parent-teacher meeting can be the heaviest thing in her year.</p>
 ### Escalate the pressure
-<p>The same wall closes in: late once, then fired, then a custody hearing. Each turn must change the character’s choice.</p><p>Escalation is not repeating the same bad luck; each beat forces a new method at a higher price.</p>
+<p>The same wall closes in: late once, then fired, then a custody hearing. Each turn must change the character's choice.</p><p>Escalation is not repeating the same bad luck; each beat forces a new method at a higher price.</p>
 ### Put the stake into an action
 <p>Do not let the character say "I cannot lose you." Let them transfer the last money or hand over the keys; an action makes the stake visible.</p><p>At the end of every scene ask: what did he just lose, or nearly lose? If there is no answer, the scene may be information only.</p><p>The stake must be seen by another character; knowing it only as the audience is not enough pressure. When the opponent knows the cost, the conflict becomes real; when they do not, it goes soft.</p><p>Do not explain the stake at the end; let the choice speak. If the audience cannot name what he fears losing, cut the premise and add an action.</p>
 ### The one-sentence check

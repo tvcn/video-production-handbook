@@ -91,6 +91,9 @@ Conditions: Samples and noise come before resolution;
 | 3 | Save before/after denoise and compare pores, cloth and hair. If detail disappears, lower the strength | Final noise is traced to a specific source, not brute-forced. |
 | 4 | Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4 | A 50 percent low-sample pass shows whether noise comes from light or material |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 50, 50, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -88,6 +88,9 @@ Conditions: a composite drill of a 40-second interview with 3 burrs (a cut half 
 Failure contrast: if step 3 removes every breath, the 40 seconds drop to 34 and the person sounds like a machine. Restore 0.3 seconds between lines and fix only the 3 burr types.
 Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewers with 0 phone checks; if a line needs a caption to make sense, go back to the rough cut.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 40, 3, 1, 2, 1, 40 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

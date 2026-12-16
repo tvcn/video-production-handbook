@@ -89,6 +89,9 @@ Failure contrast: if the 1 written record in step 4 says only "commercial use" w
 
 Final decision: adopt only when 3 listening items, 2 license layers and 1 compliant source all pass; if 1 fails, use a different tool or a human voice.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 30, 2, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

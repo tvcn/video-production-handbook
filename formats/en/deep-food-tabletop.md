@@ -91,6 +91,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 3 action part
 
 Failure contrast: if a failure in step 6 is only "it did not look tasty", return to 3 lines and add 1 timecode. Do not put stand-in shots into the acceptance sequence: once the ingredient state jumps, the 30-second steps no longer match.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 3, 30, 3, 2, 1, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

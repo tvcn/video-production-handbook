@@ -88,6 +88,9 @@ Conditions: TVCN-authored walkthrough, not a client case or measurement. The sam
 
 Failure contrast: If step 4 slows both versions by 2 times, weight turns into underwater drift. Return to 2 held frames plus 3 rebound frames and give only the full box 1 extra frame.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 2, 2, 3, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

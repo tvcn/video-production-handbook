@@ -104,6 +104,9 @@ Actions and expected results:
 
 Final decision: keep a wide safety take and a close-up candidate that changes only whether Zhou releases the letter after placing it in the folder. If the folder is outside the frame or the hand action is cropped, the candidate fails; change the camera position or reject it rather than asking for more force.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 20, 5, 1, 2, 3, 4 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

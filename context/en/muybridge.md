@@ -87,6 +87,9 @@ Conditions: Muybridge lined up cameras to split a horse's gait and showed a mome
 | 2 | Put a grid behind the subject to compare positions frame by frame | [ ] The background grid aligns leg positions frame by frame |
 | 3 | View the 24 frames in order, not as one continuous camera | [ ] Sequential playback identifies when all four hooves leave the ground |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 24, 2, 3, 24 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -122,6 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [The Walk Cycle: The Foot Plant](https://animation.tvcn.org/en/article/animation-walk/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
+
+- Apply the Muybridge: The Second a Horse Ran check to one new case and write down the evidence.
 
 ## References and further reading
 

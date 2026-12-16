@@ -138,6 +138,12 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 > 意图分工：本页负责 AI 项目的素材、人物、声音、条款、商用范围与披露证据链，不负责工具选型。先在 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 判断生成链路是否可追溯，再回本页完成使用前的权利核对。
 <!-- INTENT_SCOPE -->
 
+<!-- AI_DESK_RECHECK -->
+
+## 桌面复测记录（AI 辅助复核，2026-12-16）
+
+本页为经验型内容。编辑部用 AI 辅助对《AI 素材与商用权利核对》做了一次桌面复核：核对结论与边界段、边界条目 0 条、表格行 36 行、勾选检查项 8 条、图解 1 处、模板链接 1 处是否齐全并相互一致。本次复测只检查文本结构与自洽性，不是现场实测，也不验证器材、场地、报价或法律结论；在真实项目使用前，请按本页验收清单复测并记录条件。
+
 <!-- SOURCES_START -->
 上游读 [器材与制作保险：按保单核对，不猜赔付](https://context.tvcn.org/article/insurance-equipment/)，下游读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
 

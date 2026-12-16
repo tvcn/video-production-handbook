@@ -84,7 +84,9 @@ Every source has a named input transform
 
 ## Worked example
 
-Reproduce once with this page's object: Every source has a named input transform
+Case: 3 different cameras shoot one interview as LogC, S-Log3 and Rec.709. Give each camera its own input transform, bring all 3 into 1 working color space, and set one calibrated monitor to Rec.709 display. Put the same gray card and skin tones side by side; if the 3 cameras disagree, return to the input transforms instead of stacking a look LUT over the mismatch.
+
+Recheck: 3 input transforms, 1 working space, 1 display space. Walk the node chain in order: any source that skips its input transform will shift color on the final monitor.
 
 ## Decision table
 

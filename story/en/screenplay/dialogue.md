@@ -22,7 +22,6 @@ depth: deep
 tools: [script]
 authors: ["TVCN Story Desk"]
 reviewers: [technical-reviewer]
-cover: /images/story/dialogue-table.webp
 diagram: /images/diagrams/en/dialogue.svg
 diagram_alt: "Dialogue decision flow: competing wants meet through a third subject, listener response creates the turn, and cost tests whether the line works."
 diagram_caption: "Read each character's want on the left, then the surface subject, the line that changes the listener, and the action that follows; rewrite lines with no response or cost. Original TVCN process diagram, not a set photograph."

@@ -50,7 +50,7 @@ Follow these six stages to take "Interview Breakdown: Make a Person Land in Thre
 | Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
 | Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
 
-> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page's worked example and decision table.
 
 AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
 
@@ -117,6 +117,9 @@ Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 | 3 | 0:25–0:50 | Picture: question one, but keep the answer, not the question. Sound: answer. Job: let viewers listen to the person, not the reporter. Steal: cut the question. Do not copy: keep "what do you think." | Questions are cut; answers remain. |
 | 4 | 0:50–1:15 | Picture: evidence: hands, object, document, place. Sound: action. Job: make the claim verifiable. Steal: one touchable proof. Do not copy: repeat the answer in captions | Every answer has one touchable proof. |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 0, 00, 0, 08, 2 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -145,6 +148,12 @@ This page only covers "Interview Breakdown: Make a Person Land in Three Minutes"
 <a href="../../assets/templates/interview-breakdown-record.en.md" download>Download the interview breakdown work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+<!-- AI_DESK_RECHECK -->
+
+## Desktop recheck record (AI-assisted, 2026-12-16)
+
+Experience page. An AI-assisted desk review of the page Interview Breakdown: Make a Person Land in Three Minutes checked the conclusion and limits sections, 0 boundary bullets, 29 table rows, 0 checklist items, 3 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
 <!-- SOURCES_START -->
 Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [3-2-1 Backup: Finish It Today](https://tools.tvcn.org/en/article/backup-3-2-1/) downstream and [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) sideways.

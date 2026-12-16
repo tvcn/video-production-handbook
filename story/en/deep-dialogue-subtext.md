@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. 1 monologue h
 
 Failure contrast: if viewers know the hidden meaning in step 2 without watching the performance, the line gave it away; swap in 1 conflicting action and replay muted once. Background characters should never queue for lines; each needs 1 task that belongs to the scene.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 1, 2, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

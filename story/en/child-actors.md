@@ -77,6 +77,9 @@ Conditions: With children
 | 2 | Do not say "act natural"; state the task and the boundary | Nobody says "be natural" or "look sad" during the take. |
 | 3 | Give feedback right after the take and do not leave the child waiting | Feedback arrives right after the task and the child is not left waiting |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

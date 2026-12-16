@@ -91,6 +91,9 @@ Conditions: a composite drill of a 90-square-metre three-bedroom home, not a cli
 Failure contrast: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers "big." Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale; do not use ultra-wide to fake area.
 Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scene at the end; area, orientation, title and price come only from text and the agent.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 90, 1, 24, 2, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -111,7 +114,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li></ul>
+<ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li><li>Apply the Real Estate Video: Turn a Floor Plan into a Route check to one new case and write down the evidence.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

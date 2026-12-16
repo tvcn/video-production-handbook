@@ -90,6 +90,9 @@ Conditions: TVCN-written drill, not a client case or a field test. The goal line
 
 Failure contrast: if 1 character changes in the goal column at step 1, restore the goal and change only the method, then compare once more. A midpoint turn swaps method, not goal; the old method must first work and then fail.
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 2, 3, 1, 1, 1, 1 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -96,6 +96,9 @@ Conditions: The Lumière brothers projected a train arriving
 | 2 | Do not cut; hold one long take | [ ] No cut occurs; one long take carries the shot |
 | 3 | Note that the fear comes from motion toward the lens, not 3D | [ ] The fear comes from motion toward the lens, not stereoscopy |
 
+<!-- RECALC_CHECK -->
+<p>Recalculation check: substitute the 1, 2, 3 from the example back into the same formula to verify the result; if any input or unit price changes, recalculate on the same basis before comparing.</p>
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
@@ -131,6 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Sound Era: The Voice Arrived](https://context.tvcn.org/en/article/sound-era/) sideways.
+
+- Apply the Lumière: The Train That Made People Flinch check to one new case and write down the evidence.
 
 ## References and further reading
 

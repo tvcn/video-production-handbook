@@ -87,6 +87,9 @@ source_kind: sourced
 | 2 | 写清他可以随时退出，并留下书面记录 | [ ] 退出机制是书面的，且随时可用 |
 | 3 | 预判片子播出后可能对他造成的伤害，答案不清就不拍 | [ ] 能写出至少一项潜在伤害及应对，答案不清就不拍 |
 
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 1、2、3 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
+
 ## 决策表
 
 | 现场情况 | 优先动作 | 替代动作 | 验证方法 |
@@ -122,6 +125,9 @@ source_kind: sourced
 
 <!-- SOURCES_START -->
 上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
+
+- [ ] 能用「纪录片伦理：拍脆弱的人」的判断处理一个新案例，并写下依据。
+- [ ] 在「纪录片伦理：拍脆弱的人」的练习里留下输入、观察与结果记录，别人能照着复核。
 
 ## 参考与延伸阅读
 

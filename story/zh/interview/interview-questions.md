@@ -19,7 +19,6 @@ format: documentary
 tools: [script, sound]
 authors: ["TVCN 故事组"]
 reviewers: [technical-reviewer]
-cover: /images/story/interview-questions.webp
 diagram: /images/diagrams/zh/interview-questions.svg
 diagram_alt: "采访问题决策图：从空泛感受进入时间、动作和对象，追问后检查能否定位细节，再按同意范围保留、补问或删除。"
 diagram_caption: "沿上方从左到右改写问题，在中间判断回答是否含可定位细节；下方看同意边界决定保留、补问或删除。图中为 TVCN 原创流程示意，不是实拍。"
@@ -113,6 +112,9 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
 | 家人支持吗？ | 你第一次告诉家人时，谁在场？ | 对方说了哪一句，你做了什么？ | 后来关系发生了什么变化？ |
 
 最终决定：候选段落以“翻价目牌—钥匙—邻居原话—未回头”为主线。若无法核对闭店日期，字幕只写已确认部分；若邻居姓名未获同意，就使用“邻居”并记录原因。示例时长是设计预算，不是采访一定得到的结果。
+
+<!-- RECALC_CHECK -->
+<p>复算口径：把上例给出的 30、3、4、8、7、4 按同一算式代回，可核对结果是否一致；任一输入或单价变化，都按同一口径重算后再比较。</p>
 
 ## 决策表
 

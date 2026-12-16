@@ -67,6 +67,8 @@ Conclusion:Review the case through board, animatic, layout, animation, lighting,
 
 Reproduce once with this page's object: Compare three board panels, animatic timing, layout camera, keyframes, light, comp
 
+Worked example: a 180 second animation at 24 fps runs 4320 frames; across 5 shots, the average shot is 864 frames (36 seconds).
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

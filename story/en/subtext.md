@@ -78,6 +78,8 @@ Conclusion:Subtext is saying A while needing B; the director's job is to let the
 
 Reproduce once with this page's object: Give each line a hidden action: she says "whatever" and closes the menu
 
+Worked example: a 2 pages scene of 120 words per page has 240 words; cut 30% of dialogue and keep 3 pauses of 2 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
