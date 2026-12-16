@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1036 个 Markdown，518 对中英内容，8 个内容站，1036 篇 published，1036 个图解引用（645 个 SVG）。
-> 1036 Markdown files, 518 bilingual pairs, 8 content sites, 1036 published, 1036 diagram references (645 SVG files).
+> 1146 个 Markdown，573 对中英内容，8 个内容站，1146 篇 published，1146 个图解引用（700 个 SVG）。
+> 1146 Markdown files, 573 bilingual pairs, 8 content sites, 1146 published, 1146 diagram references (700 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -200,7 +200,7 @@
 | 影像史与素养 / History & Literacy | [有声片：观众第一次听见对白](context/zh/sound-era.md) | [Sound Era: The Voice Arrived](context/en/sound-era.md) | 8 | [sound-era.md](context/zh/sound-era.md) | [sound-era.md](context/en/sound-era.md) |
 | 影像史与素养 / History & Literacy | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 8 | [deepfake.md](context/zh/deepfake.md) | [deepfake.md](context/en/deepfake.md) |
 
-## 中文 / Chinese（518 篇）
+## 中文 / Chinese（573 篇）
 
 ### 主站 · Main（88 篇）
 
@@ -295,10 +295,13 @@
 | [贯通主干：60 秒口播知识短视频](main/zh/spine-talk-60s.md) | playbook / playbook | /article/spine-talk-60s/ | [spine-talk-60s.md](main/zh/spine-talk-60s.md) |
 | [贯通主干：3 分钟旅行 Vlog](main/zh/spine-vlog-3m.md) | playbook / playbook | /article/spine-vlog-3m/ | [spine-vlog-3m.md](main/zh/spine-vlog-3m.md) |
 
-### 故事与编剧 · Story & Screenwriting（48 篇）
+### 故事与编剧 · Story & Screenwriting（56 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [5 天一场戏重写学习路径](story/zh/path-scene-rewrite.md) | 路径 / Path | /article/path-scene-rewrite/ | [path-scene-rewrite.md](story/zh/path-scene-rewrite.md) |
+| [小成本场景经济：1 个空间拍 6 场戏的 3 个条件](story/zh/article-scene-economy.md) | 文章 / Article | /article/article-scene-economy/ | [article-scene-economy.md](story/zh/article-scene-economy.md) |
+| [把潜台词落成动作：3 个改写步骤](story/zh/article-subtext-action.md) | 文章 / Article | /article/article-subtext-action/ | [article-subtext-action.md](story/zh/article-subtext-action.md) |
 | [物件叙事：让道具替一句台词](story/zh/deep-scene-object.md) | 文章 / Article | /article/deep-scene-object/ | [deep-scene-object.md](story/zh/deep-scene-object.md) |
 | [无对白场景：不靠台词讲完一段](story/zh/deep-silent-scene.md) | 文章 / Article | /article/deep-silent-scene/ | [deep-silent-scene.md](story/zh/deep-silent-scene.md) |
 | [覆盖与分镜：从 Shot Sheet 到 Animatic](story/zh/deep-coverage-board.md) | 文章 / Article | /article/deep-coverage-board/ | [deep-coverage-board.md](story/zh/deep-coverage-board.md) |
@@ -347,13 +350,20 @@
 | [段落分镜：一场戏怎么排镜头](story/zh/sequence-board.md) | 文章 / Article | /article/sequence-board/ | [sequence-board.md](story/zh/sequence-board.md) |
 | [镜头表：镜号、景别、动作、时长](story/zh/shot-sheet.md) | 文章 / Article | /article/shot-sheet/ | [shot-sheet.md](story/zh/shot-sheet.md) |
 | [分镜表：把一句话拆成 8 个能拍的镜头](story/zh/storyboard/storyboard.md) | 文章 / Article | /article/storyboard/ | [storyboard.md](story/zh/storyboard/storyboard.md) |
+| [对白精修记录表：3 轮删改把 400 字压到 280 字](story/zh/template-dialogue-pass.md) | 模板 / Template | /article/template-dialogue-pass/ | [template-dialogue-pass.md](story/zh/template-dialogue-pass.md) |
+| [一场戏节拍拆解表：6 拍与变化检查模板](story/zh/template-scene-breakdown.md) | 模板 / Template | /article/template-scene-breakdown/ | [template-scene-breakdown.md](story/zh/template-scene-breakdown.md) |
+| [剧本围读检查工具：90 分钟读完并记 3 类问题](story/zh/tool-read-through-check.md) | 工具 / Tool | /article/tool-read-through-check/ | [tool-read-through-check.md](story/zh/tool-read-through-check.md) |
+| [案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构](story/zh/case-documentary-interview.md) | 案例 / Case | /article/case-documentary-interview/ | [case-documentary-interview.md](story/zh/case-documentary-interview.md) |
+| [案例拆解：2 分钟竖屏短剧首集的 3 次钩子](story/zh/case-short-drama-pilot.md) | 案例 / Case | /article/case-short-drama-pilot/ | [case-short-drama-pilot.md](story/zh/case-short-drama-pilot.md) |
 
-### 拍摄 · Shooting（51 篇）
+### 拍摄 · Shooting（55 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
 | [道具连贯：杯子放在哪](shoot/zh/prop-continuity.md) | 文章 / Article | /article/prop-continuity/ | [prop-continuity.md](shoot/zh/prop-continuity.md) |
 | [陈设：用道具说人物](shoot/zh/set-dressing.md) | 文章 / Article | /article/set-dressing/ | [set-dressing.md](shoot/zh/set-dressing.md) |
+| [曝光换算：ISO 翻倍等于 1 档快门怎么换](shoot/zh/article-exposure-swap.md) | 文章 / Article | /article/article-exposure-swap/ | [article-exposure-swap.md](shoot/zh/article-exposure-swap.md) |
+| [外景抗风录声：3 招与 1 次 30 秒测试](shoot/zh/article-wind-sound.md) | 文章 / Article | /article/article-wind-sound/ | [article-wind-sound.md](shoot/zh/article-wind-sound.md) |
 | [走位：让人用身体说话](shoot/zh/blocking.md) | 文章 / Article | /article/blocking/ | [blocking.md](shoot/zh/blocking.md) |
 | [轴线记录表：先锁左右，再决定跨轴](shoot/zh/camera/axis-line.md) | 文章 / Article | /article/axis-line/ | [axis-line.md](shoot/zh/camera/axis-line.md) |
 | [运镜：先问为什么动，再问怎么动](shoot/zh/camera/camera-move.md) | 文章 / Article | /article/camera-move/ | [camera-move.md](shoot/zh/camera/camera-move.md) |
@@ -403,14 +413,17 @@
 | [无线领夹：藏麦与备份](shoot/zh/wireless-lav.md) | 文章 / Article | /article/wireless-lav/ | [wireless-lav.md](shoot/zh/wireless-lav.md) |
 | [LED 虚拟拍摄：墙、跟踪、同步与色温](shoot/zh/led-virtual-production.md) | 文章 / Article | /article/led-virtual-production/ | [led-virtual-production.md](shoot/zh/led-virtual-production.md) |
 | [LED 虚拟拍摄：先对跟踪，再对光](shoot/zh/led-volume.md) | 文章 / Article | /article/led-volume/ | [led-volume.md](shoot/zh/led-volume.md) |
+| [外景拍摄与天气窗口：从看天出工到 3 小时窗口表](shoot/zh/history-weather-window.md) | 影像史 / History | /article/history-weather-window/ | [history-weather-window.md](shoot/zh/history-weather-window.md) |
+| [焦段语言：广角、标准、长焦各给观众的 3 种信息](shoot/zh/literacy-lens-focal.md) | 素养 / Literacy | /article/literacy-lens-focal/ | [literacy-lens-focal.md](shoot/zh/literacy-lens-focal.md) |
 
-### 后期 · Post（54 篇）
+### 后期 · Post（59 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
 | [口述影像：把画面说给人听](post/zh/audio-description.md) | 文章 / Article | /article/audio-description/ | [audio-description.md](post/zh/audio-description.md) |
 | [多语言字幕：别一行塞两种语言](post/zh/multilingual-subtitles.md) | 文章 / Article | /article/multilingual-subtitles/ | [multilingual-subtitles.md](post/zh/multilingual-subtitles.md) |
 | [听障字幕：不只写对白](post/zh/sdh.md) | 文章 / Article | /article/sdh/ | [sdh.md](post/zh/sdh.md) |
+| [剪辑节奏：按 3 秒与 6 秒呼吸点排镜头](post/zh/article-edit-rhythm-beat.md) | 文章 / Article | /article/article-edit-rhythm-beat/ | [article-edit-rhythm-beat.md](post/zh/article-edit-rhythm-beat.md) |
 | [归档与资产复用：让下一条片子更快](post/zh/archive-reuse.md) | 文章 / Article | /article/archive-reuse/ | [archive-reuse.md](post/zh/archive-reuse.md) |
 | [备份恢复：演一次恢复](post/zh/backup-recovery.md) | 文章 / Article | /article/backup-recovery/ | [backup-recovery.md](post/zh/backup-recovery.md) |
 | [DIT 与数据交接：现场到后期的第一次交接](post/zh/dit-data-handoff.md) | 文章 / Article | /article/dit-data-handoff/ | [dit-data-handoff.md](post/zh/dit-data-handoff.md) |
@@ -462,11 +475,17 @@
 | [遮罩：一笔一笔跟](post/zh/rotoscoping.md) | 文章 / Article | /article/rotoscoping/ | [rotoscoping.md](post/zh/rotoscoping.md) |
 | [跟踪：点要贴在实处](post/zh/tracking.md) | 文章 / Article | /article/tracking/ | [tracking.md](post/zh/tracking.md) |
 | [合成验收卡：先同光，再修边](post/zh/vfx/vfx-composite.md) | 文章 / Article | /article/vfx-composite/ | [vfx-composite.md](post/zh/vfx/vfx-composite.md) |
+| [代理流程检查工具：5 项确认不掉素材](post/zh/tool-proxy-workflow-check.md) | 工具 / Tool | /article/tool-proxy-workflow-check/ | [tool-proxy-workflow-check.md](post/zh/tool-proxy-workflow-check.md) |
+| [声音交付检查工具：3 条音轨与 3 个指标](post/zh/tool-sound-deliver-check.md) | 工具 / Tool | /article/tool-sound-deliver-check/ | [tool-sound-deliver-check.md](post/zh/tool-sound-deliver-check.md) |
+| [案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步](post/zh/case-doc-roughcut.md) | 案例 / Case | /article/case-doc-roughcut/ | [case-doc-roughcut.md](post/zh/case-doc-roughcut.md) |
+| [案例拆解：2 分钟竖屏短剧的后期交付包](post/zh/case-vertical-drama-post.md) | 案例 / Case | /article/case-vertical-drama-post/ | [case-vertical-drama-post.md](post/zh/case-vertical-drama-post.md) |
 
-### 动画 · Animation（40 篇）
+### 动画 · Animation（55 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [7 天 2D 短片学习路径](animation/zh/path-2d-short.md) | 路径 / Path | /article/path-2d-short/ | [path-2d-short.md](animation/zh/path-2d-short.md) |
+| [5 天 3D 单镜头学习路径](animation/zh/path-3d-shot.md) | 路径 / Path | /article/path-3d-shot/ | [path-3d-shot.md](animation/zh/path-3d-shot.md) |
 | [2D 动画：关键帧、Breakdown、循环](animation/zh/2d/2d-animation.md) | 文章 / Article | /article/2d-animation/ | [2d-animation.md](animation/zh/2d/2d-animation.md) |
 | [二维运镜：pan 与 multiplane](animation/zh/2d-camera.md) | 文章 / Article | /article/2d-camera/ | [2d-camera.md](animation/zh/2d-camera.md) |
 | [二维合成：背景、前景、光](animation/zh/2d-compositing.md) | 文章 / Article | /article/2d-compositing/ | [2d-compositing.md](animation/zh/2d-compositing.md) |
@@ -482,6 +501,7 @@
 | [建模：面数与轮廓](animation/zh/modeling.md) | 文章 / Article | /article/modeling/ | [modeling.md](animation/zh/modeling.md) |
 | [渲染：采样与噪点](animation/zh/render.md) | 文章 / Article | /article/render/ | [render.md](animation/zh/render.md) |
 | [绑定：让关节能转](animation/zh/rigging.md) | 文章 / Article | /article/rigging/ | [rigging.md](animation/zh/rigging.md) |
+| [动画口型与音效同步：把 24fps 误差压到 1 帧](animation/zh/article-animation-sound-sync.md) | 文章 / Article | /article/article-animation-sound-sync/ | [article-animation-sound-sync.md](animation/zh/article-animation-sound-sync.md) |
 | [短片复盘：从分镜到成片](animation/zh/animation-case.md) | 文章 / Article | /article/animation-case/ | [animation-case.md](animation/zh/animation-case.md) |
 | [动画表演：给角色一个意图](animation/zh/deep-animation-acting.md) | 文章 / Article | /article/deep-animation-acting/ | [deep-animation-acting.md](animation/zh/deep-animation-acting.md) |
 | [动效系统：从一条线到一套语法](animation/zh/deep-motion-graphics.md) | 文章 / Article | /article/deep-motion-graphics/ | [deep-motion-graphics.md](animation/zh/deep-motion-graphics.md) |
@@ -507,12 +527,26 @@
 | [定格运动模糊：拍两遍](animation/zh/stop-motion-motion-blur.md) | 文章 / Article | /article/stop-motion-motion-blur/ | [stop-motion-motion-blur.md](animation/zh/stop-motion-motion-blur.md) |
 | [定格布景：尺度与透视线](animation/zh/stop-motion-set.md) | 文章 / Article | /article/stop-motion-set/ | [stop-motion-set.md](animation/zh/stop-motion-set.md) |
 | [动画的时间感：两张原画之间，决定重量](animation/zh/timing/animation-timing.md) | 文章 / Article | /article/animation-timing/ | [animation-timing.md](animation/zh/timing/animation-timing.md) |
+| [动画样片表：6 镜节奏检查模板](animation/zh/template-animatic-sheet.md) | 模板 / Template | /article/template-animatic-sheet/ | [template-animatic-sheet.md](animation/zh/template-animatic-sheet.md) |
+| [MG 动态分镜表：3 场景 4 图层模板](animation/zh/template-mg-storyboard.md) | 模板 / Template | /article/template-mg-storyboard/ | [template-mg-storyboard.md](animation/zh/template-mg-storyboard.md) |
+| [绑定交付检查表：3 条骨骼链测试模板](animation/zh/template-rig-checklist.md) | 模板 / Template | /article/template-rig-checklist/ | [template-rig-checklist.md](animation/zh/template-rig-checklist.md) |
+| [案例拆解：60 秒 2D 科普动画的 8 图层拆解](animation/zh/case-2d-explainer-60s.md) | 案例 / Case | /article/case-2d-explainer-60s/ | [case-2d-explainer-60s.md](animation/zh/case-2d-explainer-60s.md) |
+| [案例拆解：45 秒 3D 建筑漫游的单镜头路径](animation/zh/case-3d-arch-walkthrough.md) | 案例 / Case | /article/case-3d-arch-walkthrough/ | [case-3d-arch-walkthrough.md](animation/zh/case-3d-arch-walkthrough.md) |
+| [案例拆解：8 帧循环游戏道具的 24fps 交付](animation/zh/case-loop-game-asset.md) | 案例 / Case | /article/case-loop-game-asset/ | [case-loop-game-asset.md](animation/zh/case-loop-game-asset.md) |
+| [案例拆解：30 秒 MG 产品发布短片的 4 图层节奏](animation/zh/case-mg-product-launch.md) | 案例 / Case | /article/case-mg-product-launch/ | [case-mg-product-launch.md](animation/zh/case-mg-product-launch.md) |
+| [案例拆解：15 秒黏土定格广告的 24fps 交接](animation/zh/case-stop-motion-ad.md) | 案例 / Case | /article/case-stop-motion-ad/ | [case-stop-motion-ad.md](animation/zh/case-stop-motion-ad.md) |
+| [从赛璐珞到数码上色：动画制作流程的 3 次迁移](animation/zh/history-cel-to-digital.md) | 影像史 / History | /article/history-cel-to-digital/ | [history-cel-to-digital.md](animation/zh/history-cel-to-digital.md) |
+| [定格动画技术演进：从逐帧摆拍到数字合成](animation/zh/history-stop-motion-evolution.md) | 影像史 / History | /article/history-stop-motion-evolution/ | [history-stop-motion-evolution.md](animation/zh/history-stop-motion-evolution.md) |
+| [AI 动画风格与授权边界：交付前要查的 3 层证据](animation/zh/literacy-ai-animation-rights.md) | 素养 / Literacy | /article/literacy-ai-animation-rights/ | [literacy-ai-animation-rights.md](animation/zh/literacy-ai-animation-rights.md) |
+| [动画演示里的夸大识别：3 个问题拆穿效果示意](animation/zh/literacy-animation-claim.md) | 素养 / Literacy | /article/literacy-animation-claim/ | [literacy-animation-claim.md](animation/zh/literacy-animation-claim.md) |
 
-### 片型 · Formats（64 篇）
+### 片型 · Formats（72 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [7 天选片型并拍第一条片学习路径](formats/zh/path-first-format.md) | 路径 / Path | /article/path-first-format/ | [path-first-format.md](formats/zh/path-first-format.md) |
 | [产品广告：把15秒做成问题、证据和一个动作](formats/zh/ad/product-ad.md) | 文章 / Article | /article/product-ad/ | [product-ad.md](formats/zh/ad/product-ad.md) |
+| [混合片型边界：3 分钟口播加纪录段落怎么不散](formats/zh/article-hybrid-format.md) | 文章 / Article | /article/article-hybrid-format/ | [article-hybrid-format.md](formats/zh/article-hybrid-format.md) |
 | [品牌片拉片：90 秒怎么建立世界](formats/zh/brand-film-breakdown.md) | 文章 / Article | /article/brand-film-breakdown/ | [brand-film-breakdown.md](formats/zh/brand-film-breakdown.md) |
 | [品牌片模板：主张、证据、落点](formats/zh/brand-film-template.md) | 文章 / Article | /article/brand-film-template/ | [brand-film-template.md](formats/zh/brand-film-template.md) |
 | [品牌片：先让人相信一句话](formats/zh/brand/brand-film.md) | 文章 / Article | /article/brand-film/ | [brand-film.md](formats/zh/brand/brand-film.md) |
@@ -576,11 +610,18 @@
 | [婚礼拉片：6 分钟怎么不拍成流程](formats/zh/wedding-breakdown.md) | 文章 / Article | /article/wedding-breakdown/ | [wedding-breakdown.md](formats/zh/wedding-breakdown.md) |
 | [婚礼片结构：先保仪式，再谈风格](formats/zh/wedding-structure.md) | 文章 / Article | /article/wedding-structure/ | [wedding-structure.md](formats/zh/wedding-structure.md) |
 | [婚礼模板：开场、仪式、祝福](formats/zh/wedding-template.md) | 文章 / Article | /article/wedding-template/ | [wedding-template.md](formats/zh/wedding-template.md) |
+| [直播流程单模板：60 分钟 12 段逐段检查](formats/zh/template-live-run-sheet.md) | 模板 / Template | /article/template-live-run-sheet/ | [template-live-run-sheet.md](formats/zh/template-live-run-sheet.md) |
+| [系列片圣经模板：5 集统一设定与交付表](formats/zh/template-series-bible.md) | 模板 / Template | /article/template-series-bible/ | [template-series-bible.md](formats/zh/template-series-bible.md) |
+| [Vlog 拍摄清单模板：1 天 8 镜随手拍](formats/zh/template-vlog-shot-list.md) | 模板 / Template | /article/template-vlog-shot-list/ | [template-vlog-shot-list.md](formats/zh/template-vlog-shot-list.md) |
+| [案例拆解：60 分钟直播播客视频化的 3 机位方案](formats/zh/case-live-podcast-video.md) | 案例 / Case | /article/case-live-podcast-video/ | [case-live-podcast-video.md](formats/zh/case-live-podcast-video.md) |
+| [案例拆解：90 秒体育集锦的 6 段节奏与素材管理](formats/zh/case-sports-highlight.md) | 案例 / Case | /article/case-sports-highlight/ | [case-sports-highlight.md](formats/zh/case-sports-highlight.md) |
+| [案例拆解：5 集×3 分钟教程系列的结构与交付](formats/zh/case-tutorial-series.md) | 案例 / Case | /article/case-tutorial-series/ | [case-tutorial-series.md](formats/zh/case-tutorial-series.md) |
 
-### 工具 · Tools（125 篇）
+### 工具 · Tools（130 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [器材租赁算账：3 天拍摄租还是买的 3 个临界点](tools/zh/article-gear-rental-math.md) | 文章 / Article | /article/article-gear-rental-math/ | [article-gear-rental-math.md](tools/zh/article-gear-rental-math.md) |
 | [录音入门：话筒位置比设备贵更重要](tools/zh/audio/audio-position.md) | 文章 / Article | /article/audio-position/ | [audio-position.md](tools/zh/audio/audio-position.md) |
 | [相机怎么选：先看约束，不看品牌](tools/zh/camera/camera-choice.md) | 文章 / Article | /article/camera-choice/ | [camera-choice.md](tools/zh/camera/camera-choice.md) |
 | [器材维护：开机前、收工后与存放](tools/zh/deep-camera-maintenance.md) | 文章 / Article | /article/deep-camera-maintenance/ | [deep-camera-maintenance.md](tools/zh/deep-camera-maintenance.md) |
@@ -698,6 +739,10 @@
 | [视频助理：现场回放](tools/zh/video-assist.md) | 工具 / Tool | /article/video-assist/ | [video-assist.md](tools/zh/video-assist.md) |
 | [无线图传：延迟与干扰](tools/zh/wireless-video.md) | 工具 / Tool | /article/wireless-video/ | [wireless-video.md](tools/zh/wireless-video.md) |
 | [变焦镜头：方便与画质](tools/zh/zoom-lens.md) | 工具 / Tool | /article/zoom-lens/ | [zoom-lens.md](tools/zh/zoom-lens.md) |
+| [预算削减工具：砍 10% 时先动哪 3 项](tools/zh/tool-budget-trim.md) | 工具 / Tool | /article/tool-budget-trim/ | [tool-budget-trim.md](tools/zh/tool-budget-trim.md) |
+| [小团队分工检查工具：4 人拍 1 天各担 3 件事](tools/zh/tool-crew-role-check.md) | 工具 / Tool | /article/tool-crew-role-check/ | [tool-crew-role-check.md](tools/zh/tool-crew-role-check.md) |
+| [勘景记录工具：1 个场地 6 项 30 分钟查完](tools/zh/tool-location-scout-sheet.md) | 工具 / Tool | /article/tool-location-scout-sheet/ | [tool-location-scout-sheet.md](tools/zh/tool-location-scout-sheet.md) |
+| [拍摄日时间块工具：8 小时拍 6 场的 30 分钟块](tools/zh/tool-shoot-day-timer.md) | 工具 / Tool | /article/tool-shoot-day-timer/ | [tool-shoot-day-timer.md](tools/zh/tool-shoot-day-timer.md) |
 | [画幅比计算器：最大裁切不等于安全构图](tools/zh/aspect-calculator.md) | 计算器 / Calculator | /article/aspect-calculator/ | [aspect-calculator.md](tools/zh/aspect-calculator.md) |
 | [码率体积计算器：先定平均码率，再排容量](tools/zh/bitrate-calculator.md) | 计算器 / Calculator | /article/bitrate-calculator/ | [bitrate-calculator.md](tools/zh/bitrate-calculator.md) |
 | [预算计算器：四块怎么分](tools/zh/budget-calculator.md) | 计算器 / Calculator | /article/budget-calculator/ | [budget-calculator.md](tools/zh/budget-calculator.md) |
@@ -707,10 +752,12 @@
 | [字幕 CPS 计算器：项目工作线不是平台规则](tools/zh/subtitle-cps.md) | 计算器 / Calculator | /article/subtitle-cps/ | [subtitle-cps.md](tools/zh/subtitle-cps.md) |
 | [镜头视角计算器：焦距、画幅与水平视角](tools/zh/calculators/fov.md) | 计算器 / Calculator | /article/fov/ | [fov.md](tools/zh/calculators/fov.md) |
 
-### 影像史与素养 · History & Literacy（48 篇）
+### 影像史与素养 · History & Literacy（58 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [10 天档案纪录片学习路径](context/zh/path-archive-doc.md) | 路径 / Path | /article/path-archive-doc/ | [path-archive-doc.md](context/zh/path-archive-doc.md) |
+| [7 天校园媒体项目合规路径](context/zh/path-media-project.md) | 路径 / Path | /article/path-media-project/ | [path-media-project.md](context/zh/path-media-project.md) |
 | [档案伦理：修复、删改与署名](context/zh/deep-archive-ethics.md) | 文章 / Article | /article/deep-archive-ethics/ | [deep-archive-ethics.md](context/zh/deep-archive-ethics.md) |
 | [平台史：从频道到推荐流](context/zh/deep-platform-history.md) | 文章 / Article | /article/deep-platform-history/ | [deep-platform-history.md](context/zh/deep-platform-history.md) |
 | [AI 合规：标识、深伪、数据](context/zh/deep-ai-regulation.md) | 文章 / Article | /article/deep-ai-regulation/ | [deep-ai-regulation.md](context/zh/deep-ai-regulation.md) |
@@ -729,12 +776,18 @@
 | [媒介素养：一条视频的五个问题](context/zh/literacy/media-literacy.md) | 文章 / Article | /article/media-literacy/ | [media-literacy.md](context/zh/literacy/media-literacy.md) |
 | [版权核查：把地区、期限和证据写进发布决定](context/zh/rights/copyright.md) | 文章 / Article | /article/copyright/ | [copyright.md](context/zh/rights/copyright.md) |
 | [屏幕尺寸与观看距离：先算，再定景别](context/zh/viewing/screen-size.md) | 文章 / Article | /article/screen-size/ | [screen-size.md](context/zh/viewing/screen-size.md) |
+| [发布前版权与授权自检表：12 项逐条过](context/zh/tool-release-check.md) | 工具 / Tool | /article/tool-release-check/ | [tool-release-check.md](context/zh/tool-release-check.md) |
+| [案例拆解：社区口述史短片的 4 份授权与档案交接](context/zh/case-community-oral-history.md) | 案例 / Case | /article/case-community-oral-history/ | [case-community-oral-history.md](context/zh/case-community-oral-history.md) |
+| [案例拆解：众筹纪录短片的预算与授权账](context/zh/case-crowdfunded-doc.md) | 案例 / Case | /article/case-crowdfunded-doc/ | [case-crowdfunded-doc.md](context/zh/case-crowdfunded-doc.md) |
+| [案例拆解：60 秒新闻短片的 3 信源核实流程](context/zh/case-news-verify-video.md) | 案例 / Case | /article/case-news-verify-video/ | [case-news-verify-video.md](context/zh/case-news-verify-video.md) |
 | [16mm：电影从影院走到教室](context/zh/16mm.md) | 影像史 / History | /article/16mm/ | [16mm.md](context/zh/16mm.md) |
 | [AI 影像前史：从自动处理走到可追溯生成](context/zh/ai-video-history.md) | 影像史 / History | /article/ai-video-history/ | [ai-video-history.md](context/zh/ai-video-history.md) |
 | [暗箱：图像先学会倒过来](context/zh/camera-obscura.md) | 影像史 / History | /article/camera-obscura/ | [camera-obscura.md](context/zh/camera-obscura.md) |
 | [数字影院：胶片退场](context/zh/digital-cinema.md) | 影像史 / History | /article/digital-cinema/ | [digital-cinema.md](context/zh/digital-cinema.md) |
 | [单反拍视频：电影感下沉](context/zh/dslr-video.md) | 影像史 / History | /article/dslr-video/ | [dslr-video.md](context/zh/dslr-video.md) |
 | [爱迪生 Kinetoscope：一个人看的电影](context/zh/edison-kinetoscope.md) | 影像史 / History | /article/edison-kinetoscope/ | [edison-kinetoscope.md](context/zh/edison-kinetoscope.md) |
+| [新闻短片形态演变：从影院新闻片到竖屏快讯](context/zh/history-newsreel.md) | 影像史 / History | /article/history-newsreel/ | [history-newsreel.md](context/zh/history-newsreel.md) |
+| [字幕技术演变：从影院字幕到自动字幕的 3 个阶段](context/zh/history-subtitle-culture.md) | 影像史 / History | /article/history-subtitle-culture/ | [history-subtitle-culture.md](context/zh/history-subtitle-culture.md) |
 | [卢米埃尔：火车进站吓到观众](context/zh/lumiere.md) | 影像史 / History | /article/lumiere/ | [lumiere.md](context/zh/lumiere.md) |
 | [蒙太奇：镜头开始有因果](context/zh/montage.md) | 影像史 / History | /article/montage/ | [montage.md](context/zh/montage.md) |
 | [迈布里奇：马跑起来的那一秒](context/zh/muybridge.md) | 影像史 / History | /article/muybridge/ | [muybridge.md](context/zh/muybridge.md) |
@@ -754,13 +807,15 @@
 | [标题党：标题承诺了什么，正文给了什么](context/zh/clickbait.md) | 素养 / Literacy | /article/clickbait/ | [clickbait.md](context/zh/clickbait.md) |
 | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | 素养 / Literacy | /article/deepfake/ | [deepfake.md](context/zh/deepfake.md) |
 | [剪辑操控：删掉哪一句改变了意思](context/zh/edit-manipulation.md) | 素养 / Literacy | /article/edit-manipulation/ | [edit-manipulation.md](context/zh/edit-manipulation.md) |
+| [标题与缩略图证据核查：3 步判断有没有夸大](context/zh/literacy-headline-test.md) | 素养 / Literacy | /article/literacy-headline-test/ | [literacy-headline-test.md](context/zh/literacy-headline-test.md) |
+| [合成声音识别：3 个线索与 1 次求证](context/zh/literacy-synthetic-voice.md) | 素养 / Literacy | /article/literacy-synthetic-voice/ | [literacy-synthetic-voice.md](context/zh/literacy-synthetic-voice.md) |
 | [新闻视频：现场、二手信源与核实](context/zh/news-video.md) | 素养 / Literacy | /article/news-video/ | [news-video.md](context/zh/news-video.md) |
 | [平台规则：什么会被限流](context/zh/platform-rules.md) | 素养 / Literacy | /article/platform-rules/ | [platform-rules.md](context/zh/platform-rules.md) |
 | [来源核查：这条视频最初是谁发的](context/zh/source-check.md) | 素养 / Literacy | /article/source-check/ | [source-check.md](context/zh/source-check.md) |
 | [赞助披露：广告要让人看见](context/zh/sponsorship-disclosure.md) | 素养 / Literacy | /article/sponsorship-disclosure/ | [sponsorship-disclosure.md](context/zh/sponsorship-disclosure.md) |
 | [数据视频：图表有没有骗人](context/zh/statistics-video.md) | 素养 / Literacy | /article/statistics-video/ | [statistics-video.md](context/zh/statistics-video.md) |
 
-## English（518 篇）
+## English（573 篇）
 
 ### 主站 · Main（88 篇）
 
@@ -855,10 +910,13 @@
 | [Project spine: a 60-second talking-head explainer](main/en/spine-talk-60s.md) | playbook / playbook | /en/article/spine-talk-60s/ | [spine-talk-60s.md](main/en/spine-talk-60s.md) |
 | [Project spine: a 3-minute travel vlog](main/en/spine-vlog-3m.md) | playbook / playbook | /en/article/spine-vlog-3m/ | [spine-vlog-3m.md](main/en/spine-vlog-3m.md) |
 
-### 故事与编剧 · Story & Screenwriting（48 篇）
+### 故事与编剧 · Story & Screenwriting（56 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [5-day path to rewriting one scene](story/en/path-scene-rewrite.md) | 路径 / Path | /en/article/path-scene-rewrite/ | [path-scene-rewrite.md](story/en/path-scene-rewrite.md) |
+| [Low-budget scene economy: 3 conditions for shooting 6 scenes in one space](story/en/article-scene-economy.md) | 文章 / Article | /en/article/article-scene-economy/ | [article-scene-economy.md](story/en/article-scene-economy.md) |
+| [Turning subtext into action: 3 rewrite steps](story/en/article-subtext-action.md) | 文章 / Article | /en/article/article-subtext-action/ | [article-subtext-action.md](story/en/article-subtext-action.md) |
 | [Object Storytelling: Let a Prop Carry the Line](story/en/deep-scene-object.md) | 文章 / Article | /en/article/deep-scene-object/ | [deep-scene-object.md](story/en/deep-scene-object.md) |
 | [The Silent Scene: Tell It Without Dialogue](story/en/deep-silent-scene.md) | 文章 / Article | /en/article/deep-silent-scene/ | [deep-silent-scene.md](story/en/deep-silent-scene.md) |
 | [Coverage board: shot sheet to animatic](story/en/deep-coverage-board.md) | 文章 / Article | /en/article/deep-coverage-board/ | [deep-coverage-board.md](story/en/deep-coverage-board.md) |
@@ -907,13 +965,20 @@
 | [Sequence Board: Shoot the Scene, Not the Script](story/en/sequence-board.md) | 文章 / Article | /en/article/sequence-board/ | [sequence-board.md](story/en/sequence-board.md) |
 | [Shot Sheet: Number, Framing, Action, Duration](story/en/shot-sheet.md) | 文章 / Article | /en/article/shot-sheet/ | [shot-sheet.md](story/en/shot-sheet.md) |
 | [The Shot Sheet: Turn One Line into Eight Shootable Shots](story/en/storyboard/storyboard.md) | 文章 / Article | /en/article/storyboard/ | [storyboard.md](story/en/storyboard/storyboard.md) |
+| [Dialogue polish log: 3 passes from 400 to 280 characters](story/en/template-dialogue-pass.md) | 模板 / Template | /en/article/template-dialogue-pass/ | [template-dialogue-pass.md](story/en/template-dialogue-pass.md) |
+| [Scene beat breakdown sheet: 6 beats and a change check](story/en/template-scene-breakdown.md) | 模板 / Template | /en/article/template-scene-breakdown/ | [template-scene-breakdown.md](story/en/template-scene-breakdown.md) |
+| [Table-read check tool: 90 minutes and 3 categories of notes](story/en/tool-read-through-check.md) | 工具 / Tool | /en/article/tool-read-through-check/ | [tool-read-through-check.md](story/en/tool-read-through-check.md) |
+| [Case breakdown: a 5-minute documentary built around one interviewee](story/en/case-documentary-interview.md) | 案例 / Case | /en/article/case-documentary-interview/ | [case-documentary-interview.md](story/en/case-documentary-interview.md) |
+| [Case breakdown: 3 hooks in a 2-minute vertical short-drama pilot](story/en/case-short-drama-pilot.md) | 案例 / Case | /en/article/case-short-drama-pilot/ | [case-short-drama-pilot.md](story/en/case-short-drama-pilot.md) |
 
-### 拍摄 · Shooting（51 篇）
+### 拍摄 · Shooting（55 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
 | [Prop Continuity: Photograph the Table](shoot/en/prop-continuity.md) | 文章 / Article | /en/article/prop-continuity/ | [prop-continuity.md](shoot/en/prop-continuity.md) |
 | [Set Dressing: Props Tell the Character](shoot/en/set-dressing.md) | 文章 / Article | /en/article/set-dressing/ | [set-dressing.md](shoot/en/set-dressing.md) |
+| [Exposure swaps: doubling ISO equals one stop of shutter](shoot/en/article-exposure-swap.md) | 文章 / Article | /en/article/article-exposure-swap/ | [article-exposure-swap.md](shoot/en/article-exposure-swap.md) |
+| [Windproof location sound: 3 fixes and one 30-second test](shoot/en/article-wind-sound.md) | 文章 / Article | /en/article/article-wind-sound/ | [article-wind-sound.md](shoot/en/article-wind-sound.md) |
 | [Blocking: Let the Body Tell the Story](shoot/en/blocking.md) | 文章 / Article | /en/article/blocking/ | [blocking.md](shoot/en/blocking.md) |
 | [The Axis Record: Lock Left and Right Before Crossing](shoot/en/camera/axis-line.md) | 文章 / Article | /en/article/axis-line/ | [axis-line.md](shoot/en/camera/axis-line.md) |
 | [Camera Movement: Ask Why Before How](shoot/en/camera/camera-move.md) | 文章 / Article | /en/article/camera-move/ | [camera-move.md](shoot/en/camera/camera-move.md) |
@@ -963,14 +1028,17 @@
 | [Wireless Lav: Hide It, Back It Up](shoot/en/wireless-lav.md) | 文章 / Article | /en/article/wireless-lav/ | [wireless-lav.md](shoot/en/wireless-lav.md) |
 | [LED Virtual Production: Wall, Tracking, Sync, and Color](shoot/en/led-virtual-production.md) | 文章 / Article | /en/article/led-virtual-production/ | [led-virtual-production.md](shoot/en/led-virtual-production.md) |
 | [LED Volume: Track First, Light Second](shoot/en/led-volume.md) | 文章 / Article | /en/article/led-volume/ | [led-volume.md](shoot/en/led-volume.md) |
+| [Exterior shooting and weather windows: from watching the sky to 3-hour window sheets](shoot/en/history-weather-window.md) | 影像史 / History | /en/article/history-weather-window/ | [history-weather-window.md](shoot/en/history-weather-window.md) |
+| [Focal length language: what wide, normal and telephoto each tell the viewer](shoot/en/literacy-lens-focal.md) | 素养 / Literacy | /en/article/literacy-lens-focal/ | [literacy-lens-focal.md](shoot/en/literacy-lens-focal.md) |
 
-### 后期 · Post（54 篇）
+### 后期 · Post（59 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
 | [Audio Description: Say What Matters](post/en/audio-description.md) | 文章 / Article | /en/article/audio-description/ | [audio-description.md](post/en/audio-description.md) |
 | [Multilingual Subtitles: One Language at a Time](post/en/multilingual-subtitles.md) | 文章 / Article | /en/article/multilingual-subtitles/ | [multilingual-subtitles.md](post/en/multilingual-subtitles.md) |
 | [SDH: More Than Dialogue](post/en/sdh.md) | 文章 / Article | /en/article/sdh/ | [sdh.md](post/en/sdh.md) |
+| [Editing rhythm: placing cuts on 3-second and 6-second breathing points](post/en/article-edit-rhythm-beat.md) | 文章 / Article | /en/article/article-edit-rhythm-beat/ | [article-edit-rhythm-beat.md](post/en/article-edit-rhythm-beat.md) |
 | [Archive and Asset Reuse: Make the Next Film Faster](post/en/archive-reuse.md) | 文章 / Article | /en/article/archive-reuse/ | [archive-reuse.md](post/en/archive-reuse.md) |
 | [Backup Recovery: Rehearse One Restore](post/en/backup-recovery.md) | 文章 / Article | /en/article/backup-recovery/ | [backup-recovery.md](post/en/backup-recovery.md) |
 | [DIT and Data Handoff: The First Handoff from Set to Post](post/en/dit-data-handoff.md) | 文章 / Article | /en/article/dit-data-handoff/ | [dit-data-handoff.md](post/en/dit-data-handoff.md) |
@@ -1022,11 +1090,17 @@
 | [Rotoscoping: One Frame at a Time](post/en/rotoscoping.md) | 文章 / Article | /en/article/rotoscoping/ | [rotoscoping.md](post/en/rotoscoping.md) |
 | [Tracking: Put the Point on Something Real](post/en/tracking.md) | 文章 / Article | /en/article/tracking/ | [tracking.md](post/en/tracking.md) |
 | [The Compositing Acceptance Card: Light Before Edges](post/en/vfx/vfx-composite.md) | 文章 / Article | /en/article/vfx-composite/ | [vfx-composite.md](post/en/vfx/vfx-composite.md) |
+| [Proxy workflow check tool: 5 items to keep media linked](post/en/tool-proxy-workflow-check.md) | 工具 / Tool | /en/article/tool-proxy-workflow-check/ | [tool-proxy-workflow-check.md](post/en/tool-proxy-workflow-check.md) |
+| [Sound delivery check tool: 3 tracks and 3 metrics](post/en/tool-sound-deliver-check.md) | 工具 / Tool | /en/article/tool-sound-deliver-check/ | [tool-sound-deliver-check.md](post/en/tool-sound-deliver-check.md) |
+| [Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut](post/en/case-doc-roughcut.md) | 案例 / Case | /en/article/case-doc-roughcut/ | [case-doc-roughcut.md](post/en/case-doc-roughcut.md) |
+| [Case breakdown: post-delivery pack for a 2-minute vertical short drama](post/en/case-vertical-drama-post.md) | 案例 / Case | /en/article/case-vertical-drama-post/ | [case-vertical-drama-post.md](post/en/case-vertical-drama-post.md) |
 
-### 动画 · Animation（40 篇）
+### 动画 · Animation（55 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [7-day 2D short film learning path](animation/en/path-2d-short.md) | 路径 / Path | /en/article/path-2d-short/ | [path-2d-short.md](animation/en/path-2d-short.md) |
+| [5-day single-shot 3D learning path](animation/en/path-3d-shot.md) | 路径 / Path | /en/article/path-3d-shot/ | [path-3d-shot.md](animation/en/path-3d-shot.md) |
 | [2D Animation: Keyframes, Breakdowns, Loops](animation/en/2d/2d-animation.md) | 文章 / Article | /en/article/2d-animation/ | [2d-animation.md](animation/en/2d/2d-animation.md) |
 | [2D Camera: Pan and Multiplane](animation/en/2d-camera.md) | 文章 / Article | /en/article/2d-camera/ | [2d-camera.md](animation/en/2d-camera.md) |
 | [2D Compositing: Separate Background, Character, Light](animation/en/2d-compositing.md) | 文章 / Article | /en/article/2d-compositing/ | [2d-compositing.md](animation/en/2d-compositing.md) |
@@ -1042,6 +1116,7 @@
 | [Modeling: Silhouette Before Polygons](animation/en/modeling.md) | 文章 / Article | /en/article/modeling/ | [modeling.md](animation/en/modeling.md) |
 | [Render: Samples and Noise](animation/en/render.md) | 文章 / Article | /en/article/render/ | [render.md](animation/en/render.md) |
 | [Rigging: Make the Joints Turn](animation/en/rigging.md) | 文章 / Article | /en/article/rigging/ | [rigging.md](animation/en/rigging.md) |
+| [Animation lip-sync and sound sync: keeping 24fps drift within 1 frame](animation/en/article-animation-sound-sync.md) | 文章 / Article | /en/article/article-animation-sound-sync/ | [article-animation-sound-sync.md](animation/en/article-animation-sound-sync.md) |
 | [Animation Case: From Board to Final](animation/en/animation-case.md) | 文章 / Article | /en/article/animation-case/ | [animation-case.md](animation/en/animation-case.md) |
 | [Animation Acting: Give the Character an Intention](animation/en/deep-animation-acting.md) | 文章 / Article | /en/article/deep-animation-acting/ | [deep-animation-acting.md](animation/en/deep-animation-acting.md) |
 | [Motion Graphics Systems: From One Line to a Grammar](animation/en/deep-motion-graphics.md) | 文章 / Article | /en/article/deep-motion-graphics/ | [deep-motion-graphics.md](animation/en/deep-motion-graphics.md) |
@@ -1067,12 +1142,26 @@
 | [Stop-Motion Motion Blur: Shoot It Twice](animation/en/stop-motion-motion-blur.md) | 文章 / Article | /en/article/stop-motion-motion-blur/ | [stop-motion-motion-blur.md](animation/en/stop-motion-motion-blur.md) |
 | [Stop-Motion Set: Scale and Perspective](animation/en/stop-motion-set.md) | 文章 / Article | /en/article/stop-motion-set/ | [stop-motion-set.md](animation/en/stop-motion-set.md) |
 | [Timing in Animation: The Weight Lives Between Two Keys](animation/en/timing/animation-timing.md) | 文章 / Article | /en/article/animation-timing/ | [animation-timing.md](animation/en/timing/animation-timing.md) |
+| [Animatic sheet: a 6-shot rhythm check template](animation/en/template-animatic-sheet.md) | 模板 / Template | /en/article/template-animatic-sheet/ | [template-animatic-sheet.md](animation/en/template-animatic-sheet.md) |
+| [Motion-graphics storyboard: a 3-scene, 4-layer template](animation/en/template-mg-storyboard.md) | 模板 / Template | /en/article/template-mg-storyboard/ | [template-mg-storyboard.md](animation/en/template-mg-storyboard.md) |
+| [Rig handoff checklist: a 3-bone-chain test template](animation/en/template-rig-checklist.md) | 模板 / Template | /en/article/template-rig-checklist/ | [template-rig-checklist.md](animation/en/template-rig-checklist.md) |
+| [Case breakdown: 8-layer structure of a 60-second 2D explainer animation](animation/en/case-2d-explainer-60s.md) | 案例 / Case | /en/article/case-2d-explainer-60s/ | [case-2d-explainer-60s.md](animation/en/case-2d-explainer-60s.md) |
+| [Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough](animation/en/case-3d-arch-walkthrough.md) | 案例 / Case | /en/article/case-3d-arch-walkthrough/ | [case-3d-arch-walkthrough.md](animation/en/case-3d-arch-walkthrough.md) |
+| [Case breakdown: delivering an 8-frame looping game prop at 24fps](animation/en/case-loop-game-asset.md) | 案例 / Case | /en/article/case-loop-game-asset/ | [case-loop-game-asset.md](animation/en/case-loop-game-asset.md) |
+| [Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch](animation/en/case-mg-product-launch.md) | 案例 / Case | /en/article/case-mg-product-launch/ | [case-mg-product-launch.md](animation/en/case-mg-product-launch.md) |
+| [Case breakdown: a 15-second clay stop-motion ad handoff at 24fps](animation/en/case-stop-motion-ad.md) | 案例 / Case | /en/article/case-stop-motion-ad/ | [case-stop-motion-ad.md](animation/en/case-stop-motion-ad.md) |
+| [From cel to digital paint: 3 shifts in animation production](animation/en/history-cel-to-digital.md) | 影像史 / History | /en/article/history-cel-to-digital/ | [history-cel-to-digital.md](animation/en/history-cel-to-digital.md) |
+| [Stop-motion evolution: from frame-by-frame posing to digital compositing](animation/en/history-stop-motion-evolution.md) | 影像史 / History | /en/article/history-stop-motion-evolution/ | [history-stop-motion-evolution.md](animation/en/history-stop-motion-evolution.md) |
+| [AI animation style and rights boundaries: 3 evidence layers before delivery](animation/en/literacy-ai-animation-rights.md) | 素养 / Literacy | /en/article/literacy-ai-animation-rights/ | [literacy-ai-animation-rights.md](animation/en/literacy-ai-animation-rights.md) |
+| [Spotting exaggeration in animation demos: 3 questions for visual claims](animation/en/literacy-animation-claim.md) | 素养 / Literacy | /en/article/literacy-animation-claim/ | [literacy-animation-claim.md](animation/en/literacy-animation-claim.md) |
 
-### 片型 · Formats（64 篇）
+### 片型 · Formats（72 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [7-day path to choose a format and shoot your first film](formats/en/path-first-format.md) | 路径 / Path | /en/article/path-first-format/ | [path-first-format.md](formats/en/path-first-format.md) |
 | [Product Ad: Build 15 Seconds from Problem, Proof and One Action](formats/en/ad/product-ad.md) | 文章 / Article | /en/article/product-ad/ | [product-ad.md](formats/en/ad/product-ad.md) |
+| [Hybrid format boundaries: keeping a 3-minute talking-head plus documentary piece coherent](formats/en/article-hybrid-format.md) | 文章 / Article | /en/article/article-hybrid-format/ | [article-hybrid-format.md](formats/en/article-hybrid-format.md) |
 | [Brand Film Breakdown: Build a World in Ninety Seconds](formats/en/brand-film-breakdown.md) | 文章 / Article | /en/article/brand-film-breakdown/ | [brand-film-breakdown.md](formats/en/brand-film-breakdown.md) |
 | [Brand Film Template: Stance, Evidence, Landing](formats/en/brand-film-template.md) | 文章 / Article | /en/article/brand-film-template/ | [brand-film-template.md](formats/en/brand-film-template.md) |
 | [Brand Film: Make Them Believe One Sentence](formats/en/brand/brand-film.md) | 文章 / Article | /en/article/brand-film/ | [brand-film.md](formats/en/brand/brand-film.md) |
@@ -1136,11 +1225,18 @@
 | [Wedding Breakdown: Six Minutes Without a Checklist](formats/en/wedding-breakdown.md) | 文章 / Article | /en/article/wedding-breakdown/ | [wedding-breakdown.md](formats/en/wedding-breakdown.md) |
 | [Wedding Film Structure: Ceremony Before Style](formats/en/wedding-structure.md) | 文章 / Article | /en/article/wedding-structure/ | [wedding-structure.md](formats/en/wedding-structure.md) |
 | [Wedding Template: Opening, Ceremony, Blessing](formats/en/wedding-template.md) | 文章 / Article | /en/article/wedding-template/ | [wedding-template.md](formats/en/wedding-template.md) |
+| [Live run sheet template: 12 segments across 60 minutes](formats/en/template-live-run-sheet.md) | 模板 / Template | /en/article/template-live-run-sheet/ | [template-live-run-sheet.md](formats/en/template-live-run-sheet.md) |
+| [Series bible template: shared rules and delivery sheet for 5 episodes](formats/en/template-series-bible.md) | 模板 / Template | /en/article/template-series-bible/ | [template-series-bible.md](formats/en/template-series-bible.md) |
+| [Vlog shot list template: 8 shots for a one-day shoot](formats/en/template-vlog-shot-list.md) | 模板 / Template | /en/article/template-vlog-shot-list/ | [template-vlog-shot-list.md](formats/en/template-vlog-shot-list.md) |
+| [Case breakdown: a 3-camera setup for a 60-minute live podcast video](formats/en/case-live-podcast-video.md) | 案例 / Case | /en/article/case-live-podcast-video/ | [case-live-podcast-video.md](formats/en/case-live-podcast-video.md) |
+| [Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight](formats/en/case-sports-highlight.md) | 案例 / Case | /en/article/case-sports-highlight/ | [case-sports-highlight.md](formats/en/case-sports-highlight.md) |
+| [Case breakdown: structure and delivery for a 5-episode, 3-minute tutorial series](formats/en/case-tutorial-series.md) | 案例 / Case | /en/article/case-tutorial-series/ | [case-tutorial-series.md](formats/en/case-tutorial-series.md) |
 
-### 工具 · Tools（125 篇）
+### 工具 · Tools（130 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot](tools/en/article-gear-rental-math.md) | 文章 / Article | /en/article/article-gear-rental-math/ | [article-gear-rental-math.md](tools/en/article-gear-rental-math.md) |
 | [Audio Basics: Mic Position Beats Price](tools/en/audio/audio-position.md) | 文章 / Article | /en/article/audio-position/ | [audio-position.md](tools/en/audio/audio-position.md) |
 | [How to Choose a Camera: Constraints Before Brands](tools/en/camera/camera-choice.md) | 文章 / Article | /en/article/camera-choice/ | [camera-choice.md](tools/en/camera/camera-choice.md) |
 | [Gear Maintenance: Before Call, After Wrap, In Storage](tools/en/deep-camera-maintenance.md) | 文章 / Article | /en/article/deep-camera-maintenance/ | [deep-camera-maintenance.md](tools/en/deep-camera-maintenance.md) |
@@ -1258,6 +1354,10 @@
 | [Video Assist: Playback on Set](tools/en/video-assist.md) | 工具 / Tool | /en/article/video-assist/ | [video-assist.md](tools/en/video-assist.md) |
 | [Wireless Video: Latency and Interference](tools/en/wireless-video.md) | 工具 / Tool | /en/article/wireless-video/ | [wireless-video.md](tools/en/wireless-video.md) |
 | [Zoom Lens: Convenience Has a Cost](tools/en/zoom-lens.md) | 工具 / Tool | /en/article/zoom-lens/ | [zoom-lens.md](tools/en/zoom-lens.md) |
+| [Budget trim tool: which 3 lines to cut first when trimming 10%](tools/en/tool-budget-trim.md) | 工具 / Tool | /en/article/tool-budget-trim/ | [tool-budget-trim.md](tools/en/tool-budget-trim.md) |
+| [Small-crew role check tool: 4 people, 3 duties each for one day](tools/en/tool-crew-role-check.md) | 工具 / Tool | /en/article/tool-crew-role-check/ | [tool-crew-role-check.md](tools/en/tool-crew-role-check.md) |
+| [Location scout tool: 6 checks in 30 minutes per location](tools/en/tool-location-scout-sheet.md) | 工具 / Tool | /en/article/tool-location-scout-sheet/ | [tool-location-scout-sheet.md](tools/en/tool-location-scout-sheet.md) |
+| [Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours](tools/en/tool-shoot-day-timer.md) | 工具 / Tool | /en/article/tool-shoot-day-timer/ | [tool-shoot-day-timer.md](tools/en/tool-shoot-day-timer.md) |
 | [Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition](tools/en/aspect-calculator.md) | 计算器 / Calculator | /en/article/aspect-calculator/ | [aspect-calculator.md](tools/en/aspect-calculator.md) |
 | [Bitrate Calculator: Set the Average, Then Plan Capacity](tools/en/bitrate-calculator.md) | 计算器 / Calculator | /en/article/bitrate-calculator/ | [bitrate-calculator.md](tools/en/bitrate-calculator.md) |
 | [Budget Calculator: Four Buckets](tools/en/budget-calculator.md) | 计算器 / Calculator | /en/article/budget-calculator/ | [budget-calculator.md](tools/en/budget-calculator.md) |
@@ -1267,10 +1367,12 @@
 | [Subtitle CPS: A Project Workline Is Not a Platform Rule](tools/en/subtitle-cps.md) | 计算器 / Calculator | /en/article/subtitle-cps/ | [subtitle-cps.md](tools/en/subtitle-cps.md) |
 | [Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle](tools/en/calculators/fov.md) | 计算器 / Calculator | /en/article/fov/ | [fov.md](tools/en/calculators/fov.md) |
 
-### 影像史与素养 · History & Literacy（48 篇）
+### 影像史与素养 · History & Literacy（58 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
+| [10-day archive documentary learning path](context/en/path-archive-doc.md) | 路径 / Path | /en/article/path-archive-doc/ | [path-archive-doc.md](context/en/path-archive-doc.md) |
+| [7-day compliance path for a campus media project](context/en/path-media-project.md) | 路径 / Path | /en/article/path-media-project/ | [path-media-project.md](context/en/path-media-project.md) |
 | [Archive Ethics: Restoration, Alteration, Credit](context/en/deep-archive-ethics.md) | 文章 / Article | /en/article/deep-archive-ethics/ | [deep-archive-ethics.md](context/en/deep-archive-ethics.md) |
 | [Platform History: From Channels to Feeds](context/en/deep-platform-history.md) | 文章 / Article | /en/article/deep-platform-history/ | [deep-platform-history.md](context/en/deep-platform-history.md) |
 | [AI compliance: labelling, deepfakes, data](context/en/deep-ai-regulation.md) | 文章 / Article | /en/article/deep-ai-regulation/ | [deep-ai-regulation.md](context/en/deep-ai-regulation.md) |
@@ -1289,12 +1391,18 @@
 | [Media Literacy: Five Questions for Any Video](context/en/literacy/media-literacy.md) | 文章 / Article | /en/article/media-literacy/ | [media-literacy.md](context/en/literacy/media-literacy.md) |
 | [Rights Check: Put Territory, Dates and Evidence into the Release Decision](context/en/rights/copyright.md) | 文章 / Article | /en/article/copyright/ | [copyright.md](context/en/rights/copyright.md) |
 | [Screen Size and Viewing Distance: Calculate Before Framing](context/en/viewing/screen-size.md) | 文章 / Article | /en/article/screen-size/ | [screen-size.md](context/en/viewing/screen-size.md) |
+| [Pre-release copyright and rights self-check: 12 items to clear](context/en/tool-release-check.md) | 工具 / Tool | /en/article/tool-release-check/ | [tool-release-check.md](context/en/tool-release-check.md) |
+| [Case breakdown: 4 releases and archive handoff for a community oral-history short](context/en/case-community-oral-history.md) | 案例 / Case | /en/article/case-community-oral-history/ | [case-community-oral-history.md](context/en/case-community-oral-history.md) |
+| [Case breakdown: budget and rights ledger for a crowdfunded documentary short](context/en/case-crowdfunded-doc.md) | 案例 / Case | /en/article/case-crowdfunded-doc/ | [case-crowdfunded-doc.md](context/en/case-crowdfunded-doc.md) |
+| [Case breakdown: a 3-source verification flow for a 60-second news short](context/en/case-news-verify-video.md) | 案例 / Case | /en/article/case-news-verify-video/ | [case-news-verify-video.md](context/en/case-news-verify-video.md) |
 | [16mm: Cinema Left the Theater](context/en/16mm.md) | 影像史 / History | /en/article/16mm/ | [16mm.md](context/en/16mm.md) |
 | [AI Video Prehistory: From Automatic Processing to Traceable Generation](context/en/ai-video-history.md) | 影像史 / History | /en/article/ai-video-history/ | [ai-video-history.md](context/en/ai-video-history.md) |
 | [Camera Obscura: The Image Learned to Stand Upside Down](context/en/camera-obscura.md) | 影像史 / History | /en/article/camera-obscura/ | [camera-obscura.md](context/en/camera-obscura.md) |
 | [Digital Cinema: Film Left the Projector](context/en/digital-cinema.md) | 影像史 / History | /en/article/digital-cinema/ | [digital-cinema.md](context/en/digital-cinema.md) |
 | [DSLR Video: The Cinematic Look Went Downmarket](context/en/dslr-video.md) | 影像史 / History | /en/article/dslr-video/ | [dslr-video.md](context/en/dslr-video.md) |
 | [Edison''s Kinetoscope: Cinema for One](context/en/edison-kinetoscope.md) | 影像史 / History | /en/article/edison-kinetoscope/ | [edison-kinetoscope.md](context/en/edison-kinetoscope.md) |
+| [News short-form evolution: from cinema newsreels to vertical briefs](context/en/history-newsreel.md) | 影像史 / History | /en/article/history-newsreel/ | [history-newsreel.md](context/en/history-newsreel.md) |
+| [Subtitle technology evolution: from cinema titles to automatic captions](context/en/history-subtitle-culture.md) | 影像史 / History | /en/article/history-subtitle-culture/ | [history-subtitle-culture.md](context/en/history-subtitle-culture.md) |
 | [Lumière: The Train That Made People Flinch](context/en/lumiere.md) | 影像史 / History | /en/article/lumiere/ | [lumiere.md](context/en/lumiere.md) |
 | [Montage: Shots Learned to Mean](context/en/montage.md) | 影像史 / History | /en/article/montage/ | [montage.md](context/en/montage.md) |
 | [Muybridge: The Second a Horse Ran](context/en/muybridge.md) | 影像史 / History | /en/article/muybridge/ | [muybridge.md](context/en/muybridge.md) |
@@ -1314,6 +1422,8 @@
 | [Clickbait: What the Title Promises, What the Body Gives](context/en/clickbait.md) | 素养 / Literacy | /en/article/clickbait/ | [clickbait.md](context/en/clickbait.md) |
 | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 素养 / Literacy | /en/article/deepfake/ | [deepfake.md](context/en/deepfake.md) |
 | [Edit Manipulation: Which Sentence Was Cut?](context/en/edit-manipulation.md) | 素养 / Literacy | /en/article/edit-manipulation/ | [edit-manipulation.md](context/en/edit-manipulation.md) |
+| [Headline and thumbnail evidence check: 3 steps to spot exaggeration](context/en/literacy-headline-test.md) | 素养 / Literacy | /en/article/literacy-headline-test/ | [literacy-headline-test.md](context/en/literacy-headline-test.md) |
+| [Recognizing synthetic voice: 3 clues and 1 verification step](context/en/literacy-synthetic-voice.md) | 素养 / Literacy | /en/article/literacy-synthetic-voice/ | [literacy-synthetic-voice.md](context/en/literacy-synthetic-voice.md) |
 | [News Video: Scene, Secondhand Source, Verification](context/en/news-video.md) | 素养 / Literacy | /en/article/news-video/ | [news-video.md](context/en/news-video.md) |
 | [Platform Rules: What Gets Throttled](context/en/platform-rules.md) | 素养 / Literacy | /en/article/platform-rules/ | [platform-rules.md](context/en/platform-rules.md) |
 | [Source Check: Who Posted It First?](context/en/source-check.md) | 素养 / Literacy | /en/article/source-check/ | [source-check.md](context/en/source-check.md) |

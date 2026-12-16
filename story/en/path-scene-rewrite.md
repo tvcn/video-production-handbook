@@ -1,0 +1,83 @@
+---
+id: story.path.path-scene-rewrite.en
+site: story
+type: path
+lang: en
+route_role: core
+translation_key: story.path.path-scene-rewrite
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "5-day path to rewriting one scene"
+summary: "A five-day route to rewrite one two-page scene through four steps: diagnose the problem, define one change, reorder beats and read aloud, changing one layer per day."
+slug: path-scene-rewrite
+aliases: [path-scene-rewrite]
+canonical_site: story
+canonical_path: /en/article/path-scene-rewrite/
+status: published
+difficulty: intermediate
+stage: script
+format: learning-path
+diagram: /images/diagrams/en/cr-path-scene-rewrite-en.svg
+diagram_alt: "Four-step check diagram for 5-day path to rewriting one scene"
+diagram_caption: "See four steps across 5 days and six beats: one action per beat and one observable change at the end."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+---
+<p>Task: a writer has 5 days to rewrite one two-page scene so it ends with one clear change, logging the work across diagnosis, defining the change, reordering beats and reading aloud.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="path-scene-rewrite-core">
+  <img src="/images/diagrams/en/cr-path-scene-rewrite-en.svg" width="1280" height="720" alt="Four-step check diagram for 5-day path to rewriting one scene">
+  <figcaption>See four steps across 5 days and six beats: one action per beat and one observable change at the end.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: split 5 days as 1/1/2/1; keep the scene at two pages and about 400 characters of dialogue, end on one observable change, and touch only one layer per day to avoid churn.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| One writer, 5 days, one two-page scene | Revision log and read-aloud check | Whole-script restructuring across 20 scenes |
+| About 400 characters of dialogue and one closing change | Keep drafts v1 to v4 | Adaptations of existing works without rights |
+
+## How to do it
+1. Day 1: read the original scene and list three problems, who wants what, where conflict sits and whether the end changes, then pick the single key one.
+2. Day 2: define one observable change, such as who hands over a key or who admits a lie, and summarize the new end state in one line.
+3. Days 3-4: reorder six beats with one action each, cut lines that do not push the change and cap the scene at 400 characters.
+4. Day 5: read aloud twice and ask one listener to restate the ending; if the restatement misses, revise only that beat.
+<a href="../../assets/templates/path-scene-rewrite-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 days = 1 diagnosis + 1 defining the change + 2 reordering + 1 read-aloud; 400 characters / 6 beats is about 67 per beat; one layer per day yields drafts v1-v4. Retest: two read-alouds take about 4 minutes and the listener restates the ending change.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| On day 2 of the 5-day scene rewrite the ending still has no change | The intended change is too large | Shrink it to one action such as handing over a key and reorder six beats |
+| Dialogue exceeds 400 characters | Every beat adds explanation | Cut repeated explanation and keep action plus key lines |
+| Listener cannot restate the ending | Scene stops mid-argument | Close the beat with one observable action |
+| Day 4 changes both character and structure | Too many layers touched at once | Return to the prior draft and change structure only |
+
+## Failure and fix
+- Symptom: Characters sound alike; Cause: Every line is a complete statement; Fix: Let one interrupt and answer sideways.
+- Symptom: Beats repeat; Cause: Beats 3 and 4 both argue; Fix: Merge or turn one into an escalating action.
+- Symptom: Read-aloud feels awkward; Cause: Sentences run past 30 characters; Fix: Split into two short lines with natural pauses.
+
+## Acceptance
+- [ ] Five days follow 1/1/2/1 with drafts v1-v4
+- [ ] Scene stays two pages with 400 characters or fewer
+- [ ] Six beats, one action each
+- [ ] Ending contains one observable change
+- [ ] Two read-alouds and a listener can restate the ending
+- [ ] One layer changed per day with reason logged
+
+## Same-site next reads
+<a href="../template-scene-breakdown/">Scene beat breakdown sheet: 6 beats and a change check</a> · <a href="../template-dialogue-pass/">Dialogue polish log: 3 passes from 400 to 280 characters</a>
+<p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

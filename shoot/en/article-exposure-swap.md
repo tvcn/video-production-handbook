@@ -1,0 +1,83 @@
+---
+id: shoot.article.article-exposure-swap.en
+site: shoot
+type: article
+lang: en
+route_role: core
+translation_key: shoot.article.article-exposure-swap
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Exposure swaps: doubling ISO equals one stop of shutter"
+summary: "One worked example of swapping exposure controls: ISO 100 to 200 adds 1 stop, shutter 1/50 to 1/100 removes 1 stop, and brightness stays the same."
+slug: article-exposure-swap
+aliases: [article-exposure-swap]
+canonical_site: shoot
+canonical_path: /en/article/article-exposure-swap/
+status: published
+difficulty: beginner
+stage: gear
+format: guide
+diagram: /images/diagrams/en/cr-article-exposure-swap-en.svg
+diagram_alt: "Four-step check diagram for Exposure swaps: doubling ISO equals one stop of shutter"
+diagram_caption: "See the one-stop swap: shutter 1/50 to 1/100 halves light, ISO 100 to 200 doubles gain, brightness holds."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
+---
+<p>Task: indoors at 1/50 second and ISO 100 with normal exposure, you want 1/100 second to reduce motion blur; calculate what ISO restores brightness.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="article-exposure-swap-core">
+  <img src="/images/diagrams/en/cr-article-exposure-swap-en.svg" width="1280" height="720" alt="Four-step check diagram for Exposure swaps: doubling ISO equals one stop of shutter">
+  <figcaption>See the one-stop swap: shutter 1/50 to 1/100 halves light, ISO 100 to 200 doubles gain, brightness holds.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: shutter from 1/50 to 1/100 removes one stop of light and ISO 100 to 200 adds one stop back; brightness holds, at the cost of slightly more noise.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| Indoor ambient or continuous light, one camera | One swap example and two comparison stills | ND filters and studio flash sync |
+| Normal exposure at 1/50 and ISO 100 | Recalculate by the doubling rule | High-speed or long-exposure specialty work |
+
+## How to do it
+1. Shoot a baseline at 1/50 and ISO 100, confirm normal brightness and no clipped histogram.
+2. Move shutter from 1/50 to 1/100, losing 1 stop, and take a frame to confirm it darkens.
+3. Double ISO from 100 to 200 for 1 stop back with aperture unchanged and take a comparison frame.
+4. Compare histograms and noise in both frames, logging shutter, ISO and the one-stop swap conclusion.
+<a href="../../assets/templates/article-exposure-swap-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: baseline 1/50, ISO 100, aperture fixed. Recalc: shutter 1/50 to 1/100 is 1 stop or half the light; ISO 100 to 200 is 1 stop or double gain; 1/2 x 2 = 1, brightness unchanged. Retest: two frames differ in mean brightness by 5% or less, with slightly more noise at ISO 200.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| In the exposure swap the frame darkens at 1/100 | ISO left at 100 | Double ISO to 200 to restore 1 stop |
+| ISO 200 shows visible noise | Indoor light too dim | Stay at 1/50 or add one lamp to return to ISO 100 |
+| Histogram clips highlights | ISO reached 400 with exposure compensation added | Return to 200 with aperture fixed |
+| 1/100 still shows motion blur | Subject moves fast | Move to 1/200 and double ISO again to 400 |
+
+## Failure and fix
+- Symptom: Two controls change and frame overexposes; Cause: Aperture moved too; Fix: Lock aperture and swap only shutter and ISO.
+- Symptom: Noise too heavy; Cause: ISO raised 2 stops; Fix: Add one lamp or drop shutter 1 stop instead.
+- Symptom: Histogram unreliable; Cause: Auto exposure active; Fix: Switch to manual exposure and relock before comparing.
+
+## Acceptance
+- [ ] Baseline is 1/50, ISO 100, aperture fixed
+- [ ] Shutter 1/50 to 1/100 stated as 1 stop less light
+- [ ] ISO 100 to 200 stated as 1 stop more gain
+- [ ] Recalc 1/2 x 2 = 1 for equal brightness
+- [ ] Two frames differ in mean brightness by 5% or less
+- [ ] Logs noise change at ISO 200 and a verdict
+
+## Same-site next reads
+<a href="../article-wind-sound/">Windproof location sound: 3 fixes and one 30-second test</a> · <a href="../history-weather-window/">Exterior shooting and weather windows: from watching the sky to 3-hour window sheets</a>
+<p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

@@ -1,0 +1,83 @@
+---
+id: animation.article.article-animation-sound-sync.en
+site: animation
+type: article
+lang: en
+route_role: core
+translation_key: animation.article.article-animation-sound-sync
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Animation lip-sync and sound sync: keeping 24fps drift within 1 frame"
+summary: "Align animation picture and sound at 24fps with three audio tracks and one sync sheet: lock dialogue first, add action sound, then check drift stays within one frame."
+slug: article-animation-sound-sync
+aliases: [article-animation-sound-sync]
+canonical_site: animation
+canonical_path: /en/article/article-animation-sound-sync/
+status: published
+difficulty: beginner
+stage: animation
+format: guide
+diagram: /images/diagrams/en/cr-article-animation-sound-sync-en.svg
+diagram_alt: "Four-step check diagram for Animation lip-sync and sound sync: keeping 24fps drift within 1 frame"
+diagram_caption: "See one 24fps frame at about 41.7 milliseconds: dialogue start, mouth open and contact frame land on the same cell."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+---
+<p>Task: an animator needs to align three audio tracks, dialogue, action sound and music, in a 15-second 24fps short, logging dialogue start frames and keeping final drift within one frame.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="article-animation-sound-sync-core">
+  <img src="/images/diagrams/en/cr-article-animation-sound-sync-en.svg" width="1280" height="720" alt="Four-step check diagram for Animation lip-sync and sound sync: keeping 24fps drift within 1 frame">
+  <figcaption>See one 24fps frame at about 41.7 milliseconds: dialogue start, mouth open and contact frame land on the same cell.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: record final dialogue and mark each line's start frame, place effects on the contact frame, and keep music 6 dB lower as a bed; at 24fps one frame is about 42 milliseconds and drift stays within one frame.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| 15-second animation at 24fps with 3 audio tracks | Sync sheet and timeline markers | Episodes requiring multi-language dubbing sync |
+| At least 2 mouth keyframes per line | Compare start frame line by line | Features mixing live sync sound with animation |
+
+## How to do it
+1. Record final dialogue and mark the first and last frames of every line at 24fps; copy them to the sync sheet.
+2. Set at least two mouth keyframes per line, align the first sound frame with mouth open, and fix keyframes whenever drift exceeds 1 frame.
+3. Place action effects on contact frames such as handshake, footstep or door close; listen once with music muted to confirm hit points.
+4. Lower the music bed by 6 dB, check peaks and overall loudness across three tracks, then export the master with the sync sheet.
+<a href="../../assets/templates/article-animation-sound-sync-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: 15 seconds, 24fps, 3 tracks, 1 line per cue. Recalc: 15 seconds x 24fps = 360 frames; one frame is 1/24 second or about 41.7 milliseconds; the 3 tracks are dialogue, effects and music; 2 frame marks per line across 5 lines gives 10 marks. Retest: listen once with music off and confirm 5 first-frame errors stay within 1 frame.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| In animation lip-sync the second line trails by 2 frames | One mouth keyframe was late | Move the mouth-open frame 1 frame earlier and relisten |
+| Action sound fires early | Effect sits on the prep frame, not contact | Move it to the contact frame and relisten once |
+| Music buries dialogue | Music level set by ear with no meter | Lower music 6 dB and check the peak meter |
+| Loudness jumps around | Effect peaks exceed dialogue by 3 dB | Add one limiter to effects and export again |
+
+## Failure and fix
+- Symptom: Dialogue drops a syllable; Cause: Plosive hit the mic; Fix: Record that line 15 centimeters from the mouth.
+- Symptom: Mouth motion looks mechanical; Cause: Only one open-close keyframe; Fix: Add one transition keyframe and re-align.
+- Symptom: Effects feel floaty; Cause: Project frame rate is 30fps; Fix: Set both project and effects back to 24fps.
+
+## Acceptance
+- [ ] 15 seconds at 24fps, 360 frames total
+- [ ] 3 separate tracks: dialogue, effects and music
+- [ ] Every line's first and last frames are marked on the sync sheet
+- [ ] At least 2 mouth keyframes per line with start drift under 1 frame
+- [ ] Music sits 6 dB below dialogue and effects peak within 3 dB
+- [ ] One music-off listen confirms all 5 lines are clear
+
+## Same-site next reads
+<a href="../case-stop-motion-ad/">Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</a> · <a href="../case-mg-product-launch/">Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</a>
+<p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

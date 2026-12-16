@@ -1,0 +1,83 @@
+---
+id: formats.case.case-sports-highlight.en
+site: formats
+type: case
+lang: en
+route_role: core
+translation_key: formats.case.case-sports-highlight
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight"
+summary: "Teaching composite: cutting an amateur basketball game into a 90-second highlight in six 15-second parts, logging 12 timecodes before editing."
+slug: case-sports-highlight
+aliases: [case-sports-highlight]
+canonical_site: formats
+canonical_path: /en/article/case-sports-highlight/
+status: published
+difficulty: beginner
+stage: format
+format: case-study
+diagram: /images/diagrams/en/cr-case-sports-highlight-en.svg
+diagram_alt: "Four-step check diagram for Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight"
+diagram_caption: "See six 15-second parts and 12 timecodes: log main and reverse angles before cutting each full action."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
+---
+<p>Task: a campus sports club has 2 hours after a game to post a 90-second highlight, logging 12 timecodes from 4 camera angles before cutting six 15-second parts.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="case-sports-highlight-core">
+  <img src="/images/diagrams/en/cr-case-sports-highlight-en.svg" width="1280" height="720" alt="Four-step check diagram for Case breakdown: 6-part rhythm and asset handling for a 90-second sports highlight">
+  <figcaption>See six 15-second parts and 12 timecodes: log main and reverse angles before cutting each full action.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: split 90 seconds into open, three scores, one defensive play and close, six 15-second parts; pick one main angle and one reverse angle per part, logging 12 timecodes before cutting.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| Amateur game, 90 seconds, 6 parts | Timecode sheet and 4 angles | Pro broadcasts needing live replay and graphics |
+| Delivery within 2 hours after the game | 12 timecodes logged before cutting | Commercial highlights using licensed music or TV feeds |
+
+## How to do it
+1. During or right after play log 12 timecodes: six main angles and six reverses, each with camera, quarter and player number.
+2. Write a six-part structure of 15 seconds each: open, three scores, one defensive play and close.
+3. In each part lock the action on the main angle, insert one reverse angle and keep the part to three shots or fewer.
+4. Add captions for score and player, export a 90-second 24fps master, check rhythm by part and hand to social.
+<a href="../../assets/templates/case-sports-highlight-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: 90 seconds, 6 parts, 15 seconds each, 12 timecodes. Recalc: 6 x 15 = 90 seconds; 90 x 24fps = 2,160 frames; 12 timecodes = 6 main plus 6 reverse; 2 hours = 120 minutes split into 40 selecting, 50 editing and 30 exporting. Retest: playback shows six 15-second parts with no more than 3 shots each.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| In the 90-second sports highlight the fourth score lacks a reverse angle | Only 6 main-angle timecodes were logged | Add one reverse timecode or use one slow-motion shot |
+| The 15-second open never shows the score | It jumps straight to a basket | Add one caption line for score and teams |
+| One part crams 6 shots | Too many cuts inside 14 seconds | Trim to 3 shots and keep one full action |
+| Export misses the 2-hour limit | Selecting timecodes took 70 minutes | Limit selection to 2 timecodes per part |
+
+## Failure and fix
+- Symptom: Shaky picture; Cause: Handheld telephoto without support; Fix: Use the tripod angle or apply one stabilization pass.
+- Symptom: Score caption reversed; Cause: Home and away order swapped; Fix: Recheck the scoreboard before export.
+- Symptom: Music buries crowd sound; Cause: Music track too dense; Fix: Drop music 6 dB and keep the crowd.
+
+## Acceptance
+- [ ] 90 seconds in six 15-second parts, 2,160 frames
+- [ ] 12 timecodes logged: 6 main plus 6 reverse
+- [ ] Each part has 3 shots or fewer with one full action
+- [ ] Score and team names appear within the 15-second open
+- [ ] Each part stays within 1 second of 15
+- [ ] Total export finishes within 2 hours after the game
+
+## Same-site next reads
+<a href="../path-first-format/">7-day path to choose a format and shoot your first film</a> · <a href="../template-live-run-sheet/">Live run sheet template: 12 segments across 60 minutes</a>
+<p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

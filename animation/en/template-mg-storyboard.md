@@ -1,0 +1,83 @@
+---
+id: animation.template.template-mg-storyboard.en
+site: animation
+type: template
+lang: en
+route_role: core
+translation_key: animation.template.template-mg-storyboard
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Motion-graphics storyboard: a 3-scene, 4-layer template"
+summary: "A motion-graphics board for a 30-second film: three 10-second scenes with entry time and keyframes for four layers in each scene."
+slug: template-mg-storyboard
+aliases: [template-mg-storyboard]
+canonical_site: animation
+canonical_path: /en/article/template-mg-storyboard/
+status: published
+difficulty: beginner
+stage: animate
+format: checklist
+diagram: /images/diagrams/en/cr-template-mg-storyboard-en.svg
+diagram_alt: "Four-step check diagram for Motion-graphics storyboard: a 3-scene, 4-layer template"
+diagram_caption: "See the 12 cells for three 10-second scenes and four layers: every cell lists an entry second and motion curve."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+---
+<p>Task: before producing a motion-graphics film, use one board to split 30 seconds into three 10-second scenes and log the entry second and motion for four layers in each scene.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="template-mg-storyboard-core">
+  <img src="/images/diagrams/en/cr-template-mg-storyboard-en.svg" width="1280" height="720" alt="Four-step check diagram for Motion-graphics storyboard: a 3-scene, 4-layer template">
+  <figcaption>See the 12 cells for three 10-second scenes and four layers: every cell lists an entry second and motion curve.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: 3 scenes x 10 seconds = 30 seconds, 250 frames per scene at 25fps; log background, product, text and number for every scene, and do not start production with a missing entry second.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| 30 seconds, 3 scenes, 4 layers | Board with 3 scene rows x 4 layers | Motion graphics longer than 2 minutes |
+| 25fps, 250 frames per scene | Frames matched to seconds | Live-action composites with 3D cameras |
+
+## How to do it
+1. Fill the header with title, 30 seconds, 3 scenes and 25fps; reserve one four-layer block per scene.
+2. For each scene log entry seconds and one motion curve for background, product, text and number.
+3. Place layers on the timeline per the board and check that all text and numbers are readable one second before each scene ends.
+4. Attach one still per scene, recheck and hand to the animator; pass only when stills match the board.
+<a href="../../assets/templates/template-mg-storyboard-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: 30 seconds, 3 scenes, 4 layers, 25fps. Recalc: 3 x 10 seconds = 30 seconds; 10 seconds x 25fps = 250 frames per scene; 3 scenes x 4 layers = 12 cells, each with one entry second and curve. Retest: compare stills with the board; all 12 cells are filled.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| A number cell in the MG storyboard is empty | The copy is not defined yet | Add one concrete number and entry second before continuing |
+| Text arrives too early and hides the product | Text enters at second 1 | Move text to second 3 and recheck the still |
+| All three scenes move identically | Every layer uses the same easing | Change motion direction in at least one scene |
+| Text is unread before the scene ends | Text holds for only 1 second | Enter 1 second earlier and hold for 2 seconds |
+
+## Failure and fix
+- Symptom: Board seconds disagree with timeline; Cause: Seconds were estimated at 30fps; Fix: Recalculate at 25fps and update the board.
+- Symptom: Text overlaps product; Cause: Layer order is reversed; Fix: Move the product layer above text.
+- Symptom: Stills do not match the board; Cause: Project was not updated after edits; Fix: Reset keyframes per board and re-export stills.
+
+## Acceptance
+- [ ] Header states 30 seconds, 3 scenes, 25fps
+- [ ] All 12 cells across 3 scenes and 4 layers are filled
+- [ ] Each cell has one entry second and one motion curve
+- [ ] Each scene is 250 frames, 750 total
+- [ ] Three stills are attached and match the board
+- [ ] Text and numbers stay readable one second before each scene ends
+
+## Same-site next reads
+<a href="../history-cel-to-digital/">From cel to digital paint: 3 shifts in animation production</a> · <a href="../history-stop-motion-evolution/">Stop-motion evolution: from frame-by-frame posing to digital compositing</a>
+<p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

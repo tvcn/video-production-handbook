@@ -1,0 +1,82 @@
+---
+id: animation.case.case-loop-game-asset
+site: animation
+type: case
+lang: zh
+route_role: core
+translation_key: animation.case.case-loop-game-asset
+translation_status: source
+title: "案例拆解：8 帧循环游戏道具的 24fps 交付"
+summary: "用 8 帧、128 像素画布和 3 秒循环做一个游戏道具动画：锁首尾帧、导精灵图和 2 档分辨率。"
+slug: case-loop-game-asset
+aliases: [case-loop-game-asset]
+canonical_site: animation
+canonical_path: /article/case-loop-game-asset/
+status: published
+difficulty: beginner
+stage: animate
+format: case-study
+diagram: /images/diagrams/zh/cr-case-loop-game-asset-zh.svg
+diagram_alt: "案例拆解：8 帧循环游戏道具的 24fps 交付 四步检查示意图"
+diagram_caption: "看 8 帧首尾衔接与 8 列精灵图排布：按 3fps 播放约 2.67 秒完成一次循环。"
+authors: ["TVCN 编辑部"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
+---
+<p>任务：1 名动画师要在 1 天内交付一个 8 帧循环游戏道具，画布 128×128、循环 3 秒，需要输出精灵图和 2 档尺寸并写清循环检查结果。</p>
+<!-- DIAGRAM_START -->
+## 图解
+<figure data-media-id="case-loop-game-asset-core">
+  <img src="/images/diagrams/zh/cr-case-loop-game-asset-zh.svg" width="1280" height="720" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 四步检查示意图">
+  <figcaption>看 8 帧首尾衔接与 8 列精灵图排布：按 3fps 播放约 2.67 秒完成一次循环。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## 先看结论
+结论：8 帧按每秒 3 帧播放形成约 2.67 秒循环，用首尾帧叠影检查位置，交付 1 张 1024×128 精灵图和 64/128 两档尺寸。
+
+## 适用条件
+| 条件 | 确认方式 | 不适用 |
+|---|---|---|
+| 8 帧循环、128×128 画布 | 精灵图按 8 列排布 | 需要逐帧物理模拟的复杂角色 |
+| 循环 3 秒以内、2 档尺寸 | 导出表与首尾帧叠影 | 依赖 60fps 高帧率的动作特效 |
+
+## 怎么做
+1. 先在 128×128 画布上画出 8 个关键姿势，标出道具中心点和旋转轴。
+2. 按 3fps 在时间线上排 8 帧，首帧与末帧叠加检查，位移差控制在 1 像素内。
+3. 导出 8 列 1024×128 精灵图，再缩出 64×64 一档，保持透明背景。
+4. 把精灵图、2 档尺寸和首尾帧叠影图打成一个包，写下引擎导入测试结果。
+<a href="../../assets/templates/case-loop-game-asset-record.zh.md" download>下载本页记录模板（Markdown）</a>
+
+## 完整例子
+条件：8 帧、128×128、3fps、循环 3 秒内。复算：8 帧 ÷ 3fps ≈ 2.67 秒；8 列 × 128 像素 = 1024 像素宽，精灵图为 1024×128；另导出 64×64 共 2 档，包内文件 4 个。复测：引擎里连续播放 10 次循环，首尾位移差不超过 1 像素。
+
+## 决策表
+| 现场情况 | 优先动作 | 验证方式 |
+|---|---|---|
+| 8 帧循环游戏道具播放时有跳动 | 第 8 帧与第 1 帧中心点差 3 像素 | 叠影检查并回调第 8 帧到 1 像素内 |
+| 精灵图导入引擎后顺序错乱 | 按行排布但引擎按行优先读取 | 改成 8 列单行并重新导入 |
+| 64×64 尺寸边缘糊 | 直接缩放 128 稿未重绘 | 按 64 画布重绘轮廓再导出 |
+| 透明背景出现白边 | 导出时开了白色蒙版 | 关闭蒙版并检查 alpha 通道 |
+
+## 失败与修复
+- 症状：循环停顿 2 帧；原因：时间线末帧被延长；修复：把末帧时长改回 1/3 秒并重导。
+- 症状：道具旋转方向反了；原因：关键帧顺序倒置；修复：反转 8 帧顺序后重新检查中心点。
+- 症状：精灵图少 1 帧；原因：第 1 帧与透明边距合并；修复：重导并核对 8 列全部非空。
+
+## 验收
+- [ ] 8 帧循环在 3 秒内完成，实测约 2.67 秒
+- [ ] 首尾帧中心位移不超过 1 像素
+- [ ] 1024×128 精灵图 8 列完整且顺序正确
+- [ ] 64×64 与 128×128 两档尺寸均含 alpha
+- [ ] 包内共 4 个文件：精灵图、2 尺寸、叠影图
+- [ ] 引擎导入连续播放 10 次无跳帧
+
+## 同站延伸
+<a href="../path-2d-short/">7 天 2D 短片学习路径</a> · <a href="../path-3d-shot/">5 天 3D 单镜头学习路径</a>
+<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+<!-- SOURCES_START -->
+经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+<!-- SOURCES_END -->

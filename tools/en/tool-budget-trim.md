@@ -1,0 +1,83 @@
+---
+id: tools.tool.tool-budget-trim.en
+site: tools
+type: tool
+lang: en
+route_role: core
+translation_key: tools.tool.tool-budget-trim
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Budget trim tool: which 3 lines to cut first when trimming 10%"
+summary: "A tool for cutting 10% from a CNY 100,000 short-film budget: trim accommodation, vehicles and gear upgrades first, protecting safety and post."
+slug: tool-budget-trim
+aliases: [tool-budget-trim]
+canonical_site: tools
+canonical_path: /en/article/tool-budget-trim/
+status: published
+difficulty: beginner
+stage: producing
+format: checklist
+diagram: /images/diagrams/en/cr-tool-budget-trim-en.svg
+diagram_alt: "Four-step check diagram for Budget trim tool: which 3 lines to cut first when trimming 10%"
+diagram_caption: "See three cuts from 100,000 to 90,000: lodging 4,000, vehicles 3,000, gear 3,000, protected lines untouched."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
+---
+<p>Task: when a CNY 100,000 short-film budget drops to 90,000, list three priority cuts worth 10,000 in 30 minutes while protecting safety, insurance and post costs.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="tool-budget-trim-core">
+  <img src="/images/diagrams/en/cr-tool-budget-trim-en.svg" width="1280" height="720" alt="Four-step check diagram for Budget trim tool: which 3 lines to cut first when trimming 10%">
+  <figcaption>See three cuts from 100,000 to 90,000: lodging 4,000, vehicles 3,000, gear 3,000, protected lines untouched.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: cut 4,000 from upgraded lodging, 3,000 from upgraded vehicles and 3,000 from gear upgrades for 10,000 total; never cut safety, insurance, post or the 10% contingency.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| Short-film budget under CNY 100,000 cut by 10% | Budget sheet and 3 cut categories | Projects with contractual penalties and deductibles |
+| Trim upgrades first, protect safety lines | Deduct item by item and recheck total | Expansions needing more than 20% extra funding |
+
+## How to do it
+1. Mark four protected classes on the budget sheet, safety, insurance, post and contingency, and lock their totals out of cuts.
+2. Rank trimmable lines in three tiers: upgraded lodging first, upgraded vehicles second, gear upgrades third.
+3. Cut from tier one downward, recording amounts until reaching 10,000 and stopping there.
+4. Recompute the new total and confirm protected classes, shoot days and crew size stay unchanged.
+<a href="../../assets/templates/tool-budget-trim-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: original budget CNY 100,000, target 90,000, cut 10,000. Recalc: lodging 4,000 + vehicles 3,000 + gear 3,000 = 10,000; 100,000 - 10,000 = 90,000; four protected classes stay intact. Retest: sum the three cuts equals 10,000 and the total returns to 90,000.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| In the budget trim tool total cuts exceed 10,000 | A third-tier line was added | Drop the last line so the total returns to 10,000 |
+| Someone proposes cutting insurance | Trying to close the gap fast | Add insurance to protected lines and cut lodging upgrade instead |
+| Shoot days drop from 2 to 1 | Days were squeezed to save money | Restore 2 days and cut vehicle upgrade instead |
+| Post is trimmed by 3,000 | Post treated as flexible | Protect post and recompute the total |
+
+## Failure and fix
+- Symptom: Cut total misadded; Cause: Three items sum to 9,500; Fix: Re-add each line and confirm 10,000.
+- Symptom: Crew loses one role; Cause: A role's fee was cut; Fix: Restore the role and cut gear upgrade instead.
+- Symptom: Contingency shrinks; Cause: Contingency used as balance; Fix: Hold contingency at 10% and find three other lines.
+
+## Acceptance
+- [ ] Cut target 10,000 with new budget 90,000
+- [ ] Three cuts are lodging, vehicles and gear upgrades
+- [ ] Four protected classes untouched: safety, insurance, post, contingency
+- [ ] Cut amounts sum to 10,000
+- [ ] Shoot days and crew size unchanged
+- [ ] Each cut carries one alternative
+
+## Same-site next reads
+<a href="../tool-location-scout-sheet/">Location scout tool: 6 checks in 30 minutes per location</a> · <a href="../tool-shoot-day-timer/">Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours</a>
+<p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

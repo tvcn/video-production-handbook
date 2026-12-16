@@ -1,0 +1,82 @@
+---
+id: context.literacy.literacy-synthetic-voice
+site: context
+type: literacy
+lang: zh
+route_role: core
+translation_key: context.literacy.literacy-synthetic-voice
+translation_status: source
+title: "合成声音识别：3 个线索与 1 次求证"
+summary: "听到疑似 AI 合成声音时，从韵律、呼吸和语境 3 个线索判断，再通过回拨或原文出处做 1 次求证。"
+slug: literacy-synthetic-voice
+aliases: [literacy-synthetic-voice]
+canonical_site: context
+canonical_path: /article/literacy-synthetic-voice/
+status: published
+difficulty: beginner
+stage: concept
+format: guide
+diagram: /images/diagrams/zh/cr-literacy-synthetic-voice-zh.svg
+diagram_alt: "合成声音识别：3 个线索与 1 次求证 四步检查示意图"
+diagram_caption: "看 3 个线索加 1 次求证：停顿过齐、无呼吸、语境冲突只算初判，回拨或查原文才定性。"
+authors: ["TVCN 编辑部"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+---
+<p>任务：接到一段 30 秒疑似合成声音的语音或视频时，需要用 3 个线索初判，并通过回拨本人或查原文出处完成 1 次求证，避免凭感觉转发。</p>
+<!-- DIAGRAM_START -->
+## 图解
+<figure data-media-id="literacy-synthetic-voice-core">
+  <img src="/images/diagrams/zh/cr-literacy-synthetic-voice-zh.svg" width="1280" height="720" alt="合成声音识别：3 个线索与 1 次求证 四步检查示意图">
+  <figcaption>看 3 个线索加 1 次求证：停顿过齐、无呼吸、语境冲突只算初判，回拨或查原文才定性。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## 先看结论
+结论：合成声音 3 个线索是停顿过齐、呼吸缺失、情绪与词义错位；3 个都中也不能直接定性，必须完成 1 次独立求证才下结论。
+
+## 适用条件
+| 条件 | 确认方式 | 不适用 |
+|---|---|---|
+| 听到 30 秒疑似合成语音的普通用户 | 3 线索加 1 次求证 | 需要声纹司法鉴定的纠纷取证 |
+| 决定是否转发或提醒家人 | 记录线索和求证结果 | 评估语音克隆模型的技术指标 |
+
+## 怎么做
+1. 听韵律：正常说话有轻重快慢，合成语音常把每句停顿切得一样长，标出 1 处异常停顿。
+2. 听呼吸：连续 10 秒长句里没有换气或呼吸声，记为第 2 个线索。
+3. 对语境：声音说的话与本人身份、时间地点冲突，记为第 3 个线索。
+4. 做 1 次求证：通过已知号码回拨本人或查原文发布账号，记录时间与答复，再决定是否转发。
+<a href="../../assets/templates/literacy-synthetic-voice-record.zh.md" download>下载本页记录模板（Markdown）</a>
+
+## 完整例子
+条件：30 秒语音、3 个线索、1 次求证。复算：30 秒 ÷ 每句 5 秒 = 6 句，检查 6 处停顿；连续 10 秒无呼吸记 1 次；3 个线索各记 0/1，最高 3 分；再加 1 次求证共 4 项记录。复测：回拨答复与原文发布时间相差不超过 1 天。
+
+## 决策表
+| 现场情况 | 优先动作 | 验证方式 |
+|---|---|---|
+| 合成声音识别中 30 秒语音停顿完全等长 | 6 句停顿间隔一致 | 记录该线索并继续做 1 次回拨求证 |
+| 长句 10 秒没有换气 | 疑似合成或剪接 | 对照原视频完整版确认是否被剪 |
+| 声音提到的时间地点与本人冲突 | 可能为拼接内容 | 查本人账号或官方发布核实 |
+| 求证电话无人接听 | 只试了 1 个号码 | 通过 1 个以上公开渠道再次求证 |
+
+## 失败与修复
+- 症状：把口音当合成证据；原因：带方言的停顿被误判；修复：只看 3 个线索并补求证。
+- 症状：把剪接当合成；原因：原视频被剪掉换气段；修复：找原视频完整版再听 10 秒。
+- 症状：求证时泄露隐私；原因：把录音发到群里；修复：只向本人或官方渠道求证。
+
+## 验收
+- [ ] 30 秒语音逐句检查 6 处停顿并记录
+- [ ] 检查至少 1 个 10 秒长句有无呼吸
+- [ ] 语境冲突写明具体时间地点或身份
+- [ ] 3 个线索分别记 0 或 1 并汇总
+- [ ] 完成 1 次独立求证并记录时间与答复
+- [ ] 转发决定写明仅提示疑似还是已确认
+
+## 同站延伸
+<a href="../case-news-verify-video/">案例拆解：60 秒新闻短片的 3 信源核实流程</a> · <a href="../case-crowdfunded-doc/">案例拆解：众筹纪录短片的预算与授权账</a>
+<p>延伸阅读：<a href="https://context.tvcn.org/article/copyright/">著作权边界</a> · <a href="https://context.tvcn.org/article/location-release/">场地许可</a></p>
+<!-- SOURCES_START -->
+经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
+<!-- SOURCES_END -->

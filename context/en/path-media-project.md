@@ -1,0 +1,83 @@
+---
+id: context.path.path-media-project.en
+site: context
+type: path
+lang: en
+route_role: core
+translation_key: context.path.path-media-project
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "7-day compliance path for a campus media project"
+summary: "A seven-day route through four compliance gates for a campus media project: story verification, location and likeness releases, music rights and pre-publication review, one file per gate."
+slug: path-media-project
+aliases: [path-media-project]
+canonical_site: context
+canonical_path: /en/article/path-media-project/
+status: published
+difficulty: beginner
+stage: context
+format: learning-path
+diagram: /images/diagrams/en/cr-path-media-project-en.svg
+diagram_alt: "Four-step check diagram for 7-day compliance path for a campus media project"
+diagram_caption: "See the order of four gates across 7 days: verify, release, rights, review; one file per gate, and no release if one is missing."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
+---
+<p>Task: a campus media team has 7 days to publish one 3-minute video through four compliance gates, ending with a complete verification and rights pack before release.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="path-media-project-core">
+  <img src="/images/diagrams/en/cr-path-media-project-en.svg" width="1280" height="720" alt="Four-step check diagram for 7-day compliance path for a campus media project">
+  <figcaption>See the order of four gates across 7 days: verify, release, rights, review; one file per gate, and no release if one is missing.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: split 7 days as 2/2/2/1 for story verification, location and likeness releases, music and asset rights, and pre-release review; each gate delivers one file and a missing file blocks release.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| Campus media team, 7 days, 3-minute video | Four-gate file checklist | Commercial campaigns or paid promotion |
+| Publication on campus platforms | Pre-release review sheet | Filming minors without guardian consent |
+
+## How to do it
+1. Days 1-2: choose the story and verify 2 key facts with 2 independent sources each; deliver a verification sheet.
+2. Days 3-4: obtain location and interviewee likeness releases and photograph each signed page; deliver the rights pack.
+3. Days 5-6: check music and asset rights, keeping one licensed track and clips with traceable sources.
+4. Day 7: tick the pre-release review sheet item by item, complete four files and have one lead sign off before publishing.
+<a href="../../assets/templates/path-media-project-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 180 seconds; 7 days split 2+2+2+1 = 7; four gates produce 4 files plus 1 sign-off sheet for 5 items. Retest: all four files are dated before release day.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| On day 3 the 7-day campus compliance path lacks a location release | The venue contact changed | Switch to an indoor venue with written permission | Photograph the signed location release before shooting |
+| Fact 1 has only 1 source | Interview notes were not retained | Add a second independent source before writing |
+| Background music source is unknown | Downloaded from a short-video platform | Replace with one paid-library track and keep the order |
+| Two day-7 review items remain unchecked | Subtitles and likeness pages do not match | Delay release by 1 day and finish both |
+
+## Failure and fix
+- Symptom: Release lacks a date; Cause: Date field left blank; Fix: Fill the date and re-sign.
+- Symptom: Music is not credited at the end; Cause: Track and author omitted; Fix: Add one credit line per license terms.
+- Symptom: Claim goes beyond verification; Cause: Headline states a definite conclusion; Fix: Rewrite the headline within verified facts.
+
+## Acceptance
+- [ ] Seven days follow 2/2/2/1 with daily notes
+- [ ] Two key facts each have 2 independent sources
+- [ ] One location and one likeness release, both dated
+- [ ] Music license order and source notes are filed
+- [ ] All four gates ticked on the pre-release sheet
+- [ ] Lead sign-off is dated before publication
+
+## Same-site next reads
+<a href="../path-archive-doc/">10-day archive documentary learning path</a> · <a href="../tool-release-check/">Pre-release copyright and rights self-check: 12 items to clear</a>
+<p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->

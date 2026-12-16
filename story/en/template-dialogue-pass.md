@@ -1,0 +1,83 @@
+---
+id: story.template.template-dialogue-pass.en
+site: story
+type: template
+lang: en
+route_role: core
+translation_key: story.template.template-dialogue-pass
+translation_status: reviewed
+translation_reviewed: 2026-12-16
+title: "Dialogue polish log: 3 passes from 400 to 280 characters"
+summary: "A one-page log for polishing scene dialogue: track word counts across three passes, reasons for cuts and read-aloud duration so lines do not grow."
+slug: template-dialogue-pass
+aliases: [template-dialogue-pass]
+canonical_site: story
+canonical_path: /en/article/template-dialogue-pass/
+status: published
+difficulty: beginner
+stage: script
+format: checklist
+diagram: /images/diagrams/en/cr-template-dialogue-pass-en.svg
+diagram_alt: "Four-step check diagram for Dialogue polish log: 3 passes from 400 to 280 characters"
+diagram_caption: "See three passes cutting 40 each: 400 to 360 to 320 to 280, and 280 characters read in about 80 seconds at 3.5 per second."
+authors: ["TVCN editors"]
+last_verified: "2026-12-16"
+review_due: "2027-06-16"
+source_kind: experience
+related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
+---
+<p>Task: cut a 400-character scene to 280 or fewer while preserving the lead's goal and ending change, logging three passes with characters cut and reasons.</p>
+<!-- DIAGRAM_START -->
+## Diagram
+<figure data-media-id="template-dialogue-pass-core">
+  <img src="/images/diagrams/en/cr-template-dialogue-pass-en.svg" width="1280" height="720" alt="Four-step check diagram for Dialogue polish log: 3 passes from 400 to 280 characters">
+  <figcaption>See three passes cutting 40 each: 400 to 360 to 320 to 280, and 280 characters read in about 80 seconds at 3.5 per second.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Start with the answer
+Answer: cut about 40 characters per pass, removing repeated information first, explanatory lines second and splitting long sentences third; 120 characters go and 280 remain.
+
+## When to use it
+| Condition | How to confirm | Not suitable |
+|---|---|---|
+| One scene, 400 characters, 3 passes | Three-row polish log | Long ensemble debate scenes |
+| Each pass logs before-after count and read seconds | Estimate at 3.5 characters per second | Translation or multilingual dialogue rewrites |
+
+## How to do it
+1. Pass 1: read twice, mark repeated known information, cut under 360 characters and log one reason.
+2. Pass 2: remove lines that explain what action already shows, cutting under 320 characters.
+3. Pass 3: split sentences over 30 characters into speakable short lines and cut under 280 characters.
+4. Read aloud, log duration at 3.5 characters per second for about 80 seconds, and confirm goal and ending change survive.
+<a href="../../assets/templates/template-dialogue-pass-record.en.md" download>Download the record template (Markdown)</a>
+
+## Worked example
+Conditions: 400-character draft, 3 passes, about 40 characters cut each. Recalc: 400 - 40 = 360, 360 - 40 = 320, 320 - 40 = 280, cutting 120 total; 280 / 3.5 per second = 80 seconds read-aloud. Retest: actual read stays within 85 seconds and the ending change remains.
+
+## Decision table
+| Situation | First action | How to verify |
+|---|---|---|
+| Pass 1 of the dialogue polish log cuts only 10 characters | Pages repeat explanations | Mark 3 known facts and cut under 360 characters |
+| Pass 3 still has 40-character sentences | Characters deliver continuous statements | Split into two lines with a response between |
+| Revision erases motivation | Goal cue was cut | Keep one concrete goal in the opening and repolish |
+| Read-aloud exceeds 100 seconds | Text still sits at 320 characters | Keep cutting explanatory lines to 280 or fewer |
+
+## Failure and fix
+- Symptom: Key information cut; Cause: A prop clue was treated as filler; Fix: Restore the line and cut another explanation.
+- Symptom: Lines feel choppy; Cause: Sentences shrink to 4 characters; Fix: Merge adjacent lines and keep one pause.
+- Symptom: Voices sound identical; Cause: Speech habits were cut away; Fix: Give one character one repeated verbal habit.
+
+## Acceptance
+- [ ] Log records 3 passes with before-after counts
+- [ ] Counts move 400 to 360 to 320 to 280 or lower
+- [ ] Each pass has at least one cut reason
+- [ ] No sentence exceeds 30 characters
+- [ ] Read-aloud lasts about 80 seconds, under 85
+- [ ] Lead goal and ending change remain intact
+
+## Same-site next reads
+<a href="../article-subtext-action/">Turning subtext into action: 3 rewrite steps</a> · <a href="../article-scene-economy/">Low-budget scene economy: 3 conditions for shooting 6 scenes in one space</a>
+<p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<!-- SOURCES_START -->
+Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
+<!-- SOURCES_END -->
