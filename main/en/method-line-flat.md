@@ -28,10 +28,13 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S100, S104]
+depth: deep
+deep_minutes: 9
 related: [main.method.method-music-over, main.method.method-no-actor, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Flat lines: cut explanation, add action, and have the actor speak to a person. More adjectives will not help.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -40,6 +43,10 @@ source_kind: sourced
   <figcaption>Watch "Delete lines that explain; keep only want and" and "Give every line an action or object: look"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-line-flat-deep-check">
+  <img src="/images/diagrams/en/main-method-line-flat-check-en.svg" width="1280" height="720" alt="The Lines Sound Read three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Delete lines that explain; Give every line an action or object. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -141,6 +148,14 @@ Run one 60-second take after cutting the explanatory lines. If the actor still c
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The Lines Sound Read"; it does not replace Music Covers the Dialogue, You Cannot Find Actors, 16mm: Cinema Left the Theater", with "Delete lines that explain; keep only want and obstacle." as the first action and "Explanatory lines are gone; only want and obstacle remain." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Failure / Why it gets worse / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Explanatory lines are gone; only want and obstacle remain." and note the date, conditions and observed result while running "Delete lines that explain; keep only want and obstacle.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Spoken</td><td>The line runs in one breath and does not sound like an essay</td><td>Actor paraphrase</td></tr><tr><td>Intention</td><td>Each line names what it wants from the other person</td><td>Annotate line by line</td></tr><tr><td>Resistance</td><td>The partner reacts instead of waiting</td><td>Watch the exchange</td></tr><tr><td>Pause</td><td>At least one real pause or overlap</td><td>Review dialogue</td></tr></tbody></table></div>
@@ -152,6 +167,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page The Lines Sound Read checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-11" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-11-800.webp" alt="Licensed stock context photo related to The Lines Sound Read (not a test of this page)" width="1280" height="830" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Lines Sound Read. <span class="media-credit">Photo: Retired electrician · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 ## Sources and method notes

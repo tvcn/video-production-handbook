@@ -134,8 +134,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-post-production-equipments-1-due-process-production" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-640.webp 640w, /assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-960.webp 960w, /assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-960.webp" alt="Licensed stock context photo related to ND Calculation: Wide Open in Daylight (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-400.webp 640w, /assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-post-production-equipments-1-due-process-production-800.webp" alt="Licensed stock context photo related to ND Calculation: Wide Open in Daylight (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: ND Calculation: Wide Open in Daylight. <span class="media-credit">Photo: Michelle Fequiere-Weston · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-nintendo-switch-console-docked-wjoyconrb" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nintendo-switch-console-docked-wjoyconrb-400.webp 640w, /assets/media/derived/photo-tools-nintendo-switch-console-docked-wjoyconrb-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nintendo-switch-console-docked-wjoyconrb-800.webp" alt="Licensed stock context photo related to ND Calculation: Wide Open in Daylight (not a test of this page)" width="1280" height="731" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: ND Calculation: Wide Open in Daylight. <span class="media-credit">Photo: Evan-Amos · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

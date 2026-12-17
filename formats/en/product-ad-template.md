@@ -142,8 +142,13 @@ Experience page. An AI-assisted desk review of the page Product Ad Template: Thr
 
 
 <figure class="article-photo" data-media-id="photo-formats-the-museum-of-moving-image-49399929613" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-640.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp 960w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp" alt="Licensed stock context photo related to Product Ad Template: Three Seconds of Problem, Ten of Proof (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-400.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp" alt="Licensed stock context photo related to Product Ad Template: Three Seconds of Problem, Ten of Proof (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Product Ad Template: Three Seconds of Problem, Ten of Proof. <span class="media-credit">Photo: Mig Gilbert from Brighton · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-korea-documentary-film-studio-building-in-pyongy" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-400.webp 640w, /assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-800.webp" alt="Licensed stock context photo related to Product Ad Template: Three Seconds of Problem, Ten of Proof (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Product Ad Template: Three Seconds of Problem, Ten of Proof. <span class="media-credit">Photo: Jan Engelhardt · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

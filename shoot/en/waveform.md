@@ -140,8 +140,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-960.webp" alt="Licensed stock context photo related to Waveform: Exposure You Can Measure (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-1-800.webp" alt="Licensed stock context photo related to Waveform: Exposure You Can Measure (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Waveform: Exposure You Can Measure. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-demoiselle-crane-in-tal-chhapar-sanctuary-novemb" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-demoiselle-crane-in-tal-chhapar-sanctuary-novemb-400.webp 640w, /assets/media/derived/photo-shoot-demoiselle-crane-in-tal-chhapar-sanctuary-novemb-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-demoiselle-crane-in-tal-chhapar-sanctuary-novemb-800.webp" alt="Licensed stock context photo related to Waveform: Exposure You Can Measure (not a test of this page)" width="1280" height="914" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Waveform: Exposure You Can Measure. <span class="media-credit">Photo: Tisha Mukherjee · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

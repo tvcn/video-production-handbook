@@ -144,8 +144,13 @@ Experience page. An AI-assisted desk review of the page Used Gear Check: Shutter
 
 
 <figure class="article-photo" data-media-id="photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-640.webp 640w, /assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-960.webp 960w, /assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-960.webp" alt="Licensed stock context photo related to Used Gear Check: Shutter, Mount, Sensor (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-400.webp 640w, /assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk-800.webp" alt="Licensed stock context photo related to Used Gear Check: Shutter, Mount, Sensor (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Used Gear Check: Shutter, Mount, Sensor. <span class="media-credit">Photo: Kamil Czaiński · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-monitor-mixing-setup" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-monitor-mixing-setup-400.webp 640w, /assets/media/derived/photo-tools-monitor-mixing-setup-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-monitor-mixing-setup-800.webp" alt="Licensed stock context photo related to Used Gear Check: Shutter, Mount, Sensor (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Used Gear Check: Shutter, Mount, Sensor. <span class="media-credit">Photo: Sonicvibesolutions · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

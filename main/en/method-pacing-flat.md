@@ -134,7 +134,7 @@ Experience page. An AI-assisted desk review of the page The Pacing Is Flat check
 
 
 <figure class="article-photo" data-media-id="photo-main-warner-bros-television-studios-headquarters" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-warner-bros-television-studios-headquarters-640.webp 640w, /assets/media/derived/photo-main-warner-bros-television-studios-headquarters-960.webp 960w, /assets/media/derived/photo-main-warner-bros-television-studios-headquarters-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-warner-bros-television-studios-headquarters-960.webp" alt="Licensed stock context photo related to The Pacing Is Flat (not a test of this page)" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-warner-bros-television-studios-headquarters-400.webp 640w, /assets/media/derived/photo-main-warner-bros-television-studios-headquarters-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-warner-bros-television-studios-headquarters-800.webp" alt="Licensed stock context photo related to The Pacing Is Flat (not a test of this page)" width="1280" height="882" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Pacing Is Flat. <span class="media-credit">Photo: Coolcaesar · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

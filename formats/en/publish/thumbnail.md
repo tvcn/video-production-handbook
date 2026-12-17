@@ -157,8 +157,13 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 
 
 <figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-640.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp 960w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp" alt="Licensed stock context photo related to Does the Cover Still Read at 200 Pixels? (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="Licensed stock context photo related to Does the Cover Still Read at 200 Pixels? (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Does the Cover Still Read at 200 Pixels?. <span class="media-credit">Photo: Dispe · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-garneau-theater-projectionist-in-the-projection" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-400.webp 640w, /assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp" alt="Licensed stock context photo related to Does the Cover Still Read at 200 Pixels? (not a test of this page)" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Does the Cover Still Read at 200 Pixels?. <span class="media-credit">Photo: Rhododendrites · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

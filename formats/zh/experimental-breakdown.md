@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.experimental.experimental-structure, formats.fashion.fashion-beauty-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S44
 - S44
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="experimental-breakdown-core">
@@ -133,6 +136,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="formats-experimental-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-experimental-breakdown-check-zh.svg" width="1280" height="720" alt="实验影像拉片：规则、重复、打破 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把实验片当随便拍，前 20 秒没有规则”，优先动作是“0:00–0:20 用一个空场和一个准备动作建立规则”，验证时看“前 20 秒能说出规则是什么”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 20 秒能建立规则。”作为第一项，配合“0:00–0:10 ｜画面：规则之前：一个空场/一个物件/一次准备。声音：环境声，无音乐。作用：让观众安静下来。可偷：用一个静止镜头开场。不可偷：用快速蒙太奇—”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>实验片的骨架是“规则—重复—变量—极限—打破—后果—停止”。规则越清楚，重复越有张力；打破只能一次，后果必须留在画面里。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，4 分钟的片子就会散。</p>
@@ -142,8 +158,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 
 <figure class="article-photo" data-media-id="photo-formats-armin-on-air-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-640.webp 640w, /assets/media/derived/photo-formats-armin-on-air-2-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-960.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片（非本页实测）" width="960" height="710" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-400.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片（非本页实测）" width="640" height="473" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：warrenski from Cape Town, South Africa · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp" alt="实验影像拉片：规则、重复、打破 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：实验影像拉片：规则、重复、打破。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

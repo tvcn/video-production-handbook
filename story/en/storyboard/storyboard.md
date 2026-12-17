@@ -197,8 +197,13 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 
 
 <figure class="article-photo" data-media-id="photo-story-yashica-j-film-camera-1961" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-640.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp 960w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-960.webp" alt="Licensed stock context photo related to The Shot Sheet: Turn One Line into Eight Shootable Shots (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-yashica-j-film-camera-1961-400.webp 640w, /assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-yashica-j-film-camera-1961-800.webp" alt="Licensed stock context photo related to The Shot Sheet: Turn One Line into Eight Shootable Shots (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Shot Sheet: Turn One Line into Eight Shootable Shots. <span class="media-credit">Photo: Dillan Payne · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-kt-190-video-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kt-190-video-camera-400.webp 640w, /assets/media/derived/photo-story-kt-190-video-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kt-190-video-camera-800.webp" alt="Licensed stock context photo related to The Shot Sheet: Turn One Line into Eight Shootable Shots (not a test of this page)" width="1280" height="1062" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Shot Sheet: Turn One Line into Eight Shootable Shots. <span class="media-credit">Photo: Runner1616 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

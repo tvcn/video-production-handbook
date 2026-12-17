@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.documentary.documentary-template, formats.event.event-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S16
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="documentary-breakdown-core">
@@ -117,6 +120,19 @@ Conditions: An eight-beat breakdown of a three-minute documentary: action
 
 This page only covers "Documentary Breakdown: One Person, One Event, One Change"
 
+<figure data-media-id="formats-documentary-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-documentary-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Titles narrate the background and no action is happening", with "0:00–0:10" as the first action and "An action is happening in the first ten seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "An action is happening in the first ten seconds." and note the date, conditions and observed result while running "An action is happening in the first ten seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>An action is happening in the first ten seconds.</li><li>Person, place, and task are clear within thirty seconds.</li><li>Want is filmable, not abstract.</li><li>Obstacle happens naturally, no fake conflict.</li><li>At least one complete attempt.</li><li>The same action after the change differs from the opening.</li><li>No summarizing narration at the end.</li></ul>
@@ -130,8 +146,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-640.webp 640w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-960.webp 960w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-960.webp" alt="Licensed stock context photo related to Documentary Breakdown: One Person, One Event, One Change (not a test of this page)" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-400.webp 640w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp" alt="Licensed stock context photo related to Documentary Breakdown: One Person, One Event, One Change (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Documentary Breakdown: One Person, One Event, One Change. <span class="media-credit">Photo: Alan Light · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-061" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-800.webp" alt="Licensed stock context photo related to Documentary Breakdown: One Person, One Event, One Change (not a test of this page)" width="1280" height="770" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Breakdown: One Person, One Event, One Change. <span class="media-credit">Photo: Dosseman · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

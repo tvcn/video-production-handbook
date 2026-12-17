@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Shoot-day contingencies: hours reserved for rain, gear failure and late talent, Shoot-day buffers cover a two-hour weather move, one backup body and 45 minutes of cutaways if talent is late, with three emergency contacts on the call sheet. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
   <figcaption>See shoot-day buffers: six net hours of eight, a two-hour reserve, cutaways after 45 minutes late and one backup body.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-main-shoot-day-contingency-deep-check">
+  <img src="/images/diagrams/en/main-main-shoot-day-contingency-check-en.svg" width="1280" height="720" alt="Shoot-day contingencies: hours reserved for rain, gear failu three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lay out the call sheet; Prepare weather options. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Shoot-day buffers cover a two-hour weather move, one backup body and 45 minutes of cutaways if talent is late, with three emergency contacts on the call sheet.
@@ -67,6 +74,14 @@ Conditions: eight-hour shoot day, two-hour buffer, 45-minute late threshold. Rec
 - Symptom: Prepare weather options: check hourly rain probability the d leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Prepare hardware: bring one backup body with the same mount, leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Shoot-day contingencies: hours reserved for rain, gear failure and late talent step 1: Lay out the call sheet: plan eight hours as six net shooting plus two drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Lay out the call sheet: plan eight hours as six net shooting plus two buffer, exteriors in the morning and indoor safety shots in the afternoon." and note the date, conditions and observed result while running "Lay out the call sheet: plan eight hours as six net shooting plus two buffer, exteriors in the morning and indoor safety shots in the aftern". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Lay out the call sheet: plan eight hours as six net shooting plus two buffer, exteriors in the morning and indoor safety shots in the afternoon.
 - [ ] Step 2 done: Prepare weather options: check hourly rain probability the day before; above 50% move the main scene indoors and list two usable indoor backups.
@@ -77,6 +92,11 @@ Conditions: eight-hour shoot day, two-hour buffer, 45-minute late threshold. Rec
 ## Same-site next reads
 <a href="../main-content-calendar-90d/">Ninety-day content calendar: keeping a small team publishing without gaps</a> · <a href="../main-subcontract-crew-pay/">Subcontractor payment milestones: writing staged payments that avoid disputes</a>
 <p>Further reading: <a href="https://tvcn.org/en/article/delivery-gate/">Delivery gate</a> · <a href="https://tvcn.org/en/article/role-handoff/">Role handoff</a></p>
+<figure class="article-photo" data-media-id="photo-main-camera-cinecitt-studios-46760148102" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-camera-cinecitt-studios-46760148102-400.webp 640w, /assets/media/derived/photo-main-camera-cinecitt-studios-46760148102-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-camera-cinecitt-studios-46760148102-800.webp" alt="Licensed stock context photo related to Shoot-day contingencies: hours reserved for rain, gear failure and late talent (not a test of this page)" width="1280" height="897" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shoot-day contingencies: hours reserved for rain, gear failure and late talent. <span class="media-credit">Photo: Sonse · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

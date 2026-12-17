@@ -25,6 +25,8 @@ diagram_caption: "四个空都要能拍出来：一个具体的人、一个具�
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.midpoint-turn, story.screenplay.monologue, shoot.camera.composition]
 sources:
 - S41
@@ -33,6 +35,7 @@ test_context: "复核环境：Windows 11 + Chrome；按公开影片、剧本与�
 known_failures: "已知失败：公开案例信息不全；平台规格与片长限制会变化；不同项目需重新验证。"
 verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -135,6 +138,19 @@ verified: 2026-11-22
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="story-logline-deep-check">
+  <img src="/images/diagrams/zh/story-logline-check-zh.svg" width="1280" height="720" alt="一句话故事：谁想要什么，被什么挡住 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「一句话故事：谁想要什么”，优先动作是“写 5 个“谁想要什么””，验证时看“句子里有一个具体的人、一个具体的目标、一个具体的障碍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“只有状态，没有目标。** “一个女孩很孤独”不是故事，因为没有可行动的目标。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“能用「"一句话故事：谁想要什么，被什么挡住"」的判断处理一个新案例，并写下依据。”作为第一项，配合“写 5 个“谁想要什么”的初稿，每个人都要有具体目标与具体障碍。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - 句子里有一个具体的人、一个具体的目标、一个具体的障碍。
@@ -144,8 +160,13 @@ verified: 2026-11-22
 
 
 <figure class="article-photo" data-media-id="photo-story-screenwriting" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-640.webp 640w, /assets/media/derived/photo-story-screenwriting-960.webp 960w, /assets/media/derived/photo-story-screenwriting-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-960.webp" alt="一句话故事：谁想要什么，被什么挡住 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-400.webp 640w, /assets/media/derived/photo-story-screenwriting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-800.webp" alt="一句话故事：谁想要什么，被什么挡住 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：一句话故事：谁想要什么，被什么挡住。 <span class="media-credit">摄影：Jgmz at English Wikipedia · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-400.webp 640w, /assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-800.webp" alt="一句话故事：谁想要什么，被什么挡住 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：一句话故事：谁想要什么，被什么挡住。 <span class="media-credit">摄影：David Hawgood · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

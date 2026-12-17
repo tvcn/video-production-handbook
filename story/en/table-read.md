@@ -135,6 +135,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Three questions → one risk sheet → one advance action.</strong> The read records three questions; each department writes one risk sheet; each department takes one advance action. The value is not applause; it is one less stop on set.</p><p>Send the three questions to the writer and the risk sheets to the producer the same day. Do not wait for the shoot. Problems are cheaper early.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-students-at-script-writing-camp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-at-script-writing-camp-400.webp 640w, /assets/media/derived/photo-story-students-at-script-writing-camp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-at-script-writing-camp-800.webp" alt="Licensed stock context photo related to Table Read: Listen for Three Problems Only (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Table Read: Listen for Three Problems Only. <span class="media-credit">Photo: AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Monologue: Give It a Listener and a Block](https://story.tvcn.org/en/article/monologue/) sideways.
 

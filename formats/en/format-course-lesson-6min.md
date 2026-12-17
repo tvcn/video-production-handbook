@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Course lessons: a four-part structure for six-minute lessons, Six minutes, 360 seconds, split into 30 for the problem, 90 for concept, 180 for demonstration and 60 for practice and recap, each part holding one idea. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
   <figcaption>See four lesson segments: 30 seconds problem, 90 concept, three 60-second demo steps and 60 seconds of practice and recap.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-format-course-lesson-6min-deep-check">
+  <img src="/images/diagrams/en/formats-format-course-lesson-6min-check-en.svg" width="1280" height="720" alt="Course lessons: a four-part structure for six-minute lessons three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Open with a problem; Teach one concept. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Six minutes, 360 seconds, split into 30 for the problem, 90 for concept, 180 for demonstration and 60 for practice and recap, each part holding one idea.
@@ -67,6 +74,14 @@ Conditions: 360 seconds equals 30 + 90 + 180 + 60. Recalc: demonstration steps 1
 - Symptom: Teach one concept: give one definition and one test in 90 se leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Demonstrate: spend 180 seconds on one complete operation in  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Course lessons: a four-part structure for six-minute lessons step 1: Open with a problem: show one wrong result or common stuck point in th drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Open with a problem: show one wrong result or common stuck point in the first 30 seconds and state the specific problem the lesson solves." and note the date, conditions and observed result while running "Open with a problem: show one wrong result or common stuck point in the first 30 seconds and state the specific problem the lesson solves.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Open with a problem: show one wrong result or common stuck point in the first 30 seconds and state the specific problem the lesson solves.
 - [ ] Step 2 done: Teach one concept: give one definition and one test in 90 seconds with a single diagram, adding no second concept.
@@ -77,6 +92,11 @@ Conditions: 360 seconds equals 30 + 90 + 180 + 60. Recalc: demonstration steps 1
 ## Same-site next reads
 <a href="../format-news-video-90/">Ninety-second news video: four segments for one fact chain</a> · <a href="../format-vlog-food-shotlist/">Food vlog shot list: eight must-shoot shots for one dish</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<figure class="article-photo" data-media-id="photo-formats-technicians-monitor-a-live-transmission-130802-n" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-technicians-monitor-a-live-transmission-130802-n-400.webp 640w, /assets/media/derived/photo-formats-technicians-monitor-a-live-transmission-130802-n-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-technicians-monitor-a-live-transmission-130802-n-800.webp" alt="Licensed stock context photo related to Course lessons: a four-part structure for six-minute lessons (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Course lessons: a four-part structure for six-minute lessons. <span class="media-credit">Photo: Canadian Forces PO 2 Jennifer Lebron · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

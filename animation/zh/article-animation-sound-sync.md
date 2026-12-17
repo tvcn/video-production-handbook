@@ -101,8 +101,13 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-liver-parts" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-liver-parts-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-liver-parts-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-960.webp" alt="动画口型与音效同步：把 24fps 误差压到 1 帧 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-liver-parts-800.webp" alt="动画口型与音效同步：把 24fps 误差压到 1 帧 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：动画口型与音效同步：把 24fps 误差压到 1 帧。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-26" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-26-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-26-800.webp" alt="动画口型与音效同步：把 24fps 误差压到 1 帧 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：动画口型与音效同步：把 24fps 误差压到 1 帧。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

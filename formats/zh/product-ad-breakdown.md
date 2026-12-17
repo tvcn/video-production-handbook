@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.product-ad.product-ad-template, formats.real-estate.real-estate-video-breakdown, story.screenplay.logline]
 sources:
 - S14
@@ -34,6 +36,7 @@ known_failures: 已知失败：合成样片不能当客户案例；平台时长/
 verified: 2026-11-22
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="product-ad-breakdown-core">
@@ -127,6 +130,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="formats-product-ad-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-product-ad-breakdown-check-zh.svg" width="1280" height="720" alt="产品广告拉片：问题怎么变成证据 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“先拍 logo 和产品特写，3 秒内没有问题”，优先动作是“0:00–0:03 ｜画面：问题正在发生”，验证时看“前 3 秒能看到具体问题，不是产品旋转。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 3 秒能看到具体问题，不是产品旋转。”作为第一项，配合“0:00–0:03 ｜画面：问题正在发生，手忙脚乱或一次失败动作。声音：同期声，环境先于音乐。作用：让观众认出自己的问题。可偷：用动作开场，不用产品。不可偷：把”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>这条广告的骨架是“问题—代价—答案—证据—异议—再证据—结果—行动”。每 10 秒必须给一个新信息；产品出现前，观众要知道自己为什么要看下去。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，60 秒的片子就会散。</p>
@@ -136,8 +152,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-max-mittelbach-digital-editing-suite" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-640.webp 640w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-960.webp 960w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-960.webp" alt="产品广告拉片：问题怎么变成证据 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-400.webp 640w, /assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-max-mittelbach-digital-editing-suite-800.webp" alt="产品广告拉片：问题怎么变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：产品广告拉片：问题怎么变成证据。 <span class="media-credit">摄影：Klaus Eichler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-weta-studio-1969" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-weta-studio-1969-400.webp 640w, /assets/media/derived/photo-formats-weta-studio-1969-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-weta-studio-1969-800.webp" alt="产品广告拉片：问题怎么变成证据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品广告拉片：问题怎么变成证据。 <span class="media-credit">摄影：Warren K. Leffler · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

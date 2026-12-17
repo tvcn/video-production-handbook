@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>AI 工作流不是“写一句提示词就出片”。先锁剧本、人物设定、镜头清单、授权范围和交付规格，再决定哪几个镜头交给生成。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +38,10 @@ source_kind: experience
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-ai-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-ai-kit-check-zh.svg" width="1280" height="720" alt="AI 工作流 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：同一角色在三个角度下；同一角色在三个角度下脸、发型和衣。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -107,6 +114,14 @@ source_kind: experience
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“同一角色在三个角度下脸、发型和衣着都变了，才去反复抽卡”，优先动作是“脚本、参考图、生成工具、放大、合成、标注”，验证时看“[ ] 同一角色在三个角度下”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“同一角色在三个角度下，脸型、发型、服装和光线方向一致”作为第一项，配合“同一角色在三个角度下，脸型、发型、服装和光线方向一致”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - [ ] 同一角色在三个角度下，脸型、发型、服装和光线方向一致
@@ -133,6 +148,11 @@ source_kind: experience
 | 设备与环境 | 按本页步骤所列工具与版本 |
 | 观测结果 | 同一角色在三个角度下，脸型、发型、服装和光线方向一致 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
+
+<figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-800.webp" alt="AI 工作流 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 工作流。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [AI 合规：标识、深伪、数据](https://context.tvcn.org/article/deep-ai-regulation/)，下游读 [AI 工具链：生成、配音、渲染](https://tools.tvcn.org/article/deep-ai-toolchain/)，横向读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)。

@@ -147,7 +147,7 @@ CTO/CTB 是校色温的，ND 是减亮度的，两者作用在不同维度。色
 
 
 <figure class="article-photo" data-media-id="photo-tools-xlr-microphone" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-xlr-microphone-640.webp 640w, /assets/media/derived/photo-tools-xlr-microphone-960.webp 960w, /assets/media/derived/photo-tools-xlr-microphone-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-xlr-microphone-960.webp" alt="灯光色纸：CTO、CTB、ND 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-xlr-microphone-400.webp 640w, /assets/media/derived/photo-tools-xlr-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-xlr-microphone-800.webp" alt="灯光色纸：CTO、CTB、ND 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：灯光色纸：CTO、CTB、ND。 <span class="media-credit">摄影：Kreuzschnabel · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

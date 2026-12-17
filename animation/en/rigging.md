@@ -138,6 +138,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Control map → limit test → naming → handoff.</strong> Draw the map, run the limit test, standardise names, write the handoff note. With all four, the rig is an asset, not one person's memory.</p><p>At handoff, have another animator do three actions without the note: grab, walk, look. If they cannot, the rig or naming has a problem. A rig is not for you; it is for the next person.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-animation-quantic-dream-mocap-studio-david-cage" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-quantic-dream-mocap-studio-david-cage-400.webp 640w, /assets/media/derived/photo-animation-quantic-dream-mocap-studio-david-cage-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-quantic-dream-mocap-studio-david-cage-800.webp" alt="Licensed stock context photo related to Rigging: Make the Joints Turn (not a test of this page)" width="1280" height="858" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rigging: Make the Joints Turn. <span class="media-credit">Photo: FR · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [Animation Software: 2D, 3D, Stop Motion](https://tools.tvcn.org/en/article/animation-software/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.
 

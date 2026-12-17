@@ -165,8 +165,13 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
 
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-960.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-400.webp 640w, /assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-zoom-lens-ef-70-200-f2-8l-is-ii-usm-01-800.webp" alt="交付规格：把平台要求变成可验收的文件 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：交付规格：把平台要求变成可验收的文件。 <span class="media-credit">摄影：CEphoto, Uwe Aranas · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

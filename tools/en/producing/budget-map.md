@@ -26,12 +26,15 @@ diagram_caption: 'Read from the answer: confirm conditions, reproduce with the s
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.guide.budget-quote, tools.guide.buy-audio-field, shoot.camera.composition]
 sources:
 - S41
 - S22
 - S35
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -114,6 +117,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 A budget is not a column of numbers. It is four buckets. Keep the film shootable before you make it pretty.
 
+<figure data-media-id="tools-budget-map-deep-check">
+  <img src="/images/diagrams/en/tools-budget-map-check-en.svg" width="1280" height="720" alt="Budget: Four Buckets, One Decision — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "You listed costs but cannot say which to protect first", with "Split money into four buckets: must-spend, on-screen, replaceable and likely-to-blow-up" as the first action and "The four buckets have proportions rather than one column of numbers" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The shoot ran out of money halfway through Must-spend was not protected; the money went to on-screen items first Rebalance the four buckets; protect finishing the film before making it prettier". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Budget: Four Buckets, One Decision" and note the date, conditions and observed result while running "Budget: Four Buckets, One Decision". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Budget: Four Buckets, One Decision
@@ -133,12 +149,12 @@ A budget is not a column of numbers. It is four buckets. Keep the film shootable
 
 
 <figure class="article-photo" data-media-id="photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-640.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-960.webp 960w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-960.webp" alt="Licensed stock context photo related to Budget: Four Buckets, One Decision (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-400.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp" alt="Licensed stock context photo related to Budget: Four Buckets, One Decision (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget: Four Buckets, One Decision. <span class="media-credit">Photo: Chris Hoare · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-640.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-960.webp 960w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-960.webp" alt="Licensed stock context photo related to Budget: Four Buckets, One Decision (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-800.webp" alt="Licensed stock context photo related to Budget: Four Buckets, One Decision (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget: Four Buckets, One Decision. <span class="media-credit">Photo: Dennis Dudda · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

@@ -195,7 +195,12 @@ Kodak material explains the background of film exposure and scanning, the Blende
 
 
 <figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-640.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-960.webp 960w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-960.webp" alt="Licensed stock context photo related to Stop Motion: One Frame at a Time (not a test of this page)" width="960" height="539" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-1-800.webp" alt="Licensed stock context photo related to Stop Motion: One Frame at a Time (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stop Motion: One Frame at a Time. <span class="media-credit">Photo: iNK Stories · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-4-800.webp" alt="Licensed stock context photo related to Stop Motion: One Frame at a Time (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stop Motion: One Frame at a Time. <span class="media-credit">Photo: iNK Stories · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

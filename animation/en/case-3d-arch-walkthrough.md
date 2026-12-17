@@ -102,8 +102,13 @@ The typical failure on this page is "Symptom: Floor reflection looks like a mirr
 
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-4-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-960.webp" alt="Licensed stock context photo related to Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-4-800.webp" alt="Licensed stock context photo related to Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-today-s-dailyshoot-assignment-was-to-capture-som" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-400.webp 640w, /assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-today-s-dailyshoot-assignment-was-to-capture-som-800.webp" alt="Licensed stock context photo related to Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough. <span class="media-credit">Photo: cogdogblog · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

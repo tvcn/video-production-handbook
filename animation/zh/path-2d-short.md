@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：第一次做 2D 短片的个人要在 7 天内走完 15 秒短片的 4 个阶段，每阶段交出 1 件可检查文件，并最终导出 1 条带字幕母版。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 - 症状：样片动作忽快忽慢；原因：部分镜头帧数不一致；修复：统一每镜 30 帧并重排时间线。
 - 症状：字幕压到人物；原因：字幕固定居中；修复：移到画面下方安全区并留 8% 边距。
 
+<figure data-media-id="animation-path-2d-short-deep-check">
+  <img src="/images/diagrams/zh/animation-path-2d-short-check-zh.svg" width="1280" height="720" alt="7 天 2D 短片学习路径 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“7 天 2D 短片路径第 4 天还没画完分镜”，优先动作是“砍到 8 镜，每镜保留 1.5 秒”，验证时看“分镜表在 1 小时内补齐”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“7 天按 2/2/2/1 推进，每日有 1 条完成记录”作为第一项，配合“第 1–2 天把故事压成一句话，写清 15 秒内谁想要什么、被什么挡住，产出 1 页梗概。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 7 天按 2/2/2/1 推进，每日有 1 条完成记录
 - [ ] 成片 15 秒、12 镜、每镜 30 帧、共 360 帧
@@ -90,7 +106,7 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-10" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-960.webp" alt="7 天 2D 短片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-10-800.webp" alt="7 天 2D 短片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：7 天 2D 短片学习路径。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

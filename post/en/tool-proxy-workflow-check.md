@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: before turning 4K footage into 1080p proxies, run five checks that filename, frame rate, timecode, color space and original relink stay intact so the final conform works.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 100 GB of 4K originals, proxies at about one quarter, five checks. R
 - Symptom: Timecode starts at zero; Cause: Reset during transcode; Fix: Preserve source timecode and rebuild.
 - Symptom: Proxy folder outgrows plan; Cause: Original resolution kept; Fix: Confirm 1080p before transcoding.
 
+<figure data-media-id="post-tool-proxy-workflow-check-deep-check">
+  <img src="/images/diagrams/en/post-tool-proxy-workflow-check-check-en.svg" width="1280" height="720" alt="Proxy workflow check tool: 5 items to keep media linked — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the proxy workflow check proxy names gained a suffix", with "Transcoder renamed automatically" as the first action and "Disable auto rename and rebuild proxies with original names" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Two backups of originals exist before proxies" and note the date, conditions and observed result while running "After confirming two backups of originals, generate 1080p proxies at about one quarter of source bitrate.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Two backups of originals exist before proxies
 - [ ] Proxies are 1080p at about one quarter bitrate
@@ -91,7 +107,7 @@ Conditions: 100 GB of 4K originals, proxies at about one quarter, five checks. R
 
 
 <figure class="article-photo" data-media-id="photo-post-a-fabulous-birthday-23491654620" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-640.webp 640w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-960.webp 960w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-960.webp" alt="Licensed stock context photo related to Proxy workflow check tool: 5 items to keep media linked (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-400.webp 640w, /assets/media/derived/photo-post-a-fabulous-birthday-23491654620-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-fabulous-birthday-23491654620-800.webp" alt="Licensed stock context photo related to Proxy workflow check tool: 5 items to keep media linked (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Proxy workflow check tool: 5 items to keep media linked. <span class="media-credit">Photo: Fabrice Florin from Mill Valley, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

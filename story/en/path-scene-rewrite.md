@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a writer has 5 days to rewrite one two-page scene so it ends with one clear change, logging the work across diagnosis, defining the change, reordering beats and reading aloud.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 d
 - Symptom: Beats repeat; Cause: Beats 3 and 4 both argue; Fix: Merge or turn one into an escalating action.
 - Symptom: Read-aloud feels awkward; Cause: Sentences run past 30 characters; Fix: Split into two short lines with natural pauses.
 
+<figure data-media-id="story-path-scene-rewrite-deep-check">
+  <img src="/images/diagrams/en/story-path-scene-rewrite-check-en.svg" width="1280" height="720" alt="5-day path to rewriting one scene — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "On day 2 of the 5-day scene rewrite the ending still has no change", with "The intended change is too large" as the first action and "Shrink it to one action such as handing over a key and reorder six beats" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Five days follow 1/1/2/1 with drafts v1-v4" and note the date, conditions and observed result while running "Day 1: read the original scene and list three problems, who wants what, where conflict sits and whether the end changes, then pick the singl". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Five days follow 1/1/2/1 with drafts v1-v4
 - [ ] Scene stays two pages with 400 characters or fewer
@@ -91,7 +107,7 @@ Conditions: two-page scene, about 400 characters, six beats, 5 days. Recalc: 5 d
 
 
 <figure class="article-photo" data-media-id="photo-story-2012-10-03-132232-desk-typewriter-train-station-ely" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-640.webp 640w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp 960w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-960.webp" alt="Licensed stock context photo related to 5-day path to rewriting one scene (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-400.webp 640w, /assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely-800.webp" alt="Licensed stock context photo related to 5-day path to rewriting one scene (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 5-day path to rewriting one scene. <span class="media-credit">Photo: Hermann Luyken · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

@@ -134,12 +134,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-shoot-green-screen-studio-25113564876" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-640.webp 640w, /assets/media/derived/photo-shoot-green-screen-studio-25113564876-960.webp 960w, /assets/media/derived/photo-shoot-green-screen-studio-25113564876-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-960.webp" alt="多机位：同步、覆盖、走位 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-400.webp 640w, /assets/media/derived/photo-shoot-green-screen-studio-25113564876-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-green-screen-studio-25113564876-800.webp" alt="多机位：同步、覆盖、走位 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：多机位：同步、覆盖、走位。 <span class="media-credit">摄影：Colin and Sarah Northway from Wherever, We find ourselves · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-night-shooting" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-night-shooting-640.webp 640w, /assets/media/derived/photo-shoot-night-shooting-960.webp 960w, /assets/media/derived/photo-shoot-night-shooting-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-night-shooting-960.webp" alt="多机位：同步、覆盖、走位 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-night-shooting-400.webp 640w, /assets/media/derived/photo-shoot-night-shooting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-night-shooting-800.webp" alt="多机位：同步、覆盖、走位 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：多机位：同步、覆盖、走位。 <span class="media-credit">摄影：Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

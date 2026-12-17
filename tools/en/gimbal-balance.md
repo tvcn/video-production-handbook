@@ -147,8 +147,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-lens-camera-industar-26-m" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-camera-industar-26-m-640.webp 640w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-960.webp 960w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-camera-industar-26-m-960.webp" alt="Licensed stock context photo related to Gimbal Balance: Five Minutes Before Power (not a test of this page)" width="960" height="785" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-camera-industar-26-m-400.webp 640w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-camera-industar-26-m-800.webp" alt="Licensed stock context photo related to Gimbal Balance: Five Minutes Before Power (not a test of this page)" width="1280" height="1047" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Gimbal Balance: Five Minutes Before Power. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-rode-wireless-go-ii-microphone" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-400.webp 640w, /assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-800.webp" alt="Licensed stock context photo related to Gimbal Balance: Five Minutes Before Power (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Gimbal Balance: Five Minutes Before Power. <span class="media-credit">Photo: -stk · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

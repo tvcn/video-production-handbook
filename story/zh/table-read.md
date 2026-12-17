@@ -133,6 +133,11 @@ sources:
 <p><strong>三个问题 → 一张风险表 → 一个提前动作。</strong> 读稿只记三个问题；每个部门写一张风险表；每个部门只做一个提前动作。读稿的价值不在掌声，在开机前少一次停。</p><p>读稿结束当天把三个问题发给编剧，把风险表发给制片；不要等到开机才讨论。问题越早出现，修改越便宜。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-students-at-script-writing-camp" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-students-at-script-writing-camp-400.webp 640w, /assets/media/derived/photo-story-students-at-script-writing-camp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-students-at-script-writing-camp-800.webp" alt="读稿会：只记三个问题 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：读稿会：只记三个问题。 <span class="media-credit">摄影：AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [独白：别让人物对着空气演讲](https://story.tvcn.org/article/monologue/)。
 

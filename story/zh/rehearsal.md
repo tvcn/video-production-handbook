@@ -137,6 +137,11 @@ sources:
 <ul><li>演员不拿台词走了一遍</li><li>起点、终点、转身点标好</li><li>坐下和起身都试过</li><li>每个道具都碰过一次</li><li>只给动词不给形容词</li><li>一次只改一个动作</li><li>广角回放看过遮挡</li><li>确认演员不出画</li><li>最后按正式机位走一遍</li><li>走位图拍照存档</li></ul><p>排练把意外留在排练，不留在开机。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-400.webp 640w, /assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-800.webp" alt="排练：先走位，再给台词 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：排练：先走位，再给台词。 <span class="media-credit">摄影：CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)。
 

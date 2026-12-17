@@ -134,8 +134,13 @@ Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4
 
 
 <figure class="article-photo" data-media-id="photo-tools-sony-pcm-7030-of-dr-20111102a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-640.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-960.webp 960w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-960.webp" alt="Licensed stock context photo related to One-light kit: softbox, reflector, colour (not a test of this page)" width="960" height="596" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-400.webp 640w, /assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-pcm-7030-of-dr-20111102a-800.webp" alt="Licensed stock context photo related to One-light kit: softbox, reflector, colour (not a test of this page)" width="1280" height="795" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: One-light kit: softbox, reflector, colour. <span class="media-credit">Photo: DRs Kulturarvsprojekt from Copenhagen, Danmark · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-400.webp 640w, /assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-yamaha-m7cl-digital-live-sound-mixing-console-le-800.webp" alt="Licensed stock context photo related to One-light kit: softbox, reflector, colour (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: One-light kit: softbox, reflector, colour. <span class="media-credit">Photo: beeki from Scheeßel, Germany · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

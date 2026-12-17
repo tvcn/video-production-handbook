@@ -143,7 +143,7 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-context-eye-film-institute-netherlands-nitrate-film-decay-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-640.webp 640w, /assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-960.webp" alt="Licensed stock context photo related to Clickbait: What the Title Promises, What the Body Gives (not a test of this page)" width="960" height="703" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1-400.webp" alt="Licensed stock context photo related to Clickbait: What the Title Promises, What the Body Gives (not a test of this page)" width="640" height="468" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Clickbait: What the Title Promises, What the Body Gives. <span class="media-credit">Photo: Hansmuller · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

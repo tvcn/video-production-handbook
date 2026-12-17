@@ -236,6 +236,11 @@ The typical failure on this page is "Failure signal: the S05 price line has no d
 
 This is an experience-based page. The editors used AI to recheck Project spine: a 60-second live-clip sales short on the desktop: the conclusion, conditions, fixed data, six-stage work table, 10 diagrams, 6 acceptance checks and record template were compared for completeness and internal consistency. This recheck covers structure and consistency only; it is not a field test and does not verify gear, locations, pricing or legal conclusions. Recheck with your own conditions before using it in a real project.
 
+<figure class="article-photo" data-media-id="photo-main-behind-the-scene" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scene-400.webp 640w, /assets/media/derived/photo-main-behind-the-scene-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scene-800.webp" alt="Licensed stock context photo related to Project spine: a 60-second live-clip sales short (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Project spine: a 60-second live-clip sales short. <span class="media-credit">Photo: Gaurav Dhwaj Khadka · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 

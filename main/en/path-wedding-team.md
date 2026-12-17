@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-12-16'
 review_due: '2027-06-16'
 sources: [S97, S98]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-career, main.path.path-post, main.path.path-producing]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 
 <p>Prepare a package scope sheet, a ceremony timeline, two camera bodies, two lavalier microphones, two 128 GB cards and a spare battery. Confirm the three moments the couple cares about most before assigning cameras, rather than starting from the gear list.</p>
 <!-- DIAGRAM_START -->
@@ -131,6 +134,19 @@ Conditions: two cameras, ten hours, five recorded hours per camera, 4K at 100 Mb
 | The lav had no wind protection or was clipped outside the collar | Vow playback is all wind noise | Monitor all three sources for thirty seconds before recording |
 | Both cameras stood too far back and nobody covered hands | The ring exchange only exists as a wide shot | Release a key moment only after two usable takes exist |
 | Only one copy was made and the cards were formatted without verification | The delivery drive will not open | Complete dual backup within thirty minutes of wrap |
+
+<figure data-media-id="main-path-wedding-team-deep-check">
+  <img src="/images/diagrams/en/main-path-wedding-team-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The entrance is starting but camera B has not reached the aisle", with "Camera A holds the front view; B stays at the side for a wide" as the first action and "Check that A's medium shot is clear and B has both sides of the family" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The lav had no wind protection or was clipped outside the collar Vow playback is all wind noise Monitor all three sources for thirty seconds before recording". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Package scope, hours and overtime rate are confirmed in writing" and note the date, conditions and observed result while running "**Package boundaries**: Write down camera count, service hours, deliverables, revision rounds and the overtime rate. Package A is one camera". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 

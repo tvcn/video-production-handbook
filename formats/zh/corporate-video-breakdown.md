@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.corporate.corporate-video-structure, formats.corporate.corporate-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="corporate-video-breakdown-core">
@@ -134,6 +137,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 <li><strong>3. 删掉介入拍仍能讲完</strong>：说明公司没有真正承担作用。重拍「公司介入」这一拍，而不是加旁白。</li>
 </ul>
 
+<figure data-media-id="formats-corporate-video-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-corporate-video-breakdown-check-zh.svg" width="1280" height="720" alt="企业宣传拉片：六个段落怎么落地 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把企业片当公司简介，先拍 logo 和厂房”，优先动作是“已标注“综合样例”，不冒充真实客户”，验证时看“已标注“综合样例”，不冒充真实客户。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“1. 把温度记录拍成空镜：冷链样片里的「结果」没有可核对对象。补一条能与前后画面配对的记录。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“已标注“综合样例”，不冒充真实客户。”作为第一项，配合“问题而非 logo——看到「第一拍是手部/桌面动作，不出现公司名」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>综合样片里最容易被放过的是「可验证结果」：把冷链温度记录拍成空镜不算证据。验收时问三句：第一拍是不是问题而不是公司名？冷库/仓储声有没有独立录到？删掉「公司介入」这一拍，后面的结果还能不能成立？两句答不上就重拍或重剪。</p>
@@ -151,12 +167,12 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/brand/)——判断是�
 
 
 <figure class="article-photo" data-media-id="photo-formats-tlos-theatre-stage-building-4275" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-640.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp 960w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-400.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：企业宣传拉片：六个段落怎么落地。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-filmprojector-westrand-dilbeek" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-640.webp 640w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp 960w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-400.webp 640w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-800.webp" alt="企业宣传拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：企业宣传拉片：六个段落怎么落地。 <span class="media-credit">摄影：Geertivp · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

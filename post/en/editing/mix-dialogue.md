@@ -160,8 +160,13 @@ Experience page. An AI-assisted desk review of the page Dialogue Mixing: Clarity
 
 
 <figure class="article-photo" data-media-id="photo-post-sound-studio-n-march-2004" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-studio-n-march-2004-640.webp 640w, /assets/media/derived/photo-post-sound-studio-n-march-2004-960.webp 960w, /assets/media/derived/photo-post-sound-studio-n-march-2004-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-studio-n-march-2004-960.webp" alt="Licensed stock context photo related to Dialogue Mixing: Clarity, Natural Dynamics and Masking (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-studio-n-march-2004-400.webp 640w, /assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-studio-n-march-2004-800.webp" alt="Licensed stock context photo related to Dialogue Mixing: Clarity, Natural Dynamics and Masking (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue Mixing: Clarity, Natural Dynamics and Masking. <span class="media-credit">Photo: Stockhausen_March_2004.jpg: Kathinka Pasveer derivative work: Shoulder-synth (talk) · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-painting-the-roses-red-with-two-strip-technicolo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-painting-the-roses-red-with-two-strip-technicolo-400.webp 640w, /assets/media/derived/photo-post-painting-the-roses-red-with-two-strip-technicolo-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-painting-the-roses-red-with-two-strip-technicolo-800.webp" alt="Licensed stock context photo related to Dialogue Mixing: Clarity, Natural Dynamics and Masking (not a test of this page)" width="1280" height="545" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue Mixing: Clarity, Natural Dynamics and Masking. <span class="media-credit">Photo: SavidgeMichael · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

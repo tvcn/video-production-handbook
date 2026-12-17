@@ -121,8 +121,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-640.webp 640w, /assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-960.webp 960w, /assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-960.webp" alt="插入镜头：一个细节顶一句台词 相关场景与器材的图库示意照片（非本页实测）" width="960" height="487" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-400.webp 640w, /assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col-800.webp" alt="插入镜头：一个细节顶一句台词 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="650" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：插入镜头：一个细节顶一句台词。 <span class="media-credit">摄影：Slevin, Joseph Richard · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-example-of-subtitles-charade-1963" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-example-of-subtitles-charade-1963-400.webp 640w, /assets/media/derived/photo-story-example-of-subtitles-charade-1963-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-example-of-subtitles-charade-1963-800.webp" alt="插入镜头：一个细节顶一句台词 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="692" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：插入镜头：一个细节顶一句台词。 <span class="media-credit">摄影：Directed and produced by Stanley Donen · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

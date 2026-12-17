@@ -138,8 +138,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-postbridge-clapper-crop" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-postbridge-clapper-crop-640.webp 640w, /assets/media/derived/photo-shoot-postbridge-clapper-crop-960.webp 960w, /assets/media/derived/photo-shoot-postbridge-clapper-crop-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-postbridge-clapper-crop-960.webp" alt="Licensed stock context photo related to Sensor Size: What the Frame Really Changes (not a test of this page)" width="960" height="485" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-postbridge-clapper-crop-400.webp 640w, /assets/media/derived/photo-shoot-postbridge-clapper-crop-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-postbridge-clapper-crop-800.webp" alt="Licensed stock context photo related to Sensor Size: What the Frame Really Changes (not a test of this page)" width="1280" height="646" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sensor Size: What the Frame Really Changes. <span class="media-credit">Photo: Myself - Herby talk thyme · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-re" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-re-400.webp 640w, /assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-re-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-re-800.webp" alt="Licensed stock context photo related to Sensor Size: What the Frame Really Changes (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sensor Size: What the Frame Really Changes. <span class="media-credit">Photo: U.S. Air Force photo by Airman 1st Class Gretchen McCarty · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

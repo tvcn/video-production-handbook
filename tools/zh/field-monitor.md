@@ -149,7 +149,7 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-vintage-little-wonder-radio-microphone-attach-it-to" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-640.webp 640w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-960.webp 960w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-960.webp" alt="监视器：亮度、波形、LUT 相关场景与器材的图库示意照片（非本页实测）" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-400.webp 640w, /assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to-800.webp" alt="监视器：亮度、波形、LUT 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1025" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：监视器：亮度、波形、LUT。 <span class="media-credit">摄影：Joe Haupt from USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

@@ -120,8 +120,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-film-production-in-paris-place-concorde" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-640.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp 960w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp" alt="给演员调整：只给动词，不给形容词 相关场景与器材的图库示意照片（非本页实测）" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-400.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp" alt="给演员调整：只给动词，不给形容词 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：给演员调整：只给动词，不给形容词。 <span class="media-credit">摄影：Marimarina · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-400.webp 640w, /assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-800.webp" alt="给演员调整：只给动词，不给形容词 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：给演员调整：只给动词，不给形容词。 <span class="media-credit">摄影：Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

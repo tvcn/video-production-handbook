@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for The first five pages of a short: making the audience know whom to follow in 90 seconds, Five opening pages: one page of action establishes the character, two pages of obstacle and two pages of choice, each page with a visible change and no long backstory voice-over. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
   <figcaption>See five opening pages: one page of action, two of obstacle and two of choice, one visible change per page.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-story-opening-5pages-deep-check">
+  <img src="/images/diagrams/en/story-story-opening-5pages-check-en.svg" width="1280" height="720" alt="The first five pages of a short: making the audience know wh three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Page one establishes character; Pages two and three raise the obstacle. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Five opening pages: one page of action establishes the character, two pages of obstacle and two pages of choice, each page with a visible change and no long backstory voice-over.
@@ -67,6 +74,14 @@ Conditions: five opening pages, one minute each. Recalc: five pages about 300 se
 - Symptom: Pages two and three raise the obstacle: put a specific perso leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Pages four and five choose: under pressure the lead makes a  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The first five pages of a short: making the audience know whom to follow in 90 seconds step 1: Page one establishes character: introduce the lead through one concret drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography." and note the date, conditions and observed result while running "Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biog". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Page one establishes character: introduce the lead through one concrete action, such as checking the same key repeatedly at dawn, not a biography.
 - [ ] Step 2 done: Pages two and three raise the obstacle: put a specific person, object or deadline in the way so the problem is clear within two pages.
@@ -77,6 +92,11 @@ Conditions: five opening pages, one minute each. Recalc: five pages about 300 se
 ## Same-site next reads
 <a href="../story-child-actor-direction/">Directing child actors: three rules instead of repeating action endlessly</a> · <a href="../story-beat-sheet-10min/">Ten-minute short film beat sheet: how many seconds each of eight beats takes</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<figure class="article-photo" data-media-id="photo-story-belt-type-turret-lathe-belt-type-table-top-lathe" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-belt-type-turret-lathe-belt-type-table-top-lathe-400.webp 640w, /assets/media/derived/photo-story-belt-type-turret-lathe-belt-type-table-top-lathe-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-belt-type-turret-lathe-belt-type-table-top-lathe-800.webp" alt="Licensed stock context photo related to The first five pages of a short: making the audience know whom to follow in 90 seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The first five pages of a short: making the audience know whom to follow in 90 seconds. <span class="media-credit">Photo: Wikimedia Commons contributor · CC0-1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

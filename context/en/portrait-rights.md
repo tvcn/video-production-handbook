@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: current China mainland statutes, platform rules and public cases; not legal advice.'
 known_failures: 'Known failures: platform rules and local enforcement change; counsel must confirm applicability.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [context.law.privacy-blur, context.viewing.screen-size, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="portrait-rights-core">
@@ -123,6 +126,19 @@ Worked example: a 2 years portrait licence for 4 channels at 800 yuan per channe
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="context-portrait-rights-deep-check">
+  <img src="/images/diagrams/en/context-portrait-rights-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page covers personality and location clearances for commercial shoots in China mainland", with "Likeness media/territory/term are written" as the first action and "[ ] Likeness media/territory/term are written" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "An identifiable person in a street interview is used in an ad with no release A public place was mistaken for commercial permission Obtain a portrait release before commercial use". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Likeness media/territory/term are written" and note the date, conditions and observed result while running "Likeness media/territory/term are written". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Likeness media/territory/term are written
@@ -138,8 +154,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-context-archives-library-information-center-alic-at-archives" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-640.webp 640w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-960.webp 960w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-960.webp" alt="Licensed stock context photo related to Likeness, Location, and Minors: What a Release Must Say (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-400.webp 640w, /assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-library-information-center-alic-at-archives-800.webp" alt="Licensed stock context photo related to Likeness, Location, and Minors: What a Release Must Say (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Likeness, Location, and Minors: What a Release Must Say. <span class="media-credit">Photo: National Archives and Records Administration. 4/1/1985 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-israel-film-archive-11" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-11-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-11-800.webp" alt="Licensed stock context photo related to Likeness, Location, and Minors: What a Release Must Say (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Likeness, Location, and Minors: What a Release Must Say. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.'
 known_failures: 'Known failures: menus and firmware differ; uncalibrated color temperature/monitors cause misreads.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [shoot.multicam.multicam-sync, shoot.camera.nd-filter, post.color.color]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="multicam-live-core">
@@ -107,6 +110,19 @@ Recheck: 2 hours, 3 cameras, 1 timecode source, 1 independent recorder. Check th
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="shoot-multicam-live-deep-check">
+  <img src="/images/diagrams/en/shoot-multicam-live-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Same frame rate, shutter and white balance but no one has proven timecode", with "In rehearsal the director calls camera three standby and each operator answers" as the first action and "All cameras share frame rate, shutter, and white balance" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Every camera has one role, and at least one holds the wide." and note the date, conditions and observed result while running "Every camera has one role, and at least one holds the wide.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: one switcher, two cameras, camera audio, ¥3,000–8,000/day for an internal stream. Mid: three cameras, SDI, timecode, separate audio, ISO record, ¥8,000–20,000/day. High: four-plus cameras, director team, comms, return, dual recorders, ¥20,000–60,000/day. Excludes venue, dedicated network, and travel.</p>
@@ -118,12 +134,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-hugo-jaeggi-film-crew-bw" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-640.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp 960w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-400.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Multicam and Live: Lock Timecode, Return, and Recording First. <span class="media-credit">Photo: Jérôme Depierre · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-640.webp 640w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp 960w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="960" height="573" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-400.webp 640w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-800.webp" alt="Licensed stock context photo related to Multicam and Live: Lock Timecode, Return, and Recording First (not a test of this page)" width="1280" height="764" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Multicam and Live: Lock Timecode, Return, and Recording First. <span class="media-credit">Photo: Mblegacy · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

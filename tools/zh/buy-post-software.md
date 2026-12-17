@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11 + Chrome 131；按公开软件页面与短时 4K 时间线核对，不做跑分。
 known_failures: 已知失败：订阅价格/功能变化；不同机器性能差异；插件兼容性。
 verified: 2026-11-23
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>先别记结论：后期软件与交付：先定流程，再买工具 这一页只回答一个现场问题——交付格式、素材组织与软件版本先定，再决定买哪套后期工具；倒过来买，导出时才发现流程对不上。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -126,6 +129,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="tools-buy-post-software-deep-check">
+  <img src="/images/diagrams/zh/tools-buy-post-software-check-zh.svg" width="1280" height="720" alt="后期软件与交付：先定流程，再买工具 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“订阅只买到工具，不买到判断”，优先动作是“素材：相机卡 → 双备份 → 校验 checksum。”，验证时看“时间线只引用代理，原始文件不动。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“失败做法 / 后果 / 替换动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“时间线只引用代理，原始文件不动。”作为第一项，配合“先按素材从相机卡到双备份再到校验的流程列出必需环节，确定最常交付的格式与时长。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <ol><li>时间线只引用代理，原始文件不动。</li><li>调色前完成色彩变换，不靠 LUT 掩盖。</li><li>对白 solo 能听懂，音乐不盖词。</li><li>H.264 与 ProRes 各出一条，规格正确。</li><li>归档含工程、原素材、输出、字幕。</li><li>客户审片有版本号和截止时间。</li></ol><p>六件事缺一件，交付就会在最后一小时返工。</p>
@@ -139,8 +155,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-640.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-960.webp 960w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-960.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片（非本页实测）" width="960" height="496" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-400.webp 640w, /assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp" alt="后期软件与交付：先定流程，再买工具 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：后期软件与交付：先定流程，再买工具。 <span class="media-credit">摄影：Senthi Aathavan Senthilverl · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

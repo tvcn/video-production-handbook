@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：围绕“ND 减光档位：1/1000 秒想降到 1/50 要几档”，ND 档位用 2 的幂换算：目标快门时间除以当前快门时间，log2 的值得出所需档位，结果取最近整档再调 ISO。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -33,6 +36,10 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
   <figcaption>看档位换算：1/1000→1/50 是 20 倍，log2(20)≈4.32，选 5 档 ND 再微调。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-nd-stops-calc-deep-check">
+  <img src="/images/diagrams/zh/tools-tool-nd-stops-calc-check-zh.svg" width="1280" height="720" alt="ND 减光档位：1/1000 秒想降到 1/50 要几档 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：测基准；定目标。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 结论：ND 档位用 2 的幂换算：目标快门时间除以当前快门时间，log2 的值得出所需档位，结果取最近整档再调 ISO。
@@ -66,6 +73,14 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 - 症状：定目标没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
 - 症状：算档位没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“ND 减光档位：1/1000 秒想降到 1/50 要几档第1步：测基准出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“测基准”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。”作为第一项，配合“测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第1步完成：测基准：固定光圈与 ISO，拍 1 张没有 ND 的基准照，记下正确曝光快门速度 T1。
 - [ ] 第2步完成：定目标：根据帧率选目标快门，例如 25fps 按 180 度快门角约 1/50 秒，记为目标 T2。
@@ -76,6 +91,11 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-storage-time-calc/">存储卡可录时长：128GB 在 200Mbps 下能录多久</a> · <a href="../tool-audio-gain-staging/">录音增益分级：把峰值定在 -12dBFS 的 3 步设置</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+<figure class="article-photo" data-media-id="photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-400.webp 640w, /assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11-800.webp" alt="ND 减光档位：1/1000 秒想降到 1/50 要几档 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="901" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：ND 减光档位：1/1000 秒想降到 1/50 要几档。 <span class="media-credit">摄影：Unknown authorUnknown author or not provided · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -155,8 +155,13 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studio-cargo-entrance" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-960.webp" alt="Licensed stock context photo related to Scene-Space Record: Measure People, Furniture, Entrances and Sightlines (not a test of this page)" width="960" height="568" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="Licensed stock context photo related to Scene-Space Record: Measure People, Furniture, Entrances and Sightlines (not a test of this page)" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene-Space Record: Measure People, Furniture, Entrances and Sightlines. <span class="media-credit">Photo: Hidalgo944 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp" alt="Licensed stock context photo related to Scene-Space Record: Measure People, Furniture, Entrances and Sightlines (not a test of this page)" width="1280" height="885" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Scene-Space Record: Measure People, Furniture, Entrances and Sightlines. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

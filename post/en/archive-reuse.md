@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping; lost proxies require relinking.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.accessibility.audio-description, post.assets.backup-recovery, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="archive-reuse-core">
@@ -103,6 +106,19 @@ Recheck: reuse after 3 years, 5 parts, restore within 30 minutes, 10-second samp
 
 <p>A brand project archived only the project and proxies; source stayed on an old drive. Three years later the client wanted a re-cut. The project opened, but every clip was offline, the old drive interface was gone, and proxies were too weak to grade. The only option was a re-shoot.</p><p>The fix is not a new drive; it is a restore test at archive time. A project opening does not mean media relinks; media relinking does not mean color restores.</p>
 
+<figure data-media-id="post-archive-reuse-deep-check">
+  <img src="/images/diagrams/en/post-archive-reuse-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A client asks for a re-cut three years later — can the archive restore", with "Name the reuse case before closing the archive" as the first action and "A written reuse case exists before the drive is stored." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Reuse value is defined before archiving." and note the date, conditions and observed result while running "Reuse value is defined before archiving.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: one project archive, index, one restore test, ¥1,000–3,000. Mid: multi-project library, LTO/cloud archive, rights ledger, ¥3,000–15,000. High: department MAM, migration, long-term verification, ¥15,000–50,000+.</p>
@@ -120,12 +136,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-post-me-in-the-coach-house-studio-control-room-5371950661" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-640.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp 960w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="960" height="713" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-400.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="1280" height="951" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Archive and Asset Reuse: Make the Next Film Faster. <span class="media-credit">Photo: Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-sound-engineer-41645836885" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-engineer-41645836885-640.webp 640w, /assets/media/derived/photo-post-sound-engineer-41645836885-960.webp 960w, /assets/media/derived/photo-post-sound-engineer-41645836885-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-engineer-41645836885-960.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-engineer-41645836885-400.webp 640w, /assets/media/derived/photo-post-sound-engineer-41645836885-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-engineer-41645836885-800.webp" alt="Licensed stock context photo related to Archive and Asset Reuse: Make the Next Film Faster (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Archive and Asset Reuse: Make the Next Film Faster. <span class="media-credit">Photo: David Lee from Redmond, WA, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

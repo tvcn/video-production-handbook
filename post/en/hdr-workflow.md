@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping; lost proxies require relinking.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.vfx.keying, post.sound.loudness, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="hdr-workflow-core">
@@ -106,6 +109,19 @@ Recheck: 2 stops of highlight, HDR at 1000 nits, SDR at 100 nits. Compare both d
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="post-hdr-workflow-deep-check">
+  <img src="/images/diagrams/en/post-hdr-workflow-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The platform wants HDR but the source was shot for SDR with blown windows", with "Confirm the capture kept highlight information" as the first action and "Highlight areas still hold detail and charts can be checked." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Platform and HDR standard are written down." and note the date, conditions and observed result while running "Platform and HDR standard are written down.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: borrowed HDR monitor, one HDR grade, one SDR trim, ¥5,000–15,000. Mid: HDR suite for two to three days, SDR version, QC, ¥15,000–40,000. High: multi-platform delivery, Dolby Vision/HLG dual masters, ¥40,000–100,000+.</p>
@@ -115,8 +131,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-640.webp 640w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-960.webp 960w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-960.webp" alt="Licensed stock context photo related to HDR End to End: Do Not Just Brighten at the End (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-400.webp 640w, /assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6-800.webp" alt="Licensed stock context photo related to HDR End to End: Do Not Just Brighten at the End (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: HDR End to End: Do Not Just Brighten at the End. <span class="media-credit">Photo: Marco Raaphorst from The Hague, The Netherlands · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-uni-color-14352551000" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uni-color-14352551000-400.webp 640w, /assets/media/derived/photo-post-uni-color-14352551000-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uni-color-14352551000-800.webp" alt="Licensed stock context photo related to HDR End to End: Do Not Just Brighten at the End (not a test of this page)" width="1280" height="959" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: HDR End to End: Do Not Just Brighten at the End. <span class="media-credit">Photo: Tamaki Sono · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

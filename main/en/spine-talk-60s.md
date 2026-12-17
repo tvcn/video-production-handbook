@@ -236,6 +236,11 @@ The typical failure on this page is "Failure signal: during the S02 playback a r
 
 This is an experience-based page. The editors used AI to recheck Project spine: a 60-second talking-head explainer on the desktop: the conclusion, conditions, fixed data, six-stage work table, 10 diagrams, 6 acceptance checks and record template were compared for completeness and internal consistency. This recheck covers structure and consistency only; it is not a field test and does not verify gear, locations, pricing or legal conclusions. Recheck with your own conditions before using it in a real project.
 
+<figure class="article-photo" data-media-id="photo-main-sony-bve-600-umatic-edit-controller-31591379917" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-31591379917-400.webp 640w, /assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-31591379917-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-bve-600-umatic-edit-controller-31591379917-800.webp" alt="Licensed stock context photo related to Project spine: a 60-second talking-head explainer (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Project spine: a 60-second talking-head explainer. <span class="media-credit">Photo: Richard Ash · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 

@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：接到一段 30 秒疑似合成声音的语音或视频时，需要用 3 个线索初判，并通过回拨本人或查原文出处完成 1 次求证，避免凭感觉转发。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 - 症状：把剪接当合成；原因：原视频被剪掉换气段；修复：找原视频完整版再听 10 秒。
 - 症状：求证时泄露隐私；原因：把录音发到群里；修复：只向本人或官方渠道求证。
 
+<figure data-media-id="context-literacy-synthetic-voice-deep-check">
+  <img src="/images/diagrams/zh/context-literacy-synthetic-voice-check-zh.svg" width="1280" height="720" alt="合成声音识别：3 个线索与 1 次求证 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“合成声音识别中 30 秒语音停顿完全等长”，优先动作是“6 句停顿间隔一致”，验证时看“记录该线索并继续做 1 次回拨求证”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“30 秒语音逐句检查 6 处停顿并记录”作为第一项，配合“听韵律：正常说话有轻重快慢，合成语音常把每句停顿切得一样长，标出 1 处异常停顿。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 30 秒语音逐句检查 6 处停顿并记录
 - [ ] 检查至少 1 个 10 秒长句有无呼吸
@@ -90,7 +106,7 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 
 <figure class="article-photo" data-media-id="photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-640.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp 960w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-960.webp" alt="合成声音识别：3 个线索与 1 次求证 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-400.webp 640w, /assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3-800.webp" alt="合成声音识别：3 个线索与 1 次求证 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：合成声音识别：3 个线索与 1 次求证。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

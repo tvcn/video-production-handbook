@@ -137,6 +137,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a grey sphere and a checker grid. Action: move roughness from 0.2 to 0.8 and watch only the highlight size. Pass signal: you can say which sphere reads as plastic and which as matte. Failure: applying texture first hides the material difference. Next: remove the texture, settle roughness on the grey sphere, then map it.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-jar-blue-and-white-porcelain-with-design-of-chin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-400.webp 640w, /assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-800.webp" alt="Licensed stock context photo related to Materials: Roughness and Specular (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Materials: Roughness and Specular. <span class="media-credit">Photo: Wikimedia Commons contributor · CC-BY-SA-4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [False Color: Find the Clip at a Glance](https://shoot.tvcn.org/en/article/false-color/) downstream and [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) sideways.
 

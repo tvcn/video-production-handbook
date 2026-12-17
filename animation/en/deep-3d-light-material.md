@@ -133,7 +133,12 @@ Failure contrast: if the terminator disappears at 30% HDRI in step 2, return to 
 
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-30" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-30-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-30-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-30-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-30-960.webp" alt="Licensed stock context photo related to 3D light and material: one variable at a time (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-30-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-30-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-30-800.webp" alt="Licensed stock context photo related to 3D light and material: one variable at a time (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 3D light and material: one variable at a time. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-31" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-31-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-31-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-31-800.webp" alt="Licensed stock context photo related to 3D light and material: one variable at a time (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 3D light and material: one variable at a time. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

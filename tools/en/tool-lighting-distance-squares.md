@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Lighting inverse square: what happens to brightness when a lamp moves twice as far, Inverse square: brightness falls with the square of distance, so doubling distance gives one-quarter light, two stops darker, while halving distance gives four times and a softer look. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
   <figcaption>See inverse square: f/4 at one meter becomes one-quarter light at two meters, needing f/2 or four times power.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-lighting-distance-squares-deep-check">
+  <img src="/images/diagrams/en/tools-tool-lighting-distance-squares-check-en.svg" width="1280" height="720" alt="Lighting inverse square: what happens to brightness when a l three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Record a baseline; Compute new distance. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Inverse square: brightness falls with the square of distance, so doubling distance gives one-quarter light, two stops darker, while halving distance gives four times and a softer look.
@@ -67,6 +74,14 @@ Conditions: baseline one meter at f/4, lamp moved to two meters. Recalc: brightn
 - Symptom: Compute new distance: doubling to two meters gives 1 / 2 squ leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Convert to stops: two stops takes f/4 to f/2.8 to f/2; if th leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Lighting inverse square: what happens to brightness when a lamp moves twice as far step 1: Record a baseline: lamp one meter from subject at f/4 is correct expos drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Record a baseline: lamp one meter from subject at f/4 is correct exposure; note head power and modifier." and note the date, conditions and observed result while running "Record a baseline: lamp one meter from subject at f/4 is correct exposure; note head power and modifier.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Record a baseline: lamp one meter from subject at f/4 is correct exposure; note head power and modifier.
 - [ ] Step 2 done: Compute new distance: doubling to two meters gives 1 / 2 squared = one-quarter light, needing two stops more iris or four times power.
@@ -77,6 +92,11 @@ Conditions: baseline one meter at f/4, lamp moved to two meters. Recalc: brightn
 ## Same-site next reads
 <a href="../tool-audio-cable-xlr/">Audio cables: choosing XLR versus 3.5mm over distance</a> · <a href="../tool-delivery-spec-check/">Platform delivery specs: three common vertical rejection causes and fixes</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+<figure class="article-photo" data-media-id="photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-400.webp 640w, /assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-canon-ef-75-300mm-lens-with-lens-cap-facing-came-800.webp" alt="Licensed stock context photo related to Lighting inverse square: what happens to brightness when a lamp moves twice as far (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Lighting inverse square: what happens to brightness when a lamp moves twice as far. <span class="media-credit">Photo: greyfiveys · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

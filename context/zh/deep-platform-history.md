@@ -123,8 +123,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-context-diversity-sounds-recording-studio-in-ratingen-german" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-640.webp 640w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-960.webp 960w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-960.webp" alt="平台史：从频道到推荐流 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-400.webp 640w, /assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-diversity-sounds-recording-studio-in-ratingen-german-800.webp" alt="平台史：从频道到推荐流 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：平台史：从频道到推荐流。 <span class="media-credit">摄影：Xalo Mustafa · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-the-theatre-first-built-in-the-late-hellenistic" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-theatre-first-built-in-the-late-hellenistic-400.webp 640w, /assets/media/derived/photo-context-the-theatre-first-built-in-the-late-hellenistic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-theatre-first-built-in-the-late-hellenistic-800.webp" alt="平台史：从频道到推荐流 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：平台史：从频道到推荐流。 <span class="media-credit">摄影：Carole Raddato from FRANKFURT, Germany · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

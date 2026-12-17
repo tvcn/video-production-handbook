@@ -26,6 +26,8 @@ diagram_caption: "All four slots must be shootable: one person, one thing, one o
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [story.story.midpoint-turn, story.screenplay.monologue, shoot.camera.composition]
 sources:
 - S41
@@ -34,6 +36,7 @@ test_context: "Review setup: Windows 11 + Chrome; checked against public films, 
 known_failures: "Known failures: public case data is incomplete; platform specs and length limits change; re-verify per project."
 verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -134,6 +137,19 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="story-logline-deep-check">
+  <img src="/images/diagrams/en/story-logline-check-en.svg" width="1280" height="720" alt="The One-Line Story: Who Wants What, and What Stands in the Way — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "The One-Line Story: Who Wants What, and What Stands in the Way"", with "Write five "who wants what" lines" as the first action and "The sentence has a specific person, a specific want, and a specific obstacle" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "State without a want.** "A girl is lonely" is not a story, because there is no actionable want.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The sentence has a specific person, a specific want, and a specific obstacle." and note the date, conditions and observed result while running "The sentence has a specific person, a specific want, and a specific obstacle.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - The sentence has a specific person, a specific want, and a specific obstacle.
@@ -143,8 +159,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-story-screenwriting" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-640.webp 640w, /assets/media/derived/photo-story-screenwriting-960.webp 960w, /assets/media/derived/photo-story-screenwriting-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-960.webp" alt="Licensed stock context photo related to The One-Line Story: Who Wants What, and What Stands in the Way (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenwriting-400.webp 640w, /assets/media/derived/photo-story-screenwriting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenwriting-800.webp" alt="Licensed stock context photo related to The One-Line Story: Who Wants What, and What Stands in the Way (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The One-Line Story: Who Wants What, and What Stands in the Way. <span class="media-credit">Photo: Jgmz at English Wikipedia · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-400.webp 640w, /assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g-800.webp" alt="Licensed stock context photo related to The One-Line Story: Who Wants What, and What Stands in the Way (not a test of this page)" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The One-Line Story: Who Wants What, and What Stands in the Way. <span class="media-credit">Photo: David Hawgood · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

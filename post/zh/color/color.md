@@ -176,12 +176,12 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-post-kexp-studio-03-video-editing-room" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-640.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-960.webp 960w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-960.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-400.webp 640w, /assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-kexp-studio-03-video-editing-room-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Joe Mabel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-a-time-for-experimentation-38896311835" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-640.webp 640w, /assets/media/derived/photo-post-a-time-for-experimentation-38896311835-960.webp 960w, /assets/media/derived/photo-post-a-time-for-experimentation-38896311835-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-960.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-400.webp 640w, /assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-time-for-experimentation-38896311835-800.webp" alt="调色：先统一，再风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：调色：先统一，再风格。 <span class="media-credit">摄影：Clive Varley from Blackpool, Britain · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

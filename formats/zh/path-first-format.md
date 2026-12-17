@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：第一次拍片的人要在 7 天内从口播、产品展示、活动快剪 3 个片型中选定 1 个，并完成 1 条 60 秒成片和 1 份交付表。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 - 症状：镜头号混乱；原因：拍摄时跳号；修复：收工前重排 1–6 并写进备份名。
 - 症状：字幕错字；原因：没校对；修复：导出前通读 1 遍并对照画面核对。
 
+<figure data-media-id="formats-path-first-format-deep-check">
+  <img src="/images/diagrams/zh/formats-path-first-format-check-zh.svg" width="1280" height="720" alt="7 天选片型并拍第一条片学习路径 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“7 天选片型路径第 2 天还想换片型”，优先动作是“看到别人拍活动也想改”，验证时看“按第 1 天分数锁定，不换片型只换镜头”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第 1 天完成 3 片型评分并选定 1 个”作为第一项，配合“第 1 天用 3 个判断条件给口播、产品展示、活动快剪各打 1 次分，选最高分且能立刻开拍的 1 个。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第 1 天完成 3 片型评分并选定 1 个
 - [ ] 7 天按 1/2/2/2 推进并每日记录
@@ -90,7 +106,7 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 
 <figure class="article-photo" data-media-id="photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-640.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp 960w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-960.webp" alt="7 天选片型并拍第一条片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="760" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-400.webp 640w, /assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07-800.webp" alt="7 天选片型并拍第一条片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1013" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：7 天选片型并拍第一条片学习路径。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

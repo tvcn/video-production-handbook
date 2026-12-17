@@ -165,7 +165,7 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 
 
 <figure class="article-photo" data-media-id="photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-640.webp 640w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-960.webp 960w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-960.webp" alt="存储时长计算器：先分清 GB，再排卡 相关场景与器材的图库示意照片（非本页实测）" width="960" height="699" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-400.webp 640w, /assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988-800.webp" alt="存储时长计算器：先分清 GB，再排卡 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="932" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：存储时长计算器：先分清 GB，再排卡。 <span class="media-credit">摄影：Matson Collection · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

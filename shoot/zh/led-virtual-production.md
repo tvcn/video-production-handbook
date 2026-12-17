@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站；Sony FX3 / Canon R5 公开菜单与样片对照；镜头以页面标注为准，不声称每支都实测。
 known_failures: 已知失败：不同机型菜单/固件差异；现场色温与监视器未校准会导致误判。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [shoot.virtual-production.led-volume, shoot.camera.lens-distance, post.color.color]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="led-virtual-production-core">
@@ -111,6 +114,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="shoot-led-virtual-production-deep-check">
+  <img src="/images/diagrams/zh/shoot-led-virtual-production-check-zh.svg" width="1280" height="720" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“背景全靠后期合成，演员没有可看的东西”，优先动作是“只有演员必须看到的背景才值得搭墙”，验证时看“演员需要看见的背景确实由墙提供，画面边缘没有穿帮”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“墙很亮、演员脸暗三档，提亮后噪点和肤色崩：墙亮度按背景调，没有先服务人脸；修复：先把墙降两档给演员补柔光，按人脸曝光锁定后再调背景亮度。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“演员需要看见的背景，确实值得搭墙。”作为第一项，配合“先量人脸与 LED 墙的亮度关系：以人脸曝光为准，把墙的亮度调低并给演员补柔光。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>墙适合“演员能看到、光能打到”的场景：车窗、室内窗景、远景山脊、可互动屏幕。它给演员真实的眼神方向和的环境光。绿幕适合需要大幅改景、换角色、或墙的分辨率不够的近景；后期合成更自由，但现场没有参考。</p><p>如果片子里有大量近景人脸、透明材质、细发丝，先不要为了省后期上墙。墙的分辨率和摩尔纹会把这些问题放大。先问：这个镜头演员需要看见什么？看见的东西值得为它搭墙吗？</p>
@@ -124,12 +140,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-shoot-on-location-spring-street-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-640.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp 960w, /assets/media/derived/photo-shoot-on-location-spring-street-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="960" height="588" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-400.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：墙、跟踪、同步与色温。 <span class="media-credit">摄影：Downtowngal · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3262-edit" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-640.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp 960w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-400.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-800.webp" alt="LED 虚拟拍摄：墙、跟踪、同步与色温 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1026" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：墙、跟踪、同步与色温。 <span class="media-credit">摄影：Christoph Braun · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

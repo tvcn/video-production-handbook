@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [tools.capability.davinci-node, tools.deep.deep-ai-toolchain, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="crew-management-core">
@@ -116,6 +119,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="tools-crew-management-deep-check">
+  <img src="/images/diagrams/zh/tools-crew-management-check-zh.svg" width="1280" height="720" alt="剧组管理：通告、签到、收工与责任 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“通告只写「全体 8 点」，各岗位互相等”，优先动作是“按岗位写不同到场时间，提前 24 小时发”，验证时看“摄影、灯光、化妆、演员按各自时间到场，不空等”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“通告写全体 8 点，摄影到场灯没架、演员没到：所有人同一集合时间，没有分工种错峰；修复：按工种重排通告：摄影灯光 7:30、化妆 8:30、演员 9:00、开机 9:30。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“通告单提前 24 小时，含地址/联系人/医院/天气备用。”作为第一项，配合“开机前按工种错峰排通告：摄影/灯光先到、化妆与演员随后、场地开门时间提前确认。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>剧组管理成本通常含在制片费里：小微项目 ¥1,000–3,000/天，中型 ¥3,000–8,000/天，大型 ¥8,000–20,000/天。省掉制片的结果，通常是拍摄日多花一倍。</p>
@@ -125,8 +141,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp" alt="剧组管理：通告、签到、收工与责任 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp" alt="剧组管理：通告、签到、收工与责任 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：剧组管理：通告、签到、收工与责任。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-800.webp" alt="剧组管理：通告、签到、收工与责任 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：剧组管理：通告、签到、收工与责任。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

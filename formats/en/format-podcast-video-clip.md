@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Podcast video clips: cutting a 90-second highlight from three cameras, A 90-second podcast clip serves one claim with four usable passages, 90 seconds total and at most nine camera cuts. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
   <figcaption>See the 90-second clip: a 6-second hook, 78 seconds of four proofs, a 6-second close and nine cuts ten seconds apart.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-format-podcast-video-clip-deep-check">
+  <img src="/images/diagrams/en/formats-format-podcast-video-clip-check-en.svg" width="1280" height="720" alt="Podcast video clips: cutting a 90-second highlight from thre three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Lock the claim; Set the clock. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: A 90-second podcast clip serves one claim with four usable passages, 90 seconds total and at most nine camera cuts.
@@ -67,6 +74,14 @@ Conditions: 60-minute source, 90-second clip, four passages totaling 78 seconds,
 - Symptom: Set the clock: split 90 seconds into a 6-second hook and 84  leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Choose cameras: hold on the main camera, use the guest camer leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Podcast video clips: cutting a 90-second highlight from three cameras step 1: Lock the claim: from the 60-minute recording write one arguable senten drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Lock the claim: from the 60-minute recording write one arguable sentence and circle four supporting passages of 10-30 seconds." and note the date, conditions and observed result while running "Lock the claim: from the 60-minute recording write one arguable sentence and circle four supporting passages of 10-30 seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Lock the claim: from the 60-minute recording write one arguable sentence and circle four supporting passages of 10-30 seconds.
 - [ ] Step 2 done: Set the clock: split 90 seconds into a 6-second hook and 84 seconds of proof; put the hook in the opening title bar, not a theme tune.
@@ -77,6 +92,11 @@ Conditions: 60-minute source, 90-second clip, four passages totaling 78 seconds,
 ## Same-site next reads
 <a href="../format-explainer-whiteboard/">Whiteboard explainers: the four-stroke order that explains one idea in 40 seconds</a> · <a href="../format-mini-doc-5min/">Five-minute mini documentary: one character, two locations, three time points</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7122-44275-800.webp" alt="Licensed stock context photo related to Podcast video clips: cutting a 90-second highlight from three cameras (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Podcast video clips: cutting a 90-second highlight from three cameras. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -137,8 +137,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-animation-nickelodeon-animation-studio-olive-burbank" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-640.webp 640w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp 960w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-960.webp" alt="定格布景：尺度与透视线 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-400.webp 640w, /assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nickelodeon-animation-studio-olive-burbank-800.webp" alt="定格布景：尺度与透视线 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：定格布景：尺度与透视线。 <span class="media-credit">摄影：Junkyardsparkle · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-1979-revolution-motion-capture-0" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-1979-revolution-motion-capture-0-400.webp 640w, /assets/media/derived/photo-animation-1979-revolution-motion-capture-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-1979-revolution-motion-capture-0-800.webp" alt="定格布景：尺度与透视线 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="577" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：定格布景：尺度与透视线。 <span class="media-credit">摄影：iNK Stories derivative work: Vasyatka1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

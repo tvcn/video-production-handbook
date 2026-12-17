@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：1 名动画师要在 1 天内交付一个 8 帧循环游戏道具，画布 128×128、循环 3 秒，需要输出精灵图和 2 档尺寸并写清循环检查结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 - 症状：道具旋转方向反了；原因：关键帧顺序倒置；修复：反转 8 帧顺序后重新检查中心点。
 - 症状：精灵图少 1 帧；原因：第 1 帧与透明边距合并；修复：重导并核对 8 列全部非空。
 
+<figure data-media-id="animation-case-loop-game-asset-deep-check">
+  <img src="/images/diagrams/zh/animation-case-loop-game-asset-check-zh.svg" width="1280" height="720" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“8 帧循环游戏道具播放时有跳动”，优先动作是“第 8 帧与第 1 帧中心点差 3 像素”，验证时看“叠影检查并回调第 8 帧到 1 像素内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“8 帧循环在 3 秒内完成，实测约 2.67 秒”作为第一项，配合“先在 128×128 画布上画出 8 个关键姿势，标出道具中心点和旋转轴。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 8 帧循环在 3 秒内完成，实测约 2.67 秒
 - [ ] 首尾帧中心位移不超过 1 像素
@@ -90,8 +106,13 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：案例拆解：8 帧循环游戏道具的 24fps 交付。 <span class="media-credit">摄影：https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-storyboard-in-belau-national-museum" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-400.webp 640w, /assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp" alt="案例拆解：8 帧循环游戏道具的 24fps 交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：8 帧循环游戏道具的 24fps 交付。 <span class="media-credit">摄影：Zykasaa · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -144,6 +144,11 @@ Experience page. An AI-assisted desk review of the page Escalation: Same Wall, H
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-story-jack-benny-rehearsal" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-jack-benny-rehearsal-400.webp 640w, /assets/media/derived/photo-story-jack-benny-rehearsal-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-jack-benny-rehearsal-800.webp" alt="Licensed stock context photo related to Escalation: Same Wall, Higher Cost (not a test of this page)" width="1280" height="958" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Escalation: Same Wall, Higher Cost. <span class="media-credit">Photo: Los Angeles Times · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) sideways.
 

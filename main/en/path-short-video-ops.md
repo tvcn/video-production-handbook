@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-12-16'
 review_due: '2027-06-16'
 sources: [S91, S93]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-career, formats.article.format-vertical-cliffhanger]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 
 <p>Prepare one defined audience, a thirty-day topic sheet, a phone or camera, a lavalier mic, a fill light and a publishing log. Write one testable sentence explaining why the account publishes before deciding what to shoot.</p>
 <!-- DIAGRAM_START -->
@@ -51,7 +54,7 @@ Conclusion: Narrow first, then get fast: lock one audience and one recurring pro
 <p><strong>How this path runs</strong></p>
 <p>From account positioning, topic backlog, batch shooting and edit templates to publishing cadence and review, run a repeatable 30-day short-video production line.</p><ol>
 <li><strong>Step 1: One-sentence positioning</strong>: Write the positioning as: I help [who] in [which situation] solve [which problem] with [which method]. For example, I help neighbourhood café owners shoot a new-product video on a phone in thirty minutes, solving weak scripts and irregular posting. The sentence needs audience, situation, method and result; do not start shooting until all four exist. <em>Output: One positioning statement and three reference accounts.</em></li>
-<li><strong>Step 2: Thirty-day topic backlog</strong>: Build a table of thirty topics. Each row names the audience problem, the visible proof, the action viewers can take and the opening image for the first three seconds. Take ten from frequent client questions, ten from common on-site mistakes and ten from breakdowns of peer videos. Never improvise a topic on shoot day, and never use “share tips” as a topic. <em>Output: Thirty-row topic table with a three-second opening image per row.</em></li>
+<li><strong>Step 2: Thirty-day topic backlog</strong>: Build a table of thirty topics. Each row names the audience problem, the visible proof, the action viewers can take and the opening image for the first three seconds. Take ten from frequent client questions, ten from common on-site mistakes and ten from breakdowns of peer videos. Never improvise a topic on shoot day, and never use "share tips" as a topic. <em>Output: Thirty-row topic table with a three-second opening image per row.</em></li>
 <li><strong>Step 3: Batch shoot day</strong>: Shoot four videos in one location during a half day. Set window light or a fill light first and lock color temperature and microphone position. Record each script two or three times: a full pass, a pass for close-ups, and one for the opening only. After each take, note the clip number and usable timecode on paper so post does not hunt through cards. <em>Output: Clip list for four videos plus one lighting and audio test.</em></li>
 <li><strong>Step 4: Edit template and pace</strong>: Use five fixed tracks: talking head, proof footage, captions, light music and room tone. The first three seconds must show a person or the result; seconds ten to twenty show proof; the end names one action. Keep captions under fourteen Chinese characters per line and bold keywords once. Use hard cuts and match cuts only, not spins, flashes or stacked effects. <em>Output: One reusable edit project template with videos at 45–75 seconds.</em></li>
 <li><strong>Step 5: Cover, title and first line</strong>: The cover carries one subject and a phrase under six Chinese characters, readable as a phone thumbnail. The title states a concrete result or conflict with no empty suspense. The opening line repeats the title keyword so viewers know they landed in the right place. In an A/B test change only the cover or only the title, never both. <em>Output: Cover file, two title options and opening script.</em></li>
@@ -84,7 +87,7 @@ Conclusion: Narrow first, then get fast: lock one audience and one recurring pro
 
 | Input / condition | How to confirm | Not suitable or common error |
 |---|---|---|
-| Audience | Can name one specific question they ask repeatedly in a sentence | Saying “all young people” means no positioning |
+| Audience | Can name one specific question they ask repeatedly in a sentence | Saying "all young people" means no positioning |
 | Production capacity | One person can shoot, edit and publish each video within two hours | Outsourcing or borrowing crew per video makes weekly output fragile |
 | Platform rules | Check limits on commercial posts, health or finance claims and music rights | Unauthorised hit songs or exaggerated claims risk throttling or removal |
 | Time window | Can sustain thirty days with time reserved for review | Shooting only when free produces no comparable data |
@@ -92,7 +95,7 @@ Conclusion: Narrow first, then get fast: lock one audience and one recurring pro
 ## Steps
 
 1. **One-sentence positioning**: Write the positioning as: I help [who] in [which situation] solve [which problem] with [which method]. For example, I help neighbourhood café owners shoot a new-product video on a phone in thirty minutes, solving weak scripts and irregular posting. The sentence needs audience, situation, method and result; do not start shooting until all four exist. Output: One positioning statement and three reference accounts.
-2. **Thirty-day topic backlog**: Build a table of thirty topics. Each row names the audience problem, the visible proof, the action viewers can take and the opening image for the first three seconds. Take ten from frequent client questions, ten from common on-site mistakes and ten from breakdowns of peer videos. Never improvise a topic on shoot day, and never use “share tips” as a topic. Output: Thirty-row topic table with a three-second opening image per row.
+2. **Thirty-day topic backlog**: Build a table of thirty topics. Each row names the audience problem, the visible proof, the action viewers can take and the opening image for the first three seconds. Take ten from frequent client questions, ten from common on-site mistakes and ten from breakdowns of peer videos. Never improvise a topic on shoot day, and never use "share tips" as a topic. Output: Thirty-row topic table with a three-second opening image per row.
 3. **Batch shoot day**: Shoot four videos in one location during a half day. Set window light or a fill light first and lock color temperature and microphone position. Record each script two or three times: a full pass, a pass for close-ups, and one for the opening only. After each take, note the clip number and usable timecode on paper so post does not hunt through cards. Output: Clip list for four videos plus one lighting and audio test.
 4. **Edit template and pace**: Use five fixed tracks: talking head, proof footage, captions, light music and room tone. The first three seconds must show a person or the result; seconds ten to twenty show proof; the end names one action. Keep captions under fourteen Chinese characters per line and bold keywords once. Use hard cuts and match cuts only, not spins, flashes or stacked effects. Output: One reusable edit project template with videos at 45–75 seconds.
 5. **Cover, title and first line**: The cover carries one subject and a phrase under six Chinese characters, readable as a phone thumbnail. The title states a concrete result or conflict with no empty suspense. The opening line repeats the title keyword so viewers know they landed in the right place. In an A/B test change only the cover or only the title, never both. Output: Cover file, two title options and opening script.
@@ -131,6 +134,19 @@ Conditions: three videos per week for four weeks, each sixty seconds. At four vi
 | No batch shoots or fixed template, so every video starts from zero | Busy every day but only five posts in thirty days | Every one of the twelve schedule slots names a shoot date |
 | Topics give generic knowledge with no route to a concrete service or next step | Views are normal but nobody enquires | Spoken and on-screen endings carry the same call to action |
 | The opening wastes three seconds on titles or empty shots and proof arrives after ten seconds | Completion keeps falling | Check every video for a subject or result in the first three seconds |
+
+<figure data-media-id="main-path-short-video-ops-deep-check">
+  <img src="/images/diagrams/en/main-path-short-video-ops-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Four posts in a row finish below the account median", with "Pause daily posting and check the first three seconds and total length" as the first action and "Rebuild the opening around the result and retest the same topic" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "No batch shoots or fixed template, so every video starts from zero Busy every day but only five posts in thirty days Every one of the twelve schedule slots names a shoot date". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Positioning line names audience, situation, method and result" and note the date, conditions and observed result while running "**One-sentence positioning**: Write the positioning as: I help [who] in [which situation] solve [which problem] with [which method]. For exa". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 

@@ -137,6 +137,11 @@ sources:
 <ul><li>主题能写成一个动词</li><li>主题能被镜头拍到</li><li>三个动作跨三场戏</li><li>反主题人物有道理</li><li>反主题也有代价</li><li>不用台词判对错</li><li>开头和结尾同一情境</li><li>结尾用动作回答</li><li>不解释成长</li><li>反证站得住</li></ul><p>主题不是观众听到的话，是观众看到一个人反复做的事。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-800.webp" alt="主题：让人物做出来，不让他说出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：主题：让人物做出来，不让他说出来。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [赞助披露：广告要让人看见](https://context.tvcn.org/article/sponsorship-disclosure/)，下游读 [采访拉片：3 分钟怎么让人物成立](https://formats.tvcn.org/article/interview-breakdown/)，横向读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)。
 

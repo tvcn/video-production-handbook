@@ -133,8 +133,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-compulite-animator" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-compulite-animator-640.webp 640w, /assets/media/derived/photo-tools-compulite-animator-960.webp 960w, /assets/media/derived/photo-tools-compulite-animator-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-compulite-animator-960.webp" alt="Licensed stock context photo related to SRT Subtitles: Encoding, Timing, Punctuation (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-compulite-animator-400.webp 640w, /assets/media/derived/photo-tools-compulite-animator-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-compulite-animator-800.webp" alt="Licensed stock context photo related to SRT Subtitles: Encoding, Timing, Punctuation (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: SRT Subtitles: Encoding, Timing, Punctuation. <span class="media-credit">Photo: Stage Lighting Museum/Dan Redler · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-ravensburg-konzerthaus-lichtpult-strand-lighting" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-ravensburg-konzerthaus-lichtpult-strand-lighting-400.webp 640w, /assets/media/derived/photo-tools-ravensburg-konzerthaus-lichtpult-strand-lighting-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-ravensburg-konzerthaus-lichtpult-strand-lighting-800.webp" alt="Licensed stock context photo related to SRT Subtitles: Encoding, Timing, Punctuation (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: SRT Subtitles: Encoding, Timing, Punctuation. <span class="media-credit">Photo: Photo: Andreas Praefcke · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

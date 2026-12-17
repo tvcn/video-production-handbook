@@ -138,8 +138,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-filming-at-the-caff-florian-venice-231397094" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-640.webp 640w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-960.webp 960w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-960.webp" alt="Licensed stock context photo related to Night Practical: Balance the Lamp (not a test of this page)" width="960" height="751" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-400.webp 640w, /assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-filming-at-the-caff-florian-venice-231397094-800.webp" alt="Licensed stock context photo related to Night Practical: Balance the Lamp (not a test of this page)" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Night Practical: Balance the Lamp. <span class="media-credit">Photo: KlipschFan · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-lens-helios-44-m-and-hood" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-helios-44-m-and-hood-400.webp 640w, /assets/media/derived/photo-tools-lens-helios-44-m-and-hood-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-helios-44-m-and-hood-800.webp" alt="Licensed stock context photo related to Night Practical: Balance the Lamp (not a test of this page)" width="1280" height="1090" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Night Practical: Balance the Lamp. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

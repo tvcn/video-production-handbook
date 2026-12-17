@@ -151,8 +151,13 @@ Experience page. An AI-assisted desk review of the page Transitions: Mark Time, 
 
 
 <figure class="article-photo" data-media-id="photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-640.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-960.webp 960w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-960.webp" alt="Licensed stock context photo related to Transitions: Mark Time, Do Not Hide It (not a test of this page)" width="960" height="588" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-400.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp" alt="Licensed stock context photo related to Transitions: Mark Time, Do Not Hide It (not a test of this page)" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Transitions: Mark Time, Do Not Hide It. <span class="media-credit">Photo: Archives of the Finnish Broadcasting Company Yleisradio · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-editors-keys-vdesk-keyboard" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editors-keys-vdesk-keyboard-400.webp 640w, /assets/media/derived/photo-post-editors-keys-vdesk-keyboard-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editors-keys-vdesk-keyboard-800.webp" alt="Licensed stock context photo related to Transitions: Mark Time, Do Not Hide It (not a test of this page)" width="1280" height="660" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Transitions: Mark Time, Do Not Hide It. <span class="media-credit">Photo: TaurusEmerald · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

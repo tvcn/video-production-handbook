@@ -147,7 +147,7 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-640.webp 640w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-960.webp 960w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-960.webp" alt="视频助理：现场回放 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-400.webp 640w, /assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-800.webp" alt="视频助理：现场回放 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：视频助理：现场回放。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

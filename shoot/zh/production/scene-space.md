@@ -160,8 +160,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-studio-cargo-entrance" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-960.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="960" height="568" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-studio-cargo-entrance-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：Hidalgo944 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6-800.webp" alt="场景空间记录：把人物、家具、入口和视线量出来 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="885" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场景空间记录：把人物、家具、入口和视线量出来。 <span class="media-credit">摄影：U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

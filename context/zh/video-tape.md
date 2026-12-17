@@ -145,7 +145,7 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-naxian-dream-of-my-old-camera-naxo99x" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-640.webp 640w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-960.webp 960w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-960.webp" alt="录像带：电视可以重播 相关场景与器材的图库示意照片（非本页实测）" width="960" height="713" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-400.webp 640w, /assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-naxian-dream-of-my-old-camera-naxo99x-800.webp" alt="录像带：电视可以重播 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="951" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：录像带：电视可以重播。 <span class="media-credit">摄影：Zde · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

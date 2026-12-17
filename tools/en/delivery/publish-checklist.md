@@ -181,8 +181,13 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 
 
 <figure class="article-photo" data-media-id="photo-tools-circa-lighting-console-imgp9066" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-640.webp 640w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-960.webp 960w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-960.webp" alt="Licensed stock context photo related to Twelve Checks Before Publishing: Do Not Lose the Last Hour (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-400.webp 640w, /assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-circa-lighting-console-imgp9066-800.webp" alt="Licensed stock context photo related to Twelve Checks Before Publishing: Do Not Lose the Last Hour (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Twelve Checks Before Publishing: Do Not Lose the Last Hour. <span class="media-credit">Photo: Glogger · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-mini-tripod-k-nig-kn-tripod19n-in-tuntorp-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mini-tripod-k-nig-kn-tripod19n-in-tuntorp-2-400.webp 640w, /assets/media/derived/photo-tools-mini-tripod-k-nig-kn-tripod19n-in-tuntorp-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mini-tripod-k-nig-kn-tripod19n-in-tuntorp-2-800.webp" alt="Licensed stock context photo related to Twelve Checks Before Publishing: Do Not Lose the Last Hour (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Twelve Checks Before Publishing: Do Not Lose the Last Hour. <span class="media-credit">Photo: W.carter · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

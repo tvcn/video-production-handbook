@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：勘景时要在 30 分钟里看完 1 个场地并写清光线、电源、噪声、进出、撤场和最近医院 6 项，最后给出能拍或不能拍的 1 个结论。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 - 症状：漏拍进出路线；原因：只拍了室内；修复：补 1 张从路口到门口的路线照。
 - 症状：没有结论；原因：6 项填完没下判断；修复：在表尾写 1 句能拍或不能拍及条件。
 
+<figure data-media-id="tools-tool-location-scout-sheet-deep-check">
+  <img src="/images/diagrams/zh/tools-tool-location-scout-sheet-check-zh.svg" width="1280" height="720" alt="勘景记录工具：1 个场地 6 项 30 分钟查完 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“勘景记录工具某场地噪声 60 dB”，优先动作是“临街且无隔音窗”，验证时看“改为夜间拍摄或换 1 个室内场地”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“30 分钟内完成 6 项检查”作为第一项，配合“先走到场地外圈，记下进出路线、停车位置和最近医院名称，写进第 4、5、6 项。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 30 分钟内完成 6 项检查
 - [ ] 噪声、插座、窗光、进出、撤场、医院 6 项各有数值或时间
@@ -90,7 +106,7 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 
 <figure class="article-photo" data-media-id="photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-640.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp 960w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-960.webp" alt="勘景记录工具：1 个场地 6 项 30 分钟查完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-400.webp 640w, /assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe-800.webp" alt="勘景记录工具：1 个场地 6 项 30 分钟查完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：勘景记录工具：1 个场地 6 项 30 分钟查完。 <span class="media-credit">摄影：dobroide · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

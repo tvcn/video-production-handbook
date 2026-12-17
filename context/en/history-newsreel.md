@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: readers wondering why news video keeps getting shorter need a 10-minute comparison of length, sound and fact-checking across cinema newsreels, TV packages and vertical briefs.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 60-second vertical brief, 90-second TV package, 24fps. Recalc: 60 se
 - Symptom: Source misnamed in brief; Cause: Quoted an unverified secondhand screenshot; Fix: Return to the original account and log time.
 - Symptom: Framing is badly cropped; Cause: Widescreen cut straight to vertical; Fix: Use 1:1 padding or recompose.
 
+<figure data-media-id="context-history-newsreel-deep-check">
+  <img src="/images/diagrams/en/context-history-newsreel-check-en.svg" width="1280" height="720" alt="News short-form evolution: from cinema newsreels to vertical briefs — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A vertical brief in news evolution compresses to 30 seconds", with "Background and transitions removed" as the first action and "First 3 seconds still name time, place and source" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Page compares 3 eras on length, sound and verification" and note the date, conditions and observed result while running "Cinema newsreel era: 5-10 minute items relying on narration and scene footage, verified mostly by the reporter on site.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Page compares 3 eras on length, sound and verification
 - [ ] Lengths listed: cinema 5-10 min, TV 90-150 sec, vertical 30-60 sec
@@ -91,7 +107,7 @@ Conditions: 60-second vertical brief, 90-second TV package, 24fps. Recalc: 60 se
 
 
 <figure class="article-photo" data-media-id="photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp" alt="Licensed stock context photo related to News short-form evolution: from cinema newsreels to vertical briefs (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp" alt="Licensed stock context photo related to News short-form evolution: from cinema newsreels to vertical briefs (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: News short-form evolution: from cinema newsreels to vertical briefs. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

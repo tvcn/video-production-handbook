@@ -140,8 +140,13 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-640.webp 640w, /assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-960.webp 960w, /assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-960.webp" alt="相机黑平衡：别把噪点当风格 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-400.webp 640w, /assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz-800.webp" alt="相机黑平衡：别把噪点当风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：相机黑平衡：别把噪点当风格。 <span class="media-credit">摄影：This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below. I would appr... · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-a-video-camera-records-secretary-of-defense-chuc" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-a-video-camera-records-secretary-of-defense-chuc-400.webp 640w, /assets/media/derived/photo-tools-a-video-camera-records-secretary-of-defense-chuc-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-a-video-camera-records-secretary-of-defense-chuc-800.webp" alt="相机黑平衡：别把噪点当风格 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="788" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：相机黑平衡：别把噪点当风格。 <span class="media-credit">摄影：Ash Carter · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -139,6 +139,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Walked once without lines</li><li>Marked start, end, and turns</li><li>Tested sitting and standing</li><li>Touched every prop once</li><li>Gave verbs, not adjectives</li><li>Changed one action at a time</li><li>Checked blocking on the wide</li><li>Confirmed nobody exits frame</li><li>Ran the last pass from the final camera</li><li>Photographed the blocking diagram</li></ul><p>Rehearsal keeps surprises in rehearsal and out of the first take.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-400.webp 640w, /assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-dan-slater-and-mercedes-coyle-at-sundance-film-f-800.webp" alt="Licensed stock context photo related to Rehearsal: Block First, Lines Later (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rehearsal: Block First, Lines Later. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
 

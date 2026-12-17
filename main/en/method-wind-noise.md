@@ -157,6 +157,11 @@ Experience page. An AI-assisted desk review of the page Wind Noise Outside check
 | Observed result | Capsule wind, clothing rub and handling noise are separated. |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp" alt="Licensed stock context photo related to Wind Noise Outside (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wind Noise Outside. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Field Recorder: 32-Bit Is Not Magic](https://tools.tvcn.org/en/article/field-recorder/) downstream and [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) sideways.
 

@@ -152,8 +152,13 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 
 
 <figure class="article-photo" data-media-id="photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-640.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-960.webp 960w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-960.webp" alt="Licensed stock context photo related to Subtitle delivery: SDH, multilingual, audio description (not a test of this page)" width="960" height="524" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-400.webp 640w, /assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem-800.webp" alt="Licensed stock context photo related to Subtitle delivery: SDH, multilingual, audio description (not a test of this page)" width="1280" height="698" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitle delivery: SDH, multilingual, audio description. <span class="media-credit">Photo: Kyler Chin · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-140517-n-hg258-004-14021226777" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-400.webp 640w, /assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-140517-n-hg258-004-14021226777-800.webp" alt="Licensed stock context photo related to Subtitle delivery: SDH, multilingual, audio description (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtitle delivery: SDH, multilingual, audio description. <span class="media-credit">Photo: United States Navy Band from Washington, D.C., USA · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

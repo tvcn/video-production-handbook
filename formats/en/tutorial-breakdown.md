@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.tutorial.tutorial-structure, formats.tutorial.tutorial-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S29
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="tutorial-breakdown-core">
@@ -126,6 +129,19 @@ Conditions: A ten-beat breakdown of a five-minute tutorial: result
 
 This page only covers "Tutorial Breakdown: Teach in Five Minutes"; use the matching page when the problem belongs elsewhere
 
+<figure data-media-id="formats-tutorial-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-tutorial-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A table of contents opens and the finished result is absent for ten seconds", with "0:00–0:10" as the first action and "Finished result in the first ten seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Finished result in the first ten seconds." and note the date, conditions and observed result while running "Finished result in the first ten seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Finished result in the first ten seconds.</li><li>Materials fit in one frame.</li><li>Three steps, each a complete action.</li><li>Hardest step has a pause/close-up.</li><li>Three visible checkpoints.</li><li>One real failure demo.</li><li>One one-minute action at the end.</li></ul>
@@ -139,8 +155,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-disney-animation-building-entrance-51010919125" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-640.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-960.webp 960w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-960.webp" alt="Licensed stock context photo related to Tutorial Breakdown: Teach in Five Minutes (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-400.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp" alt="Licensed stock context photo related to Tutorial Breakdown: Teach in Five Minutes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Tutorial Breakdown: Teach in Five Minutes. <span class="media-credit">Photo: Tony Mariotti from Los Angeles, United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-nfts-tv-studio-in-2018" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-400.webp 640w, /assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp" alt="Licensed stock context photo related to Tutorial Breakdown: Teach in Five Minutes (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Tutorial Breakdown: Teach in Five Minutes. <span class="media-credit">Photo: Enbytv · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

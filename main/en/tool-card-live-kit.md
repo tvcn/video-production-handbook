@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-storage-kit, main.tool.tool-card-travel-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>If the stream drops, viewers do not wait; if audio clips, a sharp image does not save it. The order is network, audio, backup recording, cameras, lighting.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-live-kit-deep-check">
+  <img src="/images/diagrams/en/main-tool-card-live-kit-check-en.svg" width="1280" height="720" alt="Live Streaming Kit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: The stream runs wired and the backup hotspot…; Venue Wi-Fi is the only stream path and one…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -111,6 +118,14 @@ Conditions: Live kit: camera
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Venue Wi-Fi is the only stream path and one drop erases the whole show", with "Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop" as the first action and "[ ] The stream runs wired and the backup hotspot is speed-tested" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Relying on venue Wi-Fi alone, or treating a live stream as a backup Venue Wi-Fi treated as the sole network with no drop plan Camera, capture card, wired network, hotspot backup, local recording — speed-test before going". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The stream runs wired and the backup hotspot is speed-tested" and note the date, conditions and observed result while running "The stream runs wired and the backup hotspot is speed-tested". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] The stream runs wired and the backup hotspot is speed-tested
@@ -137,6 +152,11 @@ Experience page. An AI-assisted desk review of the page Live Streaming Kit check
 | Equipment and setting | tools and versions listed in the steps on this page |
 | Observed result | The stream runs wired and the backup hotspot is speed-tested |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+<figure class="article-photo" data-media-id="photo-main-video-production-for-servicing-mission-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-for-servicing-mission-4-400.webp 640w, /assets/media/derived/photo-main-video-production-for-servicing-mission-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-for-servicing-mission-4-800.webp" alt="Licensed stock context photo related to Live Streaming Kit (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Live Streaming Kit. <span class="media-credit">Photo: NASA Hubble · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/video-tape/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.

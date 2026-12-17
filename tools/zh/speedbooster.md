@@ -153,7 +153,7 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-640.webp 640w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-960.webp 960w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-960.webp" alt="增光减焦：画幅与光圈 相关场景与器材的图库示意照片（非本页实测）" width="960" height="616" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-400.webp 640w, /assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle-800.webp" alt="增光减焦：画幅与光圈 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="822" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：增光减焦：画幅与光圈。 <span class="media-credit">摄影：U.S. Navy photo by Chief Journalist Rick Chernitzer · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

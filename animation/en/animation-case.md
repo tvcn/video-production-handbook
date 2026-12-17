@@ -113,8 +113,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-animation-kyoto-animation-studio-1a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-640.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1a-960.webp 960w, /assets/media/derived/photo-animation-kyoto-animation-studio-1a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-960.webp" alt="Licensed stock context photo related to Animation Case: From Board to Final (not a test of this page)" width="960" height="803" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-400.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1a-800.webp" alt="Licensed stock context photo related to Animation Case: From Board to Final (not a test of this page)" width="1280" height="1070" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animation Case: From Board to Final. <span class="media-credit">Photo: Mike Hattsu · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-15" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-15-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-15-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-15-800.webp" alt="Licensed stock context photo related to Animation Case: From Board to Final (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation Case: From Board to Final. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

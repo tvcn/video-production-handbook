@@ -137,6 +137,11 @@ sources:
 <ul><li>主角想要的东西能拍出来</li><li>目标有明确截止时间</li><li>第一个场景就看到代价</li><li>赌注具体到钱、关系或身份</li><li>对手有相反的目标</li><li>每次升级都改变选择</li><li>主角不能靠运气过关</li><li>失败一次比一次贵</li><li>结尾停在选择之后</li><li>观众能说出他怕失去什么</li></ul><p>观众不是为设定紧张，是为一个人快要失去的东西紧张。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-sharni-vinson-gets-hollywood-treatment-587648772" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-400.webp 640w, /assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-800.webp" alt="欲望与赌注：输了会失去什么 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：欲望与赌注：输了会失去什么。 <span class="media-credit">摄影：Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)，下游读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)，横向读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)。
 

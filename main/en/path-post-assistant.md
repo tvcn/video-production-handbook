@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-12-16'
 review_due: '2027-06-16'
 sources: [S106, S111]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-post, post.article.post-archive-lto-verify, post.article.post-proxy-crash-recovery]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 
 <p>Prepare a computer that runs the edit software, two working drives, a naming convention, a delivery spec sheet and ffprobe or an equivalent inspection tool. Confirm frame rate, resolution, colour space and final delivery date before touching the first clip.</p>
 <!-- DIAGRAM_START -->
@@ -132,6 +135,19 @@ Conditions: two cameras with 128 GB each at 200 Mbps, proxies at quarter resolut
 | Only a player preview was checked, not actual codec, loudness and frame rate | The platform rejects the export | Every QC row has command output or screenshot evidence |
 | Working and archive folders were mixed and the handover sheet omitted paths | Original footage cannot be found after archive | Restore on another machine from the handover sheet and open the project |
 | Unsynced footage entered the master sequence and scene/camera names vary | Multicam cut has chaotic rhythm | Any clip traces back to camera, card and timecode |
+
+<figure data-media-id="main-path-post-assistant-deep-check">
+  <img src="/images/diagrams/en/main-path-post-assistant-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Lip sync is still half a frame off after sync", with "Nudge line by line and log offsets rather than moving the whole clip" as the first action and "Spot-check three talking shots and keep every offset within one frame" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The proxy folder moved without relinking or filenames were changed The editor opens the project to a wall of offline media Offline list is empty and spot playback works". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Folder tree and README state frame rate, resolution and colour space" and note the date, conditions and observed result while running "**Project structure and naming**: Before opening the edit software, build folders by project_date_camera_card_reel and place originals in 01". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 

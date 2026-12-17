@@ -128,6 +128,11 @@ source_kind: sourced
 - 来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
+<figure class="article-photo" data-media-id="photo-main-ampex-vpr-2b-video-production-recorder-539982402" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-400.webp 640w, /assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-ampex-vpr-2b-video-production-recorder-539982402-800.webp" alt="客户与职业：Career、First Client、Quote 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：客户与职业：Career、First Client、Quote。 <span class="media-credit">摄影：Ethan Long · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [预算与报价：把风险写进数字](https://tools.tvcn.org/article/budget-quote/)，横向读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)。
 

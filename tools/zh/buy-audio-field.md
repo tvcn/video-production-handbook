@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-audio-first, tools.guide.buy-batteries, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="buy-audio-field-core">
@@ -98,6 +101,19 @@ source_kind: sourced
 | 高强度、多人或长时间项目 | 选「进阶」档（10,000–30,000）：8 通道、专业时码、冗余供电 | 按本页检查项实测；注意：重量与套件 |
 | 参数漂亮但拿不准 | 不凭标称或低价下单，先按本页「完整例子」逐项实测 | 任一项不过就停，不因为价格或单项参数妥协 |
 
+<figure data-media-id="tools-buy-audio-field-deep-check">
+  <img src="/images/diagrams/zh/tools-buy-audio-field-check-zh.svg" width="1280" height="720" alt="现场录音机：通道、32 位浮点与时码 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（1,500–4,000）：2 通道 + 32-bit + 基础麦”，验证时看“按本页检查项实测；注意：时码/双卡常缺”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“至少两路独立增益。”作为第一项，配合“至少两路独立增益。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 <h2>验收</h2><ul><li>至少两路独立增益。</li><li>32-bit 能救大声削波。</li><li>时码 30 秒无漂移。</li><li>拔卡不断录或有安全轨。</li><li>整日续航可换电。</li><li>有耳机监听。</li></ul>
 
 
@@ -110,12 +126,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-adapted-lens-on-mirrorless-camera-side-view" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-640.webp 640w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp 960w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-960.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="960" height="710" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-400.webp 640w, /assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-adapted-lens-on-mirrorless-camera-side-view-800.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="947" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：现场录音机：通道、32 位浮点与时码。 <span class="media-credit">摄影：Hallo3800 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-640.webp 640w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp 960w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-960.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-400.webp 640w, /assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio-800.webp" alt="现场录音机：通道、32 位浮点与时码 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：现场录音机：通道、32 位浮点与时码。 <span class="media-credit">摄影：Will Fisher from Richmond, VA, United States · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

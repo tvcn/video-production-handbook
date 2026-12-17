@@ -161,8 +161,13 @@ Experience page. An AI-assisted desk review of the page Budget Contingency: Trig
 
 
 <figure class="article-photo" data-media-id="photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-640.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-960.webp 960w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-960.webp" alt="Licensed stock context photo related to Budget Contingency: Trigger, Approval and Forecast to Finish (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-400.webp 640w, /assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024-800.webp" alt="Licensed stock context photo related to Budget Contingency: Trigger, Approval and Forecast to Finish (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget Contingency: Trigger, Approval and Forecast to Finish. <span class="media-credit">Photo: John Sears · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-camera-zenit-11-on-a-tripod" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-400.webp 640w, /assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-zenit-11-on-a-tripod-800.webp" alt="Licensed stock context photo related to Budget Contingency: Trigger, Approval and Forecast to Finish (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Budget Contingency: Trigger, Approval and Forecast to Finish. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

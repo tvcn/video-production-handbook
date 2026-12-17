@@ -119,6 +119,11 @@ sources:
 ### 可复用模型
 <p><strong>报价 = 可控成本 + 变量单价 × 预估次数 + 风险预留 + 管理费。</strong> 可控成本是拍不拍都要花的钱；变量单价是客户一改就增加的钱；风险预留是给未知的；管理费是协调、排期、沟通和收尾。四块分开放，客户砍价时知道砍的是哪一块，团队也知道哪一块不能动。</p><p>每月复盘一次：实际变更次数、平均变更金额、预留使用率。连续两个项目预留使用率超过 80%，说明报价结构需要改，不是团队不够努力。</p>
 <!-- DEEP_DIVE_END -->
+<figure class="article-photo" data-media-id="photo-main-recording-session-takes-place-with-camera-and-co" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-400.webp 640w, /assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp" alt="预算控制：报价、预留与超支 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：预算控制：报价、预留与超支。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 预算边界还要看权利成本，读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)。
 

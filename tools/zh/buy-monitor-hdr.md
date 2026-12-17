@@ -154,8 +154,13 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 
 
 <figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-640.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp 960w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="960" height="592" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp" alt="购买 HDR 监视器：把五种用途分开验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买 HDR 监视器：把五种用途分开验收。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

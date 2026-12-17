@@ -132,8 +132,13 @@ Failure contrast: if 1 cell still runs 9 seconds without action at step 3, set s
 
 
 <figure class="article-photo" data-media-id="photo-story-script-writing-camp" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-script-writing-camp-640.webp 640w, /assets/media/derived/photo-story-script-writing-camp-960.webp 960w, /assets/media/derived/photo-story-script-writing-camp-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-script-writing-camp-960.webp" alt="Licensed stock context photo related to Coverage board: shot sheet to animatic (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-script-writing-camp-400.webp 640w, /assets/media/derived/photo-story-script-writing-camp-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-script-writing-camp-800.webp" alt="Licensed stock context photo related to Coverage board: shot sheet to animatic (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Coverage board: shot sheet to animatic. <span class="media-credit">Photo: AKMHSS Poochatty · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-peregrine-fund-at-condor-day-55534808764" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-400.webp 640w, /assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-peregrine-fund-at-condor-day-55534808764-800.webp" alt="Licensed stock context photo related to Coverage board: shot sheet to animatic (not a test of this page)" width="1280" height="1022" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Coverage board: shot sheet to animatic. <span class="media-credit">Photo: Grand Canyon NPS · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

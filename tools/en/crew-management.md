@@ -16,7 +16,7 @@ canonical_path: /en/article/crew-management/
 status: published
 diagram: /images/diagrams/en/crew-management.svg
 diagram_alt: Crew-management three-sheet diagram
-diagram_caption: 'Diagram: each sheet has one owner. The call sheet is the day’s only version, not a notification.'
+diagram_caption: 'Diagram: each sheet has one owner. The call sheet is the day''s only version, not a notification.'
 difficulty: intermediate
 stage: handbook
 format: workflow
@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.'
 known_failures: 'Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [tools.capability.davinci-node, tools.deep.deep-ai-toolchain, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="crew-management-core">
@@ -108,6 +111,19 @@ Recompute: send the call sheet 24 hours ahead, log 7:30 call, 8:30 roll and 10:4
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="tools-crew-management-deep-check">
+  <img src="/images/diagrams/en/tools-crew-management-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The call sheet just says "all at 8" and everyone waits on each other", with "Write a separate call time per role and send it 24 hours ahead" as the first action and "Camera, lighting, makeup and talent arrive at their own times with no idle waiting" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Call sheet 24 hours ahead with address, contact, hospital, weather backup." and note the date, conditions and observed result while running "Call sheet 24 hours ahead with address, contact, hospital, weather backup.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Crew management usually sits in the producer fee: small ¥1,000–3,000/day, mid ¥3,000–8,000/day, large ¥8,000–20,000/day. Skipping production usually doubles the shoot day.</p>
@@ -117,8 +133,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-640.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp 960w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-960.webp" alt="Licensed stock context photo related to Crew Management: Call Sheet, Sign-In, Wrap, and Ownership (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-400.webp 640w, /assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226-800.webp" alt="Licensed stock context photo related to Crew Management: Call Sheet, Sign-In, Wrap, and Ownership (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Crew Management: Call Sheet, Sign-In, Wrap, and Ownership. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-2-800.webp" alt="Licensed stock context photo related to Crew Management: Call Sheet, Sign-In, Wrap, and Ownership (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Crew Management: Call Sheet, Sign-In, Wrap, and Ownership. <span class="media-credit">Photo: Dennis Dudda · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

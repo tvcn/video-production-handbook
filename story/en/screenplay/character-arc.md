@@ -152,8 +152,13 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 
 
 <figure class="article-photo" data-media-id="photo-story-ticaf-infomation-desk-20170202a" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-640.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp 960w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-960.webp" alt="Licensed stock context photo related to Character Arc: Not Better, Different Choices (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-400.webp 640w, /assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ticaf-infomation-desk-20170202a-800.webp" alt="Licensed stock context photo related to Character Arc: Not Better, Different Choices (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Character Arc: Not Better, Different Choices. <span class="media-credit">Photo: Wikimedia Commons contributor · CC0-1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-from-plan-film-49669513112" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-from-plan-film-49669513112-400.webp 640w, /assets/media/derived/photo-story-from-plan-film-49669513112-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-from-plan-film-49669513112-800.webp" alt="Licensed stock context photo related to Character Arc: Not Better, Different Choices (not a test of this page)" width="1280" height="1042" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Character Arc: Not Better, Different Choices. <span class="media-credit">Photo: sandro bisotti · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

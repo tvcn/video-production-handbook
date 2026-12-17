@@ -139,8 +139,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-audio-mixer-tesla" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-audio-mixer-tesla-640.webp 640w, /assets/media/derived/photo-formats-audio-mixer-tesla-960.webp 960w, /assets/media/derived/photo-formats-audio-mixer-tesla-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-audio-mixer-tesla-960.webp" alt="旅拍 Vlog 结构：先给一个地方的理由 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-audio-mixer-tesla-400.webp 640w, /assets/media/derived/photo-formats-audio-mixer-tesla-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-audio-mixer-tesla-800.webp" alt="旅拍 Vlog 结构：先给一个地方的理由 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：旅拍 Vlog 结构：先给一个地方的理由。 <span class="media-credit">摄影：Jan Kameníček · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-miles-on-stage-3452773408" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-miles-on-stage-3452773408-400.webp 640w, /assets/media/derived/photo-formats-miles-on-stage-3452773408-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-miles-on-stage-3452773408-800.webp" alt="旅拍 Vlog 结构：先给一个地方的理由 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：旅拍 Vlog 结构：先给一个地方的理由。 <span class="media-credit">摄影：Faisal Akram from Dhaka, Bangladesh · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

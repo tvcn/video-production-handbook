@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: current China mainland statutes, platform rules and public cases; not legal advice.'
 known_failures: 'Known failures: platform rules and local enforcement change; counsel must confirm applicability.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [context.history.muybridge, context.literacy.news-video, formats.music-video.music-video-breakdown]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="music-license-core">
@@ -120,6 +123,19 @@ Worked example: a 60 second track used in 3 videos for 12 months at 500 yuan per
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="context-music-license-deep-check">
+  <img src="/images/diagrams/en/context-music-license-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page covers music clearance for commercial video in China mainland", with "Use, media, territory, term are written" as the first action and "[ ] Music Licensing: Sync, Performance, and Platform Libraries" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Only the recording was licensed and the film was pulled One license was treated as all with no checkable scope Obtain both composition and master licenses". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Music Licensing: Sync, Performance, and Platform Libraries" and note the date, conditions and observed result while running "Music Licensing: Sync, Performance, and Platform Libraries". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Music Licensing: Sync, Performance, and Platform Libraries
@@ -134,12 +150,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-context-film-reel-le-gendarme-et-les-gendarmettes" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-640.webp 640w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp 960w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-960.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-400.webp 640w, /assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-le-gendarme-et-les-gendarmettes-800.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="1280" height="878" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music Licensing: Sync, Performance, and Platform Libraries. <span class="media-credit">Photo: FR · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-student-with-film-camera" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-student-with-film-camera-640.webp 640w, /assets/media/derived/photo-context-student-with-film-camera-960.webp 960w, /assets/media/derived/photo-context-student-with-film-camera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-student-with-film-camera-960.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-student-with-film-camera-400.webp 640w, /assets/media/derived/photo-context-student-with-film-camera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-student-with-film-camera-800.webp" alt="Licensed stock context photo related to Music Licensing: Sync, Performance, and Platform Libraries (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music Licensing: Sync, Performance, and Platform Libraries. <span class="media-credit">Photo: AiClassEland at English Wikibooks · CC BY SA 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

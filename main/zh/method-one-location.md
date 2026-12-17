@@ -153,7 +153,7 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 
 
 <figure class="article-photo" data-media-id="photo-main-4rk-studio-rocky" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-4rk-studio-rocky-640.webp 640w, /assets/media/derived/photo-main-4rk-studio-rocky-960.webp 960w, /assets/media/derived/photo-main-4rk-studio-rocky-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-4rk-studio-rocky-960.webp" alt="只有一个房间 相关场景与器材的图库示意照片（非本页实测）" width="960" height="673" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-4rk-studio-rocky-400.webp 640w, /assets/media/derived/photo-main-4rk-studio-rocky-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-4rk-studio-rocky-800.webp" alt="只有一个房间 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="898" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：只有一个房间。 <span class="media-credit">摄影：RegionalQueenslander · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

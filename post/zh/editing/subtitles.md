@@ -143,8 +143,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-post-wwoz-broadcast-board-21-oct-2019" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-640.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp 960w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp" alt="字幕：让观众读完，不是逐字抄 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-400.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp" alt="字幕：让观众读完，不是逐字抄 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：字幕：让观众读完，不是逐字抄。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-the-martin-grade-florida-scenic-route-ii-color-v" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-400.webp 640w, /assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-800.webp" alt="字幕：让观众读完，不是逐字抄 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：字幕：让观众读完，不是逐字抄。 <span class="media-credit">摄影：Rob Olivera · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

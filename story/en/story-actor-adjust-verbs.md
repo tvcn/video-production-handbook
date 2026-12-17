@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Adjusting actors with verbs: three notes better than be more natural, Three note families: spatial verbs like closer or back, timing verbs like pause or interrupt and intensity verbs like lower or open up, one filmable action per note. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
   <figcaption>See actor notes: two 30-second comparison takes per round, up to three rounds and six takes, one spatial, timing or intensity verb at a time.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-story-actor-adjust-verbs-deep-check">
+  <img src="/images/diagrams/en/story-story-actor-adjust-verbs-check-en.svg" width="1280" height="720" alt="Adjusting actors with verbs: three notes better than be more three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Ask the goal; Give verb notes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three note families: spatial verbs like closer or back, timing verbs like pause or interrupt and intensity verbs like lower or open up, one filmable action per note.
@@ -67,6 +74,14 @@ Conditions: two comparison takes per note, 30 seconds each, up to three adjustme
 - Symptom: Give verb notes: avoid natural, relaxed or more real; say le leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Change one thing: give one physical adjustment per note and  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Adjusting actors with verbs: three notes better than be more natural step 1: Ask the goal: one minute before rolling, ask what the actor wants in t drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Ask the goal: one minute before rolling, ask what the actor wants in the scene and write the answer as one verb or short phrase." and note the date, conditions and observed result while running "Ask the goal: one minute before rolling, ask what the actor wants in the scene and write the answer as one verb or short phrase.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Ask the goal: one minute before rolling, ask what the actor wants in the scene and write the answer as one verb or short phrase.
 - [ ] Step 2 done: Give verb notes: avoid natural, relaxed or more real; say lean forward, stop your hand on that line or hold her eyes for two seconds before speaking.
@@ -77,6 +92,11 @@ Conditions: two comparison takes per note, 30 seconds each, up to three adjustme
 ## Same-site next reads
 <a href="../story-adaptation-true-event/">Adapting a true event: cutting a 3,000-word report into one scene</a> · <a href="../story-rehearsal-blocking-90/">Ninety-minute rehearsal: splitting read, block and lock</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<figure class="article-photo" data-media-id="photo-story-thomasfentonatfanfestbts" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-thomasfentonatfanfestbts-400.webp 640w, /assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-thomasfentonatfanfestbts-800.webp" alt="Licensed stock context photo related to Adjusting actors with verbs: three notes better than be more natural (not a test of this page)" width="1280" height="1074" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Adjusting actors with verbs: three notes better than be more natural. <span class="media-credit">Photo: Filmwatcher · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

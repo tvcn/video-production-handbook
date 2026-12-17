@@ -134,6 +134,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Anticipation → contact → compression → rebound → settle.</strong> Five frames decide weight. Anticipation tells the body to move, contact makes the ground exist, compression makes weight visible, rebound gives material elasticity, settle ends the action.</p><p>Watch with music off: if the silhouette alone tells how heavy the object is, the weight works; if it needs sound effects, the action is unfinished.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-animation-tabproduction-studios-crew-at-twanno-screening" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-400.webp 640w, /assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-800.webp" alt="Licensed stock context photo related to Weight: The Acceleration on Landing (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Weight: The Acceleration on Landing. <span class="media-credit">Photo: Tabproduction Studios · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) downstream and [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) sideways.
 

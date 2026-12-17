@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: before a 60-minute live show the director uses one run sheet to confirm picture, audio, captions and owner for 12 five-minute segments; a missing entry blocks going live.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 60 minutes, 12 segments, 5 minutes each. Recalc: 60 x 60 = 3,600 sec
 - Symptom: A segment lacks a signature; Cause: Handoff missed it; Fix: Check signatures 30 seconds before each segment.
 - Symptom: Phone notifications appear on camera; Cause: Backup phone not silenced; Fix: Enable do-not-disturb and tape a reminder.
 
+<figure data-media-id="formats-template-live-run-sheet-deep-check">
+  <img src="/images/diagrams/en/formats-template-live-run-sheet-check-en.svg" width="1280" height="720" alt="Live run sheet template: 12 segments across 60 minutes — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the live run sheet audio source for segment 5 is blank", with "Only the main mic was listed" as the first action and "Add a backup mic or phone recorder source" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Header states 60 minutes, 12 segments, air time and reviewer" and note the date, conditions and observed result while running "Fill the header with show name, air time, 60-minute total, 12 segments and reviewer names.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Header states 60 minutes, 12 segments, air time and reviewer
 - [ ] Each of 12 rows has times, picture, audio, caption and backup
@@ -91,7 +107,7 @@ Conditions: 60 minutes, 12 segments, 5 minutes each. Recalc: 60 x 60 = 3,600 sec
 
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-960.webp" alt="Licensed stock context photo related to Live run sheet template: 12 segments across 60 minutes (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-800.webp" alt="Licensed stock context photo related to Live run sheet template: 12 segments across 60 minutes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Live run sheet template: 12 segments across 60 minutes. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

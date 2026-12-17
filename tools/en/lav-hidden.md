@@ -133,8 +133,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-640.webp 640w, /assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-960.webp 960w, /assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-960.webp" alt="Licensed stock context photo related to Lav Hiding: Collar, Hair, Tape (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-400.webp 640w, /assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy-800.webp" alt="Licensed stock context photo related to Lav Hiding: Collar, Hair, Tape (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lav Hiding: Collar, Hair, Tape. <span class="media-credit">Photo: MMAston · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-masa-mixer-machine-with-masa-ready-to-bake" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-masa-mixer-machine-with-masa-ready-to-bake-400.webp 640w, /assets/media/derived/photo-tools-masa-mixer-machine-with-masa-ready-to-bake-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-masa-mixer-machine-with-masa-ready-to-bake-800.webp" alt="Licensed stock context photo related to Lav Hiding: Collar, Hair, Tape (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Lav Hiding: Collar, Hair, Tape. <span class="media-credit">Photo: Armando Gómez · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

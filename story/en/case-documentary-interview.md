@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a two-person team has one day with a community watch repairer to cut a 5-minute documentary using three question sections and two silent sequences to show why he keeps the craft.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second si
 - Symptom: Subject gives stock answers; Cause: Questions are too abstract; Fix: Ask about one recent concrete event.
 - Symptom: Subtitles misspell terms; Cause: Names and tool names unchecked; Fix: Verify against a card and tool labels.
 
+<figure data-media-id="story-case-documentary-interview-deep-check">
+  <img src="/images/diagrams/en/story-case-documentary-interview-check-en.svg" width="1280" height="720" alt="Case breakdown: a 5-minute documentary built around one interviewee — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "An interviewee in the 5-minute documentary answers 3 questions at once", with "The answer never lands" as the first action and "Cut the 90 seconds most tied to the current question and keep the rest as backup" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close" and note the date, conditions and observed result while running "Prepare three concrete experience questions: why start, which moment almost made him quit and how he keeps going now, with no leading answer". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Film runs 300 seconds: 30 open, three 90-second sections, two 15-second silent parts, 30 close
 - [ ] Narration duration is 0 seconds
@@ -91,8 +107,13 @@ Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second si
 
 
 <figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-640.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp 960w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-960.webp" alt="Licensed stock context photo related to Case breakdown: a 5-minute documentary built around one interviewee (not a test of this page)" width="960" height="637" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-02-800.webp" alt="Licensed stock context photo related to Case breakdown: a 5-minute documentary built around one interviewee (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 5-minute documentary built around one interviewee. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-cinema-hartlepool-geograph-org-uk-5989551" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-cinema-hartlepool-geograph-org-uk-5989551-400.webp 640w, /assets/media/derived/photo-story-cinema-hartlepool-geograph-org-uk-5989551-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-cinema-hartlepool-geograph-org-uk-5989551-800.webp" alt="Licensed stock context photo related to Case breakdown: a 5-minute documentary built around one interviewee (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: a 5-minute documentary built around one interviewee. <span class="media-credit">Photo: Graham Robson · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：现行中国大陆法律条文、平台规则与公开案例；不是法律意见。
 known_failures: 已知失败：平台规则与地方执法口径变化；条文适用需律师确认。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [context.law.location-release, context.history.lumiere, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="invoice-tax-cross-border-core">
@@ -120,6 +123,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="context-invoice-tax-cross-border-deep-check">
+  <img src="/images/diagrams/zh/context-invoice-tax-cross-border-check-zh.svg" width="1280" height="720" alt="跨境制作发票与税务：合同、发票、代扣代缴 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页讨论中国大陆制作方承接跨境影视/广告服务的一般结算与发票问题，不构成税务或法律意见”，优先动作是“合同主体与服务地写清”，验证时看“[ ] 合同主体与服务地写清”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“合同主体与服务地写清”作为第一项，配合“先列清合同主体、付款货币、税号与开票抬头，确认跨境服务与预提税适用条件。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - [ ] 合同主体与服务地写清
@@ -139,12 +155,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-nitrate-film-restoration-18000576702" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-640.webp 640w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp 960w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-960.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-400.webp 640w, /assets/media/derived/photo-context-nitrate-film-restoration-18000576702-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nitrate-film-restoration-18000576702-800.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：跨境制作发票与税务：合同、发票、代扣代缴。 <span class="media-credit">摄影：Erwin Verbruggen from Amsterdam, The Netherlands · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-history-of-photography" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-history-of-photography-640.webp 640w, /assets/media/derived/photo-context-history-of-photography-960.webp 960w, /assets/media/derived/photo-context-history-of-photography-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-history-of-photography-960.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="610" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-history-of-photography-400.webp 640w, /assets/media/derived/photo-context-history-of-photography-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-history-of-photography-800.webp" alt="跨境制作发票与税务：合同、发票、代扣代缴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="814" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：跨境制作发票与税务：合同、发票、代扣代缴。 <span class="media-credit">摄影：Petar Milošević · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

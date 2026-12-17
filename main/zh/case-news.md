@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S100, S101, S105]
+depth: deep
+deep_minutes: 9
 related: [main.case.case-short-drama-composite, main.case.case-sports-composite, context.history.16mm]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>这是一份匿名复合复盘。 把三次同类项目中反复出现的约束、决定和后果合并成一条可核对的时间线；金额与工期用区间，不对应单一客户，也不虚构客户名。它能用来对照你的项目，但不能当成某一单的流水账。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -118,6 +121,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="main-case-news-deep-check">
+  <img src="/images/diagrams/zh/main-case-news-check-zh.svg" width="1280" height="720" alt="新闻现场案例：先核实，再开机 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“这是一份匿名复合复盘”，优先动作是“开机 40 分钟后，目击者接到电话要走”，验证时看“每个关键事实后面有没有来源？”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“环境声漏采 → 修复：到场先录 30 秒现场声，再等人、再架机。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每个关键事实后面有没有来源？”作为第一项，配合“每个关键事实后面有没有来源？”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <ul><li>每个关键事实后面有没有来源？</li><li>未知有没有在片子里出现？</li><li>资料画面是否标了日期与授权？</li><li>有没有用音乐替观众下结论？</li><li>目击者离开后，画面有没有继续讲？</li><li>法务/编辑是否看过推测句？</li><li>下一次要先录哪一段环境声？</li></ul>
@@ -131,8 +147,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-14" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-640.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-960.webp 960w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-960.webp" alt="新闻现场案例：先核实，再开机 相关场景与器材的图库示意照片（非本页实测）" width="960" height="739" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-14-800.webp" alt="新闻现场案例：先核实，再开机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="986" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻现场案例：先核实，再开机。 <span class="media-credit">摄影：Retired electrician · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-studio-ghibli-20110726-studio-2nd" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-ghibli-20110726-studio-2nd-400.webp 640w, /assets/media/derived/photo-main-studio-ghibli-20110726-studio-2nd-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-ghibli-20110726-studio-2nd-800.webp" alt="新闻现场案例：先核实，再开机 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：新闻现场案例：先核实，再开机。 <span class="media-credit">摄影：Kly · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

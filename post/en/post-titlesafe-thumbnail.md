@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Short-video covers: title safe areas across three crops, Three cover crops in order: place text inside the central 80% safe area on the largest frame, then crop 1:1 and 9:16 with text fully readable in each. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
   <figcaption>See cover safe area: a 1,536 by 864 centre of 1,920 by 1,080 holding the title, readable at 120 pixels in all three crops.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-post-titlesafe-thumbnail-deep-check">
+  <img src="/images/diagrams/en/post-post-titlesafe-thumbnail-check-en.svg" width="1280" height="720" alt="Short-video covers: title safe areas across three crops three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Pick the key frame; Place the title. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three cover crops in order: place text inside the central 80% safe area on the largest frame, then crop 1:1 and 9:16 with text fully readable in each.
@@ -67,6 +74,14 @@ Conditions: 1,920 by 1,080 key frame, ten-character title, 80% safe area, 120-pi
 - Symptom: Place the title: keep it under ten Chinese characters inside leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Make three crops: 16:9 for wide platforms, 1:1 for lists and leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Short-video covers: title safe areas across three crops step 1: Pick the key frame: choose one with a clear subject and clean backgrou drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Pick the key frame: choose one with a clear subject and clean background, eyes near the upper third." and note the date, conditions and observed result while running "Pick the key frame: choose one with a clear subject and clean background, eyes near the upper third.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Pick the key frame: choose one with a clear subject and clean background, eyes near the upper third.
 - [ ] Step 2 done: Place the title: keep it under ten Chinese characters inside the central 80% safe area, at least 8% of frame height, not covering the face.
@@ -77,6 +92,11 @@ Conditions: 1,920 by 1,080 key frame, ten-character title, 80% safe area, 120-pi
 ## Same-site next reads
 <a href="../post-archive-lto-verify/">Cold archive verification: whether LTO or a hard drive still reads after three years</a> · <a href="../post-hdr-deliver-simul/">Simultaneous HDR and SDR delivery: four checks from one timeline</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+<figure class="article-photo" data-media-id="photo-post-editing-department-of-faculty-of-dramatic-arts-i-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-3-400.webp 640w, /assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-3-800.webp" alt="Licensed stock context photo related to Short-video covers: title safe areas across three crops (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Short-video covers: title safe areas across three crops. <span class="media-credit">Photo: Faculty of Dramatic Arts in Belgrade · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

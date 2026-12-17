@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.'
 known_failures: 'Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-audio-field, tools.guide.buy-audio-first, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="budget-quote-core">
@@ -97,6 +100,19 @@ Recompute: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as co
 
 <p>A product film quoted three cuts, but the contract said only "post editing" with no revision count. The client changed seven versions, each adding a scene. The studio avoided charging and traded two weeks of free re-cuts for a verbal "we'll call you again."</p><p>The fix is not an argument; it is version and revision terms in the next quote. Log every revision with date, content, and duration; stop beyond the contracted rounds and confirm a new quote before continuing.</p>
 
+<figure data-media-id="tools-budget-quote-deep-check">
+  <img src="/images/diagrams/en/tools-budget-quote-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The client wants to cut the budget", with "Name which block, how many days and how many versions are removed" as the first action and "Each of the five blocks has a cap and cut order tied to a deliverable" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Four stop-shoot lines are written." and note the date, conditions and observed result while running "Four stop-shoot lines are written.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Budget templates by scale: small ¥3,000–15,000, mid ¥15,000–60,000, large ¥60,000–300,000+. Quote margin is often 15–30%, but contingency is not margin; it is the project's own insurance.</p>
@@ -114,12 +130,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-640.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-960.webp 960w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-960.webp" alt="Licensed stock context photo related to Budget and Quote: Put Risk into the Number (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107-800.webp" alt="Licensed stock context photo related to Budget and Quote: Put Risk into the Number (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget and Quote: Put Risk into the Number. <span class="media-credit">Photo: Dennis Dudda · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-640.webp 640w, /assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-960.webp 960w, /assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-960.webp" alt="Licensed stock context photo related to Budget and Quote: Put Risk into the Number (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-400.webp 640w, /assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam-800.webp" alt="Licensed stock context photo related to Budget and Quote: Put Risk into the Number (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Budget and Quote: Put Risk into the Number. <span class="media-credit">Photo: Pete Brown from Gambrills, MD, USA · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

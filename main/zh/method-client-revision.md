@@ -162,6 +162,11 @@ sources:
 <ul><li>brief 有五件事</li><li>客户在纸面确认</li><li>参考片标结构或风格</li><li>bug 修复免费</li><li>范围变更另报价</li><li>口味修改算一轮</li><li>每次修改有版本号</li><li>有明确截止时间</li><li>审片链接带时间码</li><li>意见矛盾时回到 brief</li></ul><p>修改不是客户和你较劲，是两个人对“这条片是什么”还没有同一页纸。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-main-video-production-in-san-diego-by-patty-mooney" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-400.webp 640w, /assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-800.webp" alt="客户反复改 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：客户反复改。 <span class="media-credit">摄影：Pattymooney · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [第一个客户怎么接](https://tvcn.org/article/method-first-client/)。
 

@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Three-step tutorial video: turning know-how into a viewer can follow and finish, A tutorial must let a viewer finish the task: three steps cover result and materials, close-up of one hard part, and a replay of the result with one common error, all in 180 seconds. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
   <figcaption>See the three-step tutorial: 15 seconds of prep, 105 seconds on the hard part, a 10-second error contrast and 30 seconds of replay.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-format-tutorial-3step-deep-check">
+  <img src="/images/diagrams/en/formats-format-tutorial-3step-check-en.svg" width="1280" height="720" alt="Three-step tutorial video: turning know-how into a viewer ca three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Show the result; Isolate the hard part. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: A tutorial must let a viewer finish the task: three steps cover result and materials, close-up of one hard part, and a replay of the result with one common error, all in 180 seconds.
@@ -67,6 +74,14 @@ Conditions: 180 seconds total: 15 seconds of materials, 20 seconds of lead-in, 1
 - Symptom: Isolate the hard part: demonstrate only the single most erro leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Mark the mistake: insert a 10-second failure contrast, name  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Three-step tutorial video: turning know-how into a viewer can follow and finish step 1: Show the result: the first shot shows the finished object and every ma drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Show the result: the first shot shows the finished object and every material with quantity and size, so a viewer knows what to prepare within 15 seconds." and note the date, conditions and observed result while running "Show the result: the first shot shows the finished object and every material with quantity and size, so a viewer knows what to prepare withi". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Show the result: the first shot shows the finished object and every material with quantity and size, so a viewer knows what to prepare within 15 seconds.
 - [ ] Step 2 done: Isolate the hard part: demonstrate only the single most error-prone step with a close-up and one hand action; fast-forward or omit skilled routine moves.
@@ -77,6 +92,11 @@ Conditions: 180 seconds total: 15 seconds of materials, 20 seconds of lead-in, 1
 ## Same-site next reads
 <a href="../format-brand-film-proof/">Brand film proof chain: three visible layers of evidence behind one claim</a> · <a href="../format-hybrid-event-2cam/">Hybrid event live plus recap: splitting two cameras and 30 minutes of footage into two deliverables</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7131-42515-800.webp" alt="Licensed stock context photo related to Three-step tutorial video: turning know-how into a viewer can follow and finish (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Three-step tutorial video: turning know-how into a viewer can follow and finish. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

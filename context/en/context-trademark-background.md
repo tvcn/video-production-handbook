@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Trademarks in frame: three treatments that stay lawful and honest, Three treatments: move the camera away from unrelated brands, keep necessary marks intact without distortion and blur or license them when an ad could imply endorsement. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [context.rights.copyright, context.law.location-release, context.histor
   <figcaption>See trademark handling: five marks across three routes, two reframed away, two kept unaltered and one blurred or licensed.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-context-trademark-background-deep-check">
+  <img src="/images/diagrams/en/context-context-trademark-background-check-en.svg" width="1280" height="720" alt="Trademarks in frame: three treatments that stay lawful and h three-step field check diagram">
+  <figcaption>Compare these three checks before starting: List marks; Treat by category. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three treatments: move the camera away from unrelated brands, keep necessary marks intact without distortion and blur or license them when an ad could imply endorsement.
@@ -67,6 +74,14 @@ Conditions: 60-second cut with five brand marks, two unrelated background marks,
 - Symptom: Treat by category: avoid unrelated brands by reframing, keep leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Log edits: when blurring or covering, keep before-and-after  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Trademarks in frame: three treatments that stay lawful and honest step 1: List marks: watch the cut and list every visible brand, logo and packa drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus." and note the date, conditions and observed result while running "List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: List marks: watch the cut and list every visible brand, logo and packaging with duration and whether it is in focus.
 - [ ] Step 2 done: Treat by category: avoid unrelated brands by reframing, keep story-required marks in original proportions, and license or cover them when an ad implies partnership.
@@ -77,6 +92,11 @@ Conditions: 60-second cut with five brand marks, two unrelated background marks,
 ## Same-site next reads
 <a href="../context-crowdfunding-rights/">Crowdfunding film rewards and rights: whether backers get a copy or a credit</a> · <a href="../context-ai-label-workflow/">AI-generated shots in ads: a three-check label and rights trail</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+<figure class="article-photo" data-media-id="photo-context-nikon-film-camera-unsplash" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nikon-film-camera-unsplash-400.webp 640w, /assets/media/derived/photo-context-nikon-film-camera-unsplash-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nikon-film-camera-unsplash-800.webp" alt="Licensed stock context photo related to Trademarks in frame: three treatments that stay lawful and honest (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Trademarks in frame: three treatments that stay lawful and honest. <span class="media-credit">Photo: Lilly Rum rumandraisin · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

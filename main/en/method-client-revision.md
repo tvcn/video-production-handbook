@@ -161,6 +161,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Brief has five items</li><li>Client confirms on paper</li><li>References marked structure or style</li><li>Bug fixes free</li><li>Scope changes quoted</li><li>Taste changes use the round</li><li>Every revision numbered</li><li>Clear cutoff time</li><li>Timecoded review link</li><li>Contradictions return to the brief</li></ul><p>Revisions are not a fight. They are proof that two people still lack the same one-page answer to "what is this film."</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-main-video-production-in-san-diego-by-patty-mooney" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-400.webp 640w, /assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-in-san-diego-by-patty-mooney-800.webp" alt="Licensed stock context photo related to The Client Keeps Revising (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Client Keeps Revising. <span class="media-credit">Photo: Pattymooney · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [How to Get the First Client](https://tvcn.org/en/article/method-first-client/) sideways.
 

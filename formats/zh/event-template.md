@@ -137,12 +137,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-design-for-a-stage-set-met-dp819357" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-640.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-960.webp 960w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-960.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="960" height="590" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-400.webp 640w, /assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-design-for-a-stage-set-met-dp819357-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Eugène Ciceri · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-cz-stochowa-film-projector-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-640.webp 640w, /assets/media/derived/photo-formats-cz-stochowa-film-projector-01-960.webp 960w, /assets/media/derived/photo-formats-cz-stochowa-film-projector-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-960.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="960" height="757" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-400.webp 640w, /assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cz-stochowa-film-projector-01-800.webp" alt="活动片模板：开场、现场、收束 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1010" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：活动片模板：开场、现场、收束。 <span class="media-credit">摄影：Paweł &#x27;pbm&#x27; Szubert (talk) · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

@@ -153,8 +153,13 @@ Download the [lighting-ratio record template](../../../assets/templates/ratio-re
 
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1953-track" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1953-track-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1953-track-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1953-track-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1953-track-960.webp" alt="Licensed stock context photo related to Lighting Ratio: Measure the Relationship Before You Shoot (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1953-track-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1953-track-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1953-track-800.webp" alt="Licensed stock context photo related to Lighting Ratio: Measure the Relationship Before You Shoot (not a test of this page)" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Lighting Ratio: Measure the Relationship Before You Shoot. <span class="media-credit">Photo: Supportstorm · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-holo-camera-rig-nara-17475298" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-400.webp 640w, /assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-800.webp" alt="Licensed stock context photo related to Lighting Ratio: Measure the Relationship Before You Shoot (not a test of this page)" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Lighting Ratio: Measure the Relationship Before You Shoot. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

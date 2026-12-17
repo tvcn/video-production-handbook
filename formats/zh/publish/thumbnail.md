@@ -159,8 +159,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-640.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp 960w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-960.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-400.webp 640w, /assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Dispe · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-garneau-theater-projectionist-in-the-projection" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-400.webp 640w, /assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-garneau-theater-projectionist-in-the-projection-800.webp" alt="封面缩到 200 像素，还认得出吗 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：封面缩到 200 像素，还认得出吗。 <span class="media-credit">摄影：Rhododendrites · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

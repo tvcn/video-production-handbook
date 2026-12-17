@@ -140,8 +140,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-640.webp 640w, /assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-960.webp 960w, /assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-960.webp" alt="Licensed stock context photo related to ND Filter: Wide Open in Daylight (not a test of this page)" width="960" height="658" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-400.webp 640w, /assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de-800.webp" alt="Licensed stock context photo related to ND Filter: Wide Open in Daylight (not a test of this page)" width="1280" height="878" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: ND Filter: Wide Open in Daylight. <span class="media-credit">Photo: Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-debaters-crew-at-the-2025-sundance-film-festival" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-debaters-crew-at-the-2025-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-shoot-debaters-crew-at-the-2025-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-debaters-crew-at-the-2025-sundance-film-festival-800.webp" alt="Licensed stock context photo related to ND Filter: Wide Open in Daylight (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: ND Filter: Wide Open in Daylight. <span class="media-credit">Photo: Everwest · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

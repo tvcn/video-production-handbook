@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Audio cables: choosing XLR versus 3.5mm over distance, Balanced XLR resists interference beyond ten meters, while unbalanced 3.5mm should stay under three meters; use a short adapter into a long XLR and carry one spare. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
   <figcaption>See audio cabling: eight meters of XLR plus a 0.3-meter adapter, unbalanced section under three meters and one spare at 50%.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-audio-cable-xlr-deep-check">
+  <img src="/images/diagrams/en/tools-tool-audio-cable-xlr-check-en.svg" width="1280" height="720" alt="Audio cables: choosing XLR versus 3.5mm over distance three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set level and distance; Check connectors. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Balanced XLR resists interference beyond ten meters, while unbalanced 3.5mm should stay under three meters; use a short adapter into a long XLR and carry one spare.
@@ -67,6 +74,14 @@ Conditions: mic to recorder eight meters, one XLR and a 0.3-meter 3.5mm adapter.
 - Symptom: Check connectors: confirm whether the camera or recorder 3.5 leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Route for interference: keep audio cables away from power le leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Audio cables: choosing XLR versus 3.5mm over distance step 1: Set level and distance: microphone output is low-level balanced, so us drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3.5mm or 6.35mm." and note the date, conditions and observed result while running "Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set level and distance: microphone output is low-level balanced, so use XLR within ten meters; line-level gear follows its input type for 3.5mm or 6.35mm.
 - [ ] Step 2 done: Check connectors: confirm whether the camera or recorder 3.5mm is TRS or TRRS, whether it supplies mic power and whether XLR is three-pin.
@@ -77,6 +92,11 @@ Conditions: mic to recorder eight meters, one XLR and a 0.3-meter 3.5mm adapter.
 ## Same-site next reads
 <a href="../tool-delivery-spec-check/">Platform delivery specs: three common vertical rejection causes and fixes</a> · <a href="../tool-aspect-pixel-calc/">Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16</a>
 <p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+<figure class="article-photo" data-media-id="photo-tools-sony-alpha-7r-iv-body-with-sony-zeiss-55mm-lens" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-alpha-7r-iv-body-with-sony-zeiss-55mm-lens-400.webp 640w, /assets/media/derived/photo-tools-sony-alpha-7r-iv-body-with-sony-zeiss-55mm-lens-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-alpha-7r-iv-body-with-sony-zeiss-55mm-lens-800.webp" alt="Licensed stock context photo related to Audio cables: choosing XLR versus 3.5mm over distance (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Audio cables: choosing XLR versus 3.5mm over distance. <span class="media-credit">Photo: Franz van Duns · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

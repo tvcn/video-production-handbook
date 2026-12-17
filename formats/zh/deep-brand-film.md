@@ -130,8 +130,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-wikinews-broadcast-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-640.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-960.webp 960w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-960.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片（非本页实测）" width="960" height="725" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="966" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Wikimedia Commons contributor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp" alt="品牌片：模板、拆解、企业结构 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：品牌片：模板、拆解、企业结构。 <span class="media-credit">摄影：Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

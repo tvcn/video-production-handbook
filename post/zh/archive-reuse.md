@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11（RTX 3060）+ macOS 14（M1）；DaVinci Resolve 20 与 Premiere Pro 2025 复跑；不声称每台机器结果一致。
 known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log 需重新映射；代理丢失时需回套原片。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.accessibility.audio-description, post.assets.backup-recovery, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="archive-reuse-core">
@@ -108,6 +111,19 @@ source_kind: sourced
 
 <p>一个品牌项目归档时只拖了工程文件和代理，源素材留在旧硬盘。三年后客户要重剪，工程能打开，但每个镜头都离线；旧硬盘接口已经找不到，代理又不够调色。最后只能重新拍。</p><p>补救不是买新硬盘，是归档时做恢复测试。工程能打开不等于素材能找到；素材能找到不等于颜色能还原。</p>
 
+<figure data-media-id="post-archive-reuse-deep-check">
+  <img src="/images/diagrams/zh/post-archive-reuse-check-zh.svg" width="1280" height="720" alt="归档与资产复用：让下一条片子更快 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“客户三年后要重剪，归档包能不能直接恢复”，优先动作是“归档前明确复用价值”，验证时看“归档前明确复用价值。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“三年后要重剪，工程能开但素材全部离线：归档只拖了工程和代理，源素材留在旧硬盘；修复：按工程、原素材、LUT/调色、授权、交接单五部分补齐，并做恢复测试。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“归档前明确复用价值。”作为第一项，配合“归档前按工程、原素材、LUT/调色、授权文件、交接单五部分整理，只留下可复用版本。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>三类东西值得归档：还要复用的镜头（品牌、人物、场景）、还要改的版本（客户可能回头）、还要证明的权利（授权、肖像、音乐）。一次性、无复用价值、无授权的素材，不要占归档空间。</p><p>归档前先问：下一个人要用它做什么？答不出，就只留交付包和工程，不留全部素材。</p>
@@ -127,12 +143,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-me-in-the-coach-house-studio-control-room-5371950661" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-640.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp 960w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-960.webp" alt="归档与资产复用：让下一条片子更快 相关场景与器材的图库示意照片（非本页实测）" width="960" height="713" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-400.webp 640w, /assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-me-in-the-coach-house-studio-control-room-5371950661-800.webp" alt="归档与资产复用：让下一条片子更快 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="951" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：归档与资产复用：让下一条片子更快。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-sound-engineer-41645836885" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-engineer-41645836885-640.webp 640w, /assets/media/derived/photo-post-sound-engineer-41645836885-960.webp 960w, /assets/media/derived/photo-post-sound-engineer-41645836885-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-engineer-41645836885-960.webp" alt="归档与资产复用：让下一条片子更快 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sound-engineer-41645836885-400.webp 640w, /assets/media/derived/photo-post-sound-engineer-41645836885-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sound-engineer-41645836885-800.webp" alt="归档与资产复用：让下一条片子更快 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：归档与资产复用：让下一条片子更快。 <span class="media-credit">摄影：David Lee from Redmond, WA, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

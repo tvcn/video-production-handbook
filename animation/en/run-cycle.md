@@ -126,6 +126,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a side view. Action: set contact frames first, then check head bob, hip sway and arm-leg opposition. Pass signal: all three pass and the cycle stays grounded. Failure: a wrong foot-strike order makes the whole body float. Next: return to contact frames and reset foot order before fixing arms.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-charge-concept-art-storyboard" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-charge-concept-art-storyboard-400.webp 640w, /assets/media/derived/photo-animation-charge-concept-art-storyboard-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-charge-concept-art-storyboard-800.webp" alt="Licensed stock context photo related to Run Cycle: Feet and Center of Gravity (not a test of this page)" width="1280" height="905" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Run Cycle: Feet and Center of Gravity. <span class="media-credit">Photo: Uploaded by Andy Goralczyk/Blender Foundation · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Buying a Tripod: Payload, Torsion, and Height](https://tools.tvcn.org/en/article/buy-tripod/) downstream and [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) sideways.
 

@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.live-podcast.live-podcast-structure, formats.live-podcast.live-podcast-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="live-podcast-breakdown-core">
@@ -135,6 +138,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 <li><strong>3. 两人收音失衡</strong>：反方声音被压低，等于没有反例。重录或重新配平双机声音。</li>
 </ul>
 
+<figure data-media-id="formats-live-podcast-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-live-podcast-breakdown-check-zh.svg" width="1280" height="720" alt="直播播客拉片：六个段落怎么落地 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把直播播客当长视频切片，只放开场寒暄”，优先动作是“已标注“综合样例”，不冒充真实客户”，验证时看“已标注“综合样例”，不冒充真实客户。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“1. 反例被剪掉：播客样片只剩一方观点，截断后像宣传。把反对意见讲完并回应。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“已标注“综合样例”，不冒充真实客户。”作为第一项，配合“开场钩子——看到「前 15 秒就抛出「每周更新是不是必需」」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>播客样片里最容易漏掉的是「一个反例」：只有一方观点，截断后就成了宣传。验收时问三句：把「一个问题」单独截出还能听懂吗？反方意见有没有讲完并被回应？两人收音是否平衡、停顿是否保留？两句答不上就重录或重剪。</p>
@@ -150,8 +166,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-960.webp" alt="直播播客拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13-800.webp" alt="直播播客拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：直播播客拉片：六个段落怎么落地。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-cello-television-camera-fortepan-60714" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cello-television-camera-fortepan-60714-400.webp 640w, /assets/media/derived/photo-formats-cello-television-camera-fortepan-60714-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cello-television-camera-fortepan-60714-800.webp" alt="直播播客拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="809" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：直播播客拉片：六个段落怎么落地。 <span class="media-credit">摄影：FOTO:Fortepan — ID 60714: Adományozó/Donor: Krantz Károly. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

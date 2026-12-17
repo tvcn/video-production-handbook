@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.documentary.documentary-template, formats.event.event-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S16
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="documentary-breakdown-core">
@@ -120,6 +123,19 @@ sources:
 | 全片靠人物自述「我改变了」，画面里看不到变化 | 变化只存在于采访，没有可对照的前后镜头 | 找一处能看见的变化：同一个空间里他做的事和开始时不同 |
 | 结尾剪掉了人物原来的声音，只剩配乐和解说 | 把「保留谁的声音」当成后期风格选择 | 留一段人物同期声到结尾，核对是谁在讲自己的变化 |
 
+<figure data-media-id="formats-documentary-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-documentary-breakdown-check-zh.svg" width="1280" height="720" alt="纪录短片拉片：一个人、一件事、一个变化 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“开头用字幕交代人物背景，没有一个正在发生的动作”，优先动作是“0:00–0:10 ｜画面：一个正在进行的动作：手”，验证时看“前 10 秒有一个正在发生的动作。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 10 秒有一个正在发生的动作。”作为第一项，配合“0:00–0:10 ｜画面：一个正在进行的动作：手、门、雨、工具。声音：同期声，不解释。作用：让观众先看见，不先被告知。可偷：从动作中间开始。不可偷：用大景+旁”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>纪录片的骨架是“动作—人物—欲望—阻碍—尝试—代价—变化—之后”。采访只补动作解释不了的部分；如果采访能删掉，片子会更好。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，3 分钟的片子就会散。</p>
@@ -135,8 +151,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-640.webp 640w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-960.webp 960w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-960.webp" alt="纪录短片拉片：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-400.webp 640w, /assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046-800.webp" alt="纪录短片拉片：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：纪录短片拉片：一个人、一件事、一个变化。 <span class="media-credit">摄影：Alan Light · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-061" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-061-800.webp" alt="纪录短片拉片：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="770" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录短片拉片：一个人、一件事、一个变化。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

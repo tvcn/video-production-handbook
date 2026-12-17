@@ -143,6 +143,11 @@ source_kind: experience
 | 观测结果 | 枪麦和领夹同时录，两条都能独立用 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-2-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-2-800.webp" alt="录音入门组合 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：录音入门组合。 <span class="media-credit">摄影：MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)，下游读 [录音入门：话筒位置比设备贵更重要](https://tools.tvcn.org/article/audio-position/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。
 

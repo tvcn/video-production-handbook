@@ -151,7 +151,7 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 
 
 <figure class="article-photo" data-media-id="photo-main-a-behind-the-scene-of-ek-kaktarua-film" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-640.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-960.webp 960w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-960.webp" alt="画面很平 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-400.webp 640w, /assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-a-behind-the-scene-of-ek-kaktarua-film-800.webp" alt="画面很平 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：画面很平。 <span class="media-credit">摄影：RohiniChatterjee · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

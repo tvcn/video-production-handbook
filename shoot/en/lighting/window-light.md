@@ -180,8 +180,13 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 
 
 <figure class="article-photo" data-media-id="photo-shoot-shooting-autumn" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-640.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-960.webp 960w, /assets/media/derived/photo-shoot-shooting-autumn-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-960.webp" alt="Licensed stock context photo related to How to Use One Window as Your Key Light (not a test of this page)" width="960" height="743" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-shooting-autumn-400.webp 640w, /assets/media/derived/photo-shoot-shooting-autumn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-shooting-autumn-800.webp" alt="Licensed stock context photo related to How to Use One Window as Your Key Light (not a test of this page)" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: George Morland · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-400.webp 640w, /assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-for-guns-akimbo-film-on-jean-batten-plac-800.webp" alt="Licensed stock context photo related to How to Use One Window as Your Key Light (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: How to Use One Window as Your Key Light. <span class="media-credit">Photo: maticulous from Auckland, New Zealand · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

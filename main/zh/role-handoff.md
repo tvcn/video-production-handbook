@@ -22,11 +22,14 @@ format: handbook
 authors: [TVCN 编辑部]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
+depth: deep
+deep_minutes: 9
 related: [main.method.delivery-gate, shoot.production.shot-list, main.playbook.spine-phone-75s]
 verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
+<!-- DEEP_DIVE_START -->
 ## 先看结论
 
 任务：把一个人的活拆给多个人而不丢信息。结论：只交接六件事——brief、镜头表、素材、剪辑决定、审片版、母版；每次交接都写清文件名、来源版本与验收人。
@@ -37,6 +40,10 @@ sources: []
   <figcaption>看六个交接点左边的交付物与右边的验收动作，比文件名规范，据此建立自己的交接回执。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-role-handoff-deep-check">
+  <img src="/images/diagrams/zh/main-role-handoff-check-zh.svg" width="1280" height="720" alt="角色交接包：谁交给谁，交什么，怎么验收 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：由 R2 写 brief；R3 交镜头表（连续镜头号）、素。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 八个角色与六次交接
 
@@ -97,6 +104,14 @@ sources: []
 
 模板含 6 个交接点的角色、文件名、来源版本、验收动作与回执栏；每次交接复制一份，只记录可核对事实。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“剪辑说找不到原始素材”，优先动作是“按镜头表打包素材、授权与校验值再交”，验证时看“只发一条成片链接”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六次交接都有文件名与回执”作为第一项，配合“由 R2 写 brief：主张、时长、画幅各一行。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - [ ] 六次交接都有文件名与回执
@@ -128,6 +143,11 @@ sources: []
 | 设备与环境 | 由 R2 写 brief：主张、时长、画幅各一行 |
 | 观测结果 | 六次交接都有文件名与回执 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
+
+<figure class="article-photo" data-media-id="photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-400.webp 640w, /assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-800.webp" alt="角色交接包：谁交给谁，交什么，怎么验收 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1046" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：角色交接包：谁交给谁，交什么，怎么验收。 <span class="media-credit">摄影：Pierre André Leclercq · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 经验说明：八角色与六次交接是对站内镜头表、素材、剪辑、审片与交付方法的组合整理；交接次数、文件名与回执字段为教学设定，不对应单一团队或客户项目，也不声称行业标准。

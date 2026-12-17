@@ -160,8 +160,13 @@ Experience page. An AI-assisted desk review of the page Room Tone: Match the Rec
 
 
 <figure class="article-photo" data-media-id="photo-post-linear-video-editing-console" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-linear-video-editing-console-640.webp 640w, /assets/media/derived/photo-post-linear-video-editing-console-960.webp 960w, /assets/media/derived/photo-post-linear-video-editing-console-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-linear-video-editing-console-960.webp" alt="Licensed stock context photo related to Room Tone: Match the Recording, Hold the Cut, Shape the Transition (not a test of this page)" width="960" height="561" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-linear-video-editing-console-400.webp 640w, /assets/media/derived/photo-post-linear-video-editing-console-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-linear-video-editing-console-800.webp" alt="Licensed stock context photo related to Room Tone: Match the Recording, Hold the Cut, Shape the Transition (not a test of this page)" width="1280" height="747" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Room Tone: Match the Recording, Hold the Cut, Shape the Transition. <span class="media-credit">Photo: Photo taken by grm_wnr on day of uploading. · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-splice-vision-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-5-400.webp 640w, /assets/media/derived/photo-post-splice-vision-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-5-800.webp" alt="Licensed stock context photo related to Room Tone: Match the Recording, Hold the Cut, Shape the Transition (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Room Tone: Match the Recording, Hold the Cut, Shape the Transition. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

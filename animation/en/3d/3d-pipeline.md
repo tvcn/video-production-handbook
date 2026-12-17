@@ -224,8 +224,13 @@ Carry the shot record into production with the animatic and retrospective. Read 
 
 
 <figure class="article-photo" data-media-id="photo-animation-animation-filming-machine-desk-top-2023-09-14" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-640.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp 960w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-960.webp" alt="Licensed stock context photo related to The 3D Pipeline: Blockout to Render (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-400.webp 640w, /assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animation-filming-machine-desk-top-2023-09-14-800.webp" alt="Licensed stock context photo related to The 3D Pipeline: Blockout to Render (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The 3D Pipeline: Blockout to Render. <span class="media-credit">Photo: Asanagi · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-12-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-12-800.webp" alt="Licensed stock context photo related to The 3D Pipeline: Blockout to Render (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The 3D Pipeline: Blockout to Render. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

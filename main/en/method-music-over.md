@@ -27,10 +27,13 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S100, S104, S152]
+depth: deep
+deep_minutes: 9
 related: [main.method.method-no-actor, main.method.method-no-budget, context.history.16mm]
 verified: 2026-11-23
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Music over dialogue: drop the music six dB first, then ask whether the scene needs it at all.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>Watch "Solo the dialogue and confirm every word is" and "Lower the music six to ten dB under"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-method-music-over-deep-check">
+  <img src="/images/diagrams/en/main-method-music-over-check-en.svg" width="1280" height="720" alt="Music Covers the Dialogue three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Solo the dialogue and confirm every word is…; Lower the music six to ten dB under dialogue. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -143,6 +150,14 @@ Play 60 seconds of the scene with subtitles off after the music drop. If any lin
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page only covers "Music Covers the Dialogue"; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater", with "Solo the dialogue and confirm every word is audible." as the first action and "Soloed dialogue is intelligible word for word." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Failure / Why it gets worse / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Soloed dialogue is intelligible word for word." and note the date, conditions and observed result while running "Solo the dialogue and confirm every word is audible.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Dialogue</td><td>Every word is clear without subtitles</td><td>Solo dialogue</td></tr><tr><td>Music</td><td>It yields between lines and enters at the climax</td><td>Inspect automation</td></tr><tr><td>Frequency</td><td>No pile-up at 1–4kHz</td><td>Solo and full mix</td></tr><tr><td>Ambience</td><td>The room is not completely covered by music</td><td>Listen for space</td></tr></tbody></table></div>
@@ -154,6 +169,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Desktop recheck record (AI-assisted, 2026-12-16)
 
 Experience page. An AI-assisted desk review of the page Music Covers the Dialogue checked the conclusion and limits sections, 0 boundary bullets, 5 table rows, 0 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
+
+<figure class="article-photo" data-media-id="photo-main-2026-08-22-letfest-cctv-operators-12" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-400.webp 640w, /assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2026-08-22-letfest-cctv-operators-12-800.webp" alt="Licensed stock context photo related to Music Covers the Dialogue (not a test of this page)" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music Covers the Dialogue. <span class="media-credit">Photo: Retired electrician · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 ## Sources and method notes

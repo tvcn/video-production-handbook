@@ -133,8 +133,13 @@ Failure contrast: if viewers are lost once the card is removed in step 2, return
 
 
 <figure class="article-photo" data-media-id="photo-story-screenplay-manuscripts-of-in-time-with-you-20150912" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-640.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-960.webp 960w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-960.webp" alt="Licensed stock context photo related to Scene stitch: transition, insert, board (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912-800.webp" alt="Licensed stock context photo related to Scene stitch: transition, insert, board (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Scene stitch: transition, insert, board. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-a-young-doctor-s-notebook-scripts-8339511594" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-400.webp 640w, /assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-a-young-doctor-s-notebook-scripts-8339511594-800.webp" alt="Licensed stock context photo related to Scene stitch: transition, insert, board (not a test of this page)" width="1280" height="694" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Scene stitch: transition, insert, board. <span class="media-credit">Photo: Alan Connor from London, UK · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

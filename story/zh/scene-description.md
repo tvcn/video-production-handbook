@@ -140,8 +140,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-640.webp 640w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-960.webp 960w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-960.webp" alt="场景描述：只写镜头拍得到的 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-400.webp 640w, /assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov-800.webp" alt="场景描述：只写镜头拍得到的 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：Max Kuznetsov (photographer), Inna Ismailova (producer) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-michael-joseph-mcdonald-with-a-cinema-camera-ins" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-michael-joseph-mcdonald-with-a-cinema-camera-ins-400.webp 640w, /assets/media/derived/photo-story-michael-joseph-mcdonald-with-a-cinema-camera-ins-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-michael-joseph-mcdonald-with-a-cinema-camera-ins-800.webp" alt="场景描述：只写镜头拍得到的 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场景描述：只写镜头拍得到的。 <span class="media-credit">摄影：CopperHerons35 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

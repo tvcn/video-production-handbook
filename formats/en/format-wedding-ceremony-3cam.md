@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Wedding ceremony three-camera plan: covering ten minutes without missing key moments, Three wedding cameras: A holds the front throughout, B covers side close-ups of rings and vows, C roams for reactions, all in position two minutes before three key moments. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
   <figcaption>See the three-camera wedding: A rolls 600 seconds, B gets close-ups and C reactions, with two usable angles at each of three moments.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-format-wedding-ceremony-3cam-deep-check">
+  <img src="/images/diagrams/en/formats-format-wedding-ceremony-3cam-check-en.svg" width="1280" height="720" alt="Wedding ceremony three-camera plan: covering ten minutes wit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Assign cameras; Mark three moments. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three wedding cameras: A holds the front throughout, B covers side close-ups of rings and vows, C roams for reactions, all in position two minutes before three key moments.
@@ -67,6 +74,14 @@ Conditions: ten-minute ceremony, 600 seconds, three cameras, three key moments. 
 - Symptom: Mark three moments: entrance, ring exchange and vow peak; co leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Protect continuity and audio: A never stops rolling; record  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Wedding ceremony three-camera plan: covering ten minutes without missing key moments step 1: Assign cameras: A holds a frontal medium, B shoots hands and faces at drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Assign cameras: A holds a frontal medium, B shoots hands and faces at 45 degrees from the side and C roams behind guests." and note the date, conditions and observed result while running "Assign cameras: A holds a frontal medium, B shoots hands and faces at 45 degrees from the side and C roams behind guests.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Assign cameras: A holds a frontal medium, B shoots hands and faces at 45 degrees from the side and C roams behind guests.
 - [ ] Step 2 done: Mark three moments: entrance, ring exchange and vow peak; confirm B and C are in place two minutes early by radio or hand signal.
@@ -77,6 +92,11 @@ Conditions: ten-minute ceremony, 600 seconds, three cameras, three key moments. 
 ## Same-site next reads
 <a href="../format-brand-film-music-mix/">Brand film music selection: aligning 30 seconds of shots to the beat</a> · <a href="../format-podcast-video-clip/">Podcast video clips: cutting a 90-second highlight from three cameras</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7153-43440" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7153-43440-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7153-43440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7153-43440-800.webp" alt="Licensed stock context photo related to Wedding ceremony three-camera plan: covering ten minutes without missing key moments (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wedding ceremony three-camera plan: covering ten minutes without missing key moments. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

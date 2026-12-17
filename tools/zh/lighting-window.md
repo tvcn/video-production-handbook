@@ -149,8 +149,13 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-television-camera-fortepan-60728" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-television-camera-fortepan-60728-640.webp 640w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp 960w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-television-camera-fortepan-60728-960.webp" alt="窗光补光：反光板位置 相关场景与器材的图库示意照片（非本页实测）" width="960" height="772" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-television-camera-fortepan-60728-400.webp 640w, /assets/media/derived/photo-tools-television-camera-fortepan-60728-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-television-camera-fortepan-60728-800.webp" alt="窗光补光：反光板位置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1030" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：窗光补光：反光板位置。 <span class="media-credit">摄影：FOTO:Fortepan — ID 60728: Adományozó/Donor: Krantz Károly. archive copy at the Wayback Machine · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-cctv-microphone-by-gibson-torreon" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cctv-microphone-by-gibson-torreon-400.webp 640w, /assets/media/derived/photo-tools-cctv-microphone-by-gibson-torreon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cctv-microphone-by-gibson-torreon-800.webp" alt="窗光补光：反光板位置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：窗光补光：反光板位置。 <span class="media-credit">摄影：Gibson Torreon C · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

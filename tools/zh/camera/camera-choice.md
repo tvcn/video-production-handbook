@@ -167,8 +167,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-640.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp 960w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="960" height="807" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-400.webp 640w, /assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp" alt="相机怎么选：先看约束，不看品牌 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：相机怎么选：先看约束，不看品牌。 <span class="media-credit">摄影：F123 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

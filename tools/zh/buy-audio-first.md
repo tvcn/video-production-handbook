@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-23
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-batteries, tools.guide.buy-camera-budget, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="buy-audio-first-core">
@@ -99,6 +102,19 @@ source_kind: sourced
 | 高强度、多人或长时间项目 | 选「进阶」档（8,000–20,000）：多通道录机、时码、专业无线 | 按本页检查项实测；注意：电池与配件成本 |
 | 参数漂亮但拿不准 | 不凭标称或低价下单，先按本页「完整例子」逐项实测 | 任一项不过就停，不因为价格或单项参数妥协 |
 
+<figure data-media-id="tools-buy-audio-first-deep-check">
+  <img src="/images/diagrams/zh/tools-buy-audio-first-check-zh.svg" width="1280" height="720" alt="先买录音：麦克风、底噪与增益 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（800–2,500）：领夹 + 便携录机/手机转换”，验证时看“按本页检查项实测；注意：底噪与无线距离有限”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“安静房间底噪可接受。”作为第一项，配合“安静房间底噪可接受。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 <h2>验收</h2><ul><li>安静房间底噪可接受。</li><li>正常说话不削波。</li><li>侧向 30° 仍可懂。</li><li>手持无摩擦/线噪。</li><li>有耳机监听与手动增益。</li><li>续航覆盖拍摄日。</li></ul>
 <h2>决策树：先说清楚录什么</h2>
 <p>室内访谈、室外移动、多人现场是三套不同答案。室内访谈优先动圈/枪麦加录音机；室外移动优先领夹加防风；多人现场优先多通道录音机和时码。不要用一套设备硬覆盖三种场景。</p><ol><li>写下拍摄距离：固定 1 米内、移动 3 米内、多人 10 米内。</li><li>室内选指向性麦克风，室外选领夹/无线，多人选多通道。</li><li>确认录音机有手动增益、耳机监听和 48V/插件供电。</li><li>最后算电池、卡、防风、备份录音的总价。</li></ol>
@@ -122,8 +138,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-camera-lens-industar-26-m-img-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-640.webp 640w, /assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-960.webp 960w, /assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-960.webp" alt="先买录音：麦克风、底噪与增益 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-400.webp 640w, /assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-camera-lens-industar-26-m-img-01-800.webp" alt="先买录音：麦克风、底噪与增益 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：先买录音：麦克风、底噪与增益。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-mixing-console-buttons-45909180055" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixing-console-buttons-45909180055-400.webp 640w, /assets/media/derived/photo-tools-mixing-console-buttons-45909180055-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixing-console-buttons-45909180055-800.webp" alt="先买录音：麦克风、底噪与增益 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：先买录音：麦克风、底噪与增益。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

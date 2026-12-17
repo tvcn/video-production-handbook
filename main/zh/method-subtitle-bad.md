@@ -152,6 +152,11 @@ known_failures: "变帧率、起始时间偏移、代理、软件版本和播放
 | 观测结果 | 序列、素材和导出的时间基准已记录。 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-main-karen-loveland-directs-filming-of-a-movie-for-th" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-400.webp 640w, /assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp" alt="字幕难读 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="816" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：字幕难读。 <span class="media-credit">摄影：Smithsonian Institution · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [SRT 字幕：编码、时间轴、标点](https://tools.tvcn.org/article/subtitle-srt/)，横向读 [只有手机](https://tvcn.org/article/method-phone-only/)。
 

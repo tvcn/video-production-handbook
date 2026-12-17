@@ -24,9 +24,12 @@ authors:
 - TVCN 编辑部
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-interview-kit, main.tool.tool-card-lighting-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>先补声音，再补光，最后才补镜头。观众能容忍画面平，但忍不了对白听不清。机身决定上限，录音和布光决定下限。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -35,6 +38,10 @@ source_kind: experience
   <figcaption>看“最低档： 一台可手动曝光的机身、一支等效 24–70mm 的镜头、一支领夹或机头麦、一块可调亮度的灯、两张卡和一块移动硬盘”和“工作档： 加一支定焦、一支枪麦加录音机、ND 滤镜和监视器”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-basic-kit-deep-check">
+  <img src="/images/diagrams/zh/main-tool-card-basic-kit-check-zh.svg" width="1280" height="720" alt="最低设备组合 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：四件设备各对应一项能力；先挑机身型号。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 
@@ -94,6 +101,14 @@ source_kind: experience
 | 按品牌参数先挑机身，预算被机身吃光 | 把“设备不够”当成拍不好的唯一原因 | 瓶颈在脚本、调度或剪辑时，不要买第四支镜头 |
 | 把器材型号当成答案，说不清四件事怎么完成 | 说“缺器材”，却给不出每件缺失的替代方案 | 机身、标准变焦、三脚架、领夹麦各对应一项能力，缺件写替代 |
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“先挑机身型号，却说不清这台机器要完成哪四件事”，优先动作是“机身、标准变焦、三脚架、领夹麦”，验证时看“四件设备各对应一项能力，能说出来。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“四件设备各对应一项能力，能说出来。”作为第一项，配合“四件设备各对应一项能力，能说出来。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <ul><li>四件设备各对应一项能力，能说出来。</li><li>预算里存储和电池占约 20%，没有被机身吃光。</li><li>每件缺失都有可执行的替代方案。</li><li>用这套设备能连续拍完 30 秒对白和 10 个镜头，不因缺件停机。</li><li>下单前已把卡、电池、三脚架和麦克风算进总价，机身没有吃掉全部预算。</li></ul>
@@ -119,6 +134,11 @@ source_kind: experience
 | 设备与环境 | 按本页步骤所列工具与版本 |
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
+
+<figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-5-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-5-800.webp" alt="最低设备组合 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：最低设备组合。 <span class="media-credit">摄影：Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 上游读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)，下游读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。

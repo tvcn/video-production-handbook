@@ -127,8 +127,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-640.webp 640w, /assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-960.webp 960w, /assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-960.webp" alt="Licensed stock context photo related to Performance Scale: Closer Camera, Smaller Action (not a test of this page)" width="960" height="647" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-400.webp 640w, /assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania-800.webp" alt="Licensed stock context photo related to Performance Scale: Closer Camera, Smaller Action (not a test of this page)" width="1280" height="862" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Performance Scale: Closer Camera, Smaller Action. <span class="media-credit">Photo: Maciek r. drewniak · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rehearsal-2078346034" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-2078346034-400.webp 640w, /assets/media/derived/photo-story-rehearsal-2078346034-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-2078346034-800.webp" alt="Licensed stock context photo related to Performance Scale: Closer Camera, Smaller Action (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Performance Scale: Closer Camera, Smaller Action. <span class="media-credit">Photo: Alan Light · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

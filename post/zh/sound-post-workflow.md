@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：Windows 11（RTX 3060）+ macOS 14（M1）；DaVinci Resolve 20 与 Premiere Pro 2025 复跑；不声称每台机器结果一致。
 known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log 需重新映射；代理丢失时需回套原片。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.editing.subtitles, post.titles.title-design, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="sound-post-workflow-core">
@@ -111,6 +114,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="post-sound-post-workflow-deep-check">
+  <img src="/images/diagrams/zh/post-sound-post-workflow-check-zh.svg" width="1280" height="720" alt="声音后期：从对白到终混的顺序 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“粗剪铺满音乐，终混对白被盖住”，优先动作是“先修对白清理，再分轨重做音乐”，验证时看“对白不看字幕能听清。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“粗剪铺满音乐，终混时对白被盖住：声音没分轨，先上音乐再想对白；修复：先把对白、环境、音乐、音效分轨，优先清理对白再谈配乐。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“对白不看字幕能听清。”作为第一项，配合“先把对白、环境、音乐、音效分轨，粗剪阶段不铺满音乐，保留对白空隙。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>先听一条不带音乐的片子：每句对白是否清楚、环境是否连续、切镜时有没有突然安静。对白不清，先修对白；环境断，先补房间底噪；效果抢，先降效果。音乐不是第一层，它是最后才进来的情绪。</p><p>把所有声音分轨：DX 对白、AMB 环境、SFX 效果、MX 音乐。分轨不是为了软件好看，是为了任何一层出问题都能单独替换。</p>
@@ -122,8 +138,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-spring-autumn-bronze-lidded-tripod-ding" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-640.webp 640w, /assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-960.webp 960w, /assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-960.webp" alt="声音后期：从对白到终混的顺序 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-400.webp 640w, /assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-spring-autumn-bronze-lidded-tripod-ding-800.webp" alt="声音后期：从对白到终混的顺序 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音后期：从对白到终混的顺序。 <span class="media-credit">摄影：Gary Todd · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-editing-of-you-only-die-twice-summer-2017" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editing-of-you-only-die-twice-summer-2017-400.webp 640w, /assets/media/derived/photo-post-editing-of-you-only-die-twice-summer-2017-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editing-of-you-only-die-twice-summer-2017-800.webp" alt="声音后期：从对白到终混的顺序 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音后期：从对白到终混的顺序。 <span class="media-credit">摄影：Fschoepf · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

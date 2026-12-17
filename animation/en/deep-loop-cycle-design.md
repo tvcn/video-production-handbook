@@ -134,7 +134,12 @@ Failure contrast: if 1 of 10 loops jumps at the seam in step 4, return to the fi
 
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-25" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-25-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-25-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-960.webp" alt="Licensed stock context photo related to Loop design: walk, run and breathing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-25-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-25-800.webp" alt="Licensed stock context photo related to Loop design: walk, run and breathing (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Loop design: walk, run and breathing. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-39" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-39-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-39-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-39-800.webp" alt="Licensed stock context photo related to Loop design: walk, run and breathing (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Loop design: walk, run and breathing. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

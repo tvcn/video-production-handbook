@@ -136,6 +136,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <!-- INTENT_SCOPE -->
 
+<figure class="article-photo" data-media-id="photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-400.webp 640w, /assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-800.webp" alt="Licensed stock context photo related to Subtext: The Thing Under the Line (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtext: The Thing Under the Line. <span class="media-credit">Photo: Wolfmann · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [Rewrite: Delete the Explanation, Add the Action](https://story.tvcn.org/en/article/rewrite-pass/) sideways.
 

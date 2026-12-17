@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for A three-project portfolio: four numbers for every project, Three projects times four numbers: runtime, schedule, crew size and outcome, each stating which part you owned. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
   <figcaption>See the portfolio: three projects times four numbers, 12 items, each with a cover, a link and clear ownership.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-main-portfolio-case-3-deep-check">
+  <img src="/images/diagrams/en/main-main-portfolio-case-3-check-en.svg" width="1280" height="720" alt="A three-project portfolio: four numbers for every project three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Pick three; Write four numbers. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three projects times four numbers: runtime, schedule, crew size and outcome, each stating which part you owned.
@@ -67,6 +74,14 @@ Conditions: three projects, four numbers each, one ownership note each. Recalc: 
 - Symptom: Write four numbers: runtime in seconds, schedule in days, cr leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: State ownership: one paragraph names two or three things you leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A three-project portfolio: four numbers for every project step 1: Pick three: choose jobs that represent the work you want, leaving extr drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen." and note the date, conditions and observed result while running "Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Pick three: choose jobs that represent the work you want, leaving extras behind a secondary link rather than the first screen.
 - [ ] Step 2 done: Write four numbers: runtime in seconds, schedule in days, crew size and one outcome such as views, conversions or deliverables.
@@ -77,6 +92,11 @@ Conditions: three projects, four numbers each, one ownership note each. Recalc: 
 ## Same-site next reads
 <a href="../main-phone-filming-4rules/">Four phone-filming rules: delivering with one phone and a small crew</a> · <a href="../main-first-paid-job-3days/">First paid commercial job: scheduling three days solo with one camera</a>
 <p>Further reading: <a href="https://tvcn.org/en/article/delivery-gate/">Delivery gate</a> · <a href="https://tvcn.org/en/article/role-handoff/">Role handoff</a></p>
+<figure class="article-photo" data-media-id="photo-main-nightschool-films-video-production" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-nightschool-films-video-production-400.webp 640w, /assets/media/derived/photo-main-nightschool-films-video-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-nightschool-films-video-production-800.webp" alt="Licensed stock context photo related to A three-project portfolio: four numbers for every project (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: A three-project portfolio: four numbers for every project. <span class="media-credit">Photo: Geordiedouglasday · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

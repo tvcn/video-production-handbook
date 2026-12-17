@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.corporate.corporate-video-structure, formats.corporate.corporate-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="corporate-video-breakdown-core">
@@ -128,6 +131,19 @@ Recompute: cut the composite sample into 6 sections from 00:00 to 01:45, give 1 
 
 This page only covers "Corporate Video Breakdown: Six Beats in Practice"
 
+<figure data-media-id="formats-corporate-video-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-corporate-video-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The video opens on the logo and factory instead of a person", with "Labeled composite, not a real client" as the first action and "Labeled composite, not a real client." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Labeled composite, not a real client." and note the date, conditions and observed result while running "Labeled composite, not a real client.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>The easiest beat to fake in this sample is the result: a temperature log shot as a pickup is not proof. Ask three questions: is beat one a problem rather than a company name, is the cold-store sound recorded separately, and does the result still stand if the intervention beat is removed? Two failures mean re-shoot or re-cut.</p>
@@ -145,12 +161,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-tlos-theatre-stage-building-4275" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-640.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp 960w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-960.webp" alt="Licensed stock context photo related to Corporate Video Breakdown: Six Beats in Practice (not a test of this page)" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-400.webp 640w, /assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-800.webp" alt="Licensed stock context photo related to Corporate Video Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Corporate Video Breakdown: Six Beats in Practice. <span class="media-credit">Photo: Dosseman · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-filmprojector-westrand-dilbeek" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-640.webp 640w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp 960w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-960.webp" alt="Licensed stock context photo related to Corporate Video Breakdown: Six Beats in Practice (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-400.webp 640w, /assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-filmprojector-westrand-dilbeek-800.webp" alt="Licensed stock context photo related to Corporate Video Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Corporate Video Breakdown: Six Beats in Practice. <span class="media-credit">Photo: Geertivp · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

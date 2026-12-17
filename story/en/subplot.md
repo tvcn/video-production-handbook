@@ -128,6 +128,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "On first appearance, state what it owes the" and "Every appearance adds pressure the main line cannot". Cut every explanation and ask one person to retell what the character wants.</p>
 
+<figure class="article-photo" data-media-id="photo-story-behind-the-scenes-of-keira-wright-in-plan-intern" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-400.webp 640w, /assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-800.webp" alt="Licensed stock context photo related to Subplot: Only the One That Presses the Main Line (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subplot: Only the One That Presses the Main Line. <span class="media-credit">Photo: Wrighkei · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) downstream and [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) sideways.
 

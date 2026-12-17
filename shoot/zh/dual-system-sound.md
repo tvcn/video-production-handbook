@@ -139,12 +139,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-shoot-philipp-humm-on-the-last-faust-set" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-640.webp 640w, /assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-960.webp 960w, /assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-960.webp" alt="双系统录音：合板不靠猜 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-400.webp 640w, /assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-philipp-humm-on-the-last-faust-set-800.webp" alt="双系统录音：合板不靠猜 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：双系统录音：合板不靠猜。 <span class="media-credit">摄影：The Humm Collection · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-film-set-in-moscow-20240618-152950" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-640.webp 640w, /assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-960.webp 960w, /assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-960.webp" alt="双系统录音：合板不靠猜 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-400.webp 640w, /assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-set-in-moscow-20240618-152950-800.webp" alt="双系统录音：合板不靠猜 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：双系统录音：合板不靠猜。 <span class="media-credit">摄影：Lesless · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

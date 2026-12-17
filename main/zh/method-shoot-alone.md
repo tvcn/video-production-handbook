@@ -147,6 +147,11 @@ sources:
 - 相机、镜头、录音设备和固件不同，自动对焦、录制限制、发热与麦克风表现必须按实际设备说明书测试。
 - 最终以项目用途、目标播放设备、动作完整性、可懂声音和交付方文件规范验收；涉及安全时，现场安全负责人和适用规则优先于本页步骤。
 
+<figure class="article-photo" data-media-id="photo-main-sony-d1-vtr" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-d1-vtr-400.webp 640w, /assets/media/derived/photo-main-sony-d1-vtr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-d1-vtr-800.webp" alt="一个人怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：一个人怎么拍。 <span class="media-credit">摄影：Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 单人拍摄也要先排练动作，读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)。
 

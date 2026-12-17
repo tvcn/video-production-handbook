@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping; lost proxies require relinking.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.editing.cutting-points, post.deep.deep-asset-management, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="conform-online-core">
@@ -113,6 +116,19 @@ Recompute: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item b
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="post-conform-online-deep-check">
+  <img src="/images/diagrams/en/post-conform-online-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The XML opens at the right duration but every speed change pulls wrong frames", with "Flatten speed ramps and nests before export" as the first action and "Shot-by-shot check of source, in/out, speed and transform matches frame numbers." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "120% speed changes land on wrong frames: speed and nesting were not flattened before export and no handles were kept; fix: flatten or bake the timeline before conform, keep handles, and check 2 speed-ramped shots frame b". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "EDL/XML timecode, frame rate, and reel match." and note the date, conditions and observed result while running "EDL/XML timecode, frame rate, and reel match.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: single-seat relink and basic check, ¥2,000–5,000. Mid: full conform, grade, VFX round-trip, version outputs, ¥5,000–20,000. High: multicam, multiple versions, HDR, separate captions/titles, ¥20,000–60,000+.</p>
@@ -124,12 +140,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-post-production-studio-4038854593" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-640.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-960.webp 960w, /assets/media/derived/photo-post-production-studio-4038854593-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-960.webp" alt="Licensed stock context photo related to Conform and Online: Relink, Round-Trip, and Master (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-400.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-800.webp" alt="Licensed stock context photo related to Conform and Online: Relink, Round-Trip, and Master (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Conform and Online: Relink, Round-Trip, and Master. <span class="media-credit">Photo: Atomic Taco from Seattle, WA, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-640.webp 640w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp 960w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp" alt="Licensed stock context photo related to Conform and Online: Relink, Round-Trip, and Master (not a test of this page)" width="960" height="700" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-400.webp 640w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-800.webp" alt="Licensed stock context photo related to Conform and Online: Relink, Round-Trip, and Master (not a test of this page)" width="1280" height="934" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Conform and Online: Relink, Round-Trip, and Master. <span class="media-credit">Photo: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

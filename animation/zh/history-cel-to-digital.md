@@ -101,7 +101,7 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 
 <figure class="article-photo" data-media-id="photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-640.webp 640w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp 960w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-960.webp" alt="从赛璐珞到数码上色：动画制作流程的 3 次迁移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="497" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-400.webp 640w, /assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5-800.webp" alt="从赛璐珞到数码上色：动画制作流程的 3 次迁移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：从赛璐珞到数码上色：动画制作流程的 3 次迁移。 <span class="media-credit">摄影：Martin Pettitt · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

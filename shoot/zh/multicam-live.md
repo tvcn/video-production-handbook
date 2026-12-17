@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站；Sony FX3 / Canon R5 公开菜单与样片对照；镜头以页面标注为准，不声称每支都实测。
 known_failures: 已知失败：不同机型菜单/固件差异；现场色温与监视器未校准会导致误判。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [shoot.multicam.multicam-sync, shoot.camera.nd-filter, post.color.color]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="multicam-live-core">
@@ -108,6 +111,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="shoot-multicam-live-deep-check">
+  <img src="/images/diagrams/zh/shoot-multicam-live-check-zh.svg" width="1280" height="720" alt="多机位与直播：先把时间码、返送和录制锁死 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“三台机器各拍各的，没人负责全景”，优先动作是“每台机位写一句职责，至少一台保全景”，验证时看“每台机位都有一句职责，且至少一台保全景”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“三机位没接时码，B、C 机音频漂了 12 秒：只靠机内录音，没有统一时码与同步测试；修复：开机前接时码或打板，录 30 秒同步测试确认三机漂移为 0。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每台机位都有一句职责，且至少一台保全景。”作为第一项，配合“开机前给三台机位接统一时码或打板，录 30 秒同步测试，确认漂移为 0。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>只有三种情况值得上多机位：一是同一时刻只能发生一次，比如仪式、比赛、演出；二是需要连续表演，不能为一个机位重来；三是导播要实时切给观众看。只是“想多一个角度”的访谈，单机拍两遍更便宜，也更安全。</p><p>先写一张机位职责表：A 机保全景和主动作，B 机保反应和近景，C 机保插入、手部或游机。每台机器只回答一个问题，导播才知道什么时候切。三台都拍中景，等于一台。</p>
@@ -121,12 +137,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-shoot-hugo-jaeggi-film-crew-bw" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-640.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp 960w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-960.webp" alt="多机位与直播：先把时间码、返送和录制锁死 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-400.webp 640w, /assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-hugo-jaeggi-film-crew-bw-800.webp" alt="多机位与直播：先把时间码、返送和录制锁死 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：多机位与直播：先把时间码、返送和录制锁死。 <span class="media-credit">摄影：Jérôme Depierre · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-640.webp 640w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp 960w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-960.webp" alt="多机位与直播：先把时间码、返送和录制锁死 相关场景与器材的图库示意照片（非本页实测）" width="960" height="573" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-400.webp 640w, /assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th-800.webp" alt="多机位与直播：先把时间码、返送和录制锁死 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="764" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：多机位与直播：先把时间码、返送和录制锁死。 <span class="media-credit">摄影：Mblegacy · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

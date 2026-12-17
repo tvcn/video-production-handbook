@@ -130,8 +130,13 @@ Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 
 
 
 <figure class="article-photo" data-media-id="photo-animation-animafilm-studio-2020-2022" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-640.webp 640w, /assets/media/derived/photo-animation-animafilm-studio-2020-2022-960.webp 960w, /assets/media/derived/photo-animation-animafilm-studio-2020-2022-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-960.webp" alt="Licensed stock context photo related to Render budget: count before you render (not a test of this page)" width="960" height="443" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-400.webp 640w, /assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-animafilm-studio-2020-2022-800.webp" alt="Licensed stock context photo related to Render budget: count before you render (not a test of this page)" width="1280" height="591" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Render budget: count before you render. <span class="media-credit">Photo: Alisahib2001 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-41" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-41-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-41-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-41-800.webp" alt="Licensed stock context photo related to Render budget: count before you render (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Render budget: count before you render. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

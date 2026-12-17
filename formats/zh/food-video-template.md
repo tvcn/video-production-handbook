@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.interview.interview-breakdown, formats.interview.interview-structure, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="food-video-template-core">
@@ -104,6 +107,19 @@ source_kind: sourced
 | 把模板结论套到餐厅宣传或菜单视频，判据失效 | 片型不同，段落作用不同，判据不能跨片型搬 | 需要宣传或菜单判断时读对应页，不在本页加参数 |
 | 只说“有食欲”，没有逐拍的通过线 | 每拍没写“拍到什么才算过”，描述停在形容词 | 按画面、声音、时长、通过线四列逐拍填写，缺一就不开拍 |
 
+<figure data-media-id="formats-food-video-template-deep-check">
+  <img src="/images/diagrams/zh/formats-food-video-template-check-zh.svg" width="1280" height="720" alt="美食桌面模板：一张表拍完 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“表把“热”写成“氛围感”，现场没法核对”，优先动作是“开机前 5 分钟对一遍表：今天拍哪几行”，验证时看“每个段落一行，不合并。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每个段落一行，变化与入口不合并。”作为第一项，配合“开机前 5 分钟确认「热/时间」与「第一次变化」由谁守机位，蒸汽和变化镜头排最前。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>收工验收只看：六行通过线是否都有素材；「第一次变化」是否至少两条；吸面声与厨房声是否单独备份。缺一项第二天补拍，不要用音乐蒙过去。</p>
@@ -126,8 +142,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-960.webp" alt="美食桌面模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10-800.webp" alt="美食桌面模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：美食桌面模板：一张表拍完。 <span class="media-credit">摄影：Mostafameraji · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-rca-tk-60-at-the-early-television-museum-june-20" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-rca-tk-60-at-the-early-television-museum-june-20-400.webp 640w, /assets/media/derived/photo-formats-rca-tk-60-at-the-early-television-museum-june-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-rca-tk-60-at-the-early-television-museum-june-20-800.webp" alt="美食桌面模板：一张表拍完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：美食桌面模板：一张表拍完。 <span class="media-credit">摄影：DogsRNice · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

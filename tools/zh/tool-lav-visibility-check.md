@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：围绕“领夹麦隐形检查：3 种衣领的固定位置与摩擦测试”，领夹麦固定按衬衫、毛衣、T 恤 3 种衣领换位，录 30 秒转头走动，摩擦峰值比说话低至少 6dB。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -33,6 +36,10 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
   <figcaption>看领夹固定：3 种衣领位置、2 厘米缓冲环、30 秒转头走动摩擦低于说话 6dB。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-lav-visibility-check-deep-check">
+  <img src="/images/diagrams/zh/tools-tool-lav-visibility-check-check-zh.svg" width="1280" height="720" alt="领夹麦隐形检查：3 种衣领的固定位置与摩擦测试 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：分衣领；留缓冲。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 结论：领夹麦固定按衬衫、毛衣、T 恤 3 种衣领换位，录 30 秒转头走动，摩擦峰值比说话低至少 6dB。
@@ -66,6 +73,14 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 - 症状：留缓冲没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
 - 症状：测 3 种动作没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“领夹麦隐形检查：3 种衣领的固定位置与摩擦测试第1步：分衣领出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“分衣领”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：分衣领：衬衫开口别在门襟内侧离领口 15 厘米，毛衣从下摆穿线夹在门襟边缘，T 恤夹在领口下方 3 厘米并贴防磨胶布。”作为第一项，配合“分衣领：衬衫开口别在门襟内侧离领口 15 厘米，毛衣从下摆穿线夹在门襟边缘，T 恤夹在领口下方 3 厘米并贴防磨胶布。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第1步完成：分衣领：衬衫开口别在门襟内侧离领口 15 厘米，毛衣从下摆穿线夹在门襟边缘，T 恤夹在领口下方 3 厘米并贴防磨胶布。
 - [ ] 第2步完成：留缓冲：线在夹子下方做 1 个 2 厘米小环再用胶布固定，避免拉扯把麦克风拽出领口。
@@ -76,6 +91,11 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-sync-drift-calc/">声画偏移计算：24fps 与 23.976fps 差多少帧会飘</a> · <a href="../tool-monitor-brightness-calc/">监看亮度选择：1000nit 还是 2000nit 取决于环境照度</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+<figure class="article-photo" data-media-id="photo-tools-five-d-mount-cinema-camera-lenses-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-01-400.webp 640w, /assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-five-d-mount-cinema-camera-lenses-01-800.webp" alt="领夹麦隐形检查：3 种衣领的固定位置与摩擦测试 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：领夹麦隐形检查：3 种衣领的固定位置与摩擦测试。 <span class="media-credit">摄影：JosephCoston · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

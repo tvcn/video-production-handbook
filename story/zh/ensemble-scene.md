@@ -125,8 +125,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-nightschool-films-production-still" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nightschool-films-production-still-640.webp 640w, /assets/media/derived/photo-story-nightschool-films-production-still-960.webp 960w, /assets/media/derived/photo-story-nightschool-films-production-still-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nightschool-films-production-still-960.webp" alt="群戏：让每个人都有事做 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nightschool-films-production-still-400.webp 640w, /assets/media/derived/photo-story-nightschool-films-production-still-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nightschool-films-production-still-800.webp" alt="群戏：让每个人都有事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：群戏：让每个人都有事做。 <span class="media-credit">摄影：Geordiedouglasday · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-the-silent-treatment-2025" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-silent-treatment-2025-400.webp 640w, /assets/media/derived/photo-story-the-silent-treatment-2025-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-silent-treatment-2025-800.webp" alt="群戏：让每个人都有事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：群戏：让每个人都有事做。 <span class="media-credit">摄影：Joost Pauwels · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -140,6 +140,11 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 | Observed result | Captions name speakers and key sounds at a compliant rate |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-behind-the-scenes-of-the-invisible-class-documen" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-800.webp" alt="Licensed stock context photo related to Accessibility Check Kit (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Accessibility Check Kit. <span class="media-credit">Photo: Joshua Hayes · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [QC: Black Frames, Frozen Frames, Dead Audio](https://post.tvcn.org/en/article/qc/) downstream and [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) sideways.
 

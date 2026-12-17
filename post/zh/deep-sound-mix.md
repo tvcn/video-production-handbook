@@ -133,8 +133,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-a-studio-camera-g-rlitz-germany-1930-s-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-640.webp 640w, /assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-960.webp 960w, /assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-960.webp" alt="声音混音：对白、响度、拟音 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-400.webp 640w, /assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02-800.webp" alt="声音混音：对白、响度、拟音 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音混音：对白、响度、拟音。 <span class="media-credit">摄影：Спасимир (Spasimir Pilev) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-active-2-tape-machine-in-studio-2-53720843350" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-active-2-tape-machine-in-studio-2-53720843350-400.webp 640w, /assets/media/derived/photo-post-active-2-tape-machine-in-studio-2-53720843350-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-active-2-tape-machine-in-studio-2-53720843350-800.webp" alt="声音混音：对白、响度、拟音 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1106" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音混音：对白、响度、拟音。 <span class="media-credit">摄影：Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

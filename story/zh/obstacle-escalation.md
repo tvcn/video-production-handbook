@@ -141,6 +141,11 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-story-jack-benny-rehearsal" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-jack-benny-rehearsal-400.webp 640w, /assets/media/derived/photo-story-jack-benny-rehearsal-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-jack-benny-rehearsal-800.webp" alt="障碍升级：同一堵墙越收越紧 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="958" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：障碍升级：同一堵墙越收越紧。 <span class="media-credit">摄影：Los Angeles Times · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)。
 

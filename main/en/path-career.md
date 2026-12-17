@@ -28,9 +28,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S97, S96]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-distribution, main.path.path-history, context.history.16mm]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Bring one to three films you can show, a real role description for each, one target client type, and your minimum acceptable quote.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>Watch "Step 1: Target client : Not "brands" or" and "Step 2: Portfolio : A portfolio is not"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-career-deep-check">
+  <img src="/images/diagrams/en/main-path-career-check-en.svg" width="1280" height="720" alt="Career &amp; Clients three-step field check diagram">
+  <figcaption>Compare these three checks before starting: The client profile names industry; The bio says &quot;I can do everything&quot; and the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Conditions: From portfolio
 | Selling "I can do everything," or starting with no deposit and only verbal milestones | Target client written as "brands" or "all companies" — a match for nobody | Profile the client by industry, budget band and cadence, then build three name lists |
 | The showreel is a trailer, packed with shots but hiding which part you owned | The showreel is a trailer full of shots with no clear part you owned | Show only shots you shot and graded; thirty seconds must say what you do |
 | Work won on verbal "I can do it all" that cannot be delivered | Work won on verbal "I can do it all" that cannot be delivered | Prove each capability with one real case; scope and price written into the contract |
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The bio says "I can do everything" and the client cannot name a problem you solved", with "Name one target client: a coffee-shop owner needing three vertical videos a month" as the first action and "The named profile includes industry, cadence and who has no shoot time" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Selling "I can do everything," or starting with no deposit and only verbal milestones Target client written as "brands" or "all companies" — a match for nobody Profile the client by industry, budget band and cadence, the". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The client profile names industry, budget range, and cadence." and note the date, conditions and observed result while running "The client profile names industry, budget range, and cadence.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

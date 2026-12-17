@@ -142,8 +142,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-dolly-2008-07-20-1605z" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-640.webp 640w, /assets/media/derived/photo-tools-dolly-2008-07-20-1605z-960.webp 960w, /assets/media/derived/photo-tools-dolly-2008-07-20-1605z-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-960.webp" alt="Licensed stock context photo related to 3-2-1 Backup: Finish It Today (not a test of this page)" width="960" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-400.webp 640w, /assets/media/derived/photo-tools-dolly-2008-07-20-1605z-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-dolly-2008-07-20-1605z-800.webp" alt="Licensed stock context photo related to 3-2-1 Backup: Finish It Today (not a test of this page)" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 3-2-1 Backup: Finish It Today. <span class="media-credit">Photo: NASA image created by Jesse Allen, using data obtained from the Goddard Land Processes data archives (LAADS). Caption by Jesse Allen. · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-photographic-lenses-and-tubes-2025" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-photographic-lenses-and-tubes-2025-400.webp 640w, /assets/media/derived/photo-tools-photographic-lenses-and-tubes-2025-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-photographic-lenses-and-tubes-2025-800.webp" alt="Licensed stock context photo related to 3-2-1 Backup: Finish It Today (not a test of this page)" width="1280" height="824" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: 3-2-1 Backup: Finish It Today. <span class="media-credit">Photo: Carlos Valenzuela Montuy · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

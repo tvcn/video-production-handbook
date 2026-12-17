@@ -143,6 +143,11 @@ Experience page. An AI-assisted desk review of the page One-Light Kit checked th
 | Observed result | One light and softbox produce a usable half-body setup |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-video-production-studio-setup-santa-mesa-manila" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-studio-setup-santa-mesa-manila-400.webp 640w, /assets/media/derived/photo-main-video-production-studio-setup-santa-mesa-manila-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-studio-setup-santa-mesa-manila-800.webp" alt="Licensed stock context photo related to One-Light Kit (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: One-Light Kit. <span class="media-credit">Photo: Patrick Roque · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casting-callback/) upstream, [One-Light Portrait: Direction First](https://tools.tvcn.org/en/article/lighting-one-light/) downstream and [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) sideways.
 

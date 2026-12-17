@@ -131,8 +131,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-960.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Gabriel Brooks · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-8-mm-kodak-safety-film-reel-06" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-safety-film-reel-06-800.webp" alt="AI 合规：标识、深伪、数据 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 合规：标识、深伪、数据。 <span class="media-credit">摄影：Coyau · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

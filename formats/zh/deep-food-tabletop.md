@@ -134,8 +134,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-view-of-a-performance-on-stage-from-the-wings" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-640.webp 640w, /assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-960.webp 960w, /assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-960.webp" alt="美食桌面：模板、结构、拆解 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-400.webp 640w, /assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-view-of-a-performance-on-stage-from-the-wings-800.webp" alt="美食桌面：模板、结构、拆解 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：美食桌面：模板、结构、拆解。 <span class="media-credit">摄影：Paul Goyette from Chicago, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-front-060" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-060-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-060-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-060-800.webp" alt="美食桌面：模板、结构、拆解 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="831" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：美食桌面：模板、结构、拆解。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

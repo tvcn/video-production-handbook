@@ -127,8 +127,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-tools-video-tech-vec1013-video-processor-audio-mixer" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-640.webp 640w, /assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-960.webp 960w, /assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-960.webp" alt="ProRes 导出：归档与交付 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-400.webp 640w, /assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-tech-vec1013-video-processor-audio-mixer-800.webp" alt="ProRes 导出：归档与交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：ProRes 导出：归档与交付。 <span class="media-credit">摄影：Antonio Roberts from Birmingham, Britain · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-l" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-l-400.webp 640w, /assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-l-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-l-800.webp" alt="ProRes 导出：归档与交付 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：ProRes 导出：归档与交付。 <span class="media-credit">摄影：Deni Williams from São Paulo, Brasil / Brazil · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

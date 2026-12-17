@@ -169,8 +169,13 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 
 
 <figure class="article-photo" data-media-id="photo-main-video-camera-microphone" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-640.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-960.webp 960w, /assets/media/derived/photo-main-video-camera-microphone-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-960.webp" alt="Licensed stock context photo related to Short drama case: three days, one hook, one cost (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-microphone-400.webp 640w, /assets/media/derived/photo-main-video-camera-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-microphone-800.webp" alt="Licensed stock context photo related to Short drama case: three days, one hook, one cost (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Short drama case: three days, one hook, one cost. <span class="media-credit">Photo: Panelxf · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-rca-high-def-camera-video-stream-image" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-rca-high-def-camera-video-stream-image-400.webp 640w, /assets/media/derived/photo-main-rca-high-def-camera-video-stream-image-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-rca-high-def-camera-video-stream-image-800.webp" alt="Licensed stock context photo related to Short drama case: three days, one hook, one cost (not a test of this page)" width="1280" height="798" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Short drama case: three days, one hook, one cost. <span class="media-credit">Photo: Ocean Observatories Initiative · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

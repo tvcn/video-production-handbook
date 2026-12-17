@@ -28,9 +28,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S97, S100, S104]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-post, main.path.path-producing, context.history.16mm]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Confirm a crew of two to four for two weeks, a camera that shoots 4K or 1080p, one working mic, one controllable location, and a backup for cast and location.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>Watch "Days 1–2: Set scope : Write who wants" and "Days 3–4: Script and board : One change"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-live-film-deep-check">
+  <img src="/images/diagrams/en/main-path-live-film-check-en.svg" width="1280" height="720" alt="14-Day Live-Action Short three-step field check diagram">
+  <figcaption>Compare these three checks before starting: The film runs three to eight minutes and has…; Two people try to recreate a full crew and…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -107,6 +114,14 @@ Recompute: an 8-day small-crew shoot targets 3 to 8 minutes, logs 12 to 20 shots
 <a href="../../assets/templates/path-live-film-record.en.md" download>Download the 14-Day Live-Action Short work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Two people try to recreate a full crew and the script is still unlocked on day one", with "Write who wants what and what blocks them before day three" as the first action and "The film runs three to eight minutes with one clear change" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Treating the flow as a big crew, unlocking the script late, or no safe shot on a shoot day "Full process" read as "big crew" with every role filled A two-to-four person crew, one camera and one mic; one deliverable per s". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The film runs three to eight minutes and has one clear change." and note the date, conditions and observed result while running "The film runs three to eight minutes and has one clear change.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

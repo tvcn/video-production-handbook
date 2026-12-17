@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.music-video.music-video-structure, formats.music-video.music-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S14
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="music-video-breakdown-core">
@@ -143,6 +146,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="formats-music-video-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-music-video-breakdown-check-zh.svg" width="1280" height="720" alt="MV 拉片：歌的结构怎么变成画面 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“开头堆镜头，10 秒内没有一个可复现的母题”，优先动作是“0:00–0:10 ｜画面：前奏给一个视觉母题”，验证时看“前 10 秒有一个可重复的母题。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 10 秒有一个可重复的母题。”作为第一项，配合“0:00–0:10 ｜画面：前奏给一个视觉母题，不解释剧情。声音：歌的前奏/环境。作用：建立规则。可偷：一个可重复的动作。不可偷：用大航拍介绍地点——看到「前 ”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>MV 的骨架是“母题—空间—收窄—升级—新信息—呼吸—最大升级—回到母题—停留”。画面不是歌词的插图，它要和歌一样有段落和峰值。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，3–4 分钟的片子就会散。</p>
@@ -152,8 +168,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/music-video/)——判�
 
 
 <figure class="article-photo" data-media-id="photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-640.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp 960w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-960.webp" alt="MV 拉片：歌的结构怎么变成画面 相关场景与器材的图库示意照片（非本页实测）" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-400.webp 640w, /assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p-800.webp" alt="MV 拉片：歌的结构怎么变成画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：MV 拉片：歌的结构怎么变成画面。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-oluwafemi-jonathan" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-oluwafemi-jonathan-400.webp 640w, /assets/media/derived/photo-formats-oluwafemi-jonathan-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-oluwafemi-jonathan-800.webp" alt="MV 拉片：歌的结构怎么变成画面 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：MV 拉片：歌的结构怎么变成画面。 <span class="media-credit">摄影：OLUWAFEMI JONATHAN · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

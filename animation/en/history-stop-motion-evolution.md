@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: readers curious about how stop-motion capture changed need a 10-minute view of frame rate choices, capture tools and check priorities across manual posing, electronic control and digital compositing.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 3-second shot, 12fps capture, 24fps delivery, one exposure per pose.
 - Symptom: Clay shows fingerprints; Cause: Pose adjusted by pressing directly; Fix: Pose with tools and reshoot the frame.
 - Symptom: One frame is missing; Cause: Frame 18 was skipped; Fix: Shoot the missing pose and confirm 36 frames.
 
+<figure data-media-id="animation-history-stop-motion-evolution-deep-check">
+  <img src="/images/diagrams/en/animation-history-stop-motion-evolution-check-en.svg" width="1280" height="720" alt="Stop-motion evolution: from frame-by-frame posing to digital compositing — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The stop-motion camera gets bumped", with "Tripod was not locked" as the first action and "Shoot a reference photo before each shot and compare" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three stages appear in order in 1 comparison table" and note the date, conditions and observed result while running "Manual posing: lock the tripod and lights, pose once and shoot one frame; at 24fps one second needs 24 frames.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Three stages appear in order in 1 comparison table
 - [ ] Each stage states frame-rate choice, capture tool and check priority
@@ -91,7 +107,7 @@ Conditions: 3-second shot, 12fps capture, 24fps delivery, one exposure per pose.
 
 
 <figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-22" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp" alt="Licensed stock context photo related to Stop-motion evolution: from frame-by-frame posing to digital compositing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-400.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-800.webp" alt="Licensed stock context photo related to Stop-motion evolution: from frame-by-frame posing to digital compositing (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stop-motion evolution: from frame-by-frame posing to digital compositing. <span class="media-credit">Photo: User:Coentor · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

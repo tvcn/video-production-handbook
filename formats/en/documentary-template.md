@@ -136,8 +136,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-fox-tv-camera-9015998464" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-640.webp 640w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-960.webp 960w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-960.webp" alt="Licensed stock context photo related to Documentary Template: One Person, One Thing, One Change (not a test of this page)" width="960" height="741" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-400.webp 640w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp" alt="Licensed stock context photo related to Documentary Template: One Person, One Thing, One Change (not a test of this page)" width="1280" height="988" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Documentary Template: One Person, One Thing, One Change. <span class="media-credit">Photo: Michael Coghlan from Adelaide, Australia · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-800.webp" alt="Licensed stock context photo related to Documentary Template: One Person, One Thing, One Change (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary Template: One Person, One Thing, One Change. <span class="media-credit">Photo: Harrison Keely · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

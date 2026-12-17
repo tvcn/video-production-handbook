@@ -154,8 +154,13 @@ Experience page. An AI-assisted desk review of the page Stripboard: group scenes
 
 
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-640.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-960.webp 960w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-960.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stripboard: group scenes and define daily completion. <span class="media-credit">Photo: AndyP543 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-sirius-genlock-amiga-video-editing-peripheral-26" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-400.webp 640w, /assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp" alt="Licensed stock context photo related to Stripboard: group scenes and define daily completion (not a test of this page)" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stripboard: group scenes and define daily completion. <span class="media-credit">Photo: Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

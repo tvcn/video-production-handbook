@@ -133,8 +133,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-story-color-video-camera-jvc-ky2000-used-by-tvn" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-640.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-960.webp 960w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-960.webp" alt="对白潜台词：一个人也能演 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-400.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp" alt="对白潜台词：一个人也能演 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：对白潜台词：一个人也能演。 <span class="media-credit">摄影：Sfs90 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-meeting-with-expert-members-of-the-film-strategi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-400.webp 640w, /assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-800.webp" alt="对白潜台词：一个人也能演 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：对白潜台词：一个人也能演。 <span class="media-credit">摄影：首相官邸 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.talking-head.talking-head-breakdown, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sports-video-template-core">
@@ -53,7 +56,20 @@ source_kind: sourced
 
 <p>Recompute: fill the 6-row sheet 24 hours before the shoot, make the tipping point 1 shot with breathing and footfall visible and audible, and keep 1 body-reaction take for the aftermath.</p>
 
-<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm which training day holds the first failure and the tipping point and who follows the runner; put those two rows first. After each row, note the actual node and physical state. Archive the sheet with breathing and footfall audio at wrap.</p><h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the first failure has at least two takes, and breathing and footfall have separate backups. Anything missing waits for the next training day; music cannot replace it.</p></p><h2>Check</h2><ul><li>One row per beat; failure and result stay separate.</li><li>Picture names the start, the bonk and the breathing, not "epic."</li><li>Sound names breathing and footfall with a separate backup.</li><li>Pass line is judgeable, e.g. "breathing visible in one shot."</li><li>Schedule rows that need a follow-camera training day first.</li><li>Archive the sheet, training footage and audio backups at wrap.</li></ul>
+<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm which training day holds the first failure and the tipping point and who follows the runner; put those two rows first. After each row, note the actual node and physical state. Archive the sheet with breathing and footfall audio at wrap.</p><figure data-media-id="formats-sports-video-template-deep-check">
+  <img src="/images/diagrams/en/formats-sports-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The film opens with a motivational caption instead of the athlete The Before beat was filled with text overlays instead of hands, shoes and breath Open on the body preparing with ambience; pass only if "No motivational t". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Sports Film Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Sports Film Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
+
+<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the first failure has at least two takes, and breathing and footfall have separate backups. Anything missing waits for the next training day; music cannot replace it.</p></p><h2>Check</h2><ul><li>One row per beat; failure and result stay separate.</li><li>Picture names the start, the bonk and the breathing, not "epic."</li><li>Sound names breathing and footfall with a separate backup.</li><li>Pass line is judgeable, e.g. "breathing visible in one shot."</li><li>Schedule rows that need a follow-camera training day first.</li><li>Archive the sheet, training footage and audio backups at wrap.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers "Sports Film Template: One Sheet to Shoot"; it does not replace Talking Head: Write for the Ear, Talking Head Breakdown: Hold Attention for Sixty Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
@@ -65,8 +81,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-serbian-television-usa-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-serbian-television-usa-studio-640.webp 640w, /assets/media/derived/photo-formats-serbian-television-usa-studio-960.webp 960w, /assets/media/derived/photo-formats-serbian-television-usa-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-serbian-television-usa-studio-960.webp" alt="Licensed stock context photo related to Sports Film Template: One Sheet to Shoot (not a test of this page)" width="960" height="573" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-serbian-television-usa-studio-400.webp 640w, /assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-serbian-television-usa-studio-800.webp" alt="Licensed stock context photo related to Sports Film Template: One Sheet to Shoot (not a test of this page)" width="1280" height="764" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sports Film Template: One Sheet to Shoot. <span class="media-credit">Photo: MikeCcormic · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-c-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-2-800.webp" alt="Licensed stock context photo related to Sports Film Template: One Sheet to Shoot (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sports Film Template: One Sheet to Shoot. <span class="media-credit">Photo: U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

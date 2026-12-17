@@ -127,8 +127,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1996-path" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1996-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-960.webp" alt="Licensed stock context photo related to Prop Continuity: Photograph the Table (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-800.webp" alt="Licensed stock context photo related to Prop Continuity: Photograph the Table (not a test of this page)" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Prop Continuity: Photograph the Table. <span class="media-credit">Photo: JasonHo1222 · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-holo-camera-rig-nara-17475269" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-400.webp 640w, /assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-800.webp" alt="Licensed stock context photo related to Prop Continuity: Photograph the Table (not a test of this page)" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Prop Continuity: Photograph the Table. <span class="media-credit">Photo: Hank Seidel · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

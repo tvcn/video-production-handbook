@@ -140,8 +140,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-640.webp 640w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-960.webp 960w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-960.webp" alt="Licensed stock context photo related to Script Format: Make the Whole Crew Read It the Same Way (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-400.webp 640w, /assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin-800.webp" alt="Licensed stock context photo related to Script Format: Make the Whole Crew Read It the Same Way (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Script Format: Make the Whole Crew Read It the Same Way. <span class="media-credit">Photo: Irmin Wehmeier (iwpfw) · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-camera-super-vhs-c-panasonic-nv-s77" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-camera-super-vhs-c-panasonic-nv-s77-400.webp 640w, /assets/media/derived/photo-story-camera-super-vhs-c-panasonic-nv-s77-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-camera-super-vhs-c-panasonic-nv-s77-800.webp" alt="Licensed stock context photo related to Script Format: Make the Whole Crew Read It the Same Way (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Script Format: Make the Whole Crew Read It the Same Way. <span class="media-credit">Photo: Zalasem1 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

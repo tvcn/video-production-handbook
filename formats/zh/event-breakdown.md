@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.event.event-structure, formats.event.event-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S43
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="event-breakdown-core">
@@ -129,6 +132,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
 | 现场镜头全是远景人头，看不出人做了什么 | 拉片时只标了时间码，没标每格的动作 | 每个节点写一个动词，能让观众复述「谁在做什么」 |
 | 收束停在空场和 Logo，没留下这场活动的记忆点 | 结尾当成片尾信息位，替掉了现场的一个人 | 收束回到一个具体的人或反应，再放信息 |
 
+<figure data-media-id="formats-event-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-event-breakdown-check-zh.svg" width="1280" height="720" alt="活动片拉片：90 秒怎么讲清现场 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“开场用航拍展示场地，看不到有人到场”，优先动作是“0:00–0:05 ｜画面：到场：门、签到、第一眼”，验证时看“前 5 秒有到场动作，不是航拍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 5 秒有到场动作，不是航拍。”作为第一项，配合“0:00–0:05 ｜画面：到场：门、签到、第一眼。声音：现场环境声。作用：让观众进入空间。可偷：从一个动作进门。不可偷：用航拍大景开场——看到「前 5 秒有到”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>活动片的骨架是“到场—规模—关键瞬间—细节—人—高潮—之后—落版”。它不需要拍完所有流程，只需要让没来的人理解“发生了什么、和我有什么关系”。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，90 秒的片子就会散。</p>
@@ -146,12 +162,12 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/)——判断是�
 
 
 <figure class="article-photo" data-media-id="photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-640.webp 640w, /assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-960.webp 960w, /assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-960.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-400.webp 640w, /assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：ArildV · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-formats-dominion-theatre-stage-the-devil-wears-prada" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-640.webp 640w, /assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-960.webp 960w, /assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-960.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="960" height="673" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-400.webp 640w, /assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-dominion-theatre-stage-the-devil-wears-prada-800.webp" alt="活动片拉片：90 秒怎么讲清现场 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="897" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：活动片拉片：90 秒怎么讲清现场。 <span class="media-credit">摄影：APK · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

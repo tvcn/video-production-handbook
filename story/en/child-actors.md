@@ -128,8 +128,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-story-book-of-mountains-and-seas-the-studebaker-theater" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-640.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp 960w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-960.webp" alt="Licensed stock context photo related to Directing Children: Give a Task, Not a Line Reading (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-400.webp 640w, /assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-book-of-mountains-and-seas-the-studebaker-theater-800.webp" alt="Licensed stock context photo related to Directing Children: Give a Task, Not a Line Reading (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Directing Children: Give a Task, Not a Line Reading. <span class="media-credit">Photo: Yinweiaiqing · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-from-plan-film-49668685053" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-from-plan-film-49668685053-400.webp 640w, /assets/media/derived/photo-story-from-plan-film-49668685053-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-from-plan-film-49668685053-800.webp" alt="Licensed stock context photo related to Directing Children: Give a Task, Not a Line Reading (not a test of this page)" width="1280" height="1018" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Directing Children: Give a Task, Not a Line Reading. <span class="media-credit">Photo: sandro bisotti · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

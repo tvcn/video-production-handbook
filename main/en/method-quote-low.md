@@ -154,6 +154,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Cost floor includes gear, software, insurance, tax</li><li>Profit added separately</li><li>Workload counted in shoot days</li><li>Five usage lines separated</li><li>Organic and paid media priced differently</li><li>Revision rounds itemized</li><li>Rush and extra ratios itemized</li><li>Source files itemized</li><li>Negotiate scope, not day rate</li><li>Deposit, balance, cancellation in contract</li></ul><p>A low price buys a one-time client. A fair price buys someone who comes back.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-400.webp 640w, /assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-800.webp" alt="Licensed stock context photo related to Your Quote Is Too Low (not a test of this page)" width="1280" height="847" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Your Quote Is Too Low. <span class="media-credit">Photo: NJM2010 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](https://context.tvcn.org/en/article/invoice-tax-cross-border/) upstream, [Budget and Quote: Put Risk into the Number](https://tools.tvcn.org/en/article/budget-quote/) downstream and [The Client Keeps Revising](https://tvcn.org/en/article/method-client-revision/) sideways.
 

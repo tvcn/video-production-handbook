@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：1 天 8 小时拍摄日要完成 6 场戏，需要用 30 分钟为 1 个时间块，算清换场、吃饭和每场拍摄各占几块，留出至少 2 块缓冲。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 - 症状：第 1 场准备不足；原因：开头没留 1 块适应；修复：开场 1 块只做相机与录音测试。
 - 症状：天黑前没拍完外景；原因：外景排在下午；修复：把外景调到前 4 块并核对日落时间。
 
+<figure data-media-id="tools-tool-shoot-day-timer-deep-check">
+  <img src="/images/diagrams/zh/tools-tool-shoot-day-timer-check-zh.svg" width="1280" height="720" alt="拍摄日时间块工具：8 小时拍 6 场的 30 分钟块 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“拍摄日时间块工具第 5 场超时 1 块”，优先动作是“调度比预估复杂”，验证时看“吃掉 1 块缓冲并把最后 1 场压到 1 块”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“8 小时拆为 16 个 30 分钟块”作为第一项，配合“先把 8 小时换成 16 个 30 分钟块，标出吃饭 1 块和换场 1 块的位置。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 8 小时拆为 16 个 30 分钟块
 - [ ] 6 场各 2 块共 12 块
@@ -90,7 +106,7 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 
 
 <figure class="article-photo" data-media-id="photo-tools-video-editor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-640.webp 640w, /assets/media/derived/photo-tools-video-editor-960.webp 960w, /assets/media/derived/photo-tools-video-editor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-960.webp" alt="拍摄日时间块工具：8 小时拍 6 场的 30 分钟块 相关场景与器材的图库示意照片（非本页实测）" width="960" height="606" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-editor-400.webp 640w, /assets/media/derived/photo-tools-video-editor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-editor-800.webp" alt="拍摄日时间块工具：8 小时拍 6 场的 30 分钟块 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="808" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍摄日时间块工具：8 小时拍 6 场的 30 分钟块。 <span class="media-credit">摄影：Maurice TUYISHIME · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

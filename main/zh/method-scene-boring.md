@@ -140,6 +140,11 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-main-darren-conway-artisticwizard-hand-painted-origin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-darren-conway-artisticwizard-hand-painted-origin-400.webp 640w, /assets/media/derived/photo-main-darren-conway-artisticwizard-hand-painted-origin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-darren-conway-artisticwizard-hand-painted-origin-800.webp" alt="一场戏没变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：一场戏没变化。 <span class="media-credit">摄影：DARREN CONWAY-artisticwizard · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [片子太长](https://tvcn.org/article/method-too-long/)。
 

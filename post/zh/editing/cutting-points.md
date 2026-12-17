@@ -158,12 +158,12 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-640.webp 640w, /assets/media/derived/photo-post-splice-vision-6-960.webp 960w, /assets/media/derived/photo-post-splice-vision-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-960.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-6-400.webp 640w, /assets/media/derived/photo-post-splice-vision-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-6-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-splice-vision-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-3-640.webp 640w, /assets/media/derived/photo-post-splice-vision-3-960.webp 960w, /assets/media/derived/photo-post-splice-vision-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-3-960.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-3-400.webp 640w, /assets/media/derived/photo-post-splice-vision-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-3-800.webp" alt="剪辑点：信息、动作、视线与声音的交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：剪辑点：信息、动作、视线与声音的交接。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

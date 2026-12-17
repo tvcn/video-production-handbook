@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S99, S98, S88, S92]
+depth: deep
+deep_minutes: 9
 related: [formats.short-drama.short-drama-template, formats.sports.sports-video-breakdown, story.screenplay.short-drama-script]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="short-drama-breakdown-core">
@@ -120,6 +123,19 @@ Conditions: An eight-beat breakdown of a thirty-second short drama: image hook
 
 This page only covers "Short Drama Breakdown: One Turn in Thirty Seconds"
 
+<figure data-media-id="formats-short-drama-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-short-drama-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The opening sets up a world with no odd action in two seconds", with "0:00–0:02" as the first action and "An odd action in the first two seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "An odd action in the first two seconds." and note the date, conditions and observed result while running "An odd action in the first two seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>An odd action in the first two seconds.</li><li>The first twenty-five seconds serve one false answer.</li><li>Setup uses three facts.</li><li>Escalation is one wrong action, not a new character.</li><li>Clue appears twice in frame.</li><li>Turn is action, not dialogue explanation.</li><li>End on reaction, no voice-over recap.</li></ul>
@@ -146,8 +162,13 @@ Experience page. An AI-assisted desk review of the page Short Drama Breakdown: O
 
 
 <figure class="article-photo" data-media-id="photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-640.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-960.webp 960w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-960.webp" alt="Licensed stock context photo related to Short Drama Breakdown: One Turn in Thirty Seconds (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-400.webp 640w, /assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950-800.webp" alt="Licensed stock context photo related to Short Drama Breakdown: One Turn in Thirty Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Short Drama Breakdown: One Turn in Thirty Seconds. <span class="media-credit">Photo: Steve Knight from Halstead, United Kingdom · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-bell-howell-film-projector-recreation-hall-the-r-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-400.webp 640w, /assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-2-800.webp" alt="Licensed stock context photo related to Short Drama Breakdown: One Turn in Thirty Seconds (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Short Drama Breakdown: One Turn in Thirty Seconds. <span class="media-credit">Photo: Malcolmxl5 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

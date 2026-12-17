@@ -140,6 +140,11 @@ source_kind: experience
 | 观测结果 | 按本页验收清单逐项记录 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-main-behind-the-scenes-of-the-invisible-class-documen-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-800.webp" alt="开头太慢 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：开头太慢。 <span class="media-credit">摄影：Joshua Hayes · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [流媒体：观看从频道变成列表](https://context.tvcn.org/article/streaming/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [结尾没力](https://tvcn.org/article/method-ending-weak/)。
 

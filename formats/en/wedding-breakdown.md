@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.wedding.wedding-structure, formats.wedding.wedding-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S43
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="wedding-breakdown-core">
@@ -126,6 +129,19 @@ Conditions: An eleven-beat breakdown of a six-minute wedding film: prep
 
 This page only covers "Wedding Breakdown: Six Minutes Without a Checklist"
 
+<figure data-media-id="formats-wedding-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-wedding-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The film becomes a checklist and misses the small preparatory gestures", with "0:00–0:10" as the first action and "Entrance, rings, and vows each have a safe camera." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Entrance, rings, and vows each have a safe camera." and note the date, conditions and observed result while running "Entrance, rings, and vows each have a safe camera.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Entrance, rings, and vows each have a safe camera.</li><li>Vows have independent audio; music does not cover.</li><li>Family reactions are not staged.</li><li>Reception keeps two specific tables.</li><li>Dance has action plus reaction, not all slow motion.</li><li>One unguarded quiet moment exists.</li><li>Portraits are not smoothed to distortion.</li></ul>
@@ -139,8 +155,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-tv-compound-2472287409" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-640.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-960.webp 960w, /assets/media/derived/photo-formats-tv-compound-2472287409-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-960.webp" alt="Licensed stock context photo related to Wedding Breakdown: Six Minutes Without a Checklist (not a test of this page)" width="960" height="589" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-400.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-800.webp" alt="Licensed stock context photo related to Wedding Breakdown: Six Minutes Without a Checklist (not a test of this page)" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Wedding Breakdown: Six Minutes Without a Checklist. <span class="media-credit">Photo: Brian Cantoni · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-4400" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp" alt="Licensed stock context photo related to Wedding Breakdown: Six Minutes Without a Checklist (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wedding Breakdown: Six Minutes Without a Checklist. <span class="media-credit">Photo: Dosseman · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

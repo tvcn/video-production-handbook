@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.sports.sports-video-template, formats.talk.talking-head, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sports-video-structure-core">
@@ -98,6 +101,19 @@ Worked example: a 60 second match recap with 12 shots averages 5 seconds per sho
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="formats-sports-video-structure-deep-check">
+  <img src="/images/diagrams/en/formats-sports-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A sports film is not a slow-motion highlight.", with "Before the start" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Plan one to two shoot days plus two to three post days: capture the first failure and the tipping point first, because a missed training cycle cannot be rebuilt; cut the six physical nodes before music. Check three things: the goal exists in the action, failure and tipping point were really shot, and breathing and footfall survive. Do not accept "it feels epic."</p>
@@ -107,8 +123,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-exterior-lighting-tuschinski-theater" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-640.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-960.webp 960w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-960.webp" alt="Licensed stock context photo related to Sports Film Structure: Six Beats (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-400.webp 640w, /assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-exterior-lighting-tuschinski-theater-800.webp" alt="Licensed stock context photo related to Sports Film Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sports Film Structure: Six Beats. <span class="media-credit">Photo: Verne Equinox · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-21st-theater-sustainment-command-tree-lighting-c" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-400.webp 640w, /assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-21st-theater-sustainment-command-tree-lighting-c-800.webp" alt="Licensed stock context photo related to Sports Film Structure: Six Beats (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sports Film Structure: Six Beats. <span class="media-credit">Photo: U.S. Army photo by Spc. Samuel Signor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

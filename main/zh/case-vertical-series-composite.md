@@ -171,8 +171,13 @@ known_failures: "单集时长、人物状态和跨集道具容易各自正确而
 
 
 <figure class="article-photo" data-media-id="photo-main-aerial-view-of-ramanaidu-studios" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-640.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-960.webp 960w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-960.webp" alt="竖屏系列案例：同一场景拍十二集 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-400.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp" alt="竖屏系列案例：同一场景拍十二集 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：竖屏系列案例：同一场景拍十二集。 <span class="media-credit">摄影：Saiphani02 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-video-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-400.webp" alt="竖屏系列案例：同一场景拍十二集 相关场景与器材的图库示意照片（非本页实测）" width="640" height="425" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：竖屏系列案例：同一场景拍十二集。 <span class="media-credit">摄影：Popperipopp · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

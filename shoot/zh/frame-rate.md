@@ -145,12 +145,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-640.webp 640w, /assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-960.webp 960w, /assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-960.webp" alt="帧率：动作与慢动作 相关场景与器材的图库示意照片（非本页实测）" width="960" height="530" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-400.webp 640w, /assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230-800.webp" alt="帧率：动作与慢动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="707" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：帧率：动作与慢动作。 <span class="media-credit">摄影：User:Celestinesucess · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-photographic-studio-unsplash" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photographic-studio-unsplash-640.webp 640w, /assets/media/derived/photo-shoot-photographic-studio-unsplash-960.webp 960w, /assets/media/derived/photo-shoot-photographic-studio-unsplash-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photographic-studio-unsplash-960.webp" alt="帧率：动作与慢动作 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-photographic-studio-unsplash-400.webp 640w, /assets/media/derived/photo-shoot-photographic-studio-unsplash-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-photographic-studio-unsplash-800.webp" alt="帧率：动作与慢动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：帧率：动作与慢动作。 <span class="media-credit">摄影：Alexander Dummer 4dgraphic · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

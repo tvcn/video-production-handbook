@@ -135,8 +135,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-story-the-film-maker-geograph-org-uk-7157695" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-640.webp 640w, /assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-960.webp 960w, /assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-960.webp" alt="Licensed stock context photo related to Object Storytelling: Let a Prop Carry the Line (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-400.webp 640w, /assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-film-maker-geograph-org-uk-7157695-800.webp" alt="Licensed stock context photo related to Object Storytelling: Let a Prop Carry the Line (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Object Storytelling: Let a Prop Carry the Line. <span class="media-credit">Photo: Peter Trimming · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-sharni-vinson-hollywood-treatment-blue-crush-2-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sharni-vinson-hollywood-treatment-blue-crush-2-5-400.webp 640w, /assets/media/derived/photo-story-sharni-vinson-hollywood-treatment-blue-crush-2-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sharni-vinson-hollywood-treatment-blue-crush-2-5-800.webp" alt="Licensed stock context photo related to Object Storytelling: Let a Prop Carry the Line (not a test of this page)" width="1280" height="910" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Object Storytelling: Let a Prop Carry the Line. <span class="media-credit">Photo: Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

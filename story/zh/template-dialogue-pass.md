@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：把一场 400 字对白压到 280 字以内，同时保留人物目标和结尾变化；需要 3 轮删改记录，每轮写清删了多少字和为什么。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 - 症状：短句太碎；原因：每句只有 4 个字；修复：合并相邻两句并保留 1 个停顿。
 - 症状：人物语气全一样；原因：删掉了口头习惯；修复：给 1 个角色保留 1 个重复口头词。
 
+<figure data-media-id="story-template-dialogue-pass-deep-check">
+  <img src="/images/diagrams/zh/story-template-dialogue-pass-check-zh.svg" width="1280" height="720" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“对白精修记录表第 1 轮只删了 10 字”，优先动作是“满篇都是重复解释”，验证时看“标出 3 条已知信息并删到 360 字以内”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“记录表含 3 轮删改及每轮前后字数”作为第一项，配合“第 1 轮读 2 遍，标出重复已知信息，删到 360 字以内并写 1 条删除理由。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 记录表含 3 轮删改及每轮前后字数
 - [ ] 字数变化为 400→360→320→280 或更低
@@ -90,7 +106,7 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 
 <figure class="article-photo" data-media-id="photo-story-photo-leica-24x36-camera-1965-touring-club-italiano" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-640.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-960.webp 960w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-960.webp" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 相关场景与器材的图库示意照片（非本页实测）" width="960" height="800" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-400.webp 640w, /assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano-800.webp" alt="对白精修记录表：3 轮删改把 400 字压到 280 字 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1066" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：对白精修记录表：3 轮删改把 400 字压到 280 字。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

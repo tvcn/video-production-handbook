@@ -152,7 +152,7 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-13" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-13-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-960.webp" alt="AI 不自然感诊断 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-13-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-13-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-13-800.webp" alt="AI 不自然感诊断 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 不自然感诊断。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

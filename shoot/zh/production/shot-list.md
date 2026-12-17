@@ -25,6 +25,8 @@ diagram_caption: '从结论向右看：先确认条件，再按步骤复现，�
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.shot-size, shoot.camera.shutter-angle, post.color.color]
 sources:
 - S31
@@ -32,6 +34,7 @@ sources:
 - S53
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -120,6 +123,19 @@ sources:
 
 第一次写清单，很容易按剧本页数排：第 1 场、第 2 场。到了现场才发现，灯要重新架、衣服要换、太阳已经走了。
 
+<figure data-media-id="shoot-shot-list-deep-check">
+  <img src="/images/diagrams/zh/shoot-shot-list-check-zh.svg" width="1280" height="720" alt="拍摄清单写到别人能替你执行 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“清单按剧本页码排，摄影和灯光拿到无法直接执行”，优先动作是“按机位和光线分组，每组写清镜头、景别、时长”，验证时看“换一个灯光师能按清单顺序布光，不必问导演”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“拍摄清单写到别人能替你执行”作为第一项，配合“把先拍什么、每镜拍多久、拍不到怎么办写进同一张清单，让没参加筹备的人也能执行。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - [ ] 拍摄清单写到别人能替你执行
@@ -132,8 +148,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-7" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-960.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Roland Tanglao · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp" alt="拍摄清单写到别人能替你执行 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍摄清单写到别人能替你执行。 <span class="media-credit">摄影：Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

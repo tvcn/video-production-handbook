@@ -133,8 +133,13 @@ Failure contrast: if viewers know the hidden meaning in step 2 without watching 
 
 
 <figure class="article-photo" data-media-id="photo-story-color-video-camera-jvc-ky2000-used-by-tvn" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-640.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-960.webp 960w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-960.webp" alt="Licensed stock context photo related to Dialogue subtext: one person can play (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-400.webp 640w, /assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-color-video-camera-jvc-ky2000-used-by-tvn-800.webp" alt="Licensed stock context photo related to Dialogue subtext: one person can play (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue subtext: one person can play. <span class="media-credit">Photo: Sfs90 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-meeting-with-expert-members-of-the-film-strategi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-400.webp 640w, /assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-meeting-with-expert-members-of-the-film-strategi-800.webp" alt="Licensed stock context photo related to Dialogue subtext: one person can play (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue subtext: one person can play. <span class="media-credit">Photo: Wikimedia Commons contributor · CC-BY-4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.path.path-live-film, main.path.path-post, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>Look at the three exits at the bottom: usable with sufficient evidence, limited use when only noncritical context is missing, and on hold when origin, event or rights are critically unknown. No single check decides the whole video. Original TVCN explanatory diagram.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-literacy-deep-check">
+  <img src="/images/diagrams/en/main-path-literacy-check-en.svg" width="1280" height="720" alt="Media Literacy three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Write the claim; **Trace the source chain. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -104,6 +111,14 @@ Recompute: a 38-second repost has only a 52-second longer cut and 0 original fil
 | A chart is used to prove a cause | Sample, denominator and period were not examined | Complete four chart fields and change causal wording to correlation |
 | No advertising label becomes no commercial relationship | Not observed was treated as absent | Record not observed on page and check account ownership |
 | Downloadable material enters a commercial edit | Viewing, download and reuse rights were conflated | Clear all five rights and remove unknown items meanwhile |
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Two apparently independent sources cite the same film", with "Treat them as one source chain" as the first action and "The pages provide different original evidence" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Repost time is reported as event time Page, upload and occurrence times were merged Record all three in separate columns with time zone". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The claim includes person, place, time and action, with an intended use." and note the date, conditions and observed result while running "**Write the claim.** State who, where, when and what action in one sentence, then state the intended use. A factual assertion and a visual e". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

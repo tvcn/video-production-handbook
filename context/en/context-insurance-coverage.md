@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Production gear insurance: three common exclusions and how to avoid them, Three frequent exclusions are unattended theft, water damage from misuse and losses beyond territory; check the insured kit list and deductible before every job. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [context.rights.copyright, context.law.location-release, context.histor
   <figcaption>See gear insurance: a 2,000-yuan deductible and 30,000 per-item cap mean a 2,500 loss pays about 500.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-context-insurance-coverage-deep-check">
+  <img src="/images/diagrams/en/context-context-insurance-coverage-check-en.svg" width="1280" height="720" alt="Production gear insurance: three common exclusions and how t three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check the schedule; Read three exclusions. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three frequent exclusions are unattended theft, water damage from misuse and losses beyond territory; check the insured kit list and deductible before every job.
@@ -67,6 +74,14 @@ Conditions: policy deductible 2,000 yuan, five insured items, per-item cap 30,00
 - Symptom: Read three exclusions: check unattended theft, misuse, terri leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Protect on set: keep gear in sight, hide it in parked cars,  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Production gear insurance: three common exclusions and how to avoid them step 1: Check the schedule: match serial numbers of bodies, lenses and lights drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home." and note the date, conditions and observed result while running "Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Check the schedule: match serial numbers of bodies, lenses and lights to the policy schedule; add cover or leave unlisted gear at home.
 - [ ] Step 2 done: Read three exclusions: check unattended theft, misuse, territory and natural events; buy a short-term extension when the job needs it.
@@ -77,6 +92,11 @@ Conditions: policy deductible 2,000 yuan, five insured items, per-item cap 30,00
 ## Same-site next reads
 <a href="../context-trademark-background/">Trademarks in frame: three treatments that stay lawful and honest</a> · <a href="../context-crowdfunding-rights/">Crowdfunding film rewards and rights: whether backers get a copy or a credit</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+<figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-film-projector-ac-6" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-6-800.webp" alt="Licensed stock context photo related to Production gear insurance: three common exclusions and how to avoid them (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Production gear insurance: three common exclusions and how to avoid them. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -164,8 +164,13 @@ Download and duplicate the [music-performance clearance, sync and sound record (
 
 
 <figure class="article-photo" data-media-id="photo-main-studio-c-ardent-studios-cropped" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-640.webp 640w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-960.webp 960w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-960.webp" alt="Licensed stock context photo related to Music performance case: clear rights, sync picture and sound (not a test of this page)" width="960" height="583" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-400.webp 640w, /assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-studio-c-ardent-studios-cropped-800.webp" alt="Licensed stock context photo related to Music performance case: clear rights, sync picture and sound (not a test of this page)" width="1280" height="777" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Music performance case: clear rights, sync picture and sound. <span class="media-credit">Photo: Katie from Memphis, TN, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-3-800.webp" alt="Licensed stock context photo related to Music performance case: clear rights, sync picture and sound (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Music performance case: clear rights, sync picture and sound. <span class="media-credit">Photo: MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

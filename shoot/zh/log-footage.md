@@ -128,12 +128,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-640.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-960.webp 960w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-960.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-400.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h-800.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Log 素材：拍的时候想后期。 <span class="media-credit">摄影：Bernd Schwabe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-wilfredlucasonset" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-wilfredlucasonset-640.webp 640w, /assets/media/derived/photo-shoot-wilfredlucasonset-960.webp 960w, /assets/media/derived/photo-shoot-wilfredlucasonset-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-wilfredlucasonset-960.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="960" height="766" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-wilfredlucasonset-400.webp 640w, /assets/media/derived/photo-shoot-wilfredlucasonset-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-wilfredlucasonset-800.webp" alt="Log 素材：拍的时候想后期 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1021" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Log 素材：拍的时候想后期。 <span class="media-credit">摄影：Unknown authorUnknown author · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

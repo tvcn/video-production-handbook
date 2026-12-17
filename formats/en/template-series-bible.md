@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for a five-episode series, one bible page records the shared open, character rules, caption style, episode runtime and deliverables for checking before each shoot.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 5 episodes, 180 seconds each, 3 deliverables each. Recalc: 5 x 180 =
 - Symptom: Subtitles missing from delivery; Cause: Only master and cover exported; Fix: Export subtitles and tick the delivery sheet.
 - Symptom: Bible versions multiply; Cause: Five separate copies saved; Fix: Keep one master file with a version number.
 
+<figure data-media-id="formats-template-series-bible-deep-check">
+  <img src="/images/diagrams/en/formats-template-series-bible-check-en.svg" width="1280" height="720" alt="Series bible template: shared rules and delivery sheet for 5 episodes — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the series bible template episode 4 caption style changes", with "A new editor used a different size" as the first action and "Restore the shared size and re-export episode 4" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "One-page bible has 3 parts: premise, visual rules, delivery" and note the date, conditions and observed result while running "Part 1: write series name, one-line premise, five episode titles and the 180-second runtime.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] One-page bible has 3 parts: premise, visual rules, delivery
 - [ ] Five titles and 180-second runtime filled in
@@ -91,7 +107,7 @@ Conditions: 5 episodes, 180 seconds each, 3 deliverables each. Recalc: 5 x 180 =
 
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-960.webp" alt="Licensed stock context photo related to Series bible template: shared rules and delivery sheet for 5 episodes (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3-800.webp" alt="Licensed stock context photo related to Series bible template: shared rules and delivery sheet for 5 episodes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Series bible template: shared rules and delivery sheet for 5 episodes. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

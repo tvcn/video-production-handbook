@@ -124,8 +124,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-story-bletchley-park-desk-and-typewriter-21598716801" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-640.webp 640w, /assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-960.webp 960w, /assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-960.webp" alt="Licensed stock context photo related to Animatic: Time the Scene Before You Draw It (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-400.webp 640w, /assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-bletchley-park-desk-and-typewriter-21598716801-800.webp" alt="Licensed stock context photo related to Animatic: Time the Scene Before You Draw It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animatic: Time the Scene Before You Draw It. <span class="media-credit">Photo: William Warby from London, England · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-preparations-for-the-film-shooting-27-march-2012" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-preparations-for-the-film-shooting-27-march-2012-400.webp 640w, /assets/media/derived/photo-story-preparations-for-the-film-shooting-27-march-2012-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-preparations-for-the-film-shooting-27-march-2012-800.webp" alt="Licensed stock context photo related to Animatic: Time the Scene Before You Draw It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animatic: Time the Scene Before You Draw It. <span class="media-credit">Photo: SuSanA Secretariat · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

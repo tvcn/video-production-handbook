@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.brand-film.brand-film-template, formats.corporate.corporate-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S42
 - S43
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="brand-film-breakdown-core">
@@ -110,6 +113,19 @@ sources:
 | 中段几个 10 秒都停在同一种情绪，没有新信息 | 时间码拆开后每格仍是同类画面，只是加了音乐 | 每 10–15 秒标一格新信息或新阻碍，缺失就重排那一格 |
 | 结尾同时落了口号、产品和字幕，价值没被看见 | 把落点当清单，想在一格里说完所有事 | 结尾只留一个动作或一个变化，删掉口号再核对 |
 
+<figure data-media-id="formats-brand-film-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-brand-film-breakdown-check-zh.svg" width="1280" height="720" alt="品牌片拉片：90 秒怎么建立世界 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“开场先给地点航拍，观众不知道谁要什么”，优先动作是“0:00–0:05 ｜画面：一个正在运转的世界”，验证时看“前 5 秒有一个正在发生的动作，不是航拍。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 5 秒有一个正在发生的动作，不是航拍。”作为第一项，配合“0:00–0:05 ｜画面：一个正在运转的世界，不解释地点。声音：环境声，先不给音乐。作用：让观众先进入，不先被告知。可偷：用一个动作建立世界。不可偷：用航拍大”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>品牌片的骨架不是“起承转合”，是“世界—人—欲望—代价—转向—后果—回到世界”。它不需要讲完一个故事，但必须让一个价值被看见。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，90 秒的片子就会散。</p>
@@ -125,8 +141,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-640.webp 640w, /assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-960.webp 960w, /assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-960.webp" alt="品牌片拉片：90 秒怎么建立世界 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-400.webp 640w, /assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de-800.webp" alt="品牌片拉片：90 秒怎么建立世界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：品牌片拉片：90 秒怎么建立世界。 <span class="media-credit">摄影：Hansgeorg Schöner im Auftrag von &quot;Zugang gestalten!&quot; · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-china-central-newsreel-and-documentary-film-stud" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-china-central-newsreel-and-documentary-film-stud-400.webp 640w, /assets/media/derived/photo-formats-china-central-newsreel-and-documentary-film-stud-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-china-central-newsreel-and-documentary-film-stud-800.webp" alt="品牌片拉片：90 秒怎么建立世界 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：品牌片拉片：90 秒怎么建立世界。 <span class="media-credit">摄影：N509FZ · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

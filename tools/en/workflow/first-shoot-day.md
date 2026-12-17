@@ -26,12 +26,15 @@ diagram_caption: 'Read from the answer: confirm conditions, reproduce with the s
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.capability.fluid-head, tools.capability.follow-focus, shoot.camera.composition]
 sources:
 - S23
 - S31
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -121,6 +124,19 @@ Conditions: First shoots fall apart around time
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="tools-first-shoot-day-deep-check">
+  <img src="/images/diagrams/en/tools-first-shoot-day-check-en.svg" width="1280" height="720" alt="Six Things to Write Down Before Your First Shoot Day — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "First shoot day: time, location and ownership live only in people's heads", with "Put time, location, ownership, first shot, fallback and wrap standard on one page" as the first action and "All six items are written down; nobody asks on set who should be where" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The crew waited around because nobody knew who was responsible The six items were never written down; ownership lived only in people's heads Before rolling, write time, location, ownership and the other three items on on". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Six Things to Write Down Before Your First Shoot Day" and note the date, conditions and observed result while running "Six Things to Write Down Before Your First Shoot Day". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Six Things to Write Down Before Your First Shoot Day
@@ -138,8 +154,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8614" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-640.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-960.webp 960w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-960.webp" alt="Licensed stock context photo related to Six Things to Write Down Before Your First Shoot Day (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8614-800.webp" alt="Licensed stock context photo related to Six Things to Write Down Before Your First Shoot Day (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Six Things to Write Down Before Your First Shoot Day. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-production-camera-4k-improved" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-production-camera-4k-improved-800.webp" alt="Licensed stock context photo related to Six Things to Write Down Before Your First Shoot Day (not a test of this page)" width="1280" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Six Things to Write Down Before Your First Shoot Day. <span class="media-credit">Photo: Smashing Film · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

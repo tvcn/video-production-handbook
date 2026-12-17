@@ -146,8 +146,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-video-editing-machine-of-padmashree-dr-robin-banerje" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-640.webp 640w, /assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-960.webp 960w, /assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-960.webp" alt="代理流程：先能剪，再谈画质 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-400.webp 640w, /assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje-800.webp" alt="代理流程：先能剪，再谈画质 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：代理流程：先能剪，再谈画质。 <span class="media-credit">摄影：পাপৰি বৰা · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-splice-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-4-400.webp 640w, /assets/media/derived/photo-post-splice-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-4-800.webp" alt="代理流程：先能剪，再谈画质 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：代理流程：先能剪，再谈画质。 <span class="media-credit">摄影：White74 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

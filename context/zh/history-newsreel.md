@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：想理解新闻短片为何越剪越短的读者，需要在 10 分钟内对比影院新闻片、电视新闻条、竖屏快讯 3 个阶段的时长、声音和事实核实方式。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 - 症状：快讯来源写错；原因：转引了未核对的二次截图；修复：回到原始账号截图并标时间。
 - 症状：画面比例被裁坏；原因：横屏直接裁成竖屏；修复：改用 1:1 留边或重新构图。
 
+<figure data-media-id="context-history-newsreel-deep-check">
+  <img src="/images/diagrams/zh/context-history-newsreel-check-zh.svg" width="1280" height="720" alt="新闻短片形态演变：从影院新闻片到竖屏快讯 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“新闻短片形态演变中竖屏快讯压缩到 30 秒”，优先动作是“删掉背景和过渡”，验证时看“前 3 秒仍有时间地点与来源 2 项信息”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“页面并排比较 3 个阶段的时长、声音、核实方式”作为第一项，配合“影院新闻片阶段：单条 5–10 分钟，依赖旁白和现场画面，核实多靠记者现场记录。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 页面并排比较 3 个阶段的时长、声音、核实方式
 - [ ] 时长写明影院 5–10 分钟、电视 90–150 秒、竖屏 30–60 秒
@@ -90,7 +106,7 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 
 <figure class="article-photo" data-media-id="photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-640.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp 960w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-960.webp" alt="新闻短片形态演变：从影院新闻片到竖屏快讯 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-400.webp 640w, /assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026-800.webp" alt="新闻短片形态演变：从影院新闻片到竖屏快讯 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻短片形态演变：从影院新闻片到竖屏快讯。 <span class="media-credit">摄影：CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

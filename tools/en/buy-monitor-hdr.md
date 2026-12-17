@@ -154,8 +154,13 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 
 
 <figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-september-2013" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-640.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp 960w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-960.webp" alt="Licensed stock context photo related to Buying an HDR Monitor: Verify Five Separate Jobs (not a test of this page)" width="960" height="592" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-september-2013-800.webp" alt="Licensed stock context photo related to Buying an HDR Monitor: Verify Five Separate Jobs (not a test of this page)" width="1280" height="790" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Buying an HDR Monitor: Verify Five Separate Jobs. <span class="media-credit">Photo: Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404-800.webp" alt="Licensed stock context photo related to Buying an HDR Monitor: Verify Five Separate Jobs (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Buying an HDR Monitor: Verify Five Separate Jobs. <span class="media-credit">Photo: Dennis Dudda · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

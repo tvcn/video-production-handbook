@@ -139,6 +139,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Theme fits in one verb</li><li>Theme is filmable</li><li>Three actions across three scenes</li><li>The counter-theme has a case</li><li>The counter-theme also pays</li><li>Dialogue does not judge</li><li>Same situation at start and end</li><li>The ending answers with action</li><li>No explanation of growth</li><li>The counterexample holds</li></ul><p>Theme is not what the audience hears; it is what they watch a person keep doing.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-800.webp" alt="Licensed stock context photo related to Theme Through Action, Not Speeches (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Theme Through Action, Not Speeches. <span class="media-credit">Photo: Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
 

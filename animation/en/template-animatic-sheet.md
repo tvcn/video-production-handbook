@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: before animating a 15-second scene, use one sheet to check that each of six shots shows one visible change within 2.5 seconds and to mark voice cues and pauses.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.
 - Symptom: Voice line cannot be read in time; Cause: Each row has 20 characters; Fix: Trim to 10 characters and recheck duration.
 - Symptom: Shot numbers skip; Cause: Rows were not renumbered after a cut; Fix: Renumber the six shots 1-6 in timeline order.
 
+<figure data-media-id="animation-template-animatic-sheet-deep-check">
+  <img src="/images/diagrams/en/animation-template-animatic-sheet-check-en.svg" width="1280" height="720" alt="Animatic sheet: a 6-shot rhythm check template — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A shot in the animatic sheet shows no visible change", with "Add a start and end state to the action" as the first action and "A silent viewer can state the difference" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Header states 15 seconds, 6 shots, 24fps" and note the date, conditions and observed result while running "Fill the header with title, 15-second total, 6 shots and 24fps, confirming a 60-frame target per shot.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Header states 15 seconds, 6 shots, 24fps
 - [ ] Each of 6 rows has shot number, frames, visible change, voice and result
@@ -91,7 +107,7 @@ Conditions: 15 seconds, 6 shots, 24fps. Recalc: 6 x 2.5 seconds = 15 seconds; 2.
 
 
 <figure class="article-photo" data-media-id="photo-animation-storyboarding-template-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboarding-template-02-640.webp 640w, /assets/media/derived/photo-animation-storyboarding-template-02-960.webp 960w, /assets/media/derived/photo-animation-storyboarding-template-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboarding-template-02-960.webp" alt="Licensed stock context photo related to Animatic sheet: a 6-shot rhythm check template (not a test of this page)" width="960" height="679" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboarding-template-02-400.webp 640w, /assets/media/derived/photo-animation-storyboarding-template-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboarding-template-02-800.webp" alt="Licensed stock context photo related to Animatic sheet: a 6-shot rhythm check template (not a test of this page)" width="1280" height="905" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animatic sheet: a 6-shot rhythm check template. <span class="media-credit">Photo: Tomas Mitkus · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

@@ -134,8 +134,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-640.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp 960w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp" alt="喜剧：先搭预期，再拆 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-400.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp" alt="喜剧：先搭预期，再拆 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：喜剧：先搭预期，再拆。 <span class="media-credit">摄影：Ajay Suresh from New York, NY, USA · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-blind-wins-the-world-cinema-dramatic-screenwriti" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-400.webp 640w, /assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-800.webp" alt="喜剧：先搭预期，再拆 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：喜剧：先搭预期，再拆。 <span class="media-credit">摄影：PunkToad from oakland, us · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

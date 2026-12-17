@@ -171,8 +171,13 @@ Experience page. An AI-assisted desk review of the page Vertical series case: tw
 
 
 <figure class="article-photo" data-media-id="photo-main-aerial-view-of-ramanaidu-studios" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-640.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-960.webp 960w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-960.webp" alt="Licensed stock context photo related to Vertical series case: twelve episodes in one room (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-400.webp 640w, /assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-800.webp" alt="Licensed stock context photo related to Vertical series case: twelve episodes in one room (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Vertical series case: twelve episodes in one room. <span class="media-credit">Photo: Saiphani02 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-video-camera" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-camera-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-camera-400.webp" alt="Licensed stock context photo related to Vertical series case: twelve episodes in one room (not a test of this page)" width="640" height="425" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Vertical series case: twelve episodes in one room. <span class="media-credit">Photo: Popperipopp · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

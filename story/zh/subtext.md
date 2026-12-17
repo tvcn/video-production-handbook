@@ -136,6 +136,11 @@ source_kind: sourced
 
 <!-- INTENT_SCOPE -->
 
+<figure class="article-photo" data-media-id="photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-400.webp 640w, /assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu-800.webp" alt="潜台词：台词下面那件事 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：潜台词：台词下面那件事。 <span class="media-credit">摄影：Wolfmann · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)，横向读 [改稿：先删解释，再补动作](https://story.tvcn.org/article/rewrite-pass/)。
 

@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: current China mainland statutes, platform rules and public cases; not legal advice.'
 known_failures: 'Known failures: platform rules and local enforcement change; counsel must confirm applicability.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.data-security, formats.documentary.documentary-template]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="contract-scope-core">
@@ -110,6 +113,19 @@ Worked example: a 100000 yuan contract with 30% upfront pays 30000 yuan now and 
 
 <p><strong>"It feels off"</strong>: no review sheet, subjective reversals. Fix: script, reference, storyboard, and sample as stage gates. <strong>"Just a small change"</strong>: a structural change is a re-edit/re-shoot. Fix: price structural changes as a new version. <strong>"Launch first, pay later"</strong>: platform schedule forces the producer to front costs. Fix: payment before final, or watermarked low-res until acceptance.</p>
 
+<figure data-media-id="context-contract-scope-deep-check">
+  <img src="/images/diagrams/en/context-contract-scope-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This page covers general commercial film contracts in China mainland statutes, platform rules and public cases", with "Deliverables have count, duration, ratio, language" as the first action and "Deliverables have count, duration, ratio, language." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Deliverables have count, duration, ratio, language." and note the date, conditions and observed result while running "Deliverables have count, duration, ratio, language.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Deliverables have count, duration, ratio, language.</li><li>Revision rounds and overage rate are written.</li><li>Acceptance standard and one approver.</li><li>Footage/music/font/AI rights are written.</li><li>Payment covers cost.</li><li>Termination and force majeure are workable.</li></ul>
@@ -123,8 +139,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-context-souleymane-ciss-with-film-reel" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-640.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-960.webp 960w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-960.webp" alt="Licensed stock context photo related to Contract Scope: Price the &quot;One More Revision&quot; Before It Happens (not a test of this page)" width="960" height="643" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-400.webp 640w, /assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-souleymane-ciss-with-film-reel-800.webp" alt="Licensed stock context photo related to Contract Scope: Price the &quot;One More Revision&quot; Before It Happens (not a test of this page)" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Contract Scope: Price the &quot;One More Revision&quot; Before It Happens. <span class="media-credit">Photo: Cines del Sur Granada Film Festival · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-8-mm-kodak-reel-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-8-mm-kodak-reel-01-400.webp 640w, /assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-8-mm-kodak-reel-01-800.webp" alt="Licensed stock context photo related to Contract Scope: Price the &quot;One More Revision&quot; Before It Happens (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Contract Scope: Price the &quot;One More Revision&quot; Before It Happens. <span class="media-credit">Photo: Coyau · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

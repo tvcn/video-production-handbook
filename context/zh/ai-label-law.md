@@ -164,8 +164,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-23-0041089-convair-negative-image-equipment-on-shelv" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-640.webp 640w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-960.webp 960w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-960.webp" alt="AI 内容标识：技术标识、平台披露与地区法律 相关场景与器材的图库示意照片（非本页实测）" width="960" height="740" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-400.webp 640w, /assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-23-0041089-convair-negative-image-equipment-on-shelv-800.webp" alt="AI 内容标识：技术标识、平台披露与地区法律 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="986" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：AI 内容标识：技术标识、平台披露与地区法律。 <span class="media-credit">摄影：San Diego Air &amp; Space Museum Archives · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-film-projector-ac-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-4-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-4-800.webp" alt="AI 内容标识：技术标识、平台披露与地区法律 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：AI 内容标识：技术标识、平台披露与地区法律。 <span class="media-credit">摄影：Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

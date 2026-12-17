@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.food.food-video-breakdown, formats.food.food-video-structure, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="fashion-beauty-video-template-core">
@@ -53,7 +56,20 @@ source_kind: sourced
 
 <p>Recompute: fill the 6-row sheet 24 hours before the shoot, make the texture close-up last 5 to 6 seconds, and check all 6 pass lines before wrap.</p>
 
-<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who owns the material close-up and the light change and which source will be used; put those two rows first. After each row, note the texture actually captured. Archive the sheet with raw footage at wrap before any smoothing.</p><h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the light change has at least two takes, and raw lip or fabric texture is preserved. Anything missing is a next-day pickup, not a job for the beauty filter.</p></p><h2>Check</h2><ul><li>One row per beat; material and attitude stay separate.</li><li>Picture names lip texture, fabric and light direction, not "premium."</li><li>Sound names application and ambience with a separate backup.</li><li>Pass line is judgeable, e.g. "lip texture visible in close-up."</li><li>Shoot the light-dependent row first.</li><li>Archive the sheet with raw texture footage at wrap.</li></ul>
+<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who owns the material close-up and the light change and which source will be used; put those two rows first. After each row, note the texture actually captured. Archive the sheet with raw footage at wrap before any smoothing.</p><figure data-media-id="formats-fashion-beauty-video-template-deep-check">
+  <img src="/images/diagrams/en/formats-fashion-beauty-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The product appears before any texture or body action, so the film opens on a pack shot The Material and Movement beats were swapped for the Product beat Shoot the six rows in order; hold the product until the Product ro". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Fashion & Beauty Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Fashion & Beauty Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
+
+<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, the light change has at least two takes, and raw lip or fabric texture is preserved. Anything missing is a next-day pickup, not a job for the beauty filter.</p></p><h2>Check</h2><ul><li>One row per beat; material and attitude stay separate.</li><li>Picture names lip texture, fabric and light direction, not "premium."</li><li>Sound names application and ambience with a separate backup.</li><li>Pass line is judgeable, e.g. "lip texture visible in close-up."</li><li>Shoot the light-dependent row first.</li><li>Archive the sheet with raw texture footage at wrap.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers "Fashion & Beauty Template: One Sheet to Shoot"; it does not replace Food & Table Breakdown: Six Beats in Practice, Food & Table Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
@@ -65,8 +81,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-960.webp" alt="Licensed stock context photo related to Fashion &amp; Beauty Template: One Sheet to Shoot (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7-800.webp" alt="Licensed stock context photo related to Fashion &amp; Beauty Template: One Sheet to Shoot (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Fashion &amp; Beauty Template: One Sheet to Shoot. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-home-theater-projection-and-film-editing-room-lo-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-lo-2-400.webp 640w, /assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-lo-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-lo-2-800.webp" alt="Licensed stock context photo related to Fashion &amp; Beauty Template: One Sheet to Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Fashion &amp; Beauty Template: One Sheet to Shoot. <span class="media-credit">Photo: Jengod · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

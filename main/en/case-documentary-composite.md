@@ -159,8 +159,13 @@ Experience page. An AI-assisted desk review of the page Documentary case: ninety
 
 
 <figure class="article-photo" data-media-id="photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-640.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-960.webp 960w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-960.webp" alt="Licensed stock context photo related to Documentary case: ninety minutes that cannot be repeated (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-400.webp 640w, /assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-800.webp" alt="Licensed stock context photo related to Documentary case: ninety minutes that cannot be repeated (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Documentary case: ninety minutes that cannot be repeated. <span class="media-credit">Photo: Wistula · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-20" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-20-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-20-800.webp" alt="Licensed stock context photo related to Documentary case: ninety minutes that cannot be repeated (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Documentary case: ninety minutes that cannot be repeated. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

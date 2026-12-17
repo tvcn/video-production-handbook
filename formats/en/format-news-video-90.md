@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Ninety-second news video: four segments for one fact chain, Ninety seconds equals 15 of finding, 35 of scene, 25 of second source and 15 of known and unknown, with at least one source label per fact. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
   <figcaption>See 90 seconds of news: 15 seconds finding, 35 scene, 25 second source and 15 known versus unknown, every fact sourced.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="formats-format-news-video-90-deep-check">
+  <img src="/images/diagrams/en/formats-format-news-video-90-check-en.svg" width="1280" height="720" alt="Ninety-second news video: four segments for one fact chain three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Write the finding; Show scene evidence. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Ninety seconds equals 15 of finding, 35 of scene, 25 of second source and 15 of known and unknown, with at least one source label per fact.
@@ -67,6 +74,14 @@ Conditions: 90 seconds equals 15 + 35 + 25 + 15; one source per fact and one sec
 - Symptom: Show scene evidence: 35 seconds of original pictures with ti leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Add a second source: 25 seconds from an official notice, ins leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Ninety-second news video: four segments for one fact chain step 1: Write the finding: use 15 seconds to say what happened, when and where drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Write the finding: use 15 seconds to say what happened, when and where, only verified facts without guessing causes." and note the date, conditions and observed result while running "Write the finding: use 15 seconds to say what happened, when and where, only verified facts without guessing causes.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Write the finding: use 15 seconds to say what happened, when and where, only verified facts without guessing causes.
 - [ ] Step 2 done: Show scene evidence: 35 seconds of original pictures with time and place captions and location sound, not an emotional montage.
@@ -77,6 +92,11 @@ Conditions: 90 seconds equals 15 + 35 + 25 + 15; one source per fact and one sec
 ## Same-site next reads
 <a href="../format-vlog-food-shotlist/">Food vlog shot list: eight must-shoot shots for one dish</a> · <a href="../format-wedding-ceremony-3cam/">Wedding ceremony three-camera plan: covering ten minutes without missing key moments</a>
 <p>Further reading: <a href="https://formats.tvcn.org/en/article/talking-head/">Talking head</a> · <a href="https://formats.tvcn.org/en/article/documentary/">Documentary</a></p>
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7121-43606" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7121-43606-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7121-43606-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7121-43606-800.webp" alt="Licensed stock context photo related to Ninety-second news video: four segments for one fact chain (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Ninety-second news video: four segments for one fact chain. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

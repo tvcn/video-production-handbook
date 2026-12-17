@@ -147,8 +147,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-640.webp 640w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp 960w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-960.webp" alt="Foley：脚步、衣服、门把手 相关场景与器材的图库示意照片（非本页实测）" width="960" height="419" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-400.webp 640w, /assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited-800.webp" alt="Foley：脚步、衣服、门把手 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="558" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Foley：脚步、衣服、门把手。 <span class="media-credit">摄影：File:Panasonic HDD and DVD video recorder DMR-EH56.jpg: Pittigrilli derivative work: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-rose-hips-in-two-strip-technicolor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-rose-hips-in-two-strip-technicolor-400.webp 640w, /assets/media/derived/photo-post-rose-hips-in-two-strip-technicolor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-rose-hips-in-two-strip-technicolor-800.webp" alt="Foley：脚步、衣服、门把手 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="692" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：Foley：脚步、衣服、门把手。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

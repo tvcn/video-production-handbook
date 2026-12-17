@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-lens-zoom, tools.guide.buy-light-kit, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="buy-lens-first-core">
@@ -99,13 +102,31 @@ source_kind: sourced
 | 高强度、多人或长时间项目 | 选「进阶」档（12,000–30,000）：电影镜头/高端变焦 | 按本页检查项实测；注意：套件与跟焦另算 |
 | 参数漂亮但拿不准 | 不凭标称或低价下单，先按本页「完整例子」逐项实测 | 任一项不过就停，不因为价格或单项参数妥协 |
 
+<figure data-media-id="tools-buy-lens-first-deep-check">
+  <img src="/images/diagrams/zh/tools-buy-lens-first-check-zh.svg" width="1280" height="720" alt="先买镜头：焦段、光圈与呼吸 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（1,500–4,000）：一支国产/二手大光圈定焦”，验证时看“按本页检查项实测；注意：呼吸与边缘需实测”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第一支覆盖 70% 场景。”作为第一项，配合“第一支覆盖 70% 场景。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 <h2>验收</h2><ul><li>第一支覆盖 70% 场景。</li><li>暗光下 ISO 可接受。</li><li>呼吸不影响视频对焦。</li><li>最近对焦满足产品/手部。</li><li>滤镜口径与现有通用。</li><li>预算留 40% 给第二支/灯。</li></ul>
 
 
 
 <figure class="article-photo" data-media-id="photo-tools-red-nintendo-switch" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-red-nintendo-switch-640.webp 640w, /assets/media/derived/photo-tools-red-nintendo-switch-960.webp 960w, /assets/media/derived/photo-tools-red-nintendo-switch-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-red-nintendo-switch-960.webp" alt="先买镜头：焦段、光圈与呼吸 相关场景与器材的图库示意照片（非本页实测）" width="960" height="721" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-red-nintendo-switch-400.webp 640w, /assets/media/derived/photo-tools-red-nintendo-switch-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-red-nintendo-switch-800.webp" alt="先买镜头：焦段、光圈与呼吸 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：先买镜头：焦段、光圈与呼吸。 <span class="media-credit">摄影：KK IN HK · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-old-video-camera-sits-on-a-stand-in-a-busy-space" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-old-video-camera-sits-on-a-stand-in-a-busy-space-400.webp 640w, /assets/media/derived/photo-tools-old-video-camera-sits-on-a-stand-in-a-busy-space-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-old-video-camera-sits-on-a-stand-in-a-busy-space-800.webp" alt="先买镜头：焦段、光圈与呼吸 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：先买镜头：焦段、光圈与呼吸。 <span class="media-credit">摄影：Shixart1985 · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.news.news-structure, formats.news.news-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S81
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="news-breakdown-core">
@@ -133,6 +136,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="formats-news-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-news-breakdown-check-zh.svg" width="1280" height="720" alt="新闻拉片：90 秒怎么把未知留在片里 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“开头先放片头包装，5 秒内没有一个已核实事实”，优先动作是“0:00–0:05 ｜画面：一个已核实的事实/地点”，验证时看“前 5 秒是一个已核实事实。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 5 秒是一个已核实事实。”作为第一项，配合“0:00–0:05 ｜画面：一个已核实的事实/地点，不给情绪判断。声音：现场声。作用：先给确定。可偷：用一个事实开场。不可偷：用网传画面开场——看到「前 5 秒”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>新闻片的骨架是“事实—地点—人—资料—背景—已知/未知—未解—下一步”。它不需要讲一个完整故事，它需要让观众知道“什么确定、什么还不确定”。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，90 秒的片子就会散。</p>
@@ -142,8 +158,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 
 <figure class="article-photo" data-media-id="photo-formats-film-screen-in-the-jeu-de-paume" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-640.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-960.webp 960w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-960.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-400.webp 640w, /assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-screen-in-the-jeu-de-paume-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：DiscoA340 · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-2-800.webp" alt="新闻拉片：90 秒怎么把未知留在片里 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="758" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：新闻拉片：90 秒怎么把未知留在片里。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

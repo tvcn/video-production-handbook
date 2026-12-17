@@ -153,7 +153,7 @@ Experience page. An AI-assisted desk review of the page Practical Bulb: Color Te
 
 
 <figure class="article-photo" data-media-id="photo-tools-control-desk-with-monitor" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-control-desk-with-monitor-640.webp 640w, /assets/media/derived/photo-tools-control-desk-with-monitor-960.webp 960w, /assets/media/derived/photo-tools-control-desk-with-monitor-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-control-desk-with-monitor-960.webp" alt="Licensed stock context photo related to Practical Bulb: Color Temperature and Dimming (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-control-desk-with-monitor-400.webp 640w, /assets/media/derived/photo-tools-control-desk-with-monitor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-control-desk-with-monitor-800.webp" alt="Licensed stock context photo related to Practical Bulb: Color Temperature and Dimming (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Practical Bulb: Color Temperature and Dimming. <span class="media-credit">Photo: Leon Brooks · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

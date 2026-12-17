@@ -127,8 +127,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-evolutionsideview" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-evolutionsideview-640.webp 640w, /assets/media/derived/photo-tools-evolutionsideview-960.webp 960w, /assets/media/derived/photo-tools-evolutionsideview-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-evolutionsideview-960.webp" alt="Licensed stock context photo related to Renting Lighting: List and Damage (not a test of this page)" width="960" height="477" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-evolutionsideview-400.webp 640w, /assets/media/derived/photo-tools-evolutionsideview-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-evolutionsideview-800.webp" alt="Licensed stock context photo related to Renting Lighting: List and Damage (not a test of this page)" width="1280" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Renting Lighting: List and Damage. <span class="media-credit">Photo: Stephen Brett · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-jean-marie-le-pen-6661137251" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-jean-marie-le-pen-6661137251-400.webp 640w, /assets/media/derived/photo-tools-jean-marie-le-pen-6661137251-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-jean-marie-le-pen-6661137251-800.webp" alt="Licensed stock context photo related to Renting Lighting: List and Damage (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Renting Lighting: List and Damage. <span class="media-credit">Photo: Mathias Destal from Paris, France · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

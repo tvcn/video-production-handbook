@@ -142,6 +142,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: one line of eight characters. Action: use exactly one motion: fade, rise or wipe. Pass signal: the still frame reads clearly at a glance. Failure: three motions together cut reading speed in half. Next: strip down to one motion and replay two seconds to confirm readability.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-ticaf-infomation-desk-20210207a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-400.webp 640w, /assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-800.webp" alt="Licensed stock context photo related to Motion Typography: Read, Then Move (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Motion Typography: Read, Then Move. <span class="media-credit">Photo: Solomon203 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [Title Design: Readable Before Cool](https://post.tvcn.org/en/article/title-design/) downstream and [Motion Rhythm: Music Beats and Frames](https://animation.tvcn.org/en/article/mg-rhythm/) sideways.
 

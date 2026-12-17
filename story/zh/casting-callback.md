@@ -24,6 +24,8 @@ authors:
 - TVCN 故事组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [story.screenplay.character-arc, story.directing.child-actors, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -32,6 +34,7 @@ sources:
 - S16
 - S41
 ---
+<!-- DEEP_DIVE_START -->
 <p>别让每个人演不同片段；片段不同，比较就不成立。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
@@ -97,6 +100,19 @@ sources:
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="story-casting-callback-deep-check">
+  <img src="/images/diagrams/zh/story-casting-callback-check-zh.svg" width="1280" height="720" alt="复试：用同一段动作对比 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“本页只解决「复试：用同一段动作对比」这一个问题”，优先动作是“给同一段 30 秒动作：进门、找东西、发现不对。”，验证时看“两位演员做的是同一段 30 秒动作，台词相同。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“1. 只做到“两位演员做的是同一段 30 秒动作，台词相同”的形式，换一个机位或场景就重现不了。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“1. 两位演员做的是同一段 30 秒动作，台词相同。”作为第一项，配合“给同一段 30 秒动作：进门、找东西、发现不对。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>同一材料</td><td>所有候选人使用同一段动作/台词</td><td>复试表</td></tr><tr><td>两版差异</td><td>两版意图不同，身体能看出来</td><td>回放对比</td></tr><tr><td>接指令</td><td>演员能在一次调整后改变</td><td>现场记录</td></tr><tr><td>景别</td><td>wide/close 各一条可用</td><td>素材检查</td></tr></tbody></table></div>
@@ -128,8 +144,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-recording-studio-sundarrajaa-5" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-640.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp 960w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-960.webp" alt="复试：用同一段动作对比 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-400.webp 640w, /assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-recording-studio-sundarrajaa-5-800.webp" alt="复试：用同一段动作对比 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：复试：用同一段动作对比。 <span class="media-credit">摄影：ஆதேஷ் · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-my-tho-vietnam-a-viet-cong-base-camp-being-in-th" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-my-tho-vietnam-a-viet-cong-base-camp-being-in-th-400.webp 640w, /assets/media/derived/photo-story-my-tho-vietnam-a-viet-cong-base-camp-being-in-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-my-tho-vietnam-a-viet-cong-base-camp-being-in-th-800.webp" alt="复试：用同一段动作对比 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1050" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：复试：用同一段动作对比。 <span class="media-credit">摄影：Army Specialist Fourth Class Dennis Kurpius · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

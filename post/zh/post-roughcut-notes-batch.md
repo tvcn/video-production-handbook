@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：围绕“粗剪反馈整理：把 50 条意见合并成 10 个决策”，粗剪反馈处理 4 步：收集带时码意见、按 5 类归档去重、合并成 ≤10 个决策、按成本排序再改并回执。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -33,6 +36,10 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
   <figcaption>看反馈整理：50 条意见按 5 类去重合并成 ≤10 个决策，逐条回执。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-post-roughcut-notes-batch-deep-check">
+  <img src="/images/diagrams/zh/post-post-roughcut-notes-batch-check-zh.svg" width="1280" height="720" alt="粗剪反馈整理：把 50 条意见合并成 10 个决策 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：收意见；分类去重。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 结论：粗剪反馈处理 4 步：收集带时码意见、按 5 类归档去重、合并成 ≤10 个决策、按成本排序再改并回执。
@@ -66,6 +73,14 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 - 症状：分类去重没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
 - 症状：转成决策没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“粗剪反馈整理：把 50 条意见合并成 10 个决策第1步：收意见出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“收意见”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：收意见：要求所有反馈写在 1 份共享表，每条带时间码、问题与期望，不接散落语音和口头意见。”作为第一项，配合“收意见：要求所有反馈写在 1 份共享表，每条带时间码、问题与期望，不接散落语音和口头意见。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第1步完成：收意见：要求所有反馈写在 1 份共享表，每条带时间码、问题与期望，不接散落语音和口头意见。
 - [ ] 第2步完成：分类去重：按内容、节奏、画面、声音、交付 5 类归档，同一时间段重复意见合并为 1 条并标提出人。
@@ -76,6 +91,11 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../post-export-bitrate-ladder/">导出码率阶梯：同 1 条片 3 个版本怎么不糊</a> · <a href="../post-multicam-sync-sample/">多机位同步：用 1 段拍手声对齐 4 台素材的 3 步</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+<figure class="article-photo" data-media-id="photo-post-editing-department-of-faculty-of-dramatic-arts-i" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-400.webp 640w, /assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editing-department-of-faculty-of-dramatic-arts-i-800.webp" alt="粗剪反馈整理：把 50 条意见合并成 10 个决策 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：粗剪反馈整理：把 50 条意见合并成 10 个决策。 <span class="media-credit">摄影：Faculty of Dramatic Arts in Belgrade · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

@@ -123,6 +123,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Reusable model
 <p><strong>Quote = controlled cost + variable unit price × expected count + risk reserve + management fee.</strong> Controlled cost is spent whether or not the shoot happens; variable unit price rises when the client changes something; reserve covers the unknown; management fee covers coordination, scheduling, communication and wrap. Keep the four visible so the client knows what they are cutting and the team knows what cannot move.</p><p>Review monthly: number of changes, average change value, reserve usage. If reserve usage exceeds 80% on two projects in a row, the quote structure needs fixing, not more effort from the team.</p>
 <!-- DEEP_DIVE_END -->
+<figure class="article-photo" data-media-id="photo-main-recording-session-takes-place-with-camera-and-co" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-400.webp 640w, /assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-recording-session-takes-place-with-camera-and-co-800.webp" alt="Licensed stock context photo related to Budget Control: Quote, Reserve, Overrun (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Budget Control: Quote, Reserve, Overrun. <span class="media-credit">Photo: Shixart1985 · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 For the rights side of the budget, read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/) first.
 

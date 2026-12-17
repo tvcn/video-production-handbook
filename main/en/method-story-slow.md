@@ -146,6 +146,11 @@ Experience page. An AI-assisted desk review of the page The Opening Is Too Slow 
 | Observed result | log each item in the acceptance checklist |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-behind-the-scenes-of-the-invisible-class-documen-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-400.webp 640w, /assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-behind-the-scenes-of-the-invisible-class-documen-2-800.webp" alt="Licensed stock context photo related to The Opening Is Too Slow (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Opening Is Too Slow. <span class="media-credit">Photo: Joshua Hayes · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) sideways.
 

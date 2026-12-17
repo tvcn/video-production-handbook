@@ -157,6 +157,11 @@ known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪
 | 观测结果 | 已区分风撞咪头、衣物摩擦和操作噪声。 |
 | 失效条件 | 条件变化或验收项对不上时失效 |
 
+<figure class="article-photo" data-media-id="photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-400.webp 640w, /assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-0-3-800.webp" alt="外景风噪 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：外景风噪。 <span class="media-credit">摄影：Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [录音机：32-bit 浮点](https://tools.tvcn.org/article/field-recorder/)，横向读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)。
 

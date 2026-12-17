@@ -154,8 +154,13 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 
 
 <figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-640.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp 960w, /assets/media/derived/photo-story-femp-31-6235-30885657272-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-400.webp 640w, /assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp" alt="拍不演戏的人：别让他演，给他一件事做 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍不演戏的人：别让他演，给他一件事做。 <span class="media-credit">摄影：Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

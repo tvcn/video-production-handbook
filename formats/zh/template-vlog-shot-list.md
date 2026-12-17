@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：一个人用 1 天拍 Vlog 时，需要 1 张 8 镜清单写清每镜景别、时长、地点和 1 个动作，控制每镜 2 条、总素材 30 分钟内。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 - 症状：收音听不清；原因：手机内置麦离得远；修复：走近 1 米或加 1 支领夹麦。
 - 症状：镜头歪斜；原因：手持无参照；修复：开网格线并靠墙或栏杆拍。
 
+<figure data-media-id="formats-template-vlog-shot-list-deep-check">
+  <img src="/images/diagrams/zh/formats-template-vlog-shot-list-check-zh.svg" width="1280" height="720" alt="Vlog 拍摄清单模板：1 天 8 镜随手拍 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“Vlog 拍摄清单模板第 3 镜拍了 4 条仍不满意”，优先动作是“动作没提前写清”，验证时看“停在 2 条，改用清单上的备选动作”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“表头含日期、地点、主题和主动作”作为第一项，配合“在表头写日期、地点、Vlog 主题和 1 个主要动作，留 1 行写天气和光线。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 表头含日期、地点、主题和主动作
 - [ ] 8 行每行填镜号、景别、地点、动作、秒数和条数
@@ -90,7 +106,7 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-960.webp" alt="Vlog 拍摄清单模板：1 天 8 镜随手拍 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4-800.webp" alt="Vlog 拍摄清单模板：1 天 8 镜随手拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Vlog 拍摄清单模板：1 天 8 镜随手拍。 <span class="media-credit">摄影：Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

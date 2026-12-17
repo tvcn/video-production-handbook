@@ -162,8 +162,13 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 
 
 <figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-640.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-960.webp 960w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-960.webp" alt="Licensed stock context photo related to Food case: colour, freshness and thirty seconds (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom-800.webp" alt="Licensed stock context photo related to Food case: colour, freshness and thirty seconds (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Food case: colour, freshness and thirty seconds. <span class="media-credit">Photo: MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-24-lukas-moodyson" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-24-lukas-moodyson-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-24-lukas-moodyson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-24-lukas-moodyson-800.webp" alt="Licensed stock context photo related to Food case: colour, freshness and thirty seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Food case: colour, freshness and thirty seconds. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

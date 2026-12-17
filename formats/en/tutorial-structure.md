@@ -176,8 +176,13 @@ Say the one action out loud, show the final file in ten seconds, then name the p
 
 
 <figure class="article-photo" data-media-id="photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-640.webp 640w, /assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-960.webp 960w, /assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-960.webp" alt="Licensed stock context photo related to Tutorial Structure: One Problem, One Skill (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-400.webp 640w, /assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival-800.webp" alt="Licensed stock context photo related to Tutorial Structure: One Problem, One Skill (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Tutorial Structure: One Problem, One Skill. <span class="media-credit">Photo: CaseyJNewell · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-a-catwalk-for-stage-lighting-above-the-auditoriu" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-a-catwalk-for-stage-lighting-above-the-auditoriu-400.webp 640w, /assets/media/derived/photo-formats-a-catwalk-for-stage-lighting-above-the-auditoriu-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-a-catwalk-for-stage-lighting-above-the-auditoriu-800.webp" alt="Licensed stock context photo related to Tutorial Structure: One Problem, One Skill (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Tutorial Structure: One Problem, One Skill. <span class="media-credit">Photo: Harrison Keely · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

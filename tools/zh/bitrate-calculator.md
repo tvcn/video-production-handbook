@@ -162,7 +162,7 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 
 
 <figure class="article-photo" data-media-id="photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-640.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-960.webp 960w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-960.webp" alt="码率体积计算器：先定平均码率，再排容量 相关场景与器材的图库示意照片（非本页实测）" width="960" height="727" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-400.webp 640w, /assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int-800.webp" alt="码率体积计算器：先定平均码率，再排容量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="970" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：码率体积计算器：先定平均码率，再排容量。 <span class="media-credit">摄影：FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar. · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

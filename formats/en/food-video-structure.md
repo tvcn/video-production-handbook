@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.food.food-video-template, formats.interview.interview-breakdown, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="food-video-structure-core">
@@ -101,6 +104,19 @@ Worked example: a 45 second food video across 6 beats gives 7.5 seconds per beat
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="formats-food-video-structure-deep-check">
+  <img src="/images/diagrams/en/formats-food-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Food video is not a rotating platter.", with "Ingredient close-up" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "1. Rotating platter first: the six beats become a display and the first change never happens. Move the camera to the pot or bowl and wait for one real change.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Plan one shoot day plus two to three post days: capture heat/time and the first change first, because steam and the broken surface cannot be recreated; cut the six beats before mixing. Check three things: the change is visible in frame, a hand really intervenes, and the slurp or sizzle survives separately from music. Do not accept "it looks delicious."</p>
@@ -110,8 +126,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-640.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-960.webp 960w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-960.webp" alt="Licensed stock context photo related to Food &amp; Table Structure: Six Beats (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-400.webp 640w, /assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9-800.webp" alt="Licensed stock context photo related to Food &amp; Table Structure: Six Beats (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Food &amp; Table Structure: Six Beats. <span class="media-credit">Photo: Mostafameraji · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-broadcasting-equipment-and-rca-tk-41-television" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-broadcasting-equipment-and-rca-tk-41-television-400.webp 640w, /assets/media/derived/photo-formats-broadcasting-equipment-and-rca-tk-41-television-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-broadcasting-equipment-and-rca-tk-41-television-800.webp" alt="Licensed stock context photo related to Food &amp; Table Structure: Six Beats (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Food &amp; Table Structure: Six Beats. <span class="media-credit">Photo: DogsRNice · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

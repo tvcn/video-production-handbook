@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S99, S94, S98, S87]
+depth: deep
+deep_minutes: 9
 related: [formats.interview.interview-structure, formats.interview.interview-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="interview-breakdown-core">
@@ -133,6 +136,19 @@ Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 
 This page only covers "Interview Breakdown: Make a Person Land in Three Minutes"
 
+<figure data-media-id="formats-interview-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-interview-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A self-introduction opens and no real answer lands in eight seconds", with "0:00–0:08" as the first action and "The first line within eight seconds is an answer/conflict, not an intro" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The first line within eight seconds is an answer/conflict, not an intro." and note the date, conditions and observed result while running "The first line within eight seconds is an answer/conflict, not an intro.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>The first line within eight seconds is an answer/conflict, not an intro.</li><li>The person is working within twenty-five seconds.</li><li>Questions are cut; answers remain.</li><li>Every answer has one touchable proof.</li><li>One pause or contradiction is kept.</li><li>Context comes from environmental detail, not narration.</li><li>End returns to the person/work, not a host summary.</li></ul>
@@ -159,8 +175,13 @@ Experience page. An AI-assisted desk review of the page Interview Breakdown: Mak
 
 
 <figure class="article-photo" data-media-id="photo-formats-ah-lights-laser-lighting-expomusic-2014" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-640.webp 640w, /assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-960.webp" alt="Licensed stock context photo related to Interview Breakdown: Make a Person Land in Three Minutes (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ah-lights-laser-lighting-expomusic-2014-400.webp" alt="Licensed stock context photo related to Interview Breakdown: Make a Person Land in Three Minutes (not a test of this page)" width="640" height="427" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview Breakdown: Make a Person Land in Three Minutes. <span class="media-credit">Photo: Paulo Guereta from São Paulo · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-3-800.webp" alt="Licensed stock context photo related to Interview Breakdown: Make a Person Land in Three Minutes (not a test of this page)" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Breakdown: Make a Person Land in Three Minutes. <span class="media-credit">Photo: Harrison Keely · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

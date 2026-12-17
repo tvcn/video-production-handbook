@@ -131,6 +131,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Search for "because," "so," and "feels"; delete every" and "Replace the deleted information with an action or". Cut every explanation and ask one person to retell what the character wants.</p>
 
+<figure class="article-photo" data-media-id="photo-story-brian-tetsuro-ivie-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-brian-tetsuro-ivie-01-400.webp 640w, /assets/media/derived/photo-story-brian-tetsuro-ivie-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-brian-tetsuro-ivie-01-800.webp" alt="Licensed stock context photo related to Rewrite: Delete the Explanation, Add the Action (not a test of this page)" width="1280" height="1030" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Rewrite: Delete the Explanation, Add the Action. <span class="media-credit">Photo: Moments in Between · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) sideways.
 

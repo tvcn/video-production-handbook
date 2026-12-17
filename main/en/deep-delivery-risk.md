@@ -121,6 +121,11 @@ Failure contrast: If step 3 exports 3 versions from the old `final_v4` project, 
 ### Reusable model
 <p><strong>Master → spec sheet → derivatives → manifest → receipt.</strong> One master; specs in rows by target; derivatives from the master; a manifest that makes files verifiable; a receipt that scopes approval. If one link is missing, delivery was sent, not completed.</p><p>At wrap, put the manifest, receipt and master tag into the archive package. Open that package before opening chat history on the next delivery. The most valuable item is not the video; it is the reusable spec sheet and receipt template.</p>
 <!-- DEEP_DIVE_END -->
+<figure class="article-photo" data-media-id="photo-main-pixelmusica-video-production-team" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-pixelmusica-video-production-team-400.webp 640w, /assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp" alt="Licensed stock context photo related to Delivery Risk: From Master to Client Sign-Off (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Delivery Risk: From Master to Client Sign-Off. <span class="media-credit">Photo: Le Martel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) sideways.
 

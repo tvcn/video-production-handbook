@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：拆解 1 场 2 页戏时，用 1 张表写清 6 个节拍里每拍的动作、回应和悬念，并确认最后 1 拍带来可观察变化。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 - 症状：人物动机含糊；原因：没写谁想要什么；修复：在表头补 1 句主角目标。
 - 症状：结尾变化太抽象；原因：写人物想通了；修复：改成可见动作如交出钥匙。
 
+<figure data-media-id="story-template-scene-breakdown-deep-check">
+  <img src="/images/diagrams/zh/story-template-scene-breakdown-check-zh.svg" width="1280" height="720" alt="一场戏节拍拆解表：6 拍与变化检查模板 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“一场戏节拍拆解表第 4 拍没有回应”，优先动作是“第 4 拍只有独白”，验证时看“补 1 个对方动作或反应并压到 20 字”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“表头含场次、人物、地点和 1 个变化”作为第一项，配合“在表头写场次、人物、地点和这场戏要发生的 1 个变化。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 表头含场次、人物、地点和 1 个变化
 - [ ] 6 行每行有节拍号、动作、回应和悬念
@@ -90,7 +106,7 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 
 <figure class="article-photo" data-media-id="photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-640.webp 640w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-960.webp 960w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-960.webp" alt="一场戏节拍拆解表：6 拍与变化检查模板 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-400.webp 640w, /assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43-800.webp" alt="一场戏节拍拆解表：6 拍与变化检查模板 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：一场戏节拍拆解表：6 拍与变化检查模板。 <span class="media-credit">摄影：Matt Harrop · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

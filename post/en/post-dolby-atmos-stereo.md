@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Immersive mix to stereo: three steps so 5.1 does not collapse, Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
   <figcaption>See 5.1 to stereo: dialogue centred at 0.707, surrounds trimmed 3dB and LFE below 80Hz added at 0.5, auditioned on three devices.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-post-dolby-atmos-stereo-deep-check">
+  <img src="/images/diagrams/en/post-post-dolby-atmos-stereo-check-en.svg" width="1280" height="720" alt="Immersive mix to stereo: three steps so 5.1 does not collaps three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Check stems; Centre dialogue. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Downmixing 5.1 to stereo protects three things: centred dialogue, surrounds folded about 3dB lower and LFE below 80Hz added to left and right at a 0.5 coefficient with phase checked.
@@ -67,6 +74,14 @@ Conditions: dialogue peak -6dBFS, music -12dBFS, surrounds -15dBFS. Recalc: dial
 - Symptom: Centre dialogue: fold centre to left and right at about 0.70 leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Surrounds and low end: fold surrounds at -3dB, low-pass LFE  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Immersive mix to stereo: three steps so 5.1 does not collapse step 1: Check stems: group dialogue, music, effects, surrounds and LFE, confir drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre." and note the date, conditions and observed result while running "Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Check stems: group dialogue, music, effects, surrounds and LFE, confirming the 5.1 master keeps dialogue mainly in the centre.
 - [ ] Step 2 done: Centre dialogue: fold centre to left and right at about 0.707 each, hold dialogue 4-6dB above music and prevent panning from pulling speech off centre.
@@ -77,6 +92,11 @@ Conditions: dialogue peak -6dBFS, music -12dBFS, surrounds -15dBFS. Recalc: dial
 ## Same-site next reads
 <a href="../post-proxy-crash-recovery/">Edit crash recovery: autosave, proxies and backup as three layers</a> · <a href="../post-loudness-dialogue-first/">Dialogue-first mixing: making music and effects yield at -16 LUFS</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+<figure class="article-photo" data-media-id="photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-400.webp 640w, /assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis-800.webp" alt="Licensed stock context photo related to Immersive mix to stereo: three steps so 5.1 does not collapse (not a test of this page)" width="1280" height="544" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Immersive mix to stereo: three steps so 5.1 does not collapse. <span class="media-credit">Photo: File:Yamaha GS1 FM Synthesizer (inside), Center for Computer Research in Music and Acoustics (CCRMA), Stanford University (2015-04-26 01.45.47 by Daniel Hart... · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

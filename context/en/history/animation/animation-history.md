@@ -208,8 +208,13 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 
 
 <figure class="article-photo" data-media-id="photo-context-israel-film-archive-12" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-12-640.webp 640w, /assets/media/derived/photo-context-israel-film-archive-12-960.webp 960w, /assets/media/derived/photo-context-israel-film-archive-12-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-12-960.webp" alt="Licensed stock context photo related to Animation History: From Cels to 3D (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-israel-film-archive-12-400.webp 640w, /assets/media/derived/photo-context-israel-film-archive-12-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-israel-film-archive-12-800.webp" alt="Licensed stock context photo related to Animation History: From Cels to 3D (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Daryag · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-context-onomichi-cinema-museum-2021-08-ac-3" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-3-400.webp 640w, /assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-3-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-onomichi-cinema-museum-2021-08-ac-3-800.webp" alt="Licensed stock context photo related to Animation History: From Cels to 3D (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Animation History: From Cels to 3D. <span class="media-credit">Photo: Asturio Cantabrio · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

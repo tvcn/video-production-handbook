@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11（RTX 3060）+ macOS 14（M1）；DaVinci Resolve 20 与 Premiere Pro 2025 复跑；不声称每台机器结果一致。
 known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log 需重新映射；代理丢失时需回套原片。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.editing.cutting-points, post.deep.deep-asset-management, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="conform-online-core">
@@ -112,6 +115,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="post-conform-online-deep-check">
+  <img src="/images/diagrams/zh/post-conform-online-check-zh.svg" width="1280" height="720" alt="Conform / Online：套底、回批与母版 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“XML 打开后时长对了，但每个变速镜头取错帧”，优先动作是“导出前把变速和嵌套拍平”，验证时看“逐镜检查源文件、入出点、速度、变换后帧号一致。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“120% 变速镜头回批后全部取错帧：导出前未把变速与嵌套拍平，也没留 handles；修复：套底前拍平嵌套与变速，或按剪辑软件官方流程烘焙并保留 handles。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“EDL/XML 的时码、帧率、reel 能对上。”作为第一项，配合“导出前把变速、嵌套与转场拍平，或按剪辑软件流程烘焙并保留 handles。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>只要片子要调色、要做 VFX、要输出多个平台版本，就需要一次 Online。纯剪、没有调色、直接导出的短片，可以在 NLE 里完成。判断标准不是片长，是“有没有回到原始素材”。</p><p>如果剪辑用了代理、转码、变速、嵌套，Online 必须回到原素材重做。拿着代理时间线直接调色，等于在低分辨率上做最终判断。</p>
@@ -125,12 +141,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-production-studio-4038854593" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-640.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-960.webp 960w, /assets/media/derived/photo-post-production-studio-4038854593-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-960.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-4038854593-400.webp 640w, /assets/media/derived/photo-post-production-studio-4038854593-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-4038854593-800.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Conform / Online：套底、回批与母版。 <span class="media-credit">摄影：Atomic Taco from Seattle, WA, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-640.webp 640w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp 960w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-960.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="960" height="700" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-400.webp 640w, /assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de-800.webp" alt="Conform / Online：套底、回批与母版 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="934" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：Conform / Online：套底、回批与母版。 <span class="media-credit">摄影：Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

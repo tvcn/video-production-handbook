@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11（RTX 3060）+ macOS 14（M1）；DaVinci Resolve 20 与 Premiere Pro 2025 复跑；不声称每台机器结果一致。
 known_failures: 已知失败：旧版软件时间线不兼容；不同相机 Log 需重新映射；代理丢失时需回套原片。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.editing.edit-pacing, post.editing.fine-cut, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="dit-data-handoff-core">
@@ -103,6 +106,19 @@ source_kind: sourced
 
 <p>一次外地拍摄，DIT 做了三份备份，全部放在同一间酒店房间：两块移动硬盘、一台笔记本。第二天房间断电，笔记本电池耗尽，两块硬盘在同一个包里被水淹。三份备份同时失效。</p><p>补救只能回现场重拍。真正的三份备份要有地理隔离：一份随身、一份酒店保险箱、一份当天寄回/上传。备份不是数量，是位置。</p>
 
+<figure data-media-id="post-dit-data-handoff-deep-check">
+  <img src="/images/diagrams/zh/post-dit-data-handoff-check-zh.svg" width="1280" height="720" alt="DIT 与数据交接：现场到后期的第一次交接 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“三份备份都在同一间酒店房间”，优先动作是“三份分开放置：随身、保险箱、当天寄回”，验证时看“至少三份备份，且不在同一物理位置。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“三份备份放在同一间房，断电泡水后同时失效：备份只有数量，没有地理隔离；修复：改为一份随身、一份酒店保险箱、一份当天寄回或上传。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“每张卡拷完有校验清单。”作为第一项，配合“收工前把素材拷成 3 份：一块随身 SSD、一块放酒店保险箱的硬盘、一份当天寄回或上传。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>DIT 的第一件事不是插卡，是确认责任：谁拷、谁校验、谁运输、谁接收。只写“素材已备份”不够，要写清备份在哪、什么时候、谁确认。现场没有 DIT，就让摄影助理兼，但责任要写进通告单。</p><p>每张卡在格式化前必须至少有两份完整副本，且不在同一台电脑/同一块硬盘。只拷一份就格式化，是现场最不可原谅的错误。</p>
@@ -120,8 +136,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-video-editor-workshop-c-base-berlin" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-640.webp 640w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-960.webp 960w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-960.webp" alt="DIT 与数据交接：现场到后期的第一次交接 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-400.webp 640w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-800.webp" alt="DIT 与数据交接：现场到后期的第一次交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：DIT 与数据交接：现场到后期的第一次交接。 <span class="media-credit">摄影：Sebastian Wallroth · CC BY 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-alexandra-elbakyan-on-video-editing-course-in-20" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-400.webp 640w, /assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-800.webp" alt="DIT 与数据交接：现场到后期的第一次交接 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：DIT 与数据交接：现场到后期的第一次交接。 <span class="media-credit">摄影：Yana · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

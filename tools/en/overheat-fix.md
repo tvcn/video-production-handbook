@@ -132,8 +132,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-video-switcher-rear" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-switcher-rear-640.webp 640w, /assets/media/derived/photo-tools-video-switcher-rear-960.webp 960w, /assets/media/derived/photo-tools-video-switcher-rear-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-switcher-rear-960.webp" alt="Licensed stock context photo related to Overheating Fix: Cool, Segment, Lower Bitrate (not a test of this page)" width="960" height="717" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-video-switcher-rear-400.webp 640w, /assets/media/derived/photo-tools-video-switcher-rear-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-video-switcher-rear-800.webp" alt="Licensed stock context photo related to Overheating Fix: Cool, Segment, Lower Bitrate (not a test of this page)" width="1280" height="956" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Overheating Fix: Cool, Segment, Lower Bitrate. <span class="media-credit">Photo: Shadowlink1014 · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-sakurako-3-axis-brushless-gimbal-feiyu-g4gs-3796" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sakurako-3-axis-brushless-gimbal-feiyu-g4gs-3796-400.webp 640w, /assets/media/derived/photo-tools-sakurako-3-axis-brushless-gimbal-feiyu-g4gs-3796-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sakurako-3-axis-brushless-gimbal-feiyu-g4gs-3796-800.webp" alt="Licensed stock context photo related to Overheating Fix: Cool, Segment, Lower Bitrate (not a test of this page)" width="1280" height="719" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Overheating Fix: Cool, Segment, Lower Bitrate. <span class="media-credit">Photo: MIKI Yoshihito from Sapporo City, Hokkaido, Japan · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

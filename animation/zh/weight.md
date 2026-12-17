@@ -131,6 +131,11 @@ source_kind: sourced
 <p><strong>预备 → 接触 → 压缩 → 回弹 → 稳定。</strong> 五帧组决定重量。预备让身体知道要动，接触让地面存在，压缩让重量可见，回弹让材料有弹性，稳定让动作结束。</p><p>做完拍一遍，关掉音乐看：如果只看轮廓也能说出物件有多重，重量就成立；如果必须靠音效，动作还没做完。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-animation-tabproduction-studios-crew-at-twanno-screening" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-400.webp 640w, /assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-tabproduction-studios-crew-at-twanno-screening-800.webp" alt="重量：落地的加速度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：重量：落地的加速度。 <span class="media-credit">摄影：Tabproduction Studios · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)，横向读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)。
 

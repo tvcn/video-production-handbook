@@ -128,8 +128,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-640.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp 960w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp" alt="Licensed stock context photo related to Boom Swing: Follow the Chest (not a test of this page)" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-400.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp" alt="Licensed stock context photo related to Boom Swing: Follow the Chest (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Boom Swing: Follow the Chest. <span class="media-credit">Photo: Sarah K Joyce · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-800.webp" alt="Licensed stock context photo related to Boom Swing: Follow the Chest (not a test of this page)" width="1280" height="1035" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Boom Swing: Follow the Chest. <span class="media-credit">Photo: Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

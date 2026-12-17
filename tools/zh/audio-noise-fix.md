@@ -146,12 +146,12 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-audio-mixer-close-up" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-close-up-640.webp 640w, /assets/media/derived/photo-tools-audio-mixer-close-up-960.webp 960w, /assets/media/derived/photo-tools-audio-mixer-close-up-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-close-up-960.webp" alt="底噪排查：从房间开始 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-close-up-400.webp 640w, /assets/media/derived/photo-tools-audio-mixer-close-up-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-close-up-800.webp" alt="底噪排查：从房间开始 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：底噪排查：从房间开始。 <span class="media-credit">摄影：Lchader · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-mixer-booth-44416536171" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixer-booth-44416536171-640.webp 640w, /assets/media/derived/photo-tools-mixer-booth-44416536171-960.webp 960w, /assets/media/derived/photo-tools-mixer-booth-44416536171-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixer-booth-44416536171-960.webp" alt="底噪排查：从房间开始 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-mixer-booth-44416536171-400.webp 640w, /assets/media/derived/photo-tools-mixer-booth-44416536171-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-mixer-booth-44416536171-800.webp" alt="底噪排查：从房间开始 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：底噪排查：从房间开始。 <span class="media-credit">摄影：Gage Skidmore from Peoria, AZ, United States of America · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

@@ -168,8 +168,13 @@ Download and duplicate the [camera selection and test template](../../../assets/
 
 
 <figure class="article-photo" data-media-id="photo-tools-wikimedia-sverige-camera-battery-charger" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-640.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp 960w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-960.webp" alt="Licensed stock context photo related to How to Choose a Camera: Constraints Before Brands (not a test of this page)" width="960" height="807" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-400.webp 640w, /assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wikimedia-sverige-camera-battery-charger-800.webp" alt="Licensed stock context photo related to How to Choose a Camera: Constraints Before Brands (not a test of this page)" width="1280" height="1076" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: How to Choose a Camera: Constraints Before Brands. <span class="media-credit">Photo: Albin Olsson · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-400.webp 640w, /assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-tdf-2022-castelnau-magnoac-88-itw-anthony-turgis-800.webp" alt="Licensed stock context photo related to How to Choose a Camera: Constraints Before Brands (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: How to Choose a Camera: Constraints Before Brands. <span class="media-credit">Photo: F123 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

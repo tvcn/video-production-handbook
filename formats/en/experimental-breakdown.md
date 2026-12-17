@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.experimental.experimental-structure, formats.fashion.fashion-beauty-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S44
 - S44
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="experimental-breakdown-core">
@@ -129,6 +132,19 @@ This page solves one concrete problem and does not replace other pages
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="formats-experimental-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-experimental-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The opening piles on shots with no repeatable rule", with "0:00–0:10" as the first action and "The rule is established in the first twenty seconds." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The rule is established in the first twenty seconds." and note the date, conditions and observed result while running "The rule is established in the first twenty seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>The rule is established in the first twenty seconds.</li><li>The first repetition is complete, not fragmented.</li><li>One variable changes per repetition.</li><li>The third repetition brings expectation close to failure.</li><li>The break happens once.</li><li>The consequence holds for at least ten seconds.</li><li>No narration explains.</li></ul>
@@ -136,8 +152,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-armin-on-air-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-640.webp 640w, /assets/media/derived/photo-formats-armin-on-air-2-960.webp 960w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-960.webp" alt="Licensed stock context photo related to Experimental Breakdown: Rule, Repetition, Break (not a test of this page)" width="960" height="710" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-armin-on-air-2-400.webp 640w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-armin-on-air-2-400.webp" alt="Licensed stock context photo related to Experimental Breakdown: Rule, Repetition, Break (not a test of this page)" width="640" height="473" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Experimental Breakdown: Rule, Repetition, Break. <span class="media-credit">Photo: warrenski from Cape Town, South Africa · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-2-800.webp" alt="Licensed stock context photo related to Experimental Breakdown: Rule, Repetition, Break (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Experimental Breakdown: Rule, Repetition, Break. <span class="media-credit">Photo: Harrison Keely · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

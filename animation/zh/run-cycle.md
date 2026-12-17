@@ -122,6 +122,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一张侧视图。动作：先定接触帧，再看头是否上下跳、胯是否左右摆、手臂是否和腿反向。通过信号：三项都成立，循环贴地。失败现象：脚掌着地顺序不对，全身都飘。下一步：回接触帧重定脚掌顺序，再修手臂。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-charge-concept-art-storyboard" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-charge-concept-art-storyboard-400.webp 640w, /assets/media/derived/photo-animation-charge-concept-art-storyboard-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-charge-concept-art-storyboard-800.webp" alt="跑步循环：脚与重心 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="905" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：跑步循环：脚与重心。 <span class="media-credit">摄影：Uploaded by Andy Goralczyk/Blender Foundation · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [购买三脚架：承重、扭转与高度](https://tools.tvcn.org/article/buy-tripod/)，横向读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)。
 

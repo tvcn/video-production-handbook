@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-12-16'
 review_due: '2027-06-16'
 sources: [S90, S93]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-distribution, formats.ad.product-ad, formats.product-ad.product-ad-breakdown]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 
 <p>Prepare a product fact sheet, one target platform and placement, a single KPI, three audience questions, a tabletop, two colour-adjustable lights and a lavalier or desktop mic. Confirm what the product may not claim before designing shots.</p>
 <!-- DIAGRAM_START -->
@@ -131,6 +134,19 @@ Conditions: a fifteen-second master, six shots, six takes per shot and ninety se
 | The hook became a mood shot and neither product nor action appears in the first three seconds | The video looks good but click-through is low | Blind-test three hooks and keep the one people continue watching |
 | Auto white balance drifted with the lights or a heavy filter was applied in post | The client rejects product colour | Compare final and product side by side on the target phone |
 | Hook, cover and title changed at once | The A/B test wins without explaining why | The log records exactly one modified field |
+
+<figure data-media-id="main-path-ecommerce-ads-deep-check">
+  <img src="/images/diagrams/en/main-path-ecommerce-ads-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A strong selling point is hard to show", with "Turn it into an observable comparison: scale, timer or pour" as the first action and "Ask someone who has not seen the product to repeat the point after three seconds" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The hook became a mood shot and neither product nor action appears in the first three seconds The video looks good but click-through is low Blind-test three hooks and keep the one people continue watching". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Brief states audience, situation, primary selling point and one KPI" and note the date, conditions and observed result while running "**Brief and single KPI**: Compress the brief to one page: audience, use situation, one primary selling point, two secondary points, prohibit". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 

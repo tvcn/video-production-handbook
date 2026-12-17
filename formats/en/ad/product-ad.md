@@ -181,8 +181,13 @@ Download the [15-second product-ad evidence and acceptance record](../../../asse
 
 
 <figure class="article-photo" data-media-id="photo-formats-film-projector-at-plaza-theatre-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-640.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp 960w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-960.webp" alt="Licensed stock context photo related to Product Ad: Build 15 Seconds from Problem, Proof and One Action (not a test of this page)" width="960" height="638" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-400.webp 640w, /assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-2-800.webp" alt="Licensed stock context photo related to Product Ad: Build 15 Seconds from Problem, Proof and One Action (not a test of this page)" width="1280" height="851" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Product Ad: Build 15 Seconds from Problem, Proof and One Action. <span class="media-credit">Photo: Kiran Jonnalagadda from Bangalore, India · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-4-800.webp" alt="Licensed stock context photo related to Product Ad: Build 15 Seconds from Problem, Proof and One Action (not a test of this page)" width="1280" height="690" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Product Ad: Build 15 Seconds from Problem, Proof and One Action. <span class="media-credit">Photo: Kinglevel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

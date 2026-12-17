@@ -152,6 +152,11 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 
 Experience page. An AI-assisted desk review of the page AI Asset and Commercial-Rights Checks checked the conclusion and limits sections, 0 boundary bullets, 36 table rows, 8 checklist items, 1 figures and 1 template links for presence and consistency. This is a structural desk recheck, not a field test, and it verifies no gear, location, price or legal outcome. Retest under real conditions before use.
 
+<figure class="article-photo" data-media-id="photo-main-video-production-revolution-ride-san-diego" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-400.webp 640w, /assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-video-production-revolution-ride-san-diego-800.webp" alt="Licensed stock context photo related to AI Asset and Commercial-Rights Checks (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: AI Asset and Commercial-Rights Checks. <span class="media-credit">Photo: Pattymooney · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 ## Sources and method notes
 

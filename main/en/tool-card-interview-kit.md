@@ -144,6 +144,11 @@ Experience page. An AI-assisted desk review of the page Interview Two-Camera Kit
 | Observed result | A is mid-shot, B is close-up, clearly different |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-cherating-malaysia-filming-on-the-beach" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-400.webp 640w, /assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-cherating-malaysia-filming-on-the-beach-800.webp" alt="Licensed stock context photo related to Interview Two-Camera Kit (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview Two-Camera Kit. <span class="media-credit">Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.
 

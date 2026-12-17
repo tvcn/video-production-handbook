@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping; lost proxies require relinking.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.editing.edit-pacing, post.editing.fine-cut, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="dit-data-handoff-core">
@@ -100,6 +103,19 @@ Recheck: 4 x 128GB = 512GB of camera originals, 3 copies of at least 1.5TB total
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="post-dit-data-handoff-deep-check">
+  <img src="/images/diagrams/en/post-dit-data-handoff-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Three copies sit in the same hotel room", with "Separate them: carried, hotel safe, shipped or uploaded that day" as the first action and "At least three copies, not in one physical location." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Every card copy has a checksum manifest." and note the date, conditions and observed result while running "Every card copy has a checksum manifest.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Use software that verifies and generate an MD5/xxHash manifest. Do not judge by file count; run the checksum. If it fails, copy again; do not "try once more and hope." Keep the card's original folder structure; do not rename during copy.</p><p>Rename after copy: project_date_camera_card_clip. Log the rename so it stays traceable. Keep the original card until wrap; do not reuse early.</p>
@@ -111,8 +127,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-post-video-editor-workshop-c-base-berlin" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-640.webp 640w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-960.webp 960w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-960.webp" alt="Licensed stock context photo related to DIT and Data Handoff: The First Handoff from Set to Post (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-400.webp 640w, /assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-workshop-c-base-berlin-800.webp" alt="Licensed stock context photo related to DIT and Data Handoff: The First Handoff from Set to Post (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: DIT and Data Handoff: The First Handoff from Set to Post. <span class="media-credit">Photo: Sebastian Wallroth · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-alexandra-elbakyan-on-video-editing-course-in-20" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-400.webp 640w, /assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-alexandra-elbakyan-on-video-editing-course-in-20-800.webp" alt="Licensed stock context photo related to DIT and Data Handoff: The First Handoff from Set to Post (not a test of this page)" width="1280" height="962" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: DIT and Data Handoff: The First Handoff from Set to Post. <span class="media-credit">Photo: Yana · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

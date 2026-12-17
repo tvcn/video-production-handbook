@@ -131,6 +131,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“先搜“因为、所以、感到”，每找到一个就删掉”和“把删掉的信息换成一个动作或物件”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+<figure class="article-photo" data-media-id="photo-story-brian-tetsuro-ivie-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-brian-tetsuro-ivie-01-400.webp 640w, /assets/media/derived/photo-story-brian-tetsuro-ivie-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-brian-tetsuro-ivie-01-800.webp" alt="改稿：先删解释，再补动作 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1030" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：改稿：先删解释，再补动作。 <span class="media-credit">摄影：Moments in Between · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)。
 

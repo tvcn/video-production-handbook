@@ -126,8 +126,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-post-chronicles-from-the-siege-film-crew-at-algiers-film" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-640.webp 640w, /assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp 960w, /assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-960.webp" alt="二级校正：只改一块颜色 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-400.webp 640w, /assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film-800.webp" alt="二级校正：只改一块颜色 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：二级校正：只改一块颜色。 <span class="media-credit">摄影：Dzkouslavia · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-film-editing-equipment-momi" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-equipment-momi-400.webp 640w, /assets/media/derived/photo-post-film-editing-equipment-momi-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-equipment-momi-800.webp" alt="二级校正：只改一块颜色 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：二级校正：只改一块颜色。 <span class="media-credit">摄影：Marcin Wichary from San Francisco, U.S.A. · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

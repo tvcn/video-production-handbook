@@ -145,8 +145,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-gaffer-project-177369245" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-640.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp 960w, /assets/media/derived/photo-shoot-gaffer-project-177369245-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-960.webp" alt="Licensed stock context photo related to Set Safety: Cables, Heights, Roads (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-gaffer-project-177369245-400.webp 640w, /assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-gaffer-project-177369245-800.webp" alt="Licensed stock context photo related to Set Safety: Cables, Heights, Roads (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Set Safety: Cables, Heights, Roads. <span class="media-credit">Photo: Andrew Nolan · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-800.webp" alt="Licensed stock context photo related to Set Safety: Cables, Heights, Roads (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Set Safety: Cables, Heights, Roads. <span class="media-credit">Photo: Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

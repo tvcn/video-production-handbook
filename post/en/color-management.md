@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.'
 known_failures: 'Known failures: older-version timelines break; camera Logs need remapping; lost proxies require relinking.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [post.delivery.conform-online, post.editing.cutting-points, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="color-management-core">
@@ -106,6 +109,19 @@ Recheck: 3 input transforms, 1 working space, 1 display space. Walk the node cha
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="post-color-management-deep-check">
+  <img src="/images/diagrams/en/post-color-management-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Three cameras shot one interview but skin tones do not match", with "Name each camera's input transform before unifying the working space" as the first action and "Every source has a named input transform and cuts hold color." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Every source has a named input transform." and note the date, conditions and observed result while running "Every source has a named input transform.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: input-transform cleanup and one display calibration, ¥2,000–6,000. Mid: full color management, node tree, handoff pack, ¥6,000–20,000. High: ACES pipeline, dual HDR versions, on-set DIT, ¥20,000–60,000+.</p>
@@ -115,8 +131,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-post-lrt-broadcast-museum" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-640.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-960.webp 960w, /assets/media/derived/photo-post-lrt-broadcast-museum-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-960.webp" alt="Licensed stock context photo related to Color Management: Put the LUT in the Right Place (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-lrt-broadcast-museum-400.webp 640w, /assets/media/derived/photo-post-lrt-broadcast-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-lrt-broadcast-museum-800.webp" alt="Licensed stock context photo related to Color Management: Put the LUT in the Right Place (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Color Management: Put the LUT in the Right Place. <span class="media-credit">Photo: Erwin Verbruggen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-video-editor-011" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-editor-011-400.webp 640w, /assets/media/derived/photo-post-video-editor-011-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-editor-011-800.webp" alt="Licensed stock context photo related to Color Management: Put the LUT in the Right Place (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Color Management: Put the LUT in the Right Place. <span class="media-credit">Photo: Amuzujoe · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

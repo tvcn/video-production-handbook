@@ -120,8 +120,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-ingersoll-screenplay-xk6008" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-640.webp 640w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-960.webp 960w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-960.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-400.webp 640w, /assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ingersoll-screenplay-xk6008-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Pongmania · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-secretary-at-typewriter-1912-3192197470" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-400.webp 640w, /assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-secretary-at-typewriter-1912-3192197470-800.webp" alt="分镜评审：让摄影和剪辑先挑错 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1026" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：分镜评审：让摄影和剪辑先挑错。 <span class="media-credit">摄影：Snyder, Frank R. Flickr: Miami U. Libraries - Digital Collections · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

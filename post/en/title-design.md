@@ -131,8 +131,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-post-photographer-and-video-shooter-at-work" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-640.webp 640w, /assets/media/derived/photo-post-photographer-and-video-shooter-at-work-960.webp 960w, /assets/media/derived/photo-post-photographer-and-video-shooter-at-work-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-960.webp" alt="Licensed stock context photo related to Title Design: Readable Before Cool (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-photographer-and-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photographer-and-video-shooter-at-work-800.webp" alt="Licensed stock context photo related to Title Design: Readable Before Cool (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Title Design: Readable Before Cool. <span class="media-credit">Photo: KelvinJM · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-thomas-bresson-machaon-1-by-edit" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-thomas-bresson-machaon-1-by-edit-400.webp 640w, /assets/media/derived/photo-post-thomas-bresson-machaon-1-by-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-thomas-bresson-machaon-1-by-edit-800.webp" alt="Licensed stock context photo related to Title Design: Readable Before Cool (not a test of this page)" width="1280" height="950" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Title Design: Readable Before Cool. <span class="media-credit">Photo: Thomas Bresson · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -152,6 +152,11 @@ Download the [Subtitle Reference and Proofreading Record](../../assets/templates
 | Observed result | Sequence, source and export timebases are recorded. |
 | Failure condition | the page no longer applies when conditions change or checks fail |
 
+<figure class="article-photo" data-media-id="photo-main-karen-loveland-directs-filming-of-a-movie-for-th" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-400.webp 640w, /assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-karen-loveland-directs-filming-of-a-movie-for-th-800.webp" alt="Licensed stock context photo related to The Subtitles Are Hard to Read (not a test of this page)" width="1280" height="816" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Subtitles Are Hard to Read. <span class="media-credit">Photo: Smithsonian Institution · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [SRT Subtitles: Encoding, Timing, Punctuation](https://tools.tvcn.org/en/article/subtitle-srt/) downstream and [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) sideways.
 

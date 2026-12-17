@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [formats.talk.talking-head, formats.documentary.documentary, formats.short-drama.short-drama-template]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：导播要在 60 分钟直播前用 1 张流程单确认 12 段各 5 分钟的画面、声音、字幕和检查人，任何一段缺项就不开播。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 - 症状：某段检查人漏签；原因：交接时忘了；修复：段前 30 秒核对签字，缺签不开段。
 - 症状：直播中手机通知入镜；原因：备用机未开勿扰；修复：开勿扰并贴提示纸。
 
+<figure data-media-id="formats-template-live-run-sheet-deep-check">
+  <img src="/images/diagrams/zh/formats-template-live-run-sheet-check-zh.svg" width="1280" height="720" alt="直播流程单模板：60 分钟 12 段逐段检查 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“直播流程单模板第 5 段声音来源为空”，优先动作是“只写了主麦克风”，验证时看“补上备份麦克风或手机录音来源”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“表头写清 60 分钟、12 段、开播时间和检查人”作为第一项，配合“在表头写节目名、开播时间、总时长 60 分钟、12 段和检查人姓名。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 表头写清 60 分钟、12 段、开播时间和检查人
 - [ ] 12 行每行有起止时间、画面、声音、字幕和备用方案
@@ -90,7 +106,7 @@ related: [formats.talk.talking-head, formats.documentary.documentary, formats.sh
 
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-960.webp" alt="直播流程单模板：60 分钟 12 段逐段检查 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2-800.webp" alt="直播流程单模板：60 分钟 12 段逐段检查 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：直播流程单模板：60 分钟 12 段逐段检查。 <span class="media-credit">摄影：Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

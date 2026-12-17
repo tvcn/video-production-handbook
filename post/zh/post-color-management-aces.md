@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：围绕“多机位色彩管理：3 台不同相机进 1 条时间线怎么统一”，多机位色彩统一 4 步：正确识别输入色彩空间、统一到 1 个时间线色彩空间、用色卡对齐白平衡曝光、逐镜微调肤色。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -33,6 +36,10 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
   <figcaption>看多机位色彩：3 台相机分别解释输入、统一时间线、色卡对齐并逐切点查肤色。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-post-color-management-aces-deep-check">
+  <img src="/images/diagrams/zh/post-post-color-management-aces-check-zh.svg" width="1280" height="720" alt="多机位色彩管理：3 台不同相机进 1 条时间线怎么统一 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：识别输入；建统一时间线。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 结论：多机位色彩统一 4 步：正确识别输入色彩空间、统一到 1 个时间线色彩空间、用色卡对齐白平衡曝光、逐镜微调肤色。
@@ -66,6 +73,14 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 - 症状：建统一时间线没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
 - 症状：对色卡没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“多机位色彩管理：3 台不同相机进 1 条时间线怎么统一第1步：识别输入出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“识别输入”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：识别输入：逐台记录相机色彩模式（Log 曲线、色域、伽马）与帧率，导入时按对应输入变换解释，不默认全当 Rec.709。”作为第一项，配合“识别输入：逐台记录相机色彩模式（Log 曲线、色域、伽马）与帧率，导入时按对应输入变换解释，不默认全当 Rec.709。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第1步完成：识别输入：逐台记录相机色彩模式（Log 曲线、色域、伽马）与帧率，导入时按对应输入变换解释，不默认全当 Rec.709。
 - [ ] 第2步完成：建统一时间线：选择 1 个工作色彩空间如 DaVinci Wide Gamut 或 ACES，把 3 台素材各自转换进来，渲染测试 1 条。
@@ -76,6 +91,11 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ## 同站延伸
 <a href="../post-roughcut-notes-batch/">粗剪反馈整理：把 50 条意见合并成 10 个决策</a> · <a href="../post-export-bitrate-ladder/">导出码率阶梯：同 1 条片 3 个版本怎么不糊</a>
 <p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+<figure class="article-photo" data-media-id="photo-post-pof-osan-ab-grading-usace-p15141coll5-10495" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-400.webp 640w, /assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-800.webp" alt="多机位色彩管理：3 台不同相机进 1 条时间线怎么统一 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="874" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：多机位色彩管理：3 台不同相机进 1 条时间线怎么统一。 <span class="media-credit">摄影：Wikimedia Commons contributor · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

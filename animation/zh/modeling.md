@@ -133,6 +133,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一个角色模型。动作：从大块面起，每加一层边就退回剪影视图检查一次。通过信号：只看剪影能认出角色和厚度。失败现象：一上来做毛孔，细分再多轮廓也不像。下一步：删掉细节层，回大块面重做剪影。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-body-motion-capture" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-body-motion-capture-400.webp 640w, /assets/media/derived/photo-animation-body-motion-capture-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-body-motion-capture-800.webp" alt="建模：面数与轮廓 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：建模：面数与轮廓。 <span class="media-credit">摄影：Raíssa Ruschel · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。
 

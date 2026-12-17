@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Multicam colour management: bringing three cameras into one timeline, Four steps unify multicam colour: identify each input colour space, map all into one timeline space, align white balance and exposure with a chart and fine-tune skin clip by clip. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [post.editing.rough-cut, post.color.color, post.sound.loudness]
   <figcaption>See multicam colour: three cameras interpreted separately, mapped to one timeline, chart-matched and checked at each cut.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="post-post-color-management-aces-deep-check">
+  <img src="/images/diagrams/en/post-post-color-management-aces-check-en.svg" width="1280" height="720" alt="Multicam colour management: bringing three cameras into one  three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Identify inputs; Build one timeline. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Four steps unify multicam colour: identify each input colour space, map all into one timeline space, align white balance and exposure with a chart and fine-tune skin clip by clip.
@@ -67,6 +74,14 @@ Conditions: three cameras, one colour chart, five seconds per camera. Recalc: 3 
 - Symptom: Build one timeline: choose a working space such as DaVinci W leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Match with a chart: shoot five seconds of a colour chart on  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Multicam colour management: bringing three cameras into one timeline step 1: Identify inputs: log each camera's colour mode, gamut, gamma and frame drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Identify inputs: log each camera's colour mode, gamut, gamma and frame rate, and interpret clips with the matching input transform instead of assuming Rec.709." and note the date, conditions and observed result while running "Identify inputs: log each camera's colour mode, gamut, gamma and frame rate, and interpret clips with the matching input transform instead o". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Identify inputs: log each camera's colour mode, gamut, gamma and frame rate, and interpret clips with the matching input transform instead of assuming Rec.709.
 - [ ] Step 2 done: Build one timeline: choose a working space such as DaVinci Wide Gamut or ACES, convert all three cameras into it and render one test shot.
@@ -77,6 +92,11 @@ Conditions: three cameras, one colour chart, five seconds per camera. Recalc: 3 
 ## Same-site next reads
 <a href="../post-roughcut-notes-batch/">Rough-cut feedback: turning 50 notes into ten decisions</a> · <a href="../post-export-bitrate-ladder/">Export bitrate ladder: keeping three versions of one film sharp</a>
 <p>Further reading: <a href="https://post.tvcn.org/en/article/rough-cut/">Rough cut</a> · <a href="https://post.tvcn.org/en/article/color/">Color</a></p>
+<figure class="article-photo" data-media-id="photo-post-pof-osan-ab-grading-usace-p15141coll5-10495" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-400.webp 640w, /assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-pof-osan-ab-grading-usace-p15141coll5-10495-800.webp" alt="Licensed stock context photo related to Multicam colour management: bringing three cameras into one timeline (not a test of this page)" width="1280" height="874" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Multicam colour management: bringing three cameras into one timeline. <span class="media-credit">Photo: Wikimedia Commons contributor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -130,8 +130,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-post-video-production-workers-in-studio-studying-bank-of" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-640.webp 640w, /assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-960.webp 960w, /assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-960.webp" alt="HDR：先有 HDR 的素材和监看 相关场景与器材的图库示意照片（非本页实测）" width="960" height="650" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-400.webp 640w, /assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-production-workers-in-studio-studying-bank-of-800.webp" alt="HDR：先有 HDR 的素材和监看 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="867" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：HDR：先有 HDR 的素材和监看。 <span class="media-credit">摄影：Ryan Hagerty · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-400.webp 640w, /assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a-800.webp" alt="HDR：先有 HDR 的素材和监看 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：HDR：先有 HDR 的素材和监看。 <span class="media-credit">摄影：DmitTrix · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

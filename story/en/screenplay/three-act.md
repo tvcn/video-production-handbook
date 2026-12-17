@@ -148,6 +148,11 @@ Download the three-act function and causality record. Fill "start—trigger—pr
 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles three-act functions, turns and whole-story causality. Its cluster owner is <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a>; first decide there whether the midpoint truly changes method, then return here to build the three-act frame. Character choices, voice-over and composition belong to their own pages; minute ratios do not replace function.</p></section>
+<figure class="article-photo" data-media-id="photo-story-office-typewriter-desk-employee-plug-fortepan-22" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-400.webp 640w, /assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-office-typewriter-desk-employee-plug-fortepan-22-800.webp" alt="Licensed stock context photo related to Three Acts: Put the Character Against a Wall (not a test of this page)" width="1280" height="922" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Three Acts: Put the Character Against a Wall. <span class="media-credit">Photo: FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown. · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) sideways.
 

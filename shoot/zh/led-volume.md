@@ -134,12 +134,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-s-ance-de-projection-cin-ucad-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-640.webp 640w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-960.webp 960w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-960.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="432" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-400.webp 640w, /assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-s-ance-de-projection-cin-ucad-01-800.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="576" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：先对跟踪，再对光。 <span class="media-credit">摄影：4MAPS · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-640.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-960.webp 960w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-960.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="960" height="541" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-400.webp 640w, /assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-800.webp" alt="LED 虚拟拍摄：先对跟踪，再对光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="721" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：LED 虚拟拍摄：先对跟踪，再对光。 <span class="media-credit">摄影：Bernd Schwabe in Hannover · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

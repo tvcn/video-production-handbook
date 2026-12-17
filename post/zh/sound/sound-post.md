@@ -154,8 +154,13 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
 
 
 <figure class="article-photo" data-media-id="photo-post-video-shooter-at-work" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-640.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-960.webp 960w, /assets/media/derived/photo-post-video-shooter-at-work-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-960.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-video-shooter-at-work-400.webp 640w, /assets/media/derived/photo-post-video-shooter-at-work-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-video-shooter-at-work-800.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：KelvinJM · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-photo-two-female-technicians-at-editing-tables-w" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-400.webp 640w, /assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-photo-two-female-technicians-at-editing-tables-w-800.webp" alt="声音后期：终混、母版与接收链路测量 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="943" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：声音后期：终混、母版与接收链路测量。 <span class="media-credit">摄影：Unknown authorUnknown author · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

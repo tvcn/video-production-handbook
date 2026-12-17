@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.wedding.wedding-structure, formats.wedding.wedding-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S16
 - S43
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="wedding-breakdown-core">
@@ -129,6 +132,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/travel/)——判断是�
 | 仪式段落被花絮和转场切碎，誓词听不完整 | 拉片只按好看分配时长，没标哪个节点不能断 | 给誓词和交换戒指留完整时间码，不在中间插特写 |
 | 祝福段全是套话脸，没有一句具体的话 | 把祝福当群体镜头，没找有内容的人 | 找一两个说了具体事的人，收在他们的原声上 |
 
+<figure data-media-id="formats-wedding-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-wedding-breakdown-check-zh.svg" width="1280" height="720" alt="婚礼拉片：6 分钟怎么不拍成流程 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把婚礼片拍成流程清单，漏掉准备时的小动作”，优先动作是“0:00–0:10 ｜画面：准备时的小动作：手”，验证时看“入场/戒指/誓言三件都有保底机位。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“入场/戒指/誓言三件都有保底机位。”作为第一项，配合“0:00–0:10 ｜画面：准备时的小动作：手、衣服、门缝。声音：环境声/拉链声。作用：先拍人，不拍场地。可偷：一个手部动作。不可偷：用场地大景开场——看到「入”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>婚礼片的骨架是“准备—到场—仪式—誓言—戒指—家人—宴会—舞会—安静—肖像—离开”。它不需要拍完所有流程，它需要让观众看见两个人怎么在一天里变成一家人。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，6 分钟的片子就会散。</p>
@@ -144,8 +160,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/travel/)——判断是�
 
 
 <figure class="article-photo" data-media-id="photo-formats-tv-compound-2472287409" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-640.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-960.webp 960w, /assets/media/derived/photo-formats-tv-compound-2472287409-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-960.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片（非本页实测）" width="960" height="589" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-tv-compound-2472287409-400.webp 640w, /assets/media/derived/photo-formats-tv-compound-2472287409-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-tv-compound-2472287409-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="786" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Brian Cantoni · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-4400" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-4400-800.webp" alt="婚礼拉片：6 分钟怎么不拍成流程 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：婚礼拉片：6 分钟怎么不拍成流程。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

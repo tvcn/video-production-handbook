@@ -130,8 +130,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-2020-track" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2020-track-640.webp 640w, /assets/media/derived/photo-shoot-dolly-2020-track-960.webp 960w, /assets/media/derived/photo-shoot-dolly-2020-track-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2020-track-960.webp" alt="Licensed stock context photo related to Permits: Parks, Transit, Shops (not a test of this page)" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-2020-track-400.webp 640w, /assets/media/derived/photo-shoot-dolly-2020-track-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-2020-track-800.webp" alt="Licensed stock context photo related to Permits: Parks, Transit, Shops (not a test of this page)" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Permits: Parks, Transit, Shops. <span class="media-credit">Photo: FleurDeOdile · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-holo-camera-rig-nara-17475299" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475299-400.webp 640w, /assets/media/derived/photo-shoot-holo-camera-rig-nara-17475299-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475299-800.webp" alt="Licensed stock context photo related to Permits: Parks, Transit, Shops (not a test of this page)" width="1280" height="1006" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Permits: Parks, Transit, Shops. <span class="media-credit">Photo: Unknown authorUnknown author or not provided · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

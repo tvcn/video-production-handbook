@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a learner with basic modeling knowledge has 5 days for one 5-second 3D shot, handing off one file for each of five stages: blockout, materials, lighting, render and delivery.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 5 seconds, 24fps, 1 shot, 3 materials, 2 lights. Recalc: 5 seconds x
 - Symptom: Materials look like plastic; Cause: Roughness was set to 0.1 everywhere; Fix: Set per-material roughness between 0.35 and 0.6.
 - Symptom: Rendered frames show noise; Cause: Sampling stayed at 64; Fix: Switch to 128 samples and re-render the frame.
 
+<figure data-media-id="animation-path-3d-shot-deep-check">
+  <img src="/images/diagrams/en/animation-path-3d-shot-check-en.svg" width="1280" height="720" alt="5-day single-shot 3D learning path — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Day 2 of the 5-day 3D path runs late on materials", with "Cut from 6 materials to 3 and reuse them" as the first action and "Asset list shows 3 materials" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Five days cover five stages with five stage files" and note the date, conditions and observed result while running "Day 1: block three main objects and one camera with gray models, locking start and end positions within 5 seconds.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Five days cover five stages with five stage files
 - [ ] Film is 5 seconds at 24fps, 120 frames
@@ -91,7 +107,7 @@ Conditions: 5 seconds, 24fps, 1 shot, 3 materials, 2 lights. Recalc: 5 seconds x
 
 
 <figure class="article-photo" data-media-id="photo-animation-brandon-kutcha-creating-origami-animation-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-640.webp 640w, /assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-960.webp 960w, /assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-960.webp" alt="Licensed stock context photo related to 5-day single-shot 3D learning path (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-400.webp 640w, /assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-brandon-kutcha-creating-origami-animation-2-800.webp" alt="Licensed stock context photo related to 5-day single-shot 3D learning path (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 5-day single-shot 3D learning path. <span class="media-credit">Photo: Intel Free Press · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

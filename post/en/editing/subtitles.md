@@ -144,8 +144,13 @@ Download the subtitle production and delivery record. It includes a master card,
 
 
 <figure class="article-photo" data-media-id="photo-post-wwoz-broadcast-board-21-oct-2019" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-640.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp 960w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-960.webp" alt="Licensed stock context photo related to Subtitles: Help Them Read, Not Just Transcribe (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-400.webp 640w, /assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-wwoz-broadcast-board-21-oct-2019-800.webp" alt="Licensed stock context photo related to Subtitles: Help Them Read, Not Just Transcribe (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Infrogmation of New Orleans · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-the-martin-grade-florida-scenic-route-ii-color-v" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-400.webp 640w, /assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-the-martin-grade-florida-scenic-route-ii-color-v-800.webp" alt="Licensed stock context photo related to Subtitles: Help Them Read, Not Just Transcribe (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Subtitles: Help Them Read, Not Just Transcribe. <span class="media-credit">Photo: Rob Olivera · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

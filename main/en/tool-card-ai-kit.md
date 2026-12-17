@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <p>An AI workflow is not "one prompt and a finished film." Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-tool-card-ai-kit-deep-check">
+  <img src="/images/diagrams/en/main-tool-card-ai-kit-check-en.svg" width="1280" height="720" alt="AI Workflow Kit three-step field check diagram">
+  <figcaption>Compare these three checks before starting: The same character across three angles keeps…; The same character changes face. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -110,6 +117,14 @@ Worked example: generating 3 shots at 5 yuan each costs 15 yuan; if 2 shots need
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The same character changes face, hair and clothes across angles — so you keep rerolling", with "Script, reference, generator, upscale, comp, and label." as the first action and "[ ] The same character across three angles keeps face, hair, wardrobe and light direction" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The same character drifts across angles, or rerolling without script and references Generation started with no script or references, so a good roll cannot join a continuous cut Fix script and character references first, ". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The same character across three angles keeps face, hair, wardrobe and light direction" and note the date, conditions and observed result while running "The same character across three angles keeps face, hair, wardrobe and light direction". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] The same character across three angles keeps face, hair, wardrobe and light direction
@@ -136,6 +151,11 @@ Experience page. An AI-assisted desk review of the page AI Workflow Kit checked 
 | Equipment and setting | tools and versions listed in the steps on this page |
 | Observed result | The same character across three angles keeps face, hair, wardrobe and light direction |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+<figure class="article-photo" data-media-id="photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-400.webp 640w, /assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kin-800.webp" alt="Licensed stock context photo related to AI Workflow Kit (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: AI Workflow Kit. <span class="media-credit">Photo: MoussaFernandez · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) downstream and [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) sideways.

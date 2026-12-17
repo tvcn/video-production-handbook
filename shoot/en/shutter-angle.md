@@ -136,8 +136,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-18" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-960.webp" alt="Licensed stock context photo related to Shutter Angle: The Amount of Blur (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-18-800.webp" alt="Licensed stock context photo related to Shutter Angle: The Amount of Blur (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Shutter Angle: The Amount of Blur. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-camera-rig-at-hagar-qim-malta-34466665480" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-camera-rig-at-hagar-qim-malta-34466665480-400.webp 640w, /assets/media/derived/photo-shoot-camera-rig-at-hagar-qim-malta-34466665480-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-camera-rig-at-hagar-qim-malta-34466665480-800.webp" alt="Licensed stock context photo related to Shutter Angle: The Amount of Blur (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Shutter Angle: The Amount of Blur. <span class="media-credit">Photo: Sebastiaan ter Burg from Utrecht, The Netherlands · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -24,6 +24,8 @@ authors:
 - TVCN 片型组
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.tutorial.tutorial-structure, formats.tutorial.tutorial-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -31,6 +33,7 @@ sources:
 - S29
 - S42
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="tutorial-breakdown-core">
@@ -129,6 +132,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 | 一格里同时塞了三个动作，观众跟不上哪一步是关键 | 时间码拆开了但每格仍有多件事 | 一个问题只教一件事，每格只留一个动作，其余拆到下一格 |
 | 教程讲完没有验收，观众不知道自己学没学会 | 把「讲过」当成「学会」，没设检查点 | 结尾给一个能自己对照的验收动作，让观众暂停照做一次 |
 
+<figure data-media-id="formats-tutorial-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-tutorial-breakdown-check-zh.svg" width="1280" height="720" alt="教程拉片：5 分钟怎么让人学会 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“先讲目录，10 秒内看不到完成结果”，优先动作是“0:00–0:10 ｜画面：先给完成结果，不先讲目录”，验证时看“前 10 秒给完成结果。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“前 10 秒给完成结果。”作为第一项，配合“0:00–0:10 ｜画面：先给完成结果，不先讲目录。声音：结果声/一句承诺。作用：让观众知道学完能做什么。可偷：结果先行。不可偷：开场讲目录——看到「前 10”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>教程的骨架是“结果—材料—步骤一—步骤二—步骤三—检查—失败—复盘—下一步—行动”。每一步都要能被跟着做；不能跟，就不是教程，是展示。</p><p>看结构时只问三件事：前 10 秒给了什么证据；中段每 10–15 秒有没有新信息；结尾是否只落一个动作、一个变化或一个问题。这三件事任何一件缺失，5 分钟的片子就会散。</p>
@@ -144,8 +160,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断�
 
 
 <figure class="article-photo" data-media-id="photo-formats-disney-animation-building-entrance-51010919125" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-640.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-960.webp 960w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-960.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-400.webp 640w, /assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Tony Mariotti from Los Angeles, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-nfts-tv-studio-in-2018" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-400.webp 640w, /assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-nfts-tv-studio-in-2018-800.webp" alt="教程拉片：5 分钟怎么让人学会 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：教程拉片：5 分钟怎么让人学会。 <span class="media-credit">摄影：Enbytv · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

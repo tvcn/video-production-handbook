@@ -121,8 +121,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1996-path" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1996-path-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-960.webp" alt="道具连贯：杯子放在哪 相关场景与器材的图库示意照片（非本页实测）" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1996-path-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1996-path-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1996-path-800.webp" alt="道具连贯：杯子放在哪 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：道具连贯：杯子放在哪。 <span class="media-credit">摄影：JasonHo1222 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-holo-camera-rig-nara-17475269" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-400.webp 640w, /assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475269-800.webp" alt="道具连贯：杯子放在哪 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：道具连贯：杯子放在哪。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

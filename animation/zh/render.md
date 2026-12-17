@@ -134,6 +134,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一条已锁定的时间线。动作：先锁采样压噪点，再定分辨率，渲染后抽开头、中间动作、结尾字幕三点回放。通过信号：三点回放噪点一致、字幕清晰。失败现象：噪点没压住，4K 只是更大的脏画面。下一步：回到采样设置，先降噪再重渲染。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-kyoto-animation-studio-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1-400.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1-800.webp" alt="渲染：采样与噪点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：渲染：采样与噪点。 <span class="media-credit">摄影：Mike Hattsu · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [低照度拍摄：噪点、快门与实用光](https://shoot.tvcn.org/article/deep-low-light/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。
 

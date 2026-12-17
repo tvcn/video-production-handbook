@@ -133,6 +133,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一张灰球和一张方格图。动作：把粗糙度从 0.2 调到 0.8，只看高光大小变化。通过信号：能说出 0.2 与 0.8 两球分别像塑料还是哑光。失败现象：先贴纹理再调粗糙度，纹理会盖住材质的差别。下一步：删掉纹理，回灰球定完粗糙度再贴图。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-jar-blue-and-white-porcelain-with-design-of-chin" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-400.webp 640w, /assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-jar-blue-and-white-porcelain-with-design-of-chin-800.webp" alt="材质：粗糙度与高光 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：材质：粗糙度与高光。 <span class="media-credit">摄影：掬茶 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [伪色：一眼看高光](https://shoot.tvcn.org/article/false-color/)，横向读 [Layout：镜头与资产交接](https://animation.tvcn.org/article/layout/)。
 

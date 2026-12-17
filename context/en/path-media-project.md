@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a campus media team has 7 days to publish one 3-minute video through four compliance gates, ending with a complete verification and rights pack before release.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 
 - Symptom: Music is not credited at the end; Cause: Track and author omitted; Fix: Add one credit line per license terms.
 - Symptom: Claim goes beyond verification; Cause: Headline states a definite conclusion; Fix: Rewrite the headline within verified facts.
 
+<figure data-media-id="context-path-media-project-deep-check">
+  <img src="/images/diagrams/en/context-path-media-project-check-en.svg" width="1280" height="720" alt="7-day compliance path for a campus media project — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "On day 3 the 7-day campus compliance path lacks a location release", with "The venue contact changed" as the first action and "Photograph the signed location release before shooting" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Seven days follow 2/2/2/1 with daily notes" and note the date, conditions and observed result while running "Days 1-2: choose the story and verify 2 key facts with 2 independent sources each; deliver a verification sheet.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Seven days follow 2/2/2/1 with daily notes
 - [ ] Two key facts each have 2 independent sources
@@ -91,7 +107,7 @@ Conditions: 3-minute video, 7 days, 4 gates, one file each. Recalc: 3 minutes = 
 
 
 <figure class="article-photo" data-media-id="photo-context-boite-film-8-mm-kodak-verso" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-640.webp 640w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp 960w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-960.webp" alt="Licensed stock context photo related to 7-day compliance path for a campus media project (not a test of this page)" width="960" height="671" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-400.webp 640w, /assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-boite-film-8-mm-kodak-verso-800.webp" alt="Licensed stock context photo related to 7-day compliance path for a campus media project (not a test of this page)" width="1280" height="894" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: 7-day compliance path for a campus media project. <span class="media-credit">Photo: Lionel Allorge · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

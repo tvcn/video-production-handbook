@@ -25,6 +25,8 @@ diagram_caption: 先问镜头是否提供因果或新信息，再决定保留、
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.color.scopes, post.accessibility.sdh, shoot.camera.composition]
 sources:
 - S34
@@ -34,6 +36,7 @@ test_context: "示例采用 25 fps、00:00:00:00 起点的非丢帧时间码演�
 known_failures: "需主动检查：旧版时间线兼容、不同 Log 素材映射、代理丢失后的回套，以及波纹删除后的时间码漂移。"
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -116,6 +119,19 @@ verified: 2026-11-28
 <tr><td>修改清单写“第二段没感觉”</td><td>问题没有定位到时间码和信息缺口</td><td>改写成某一时间点、观众不知道什么、需要增加或删除什么</td></tr>
 </tbody></table></div>
 
+<figure data-media-id="post-rough-cut-deep-check">
+  <img src="/images/diagrams/zh/post-rough-cut-check-zh.svg" width="1280" height="720" alt="粗剪：先让片子成立 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“”，优先动作是“”，验证时看“”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“症状 / 真正原因 / 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“[ ] 一句话故事只有一位主角、一个主要目标和一个核心阻力。”作为第一项，配合“写一句话故事。用“谁想要什么，但因为什么阻力，必须做什么”描述全片；出现第二个主角目标时先合并或删减，不急着摆镜头。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 <h2>验收清单</h2>
 <ul>
 <li>[ ] 一句话故事只有一位主角、一个主要目标和一个核心阻力。</li>
@@ -147,8 +163,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-640.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp 960w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-splice-vision-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="粗剪：先让片子成立 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：粗剪：先让片子成立。 <span class="media-credit">摄影：Sintegrity · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

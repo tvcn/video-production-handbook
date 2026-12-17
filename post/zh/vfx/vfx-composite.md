@@ -164,8 +164,13 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 
 
 <figure class="article-photo" data-media-id="photo-post-fukushima-central-television-studio-201504" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-640.webp 640w, /assets/media/derived/photo-post-fukushima-central-television-studio-201504-960.webp 960w, /assets/media/derived/photo-post-fukushima-central-television-studio-201504-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-960.webp" alt="合成验收卡：先同光，再修边 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-400.webp 640w, /assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-fukushima-central-television-studio-201504-800.webp" alt="合成验收卡：先同光，再修边 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：合成验收卡：先同光，再修边。 <span class="media-credit">摄影：藍原あおい · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-control-room-of-supernatural-sound" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-control-room-of-supernatural-sound-400.webp 640w, /assets/media/derived/photo-post-control-room-of-supernatural-sound-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-control-room-of-supernatural-sound-800.webp" alt="合成验收卡：先同光，再修边 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：合成验收卡：先同光，再修边。 <span class="media-credit">摄影：eyeliam from Portland, United States · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

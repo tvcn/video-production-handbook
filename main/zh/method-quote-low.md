@@ -155,6 +155,11 @@ sources:
 <ul><li>成本底线含器材软件保险税</li><li>利润单独加</li><li>按拍摄天数算工作量</li><li>使用范围五项分开</li><li>自然流量和付费投放不同价</li><li>修改轮次单独列</li><li>加急和额外尺寸单独列</li><li>源文件单独列</li><li>谈判砍范围不砍日费</li><li>定金尾款取消写进合同</li></ul><p>低价换来的不是客户，是一次性客户；合理报价换来的才是能重复合作的人。</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-400.webp 640w, /assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-qtq9-sony-studio-camera-with-canon-lense-2011081-800.webp" alt="报价太低 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="847" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：报价太低。 <span class="media-credit">摄影：NJM2010 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [跨境制作发票与税务：合同、发票、代扣代缴](https://context.tvcn.org/article/invoice-tax-cross-border/)，下游读 [预算与报价：把风险写进数字](https://tools.tvcn.org/article/budget-quote/)，横向读 [客户反复改](https://tvcn.org/article/method-client-revision/)。
 

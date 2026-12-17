@@ -156,8 +156,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-640.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-960.webp 960w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-960.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片（非本页实测）" width="960" height="629" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="838" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-screenplay-manuscripts-of-in-time-with-you-intro" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-400.webp 640w, /assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-screenplay-manuscripts-of-in-time-with-you-intro-800.webp" alt="表演指导：排练、给笔记、尺度 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：表演指导：排练、给笔记、尺度。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

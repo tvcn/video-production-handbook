@@ -141,8 +141,13 @@ Experience page. An AI-assisted desk review of the page Short Drama Template: A 
 
 
 <figure class="article-photo" data-media-id="photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-640.webp 640w, /assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-960.webp 960w, /assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-960.webp" alt="Licensed stock context photo related to Short Drama Template: A Hook Every Thirty Seconds (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-400.webp 640w, /assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0-800.webp" alt="Licensed stock context photo related to Short Drama Template: A Hook Every Thirty Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Short Drama Template: A Hook Every Thirty Seconds. <span class="media-credit">Photo: g_sakketos · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-stuart-wolfe-the-artist-s-studio-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-400.webp 640w, /assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-stuart-wolfe-the-artist-s-studio-4-800.webp" alt="Licensed stock context photo related to Short Drama Template: A Hook Every Thirty Seconds (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Short Drama Template: A Hook Every Thirty Seconds. <span class="media-credit">Photo: Smokeonthewater · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

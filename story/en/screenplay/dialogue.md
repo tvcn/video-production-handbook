@@ -207,8 +207,13 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 
 
 <figure class="article-photo" data-media-id="photo-story-easyhdr-preset-selective-color-blue" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-640.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-960.webp 960w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-960.webp" alt="Licensed stock context photo related to Dialogue: Let Them Fight with Words, Not Explain (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-400.webp 640w, /assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-easyhdr-preset-selective-color-blue-800.webp" alt="Licensed stock context photo related to Dialogue: Let Them Fight with Words, Not Explain (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Dialogue: Let Them Fight with Words, Not Explain. <span class="media-credit">Photo: Acabashi · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rich-monitor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rich-monitor-400.webp 640w, /assets/media/derived/photo-story-rich-monitor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rich-monitor-800.webp" alt="Licensed stock context photo related to Dialogue: Let Them Fight with Words, Not Explain (not a test of this page)" width="1280" height="849" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Dialogue: Let Them Fight with Words, Not Explain. <span class="media-credit">Photo: Megmegsmegs · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

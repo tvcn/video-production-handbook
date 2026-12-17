@@ -139,8 +139,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-640.webp 640w, /assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-960.webp 960w, /assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-960.webp" alt="机身与镜头：一机三镜的现实组合 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-400.webp 640w, /assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015-800.webp" alt="机身与镜头：一机三镜的现实组合 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：机身与镜头：一机三镜的现实组合。 <span class="media-credit">摄影：YATBAOINGAI Menrem · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-ksnv-channel-3-news-in-valley-hs-cafeteria" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-ksnv-channel-3-news-in-valley-hs-cafeteria-400.webp 640w, /assets/media/derived/photo-tools-ksnv-channel-3-news-in-valley-hs-cafeteria-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-ksnv-channel-3-news-in-valley-hs-cafeteria-800.webp" alt="机身与镜头：一机三镜的现实组合 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：机身与镜头：一机三镜的现实组合。 <span class="media-credit">摄影：Noah Wulf · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.real-estate.real-estate-video-template, formats.short-drama.short-drama-breakdown, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="real-estate-video-structure-core">
@@ -104,6 +107,19 @@ source_kind: sourced
 
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
 
+<figure data-media-id="formats-real-estate-video-structure-deep-check">
+  <img src="/images/diagrams/zh/formats-real-estate-video-structure-check-zh.svg" width="1280" height="720" alt="房产空间结构：六个拍点 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“用广角扫楼，看不到门口的问题和动线”，优先动作是“从门口的钥匙、鞋或快递开始”，验证时看“第一拍能看出谁住进来”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“1. 先拍广角航拍：观众只看到楼，不知道谁住进来。把第一拍换成门口的一个生活问题。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“六拍每一拍都能用一句话说清。”作为第一项，配合“门口问题——看到「六拍每一拍都能用一句话说清」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>房产空间结构只回答一个现场问题：每个镜头回答哪个居住问题。能复述「门口问题—空间动线—一个功能—一个细节—光线/时间—离开」并逐条对上空间证据，才算读懂；说不出居住问题就先回到户型图，不要先开机。</p><p>适合：有真实可走通的动线、能指出具体功能细节、并能在合适时段拍到自然光的空间。不适合：只剩效果图或样板间摆设、不允许拍自然光的房源；这类素材先换成平面讲解页。</p>
@@ -115,8 +131,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-uefa-euro-2020-television-studio-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-640.webp 640w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-960.webp 960w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-960.webp" alt="房产空间结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-400.webp 640w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp" alt="房产空间结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：房产空间结构：六个拍点。 <span class="media-credit">摄影：Leif Jørgensen · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-800.webp" alt="房产空间结构：六个拍点 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="665" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：房产空间结构：六个拍点。 <span class="media-credit">摄影：Kinglevel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

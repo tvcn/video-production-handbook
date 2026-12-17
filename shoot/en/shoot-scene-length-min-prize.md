@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Set protection: how many seconds each shot needs to be editable, Protection timing: at least eight seconds for a regular shot, three seconds each side of an action and two complete takes per interview answer, plus one second of pre-roll. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
   <figcaption>See shot protection: eight seconds regular, three seconds each side of action, one second pre-roll and two interview takes per answer.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-shoot-scene-length-min-prize-deep-check">
+  <img src="/images/diagrams/en/shoot-shoot-scene-length-min-prize-check-en.svg" width="1280" height="720" alt="Set protection: how many seconds each shot needs to be edita three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set minimum length; Add pre-roll. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Protection timing: at least eight seconds for a regular shot, three seconds each side of an action and two complete takes per interview answer, plus one second of pre-roll.
@@ -67,6 +74,14 @@ Conditions: eight seconds for regular shots, three seconds each side of action, 
 - Symptom: Add pre-roll: record one second before calling start and wai leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Get full answers: record at least two takes per interview qu leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Set protection: how many seconds each shot needs to be editable step 1: Set minimum length: count eight seconds before stopping regular shots; drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set minimum length: count eight seconds before stopping regular shots; start three seconds before an action and roll three seconds after it ends." and note the date, conditions and observed result while running "Set minimum length: count eight seconds before stopping regular shots; start three seconds before an action and roll three seconds after it ". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set minimum length: count eight seconds before stopping regular shots; start three seconds before an action and roll three seconds after it ends.
 - [ ] Step 2 done: Add pre-roll: record one second before calling start and wait one second after the slate before speech so heads are not clipped.
@@ -77,6 +92,11 @@ Conditions: eight seconds for regular shots, three seconds each side of action, 
 ## Same-site next reads
 <a href="../shoot-night-street-exposure/">Night market shooting: setting high ISO without mush when there is no fill</a> · <a href="../shoot-lens-dirty-fix/">On-set lens spots: three places to check in two minutes</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+<figure class="article-photo" data-media-id="photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-400.webp 640w, /assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-4-800.webp" alt="Licensed stock context photo related to Set protection: how many seconds each shot needs to be editable (not a test of this page)" width="1280" height="887" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Set protection: how many seconds each shot needs to be editable. <span class="media-credit">Photo: U.S. Air Force photo by Senior Airman Amanda Jett · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

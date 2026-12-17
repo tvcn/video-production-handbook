@@ -31,9 +31,12 @@ sources:
 test_context: "Review environment: Windows 11 + Chrome 131; checked against public software pages and a short 4K timeline; no benchmark run."
 known_failures: "Known failure modes: subscription price or feature changes; machine performance variance; plug-in compatibility."
 verified: 2026-11-23
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -120,6 +123,19 @@ Recompute: move media from card to backup, run an export test of 5 minutes, veri
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="tools-buy-post-software-deep-check">
+  <img src="/images/diagrams/en/tools-buy-post-software-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "A subscription buys a tool, not judgment.", with "Media: camera card → two backups → checksum." as the first action and "The timeline references proxies; originals stay untouched." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Move / Result / Replace with". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The timeline references proxies; originals stay untouched." and note the date, conditions and observed result while running "The timeline references proxies; originals stay untouched.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ol><li>The timeline references proxies; originals stay untouched.</li><li>Transform colour before grading; do not hide it with a LUT.</li><li>Dialogue is intelligible solo; music does not cover words.</li><li>Export one H.264 and one ProRes with correct specs.</li><li>Archive project, originals, outputs and subtitles.</li><li>Client review has a version number and deadline.</li></ol><p>Miss one and the last hour becomes rework.</p>
@@ -133,8 +149,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-640.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-960.webp 960w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-960.webp" alt="Licensed stock context photo related to Post Software and Delivery: Workflow Before Tools (not a test of this page)" width="960" height="496" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01-800.webp" alt="Licensed stock context photo related to Post Software and Delivery: Workflow Before Tools (not a test of this page)" width="1280" height="662" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Post Software and Delivery: Workflow Before Tools. <span class="media-credit">Photo: Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-400.webp 640w, /assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-bengal-monitor-at-anawilundawa-bird-sanctuary-a-800.webp" alt="Licensed stock context photo related to Post Software and Delivery: Workflow Before Tools (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Post Software and Delivery: Workflow Before Tools. <span class="media-credit">Photo: Senthi Aathavan Senthilverl · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

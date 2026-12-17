@@ -148,8 +148,13 @@ Experience page. An AI-assisted desk review of the page One-Light Portrait: Dire
 
 
 <figure class="article-photo" data-media-id="photo-tools-data-transfer-switch-video-and-keyboard-8615" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-640.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-960.webp 960w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-960.webp" alt="Licensed stock context photo related to One-Light Portrait: Direction First (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-400.webp 640w, /assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-data-transfer-switch-video-and-keyboard-8615-800.webp" alt="Licensed stock context photo related to One-Light Portrait: Direction First (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: One-Light Portrait: Direction First. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-battery-point-lighthouse-crescent-city" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-battery-point-lighthouse-crescent-city-400.webp 640w, /assets/media/derived/photo-tools-battery-point-lighthouse-crescent-city-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-battery-point-lighthouse-crescent-city-800.webp" alt="Licensed stock context photo related to One-Light Portrait: Direction First (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: One-Light Portrait: Direction First. <span class="media-credit">Photo: Frank Schulenburg · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

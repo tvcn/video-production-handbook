@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.'
 known_failures: 'Known failures: menus and firmware differ; uncalibrated color temperature/monitors cause misreads.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [shoot.virtual-production.led-volume, shoot.camera.lens-distance, post.color.color]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="led-virtual-production-core">
@@ -107,6 +110,19 @@ Recheck: wall lowered 2 stops, color temperature 5600K, one push-in, 3 monitors.
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="shoot-led-virtual-production-deep-check">
+  <img src="/images/diagrams/en/shoot-led-virtual-production-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The whole background is composited later and the actor has nothing to react to", with "Only a background the actor must see is worth a wall" as the first action and "The wall supplies what the actor must see and the frame edges hold up" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The background the actor must see is worth a wall." and note the date, conditions and observed result while running "The background the actor must see is worth a wall.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Low: small-pitch wall, locked camera, 2D background, ¥15,000–40,000/day. Mid: tracking, real-time engine, sync, color management, ¥40,000–100,000/day. High: multicam, complex interaction, on-set comp team, ¥100,000–300,000/day. Excludes content, cast, and venue.</p>
@@ -118,12 +134,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-shoot-on-location-spring-street-1" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-640.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp 960w, /assets/media/derived/photo-shoot-on-location-spring-street-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-960.webp" alt="Licensed stock context photo related to LED Virtual Production: Wall, Tracking, Sync, and Color (not a test of this page)" width="960" height="588" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-on-location-spring-street-1-400.webp 640w, /assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-on-location-spring-street-1-800.webp" alt="Licensed stock context photo related to LED Virtual Production: Wall, Tracking, Sync, and Color (not a test of this page)" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: LED Virtual Production: Wall, Tracking, Sync, and Color. <span class="media-credit">Photo: Downtowngal · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-studio-lighting-equipment-wmde-img-3262-edit" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-640.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp 960w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-960.webp" alt="Licensed stock context photo related to LED Virtual Production: Wall, Tracking, Sync, and Color (not a test of this page)" width="960" height="769" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-400.webp 640w, /assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit-800.webp" alt="Licensed stock context photo related to LED Virtual Production: Wall, Tracking, Sync, and Color (not a test of this page)" width="1280" height="1026" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: LED Virtual Production: Wall, Tracking, Sync, and Color. <span class="media-credit">Photo: Christoph Braun · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

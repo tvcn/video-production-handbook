@@ -31,9 +31,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.live-podcast.live-podcast-template, formats.music-video.music-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="live-podcast-structure-core">
@@ -101,6 +104,19 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="formats-live-podcast-structure-deep-check">
+  <img src="/images/diagrams/en/formats-live-podcast-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Live/podcast is not uploading a long video.", with "Opening hook" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "1. Upload the whole stream: late viewers cannot follow and no cuttable unit exists. Split the topic into one question every 3–5 minutes.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Plan one recording day plus one to two post days: record the question and the counter-example first, because they decide whether a unit can be cut; assemble by unit, not by timeline. Check three things: each 3–5 minute unit is complete, the counter-example is actually explained, and the conclusion leaves a next hook. Do not accept "the content is informative."</p>
@@ -110,8 +126,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-theatre-stage-albert-hall-looking-stage-left-showing" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-640.webp 640w, /assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-960.webp 960w, /assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-960.webp" alt="Licensed stock context photo related to Live &amp; Podcast Structure: Six Beats (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-400.webp 640w, /assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing-800.webp" alt="Licensed stock context photo related to Live &amp; Podcast Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Live &amp; Podcast Structure: Six Beats. <span class="media-credit">Photo: Johnscotaus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-a-mini-professional-video-camera-at-che-kung-tem" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-400.webp 640w, /assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-a-mini-professional-video-camera-at-che-kung-tem-800.webp" alt="Licensed stock context photo related to Live &amp; Podcast Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Live &amp; Podcast Structure: Six Beats. <span class="media-credit">Photo: Peachyeung316 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

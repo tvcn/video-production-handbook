@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: after drafting a dialogue scene, rewrite three subtext lines as filmable actions so actors can play intent without explaining psychology and camera has something to shoot.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 3 subtext lines, one action each, one read-aloud. Recalc: 3 lines x 
 - Symptom: Subtext becomes explanation; Cause: The character states the feeling; Fix: Turn the line into an action or pause.
 - Symptom: Too many actions; Cause: Three lines accumulate 8 actions; Fix: Keep one main action per line.
 
+<figure data-media-id="story-article-subtext-action-deep-check">
+  <img src="/images/diagrams/en/story-article-subtext-action-check-en.svg" width="1280" height="720" alt="Turning subtext into action: 3 rewrite steps — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "After turning subtext into action the actor still cannot play the goal", with "All three lines use the same action" as the first action and "Give each line a different action and mark it beside the text" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Three subtext lines each have one concrete goal" and note the date, conditions and observed result while running "Beside each line write what the character really wants as one concrete verb or object, such as keep the key, not inner complexity.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Three subtext lines each have one concrete goal
 - [ ] Each line has one filmable action, none repeated
@@ -91,8 +107,13 @@ Conditions: 3 subtext lines, one action each, one read-aloud. Recalc: 3 lines x 
 
 
 <figure class="article-photo" data-media-id="photo-story-gulzar-calligraphic-panel-gulzar-script" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-640.webp 640w, /assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-960.webp 960w, /assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-960.webp" alt="Licensed stock context photo related to Turning subtext into action: 3 rewrite steps (not a test of this page)" width="960" height="601" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-400.webp 640w, /assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-gulzar-calligraphic-panel-gulzar-script-800.webp" alt="Licensed stock context photo related to Turning subtext into action: 3 rewrite steps (not a test of this page)" width="1280" height="802" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Turning subtext into action: 3 rewrite steps. <span class="media-credit">Photo: Hasan Zarrin Qalam · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-the-celtx-studio" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-the-celtx-studio-400.webp 640w, /assets/media/derived/photo-story-the-celtx-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-the-celtx-studio-800.webp" alt="Licensed stock context photo related to Turning subtext into action: 3 rewrite steps (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Turning subtext into action: 3 rewrite steps. <span class="media-credit">Photo: Drivethru70 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

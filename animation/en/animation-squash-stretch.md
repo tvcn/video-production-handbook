@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Squash and stretch: three deformation beats in a bouncing ball, Three deformation beats for a bouncing ball: stretch falling, squash to 60% height and 160% width on contact and stretch on rebound, keeping width times height constant. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
   <figcaption>See squash and stretch: 120% height falling, 60% height and 160% width on contact, keeping area around 96-100%.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="animation-animation-squash-stretch-deep-check">
+  <img src="/images/diagrams/en/animation-animation-squash-stretch-check-en.svg" width="1280" height="720" alt="Squash and stretch: three deformation beats in a bouncing ba three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set the original size; Stretch falling. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three deformation beats for a bouncing ball: stretch falling, squash to 60% height and 160% width on contact and stretch on rebound, keeping width times height constant.
@@ -67,6 +74,14 @@ Conditions: original ball 100 by 100, squash to 60% height and 160% width, fall 
 - Symptom: Stretch falling: in the second half of the fall stretch vert leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Squash on contact: for one or two frames at the floor squash leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Squash and stretch: three deformation beats in a bouncing ball step 1: Set the original size: draw a true circle and record height and width drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set the original size: draw a true circle and record height and width as 100% by 100% as the volume baseline." and note the date, conditions and observed result while running "Set the original size: draw a true circle and record height and width as 100% by 100% as the volume baseline.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set the original size: draw a true circle and record height and width as 100% by 100% as the volume baseline.
 - [ ] Step 2 done: Stretch falling: in the second half of the fall stretch vertically to about 120% height and squeeze to about 83% width, keeping 120 x 83 near 100.
@@ -77,6 +92,11 @@ Conditions: original ball 100 by 100, squash to 60% height and 160% width, fall 
 ## Same-site next reads
 <a href="../animation-lip-sync-vowels/">Lip sync: how eight mouth shapes cover 90% of dialogue</a> · <a href="../animation-loop-seam-fix/">Loop seams: three fixes that hide the first and last frame</a>
 <p>Further reading: <a href="https://animation.tvcn.org/en/article/2d-animation/">2D animation basics</a> · <a href="https://animation.tvcn.org/en/article/animation-principles/">12 animation principles</a></p>
+<figure class="article-photo" data-media-id="photo-animation-university-of-portsmouth-ccixr-2-motion-capture" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-university-of-portsmouth-ccixr-2-motion-capture-400.webp 640w, /assets/media/derived/photo-animation-university-of-portsmouth-ccixr-2-motion-capture-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-university-of-portsmouth-ccixr-2-motion-capture-800.webp" alt="Licensed stock context photo related to Squash and stretch: three deformation beats in a bouncing ball (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Squash and stretch: three deformation beats in a bouncing ball. <span class="media-credit">Photo: Tim Sheerman-Chase · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

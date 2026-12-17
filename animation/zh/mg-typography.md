@@ -135,6 +135,11 @@ source_kind: sourced
 
 <p><strong>10 分钟练习：</strong>条件：一行 8 个字。动作：只用一个动作，淡入、上移或遮罩三选一。通过信号：静止帧能一眼读清整行。失败现象：三种动作一起加，边动边读速度掉一半。下一步：删到只剩一个动作，回放 2 秒确认可读。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-ticaf-infomation-desk-20210207a" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-400.webp 640w, /assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-ticaf-infomation-desk-20210207a-800.webp" alt="字效：先读清再动 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：字效：先读清再动。 <span class="media-credit">摄影：Solomon203 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)。
 

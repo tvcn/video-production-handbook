@@ -134,7 +134,7 @@ Experience page. An AI-assisted desk review of the page You Crossed the Axis che
 
 
 <figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-04" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-04-640.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-04-960.webp 960w, /assets/media/derived/photo-main-summer-film-school-2025-04-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-04-960.webp" alt="Licensed stock context photo related to You Crossed the Axis (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-04-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-04-800.webp" alt="Licensed stock context photo related to You Crossed the Axis (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Crossed the Axis. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

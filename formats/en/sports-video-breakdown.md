@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.sports.sports-video-structure, formats.sports.sports-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sports-video-breakdown-core">
@@ -128,6 +131,19 @@ Recompute: cut the half-marathon sample into 6 sections from 00:00 to 01:45, rep
 
 This page only covers "Sports Film Breakdown: Six Beats in Practice"
 
+<figure data-media-id="formats-sports-video-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-sports-video-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The film opens on a slogan instead of a training action", with "Labeled composite, not a real client" as the first action and "Labeled composite, not a real client." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Labeled composite, not a real client." and note the date, conditions and observed result while running "Labeled composite, not a real client.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>In the half-marathon sample the first failure is easiest to lose: a finish line alone breaks the physical story. Ask three questions: is the goal in the action rather than the narration, was the bonk really shot, and do breathing and footfall stand alone without music? Two failures mean re-shoot or re-cut.</p>
@@ -143,8 +159,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-640.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp 960w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp" alt="Licensed stock context photo related to Sports Film Breakdown: Six Beats in Practice (not a test of this page)" width="960" height="480" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="Licensed stock context photo related to Sports Film Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Sports Film Breakdown: Six Beats in Practice. <span class="media-credit">Photo: T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-broadcast-studio-in-gaylord-college-of-journalis" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-400.webp 640w, /assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp" alt="Licensed stock context photo related to Sports Film Breakdown: Six Beats in Practice (not a test of this page)" width="1280" height="955" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sports Film Breakdown: Six Beats in Practice. <span class="media-credit">Photo: Kiddo27 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

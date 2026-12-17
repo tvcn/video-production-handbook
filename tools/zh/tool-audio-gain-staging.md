@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.camera-choice]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：围绕“录音增益分级：把峰值定在 -12dBFS 的 3 步设置”，录音增益先设话筒衰减与输入电平，让说话峰值到 -12dBFS、底噪在 -60dBFS 以下，再锁增益不随说话人波动。 读完能按 4 步执行并用一个数值算例复算结果。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -33,6 +36,10 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
   <figcaption>看增益三级：说话峰值 -12dBFS、底噪低于 -60dBFS、最大峰值不超 -6dBFS。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-audio-gain-staging-deep-check">
+  <img src="/images/diagrams/zh/tools-tool-audio-gain-staging-check-zh.svg" width="1280" height="720" alt="录音增益分级：把峰值定在 -12dBFS 的 3 步设置 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：设衰减与供电；让正常说话。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
 
 ## 先看结论
 结论：录音增益先设话筒衰减与输入电平，让说话峰值到 -12dBFS、底噪在 -60dBFS 以下，再锁增益不随说话人波动。
@@ -66,6 +73,14 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 - 症状：让正常说话没有留下可核对记录；原因：跳过了第2步的输入与口径确认；修复：回到第2步重做，补 1 个输入、1 次计算与 1 次复测。
 - 症状：看底噪与余量没有留下可核对记录；原因：跳过了第3步的输入与口径确认；修复：回到第3步重做，补 1 个输入、1 次计算与 1 次复测。
 
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“录音增益分级：把峰值定在 -12dBFS 的 3 步设置第1步：设衰减与供电出现偏差”，优先动作是“停在第1步核对输入与记录，再决定是否继续”，验证时看“按第1步“设衰减与供电”重做并留下 1 条可复算结果”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“第1步完成：设衰减与供电：按话筒灵敏度先开 -10dB 衰减或低增益档，确认 48V 幻象供电或无线接收输出匹配。”作为第一项，配合“设衰减与供电：按话筒灵敏度先开 -10dB 衰减或低增益档，确认 48V 幻象供电或无线接收输出匹配。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 第1步完成：设衰减与供电：按话筒灵敏度先开 -10dB 衰减或低增益档，确认 48V 幻象供电或无线接收输出匹配。
 - [ ] 第2步完成：让正常说话：请被访者用正常音量说 10 秒，调输入旋钮让峰值表落在 -12dBFS 左右，绿色区间不到黄。
@@ -76,6 +91,11 @@ related: [tools.producing.call-sheet, tools.producing.budget-map, tools.camera.c
 ## 同站延伸
 <a href="../tool-tripod-load-calc/">三脚架承重与风载：10kg 云台挂 6kg 机器够不够</a> · <a href="../tool-lav-visibility-check/">领夹麦隐形检查：3 种衣领的固定位置与摩擦测试</a>
 <p>延伸阅读：<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a> · <a href="https://tools.tvcn.org/article/budget-map/">预算表</a></p>
+<figure class="article-photo" data-media-id="photo-tools-wooden-camera-zip-box-pro" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-400.webp 640w, /assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-wooden-camera-zip-box-pro-800.webp" alt="录音增益分级：把峰值定在 -12dBFS 的 3 步设置 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="927" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：录音增益分级：把峰值定在 -12dBFS 的 3 步设置。 <span class="media-credit">摄影：MariahMartinez1 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。
 <!-- SOURCES_END -->

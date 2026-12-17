@@ -139,6 +139,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a locked timeline. Action: lock sampling and reduce noise before setting resolution, then replay three points: start, mid-action and end caption. Pass signal: noise is consistent across the three points and captions stay legible. Failure: unresolved noise makes 4K just a bigger dirty image. Next: return to sampling, bring noise down, then rerender.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-kyoto-animation-studio-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-kyoto-animation-studio-1-400.webp 640w, /assets/media/derived/photo-animation-kyoto-animation-studio-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-kyoto-animation-studio-1-800.webp" alt="Licensed stock context photo related to Render: Samples and Noise (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Render: Samples and Noise. <span class="media-credit">Photo: Mike Hattsu · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Low-Light Shooting: Noise, Shutter, Practicals](https://shoot.tvcn.org/en/article/deep-low-light/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.
 

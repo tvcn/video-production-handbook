@@ -26,6 +26,8 @@ diagram_caption: Ask whether a shot adds causality or new information before kee
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [post.color.scopes, post.accessibility.sdh, shoot.camera.composition]
 sources:
 - S34
@@ -35,6 +37,7 @@ test_context: "The example uses 25 fps non-drop-frame timecodes starting at 00:0
 known_failures: "Check proactively for old-version timeline compatibility, camera Log remapping, proxy relinking, and timecode drift after ripple deletions."
 verified: 2026-11-28
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -115,6 +118,19 @@ verified: 2026-11-28
 <tr><td>A note says "the second section has no feeling"</td><td>The problem is not located in time or tied to an information gap</td><td>Rewrite it as a timecode, what viewers do not understand and what must be added or removed</td></tr>
 </tbody></table></div>
 
+<figure data-media-id="post-rough-cut-deep-check">
+  <img src="/images/diagrams/en/post-rough-cut-check-en.svg" width="1280" height="720" alt="The Rough Cut: Make the Film Work First — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Situation", with "First action" as the first action and "How to verify" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Symptom / Actual cause / Fix". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "[ ]The one-sentence story has one protagonist, one main goal and one core obstacle." and note the date, conditions and observed result while running "Write the one-sentence story. State who wants what, what obstacle stands in the way and what they must do. Merge or remove competing goals b". If any of the three items does not match, return to step one and write down why.
+
 <h2>Acceptance checklist</h2>
 <ul>
 <li>[ ]The one-sentence story has one protagonist, one main goal and one core obstacle.</li>
@@ -146,8 +162,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-640.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp 960w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-960.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-400.webp 640w, /assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="853" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Audio Mix House from United States · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-splice-vision-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-splice-vision-1-400.webp 640w, /assets/media/derived/photo-post-splice-vision-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-splice-vision-1-800.webp" alt="Licensed stock context photo related to The Rough Cut: Make the Film Work First (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: The Rough Cut: Make the Film Work First. <span class="media-credit">Photo: Sintegrity · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

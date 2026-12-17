@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.short-drama.short-drama-breakdown, formats.short-drama.short-drama-template, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="real-estate-video-template-core">
@@ -53,7 +56,20 @@ source_kind: sourced
 
 <p>Recompute: fill the 6-row sheet 24 hours before the shoot, walk from entry to kitchen in 1 shot for circulation, and check all 6 pass lines before wrap.</p>
 
-<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who handles light/time and circulation and at what hour natural light works; put those two rows first. After each row, note the actual walk and hour. Archive the sheet with raw room footage at wrap.</p><h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, circulation has at least two natural-light takes, and the detail matches the living question. Anything missing is a next-day pickup, not a rendering.</p></p><h2>Check</h2><ul><li>One row per beat; circulation and function stay separate.</li><li>Picture names the door, the walk and the counter, not "open plan."</li><li>Sound names footsteps and room tone with a separate backup.</li><li>Pass line is judgeable, e.g. "the walk is one continuous shot."</li><li>Shoot the time-dependent row first.</li><li>Archive the sheet, walk footage and hour record at wrap.</li></ul>
+<h2>On set: how to run the sheet</h2><p>Five minutes before rolling, confirm who handles light/time and circulation and at what hour natural light works; put those two rows first. After each row, note the actual walk and hour. Archive the sheet with raw room footage at wrap.</p><figure data-media-id="formats-real-estate-video-template-deep-check">
+  <img src="/images/diagrams/en/formats-real-estate-video-template-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "", with "" as the first action and "" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The walkthrough cuts every few steps, so the viewer cannot feel the size of the room The Route beat was chopped into separate shots instead of one move Walk door to window in a single move with footsteps; pass only if "N". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Real Estate & Space Template: One Sheet to Shoot" and note the date, conditions and observed result while running "Real Estate & Space Template: One Sheet to Shoot". If any of the three items does not match, return to step one and write down why.
+
+<h2>Check: a filled sheet is not a finished film</h2><p><p>At wrap, check that all six pass lines have footage, circulation has at least two natural-light takes, and the detail matches the living question. Anything missing is a next-day pickup, not a rendering.</p></p><h2>Check</h2><ul><li>One row per beat; circulation and function stay separate.</li><li>Picture names the door, the walk and the counter, not "open plan."</li><li>Sound names footsteps and room tone with a separate backup.</li><li>Pass line is judgeable, e.g. "the walk is one continuous shot."</li><li>Shoot the time-dependent row first.</li><li>Archive the sheet, walk footage and hour record at wrap.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers "Real Estate & Space Template: One Sheet to Shoot"; it does not replace Short Drama Breakdown: One Turn in Thirty Seconds, Short Drama Template: A Hook Every Thirty Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 ## Reusable output
@@ -65,8 +81,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-john-schneider-mirande-country-music-festival-midi-p" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-640.webp 640w, /assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-960.webp 960w, /assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-960.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Template: One Sheet to Shoot (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-400.webp 640w, /assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-john-schneider-mirande-country-music-festival-midi-p-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Template: One Sheet to Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Real Estate &amp; Space Template: One Sheet to Shoot. <span class="media-credit">Photo: Jamie · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-bell-howell-film-projector-recreation-hall-the-r" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-400.webp 640w, /assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-bell-howell-film-projector-recreation-hall-the-r-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Template: One Sheet to Shoot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Real Estate &amp; Space Template: One Sheet to Shoot. <span class="media-credit">Photo: Malcolmxl5 · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

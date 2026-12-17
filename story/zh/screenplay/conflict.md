@@ -151,8 +151,13 @@ known_failures: "已知限制：未量化观众理解效果；类型、文化和
 
 
 <figure class="article-photo" data-media-id="photo-story-entrance-to-original-animation-building" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-640.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp 960w, /assets/media/derived/photo-story-entrance-to-original-animation-building-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-960.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-entrance-to-original-animation-building-400.webp 640w, /assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-entrance-to-original-animation-building-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：Coolcaesar · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-mr-s-r-crockett-with-hammond-typewriter" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-400.webp 640w, /assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-mr-s-r-crockett-with-hammond-typewriter-800.webp" alt="冲突：两个人都得有道理 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="912" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：冲突：两个人都得有道理。 <span class="media-credit">摄影：John Moffat · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -191,8 +191,13 @@ Separate "recordable," "quotable" and "publishable." Permission to record does n
 
 
 <figure class="article-photo" data-media-id="photo-story-t-te-t-te-production" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-640.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-960.webp 960w, /assets/media/derived/photo-story-t-te-t-te-production-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-960.webp" alt="Licensed stock context photo related to Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-t-te-t-te-production-400.webp 640w, /assets/media/derived/photo-story-t-te-t-te-production-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-t-te-t-te-production-800.webp" alt="Licensed stock context photo related to Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action. <span class="media-credit">Photo: Tête à Tête · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-400.webp 640w, /assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr-800.webp" alt="Licensed stock context photo related to Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action (not a test of this page)" width="1280" height="754" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Stop Asking \&quot;How Did You Feel\&quot;: Ask for an Action. <span class="media-credit">Photo: Press Information Department · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

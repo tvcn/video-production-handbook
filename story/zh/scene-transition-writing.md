@@ -121,8 +121,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-story-film-still-from-1911-edison-film-the-battle-of-trafa" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-640.webp 640w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-960.webp 960w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-960.webp" alt="场与场之间：用动作接，不用字幕 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-400.webp 640w, /assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa-800.webp" alt="场与场之间：用动作接，不用字幕 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="961" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：场与场之间：用动作接，不用字幕。 <span class="media-credit">摄影：Thomas A. Edison, Inc., West Orange, New Jersey (Life time: pre-1925 image by now-defunct corporation published in defunct publication ) · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-ccd-camera-1-hg" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ccd-camera-1-hg-400.webp 640w, /assets/media/derived/photo-story-ccd-camera-1-hg-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ccd-camera-1-hg-800.webp" alt="场与场之间：用动作接，不用字幕 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="899" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：场与场之间：用动作接，不用字幕。 <span class="media-credit">摄影：Hannes Grobe · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

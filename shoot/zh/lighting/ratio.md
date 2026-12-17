@@ -158,8 +158,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-shoot-dolly-1953-track" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1953-track-640.webp 640w, /assets/media/derived/photo-shoot-dolly-1953-track-960.webp 960w, /assets/media/derived/photo-shoot-dolly-1953-track-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1953-track-960.webp" alt="灯比记录：把亮度差测清楚，再决定怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="960" height="593" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-dolly-1953-track-400.webp 640w, /assets/media/derived/photo-shoot-dolly-1953-track-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-dolly-1953-track-800.webp" alt="灯比记录：把亮度差测清楚，再决定怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="791" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：灯比记录：把亮度差测清楚，再决定怎么拍。 <span class="media-credit">摄影：Supportstorm · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-holo-camera-rig-nara-17475298" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-400.webp 640w, /assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-holo-camera-rig-nara-17475298-800.webp" alt="灯比记录：把亮度差测清楚，再决定怎么拍 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1002" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：灯比记录：把亮度差测清楚，再决定怎么拍。 <span class="media-credit">摄影：Hank Seidel · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

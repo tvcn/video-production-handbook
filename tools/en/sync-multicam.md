@@ -131,8 +131,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-cement-mixer-trucks-in-bulgaria" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-640.webp 640w, /assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-960.webp 960w, /assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-960.webp" alt="Licensed stock context photo related to Multicam Sync: Timecode and Clap (not a test of this page)" width="960" height="630" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-400.webp 640w, /assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-cement-mixer-trucks-in-bulgaria-800.webp" alt="Licensed stock context photo related to Multicam Sync: Timecode and Clap (not a test of this page)" width="1280" height="840" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Multicam Sync: Timecode and Clap. <span class="media-credit">Photo: Yordan Zanev · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-astoria-gateway-cinema" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-astoria-gateway-cinema-400.webp 640w, /assets/media/derived/photo-tools-astoria-gateway-cinema-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-astoria-gateway-cinema-800.webp" alt="Licensed stock context photo related to Multicam Sync: Timecode and Clap (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Multicam Sync: Timecode and Clap. <span class="media-credit">Photo: Bobjgalindo · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

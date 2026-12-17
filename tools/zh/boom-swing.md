@@ -126,8 +126,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-640.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp 960w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-960.webp" alt="吊杆移动：跟着台词走 相关场景与器材的图库示意照片（非本页实测）" width="960" height="641" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-400.webp 640w, /assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake-800.webp" alt="吊杆移动：跟着台词走 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：吊杆移动：跟着台词走。 <span class="media-credit">摄影：Sarah K Joyce · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-400.webp 640w, /assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver-800.webp" alt="吊杆移动：跟着台词走 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1035" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：吊杆移动：跟着台词走。 <span class="media-credit">摄影：Alexey V. Kurochkin · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

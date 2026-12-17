@@ -22,11 +22,14 @@ format: handbook
 authors: [TVCN editors]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
+depth: deep
+deep_minutes: 9
 related: [main.method.delivery-gate, shoot.production.shot-list, main.playbook.spine-phone-75s]
 verified: 2026-12-01
 source_kind: experience
 sources: []
 ---
+<!-- DEEP_DIVE_START -->
 ## At a glance
 
 Task: split one job across people without losing information. Conclusion: hand over only six things — brief, shot list, media, edit decisions, review copy and master; each states its filename, source version and checker.
@@ -37,6 +40,10 @@ Task: split one job across people without losing information. Conclusion: hand o
   <figcaption>See the deliverable and the check at each handoff, compare the filename rule, and build your own receipt.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-role-handoff-deep-check">
+  <img src="/images/diagrams/en/main-role-handoff-check-en.svg" width="1280" height="720" alt="Role handoff: who gives whom what, and how it is checked three-step field check diagram">
+  <figcaption>Compare these three checks before starting: R2 writes the brief; R3 hands over a shot list with continuous…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Eight roles, six handoffs
 
@@ -97,6 +104,14 @@ Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver
 | A note says "feels wrong" | The note has no timecode | Require each note to point to a timecode |
 | A generated frame is used as evidence | The handoff sheet did not mark the route | Label shoot or generate on every shot with disclosure |
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Editor cannot find original media", with "Package media, rights and checksums by shot list before handoff" as the first action and "Send only a link to the finished cut" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The editor cannot find the original media Only the final cut was handed over Package media and rights with the shot list". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All six handoffs have a filename and a receipt" and note the date, conditions and observed result while running "R2 writes the brief: claim, runtime and aspect, one line each.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 
 - [ ] All six handoffs have a filename and a receipt
@@ -124,6 +139,11 @@ Experience page. An AI-assisted desk review of the page Role handoff: who gives 
 | Equipment and setting | R2 writes the brief: claim |
 | Observed result | All six handoffs have a filename and a receipt |
 | Failure condition | the page no longer applies when conditions change or checks fail |
+
+<figure class="article-photo" data-media-id="photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-400.webp 640w, /assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018-800.webp" alt="Licensed stock context photo related to Role handoff: who gives whom what, and how it is checked (not a test of this page)" width="1280" height="1046" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Role handoff: who gives whom what, and how it is checked. <span class="media-credit">Photo: Pierre André Leclercq · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
 
 <!-- SOURCES_START -->
 Experience note: eight roles and six handoffs organise existing shot-list, media, edit, review and delivery methods on this site. The handoff count, filenames and receipt fields are teaching conventions, not one team or client project, and are not presented as an industry standard.

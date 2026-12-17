@@ -160,12 +160,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-jan-parti" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-640.webp 640w, /assets/media/derived/photo-shoot-jan-parti-960.webp 960w, /assets/media/derived/photo-shoot-jan-parti-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-960.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-jan-parti-400.webp 640w, /assets/media/derived/photo-shoot-jan-parti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-jan-parti-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Lucie Voříšková · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-filming-at-round-table-club-building-again-new-orlea" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-640.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-960.webp 960w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-960.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-400.webp 640w, /assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-filming-at-round-table-club-building-again-new-orlea-800.webp" alt="轴线记录表：先锁左右，再决定跨轴 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：轴线记录表：先锁左右，再决定跨轴。 <span class="media-credit">摄影：Infrogmation of New Orleans · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

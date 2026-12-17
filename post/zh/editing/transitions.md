@@ -150,8 +150,13 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 
 
 <figure class="article-photo" data-media-id="photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-640.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-960.webp 960w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-960.webp" alt="转场：不是遮住时间，是交代时间 相关场景与器材的图库示意照片（非本页实测）" width="960" height="588" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-400.webp 640w, /assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos-800.webp" alt="转场：不是遮住时间，是交代时间 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="784" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：转场：不是遮住时间，是交代时间。 <span class="media-credit">摄影：Archives of the Finnish Broadcasting Company Yleisradio · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-editors-keys-vdesk-keyboard" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-editors-keys-vdesk-keyboard-400.webp 640w, /assets/media/derived/photo-post-editors-keys-vdesk-keyboard-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-editors-keys-vdesk-keyboard-800.webp" alt="转场：不是遮住时间，是交代时间 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="660" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：转场：不是遮住时间，是交代时间。 <span class="media-credit">摄影：TaurusEmerald · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

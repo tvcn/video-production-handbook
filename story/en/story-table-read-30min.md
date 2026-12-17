@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Thirty-minute table read: four segments that surface script problems, The table read splits into four segments: five minutes assigning roles, 15 minutes reading aloud, five minutes marking stumbles and five agreeing the three top fixes. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
   <figcaption>See the table read: 30 minutes in 5/15/5/5 segments, 20 pages at 45 seconds each, ending with three agreed fixes.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-story-table-read-30min-deep-check">
+  <img src="/images/diagrams/en/story-story-table-read-30min-check-en.svg" width="1280" height="720" alt="Thirty-minute table read: four segments that surface script  three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Assign parts and prepare; Full read. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: The table read splits into four segments: five minutes assigning roles, 15 minutes reading aloud, five minutes marking stumbles and five agreeing the three top fixes.
@@ -67,6 +74,14 @@ Conditions: 30 minutes, 20-page script, segments of 5/15/5/5 minutes. Recalc: 5 
 - Symptom: Full read: read through in order for 15 minutes without stop leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Mark problems: for five minutes each person names one cleare leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Thirty-minute table read: four segments that surface script problems step 1: Assign parts and prepare: send the script one day ahead, spend five mi drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts, and let the writer listen without explaining." and note the date, conditions and observed result while running "Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts, and let the write". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Assign parts and prepare: send the script one day ahead, spend five minutes confirming character names and narrator parts, and let the writer listen without explaining.
 - [ ] Step 2 done: Full read: read through in order for 15 minutes without stopping for discussion; each reader marks lines they stumble on or do not understand.
@@ -77,6 +92,11 @@ Conditions: 30 minutes, 20-page script, segments of 5/15/5/5 minutes. Recalc: 5 
 ## Same-site next reads
 <a href="../story-actor-adjust-verbs/">Adjusting actors with verbs: three notes better than be more natural</a> · <a href="../story-adaptation-true-event/">Adapting a true event: cutting a 3,000-word report into one scene</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-04" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-04-800.webp" alt="Licensed stock context photo related to Thirty-minute table read: four segments that surface script problems (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Thirty-minute table read: four segments that surface script problems. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

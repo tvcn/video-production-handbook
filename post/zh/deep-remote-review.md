@@ -128,8 +128,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-post-byu-football-camera-operators-32878966678" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-640.webp 640w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp 960w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-960.webp" alt="远程审片：版本、标注与回批 相关场景与器材的图库示意照片（非本页实测）" width="960" height="650" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-400.webp 640w, /assets/media/derived/photo-post-byu-football-camera-operators-32878966678-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-800.webp" alt="远程审片：版本、标注与回批 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="867" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：远程审片：版本、标注与回批。 <span class="media-credit">摄影：Ben P L from Provo, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-a-rose-in-two-strip-technicolor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-rose-in-two-strip-technicolor-400.webp 640w, /assets/media/derived/photo-post-a-rose-in-two-strip-technicolor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-rose-in-two-strip-technicolor-800.webp" alt="远程审片：版本、标注与回批 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="692" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：远程审片：版本、标注与回批。 <span class="media-credit">摄影：SavidgeMichael · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

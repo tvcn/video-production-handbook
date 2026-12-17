@@ -138,6 +138,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: a character model. Action: start with large forms and return to the silhouette view after each edge loop. Pass signal: the silhouette alone identifies the character and its thickness. Failure: starting with pore detail leaves a wrong outline no matter how much you subdivide. Next: strip the detail and rebuild the silhouette from large forms.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-body-motion-capture" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-body-motion-capture-400.webp 640w, /assets/media/derived/photo-animation-body-motion-capture-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-body-motion-capture-800.webp" alt="Licensed stock context photo related to Modeling: Silhouette Before Polygons (not a test of this page)" width="1280" height="857" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Modeling: Silhouette Before Polygons. <span class="media-credit">Photo: Raíssa Ruschel · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Keying: Edge First, Color Second](https://post.tvcn.org/en/article/keying/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.
 

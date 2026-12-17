@@ -140,12 +140,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-upplandsmuseet-september-2012" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-upplandsmuseet-september-2012-640.webp 640w, /assets/media/derived/photo-context-upplandsmuseet-september-2012-960.webp 960w, /assets/media/derived/photo-context-upplandsmuseet-september-2012-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-upplandsmuseet-september-2012-960.webp" alt="迈布里奇：马跑起来的那一秒 相关场景与器材的图库示意照片（非本页实测）" width="960" height="768" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-upplandsmuseet-september-2012-400.webp 640w, /assets/media/derived/photo-context-upplandsmuseet-september-2012-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-upplandsmuseet-september-2012-800.webp" alt="迈布里奇：马跑起来的那一秒 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1024" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：迈布里奇：马跑起来的那一秒。 <span class="media-credit">摄影：Arild Vågen · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-640.webp 640w, /assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-960.webp 960w, /assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-960.webp" alt="迈布里奇：马跑起来的那一秒 相关场景与器材的图库示意照片（非本页实测）" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-400.webp 640w, /assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd-800.webp" alt="迈布里奇：马跑起来的那一秒 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：迈布里奇：马跑起来的那一秒。 <span class="media-credit">摄影：Oprienko · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

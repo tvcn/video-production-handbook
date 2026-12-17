@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Night market shooting: setting high ISO without mush when there is no fill, Three priorities at night without fill: hold 1/50 second shutter, open the iris, then raise ISO; choose grain over blur and brace key shots on something solid. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [shoot.camera.exposure, shoot.sound.wireless-lav, shoot.lighting.ratio]
   <figcaption>See night market exposure: shutter locked at 1/50, iris wide open and ISO starting at 3,200 for two test stops, grain over blur.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="shoot-shoot-night-street-exposure-deep-check">
+  <img src="/images/diagrams/en/shoot-shoot-night-street-exposure-check-en.svg" width="1280" height="720" alt="Night market shooting: setting high ISO without mush when th three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set minimum shutter; Open iris and test ISO. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three priorities at night without fill: hold 1/50 second shutter, open the iris, then raise ISO; choose grain over blur and brace key shots on something solid.
@@ -67,6 +74,14 @@ Conditions: 25fps, 1/50 shutter, ISO from 3,200, widest iris f/1.8. Recalc: 1/50
 - Symptom: Open iris and test ISO: use the widest usable aperture, star leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Find support and spill: brace the camera on a post or table  leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Night market shooting: setting high ISO without mush when there is no fill step 1: Set minimum shutter: use 1/50 second at 25fps with a 180-degree shutte drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set minimum shutter: use 1/50 second at 25fps with a 180-degree shutter, and at least 1/60 for walking subjects to control blur first." and note the date, conditions and observed result while running "Set minimum shutter: use 1/50 second at 25fps with a 180-degree shutter, and at least 1/60 for walking subjects to control blur first.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set minimum shutter: use 1/50 second at 25fps with a 180-degree shutter, and at least 1/60 for walking subjects to control blur first.
 - [ ] Step 2 done: Open iris and test ISO: use the widest usable aperture, start at ISO 3,200 and shoot one comparison per stop to find the acceptable grain ceiling.
@@ -77,6 +92,11 @@ Conditions: 25fps, 1/50 shutter, ISO from 3,200, widest iris f/1.8. Recalc: 1/50
 ## Same-site next reads
 <a href="../shoot-lens-dirty-fix/">On-set lens spots: three places to check in two minutes</a> · <a href="../shoot-two-person-interview-2cam/">Two-person interview with two cameras: staging without crossing the line</a>
 <p>Further reading: <a href="https://shoot.tvcn.org/en/article/exposure/">Exposure</a> · <a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless lav</a></p>
+<figure class="article-photo" data-media-id="photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-400.webp 640w, /assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va-800.webp" alt="Licensed stock context photo related to Night market shooting: setting high ISO without mush when there is no fill (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Night market shooting: setting high ISO without mush when there is no fill. <span class="media-credit">Photo: Nandancine · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

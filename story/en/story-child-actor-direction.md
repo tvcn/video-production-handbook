@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Directing child actors: three rules instead of repeating action endlessly, Three rules for child actors: one playful action per note, at most three takes per setup and get the required reaction first, avoiding abstract notes like look sadder. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
   <figcaption>See three rules for child actors: one action per note, three takes maximum and a five-minute break every ten minutes with a guardian present.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-story-child-actor-direction-deep-check">
+  <img src="/images/diagrams/en/story-story-child-actor-direction-check-en.svg" width="1280" height="720" alt="Directing child actors: three rules instead of repeating act three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Turn into action; Cap takes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three rules for child actors: one playful action per note, at most three takes per setup and get the required reaction first, avoiding abstract notes like look sadder.
@@ -67,6 +74,14 @@ Conditions: one eight-year-old, three takes maximum per setup, ten minutes shoot
 - Symptom: Cap takes: allow at most three per setup; if take three miss leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Capture the reaction first: prioritise the one expression or leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Directing child actors: three rules instead of repeating action endlessly step 1: Turn into action: replace scared with step back when the door opens, g drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Turn into action: replace scared with step back when the door opens, giving a small executable move instead of an emotion adjective." and note the date, conditions and observed result while running "Turn into action: replace scared with step back when the door opens, giving a small executable move instead of an emotion adjective.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Turn into action: replace scared with step back when the door opens, giving a small executable move instead of an emotion adjective.
 - [ ] Step 2 done: Cap takes: allow at most three per setup; if take three misses, change angle or shoot something else rather than tiring the child.
@@ -77,6 +92,11 @@ Conditions: one eight-year-old, three takes maximum per setup, ten minutes shoot
 ## Same-site next reads
 <a href="../story-beat-sheet-10min/">Ten-minute short film beat sheet: how many seconds each of eight beats takes</a> · <a href="../story-scene-objective-obstacle/">Scene objective and obstacle: two lines per scene that make dialogue natural</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<figure class="article-photo" data-media-id="photo-story-jenny-slate" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-jenny-slate-400.webp 640w, /assets/media/derived/photo-story-jenny-slate-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-jenny-slate-800.webp" alt="Licensed stock context photo related to Directing child actors: three rules instead of repeating action endlessly (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Directing child actors: three rules instead of repeating action endlessly. <span class="media-credit">Photo: Colleen Sturtevant · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

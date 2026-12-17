@@ -30,9 +30,12 @@ sources:
 test_context: "Review environment: Windows 11 + Chrome 131; this page defines the protocol and record fields only; no lab measurement was run."
 known_failures: "Known failure modes: results across machines, firmware or lenses are not directly comparable; ambient temperature and card model affect writes."
 verified: 2026-11-23
+depth: deep
+deep_minutes: 9
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -121,6 +124,19 @@ Recompute: for each of 10 protocols change only 1 variable at a time and keep at
 
 These ten protocols are for people with gear, not a lab score sheet
 
+<figure data-media-id="tools-test-protocols-deep-check">
+  <img src="/images/diagrams/en/tools-test-protocols-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Reproducible steps", with "These ten protocols are for people with gear, not a lab score sheet" as the first action and "[ ] Test Protocol Library: Ten Reproducible On-Set Tests" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Test Protocol Library: Ten Reproducible On-Set Tests" and note the date, conditions and observed result while running "Test Protocol Library: Ten Reproducible On-Set Tests". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Test Protocol Library: Ten Reproducible On-Set Tests
@@ -141,8 +157,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-tools-redonecamera" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-redonecamera-640.webp 640w, /assets/media/derived/photo-tools-redonecamera-960.webp 960w, /assets/media/derived/photo-tools-redonecamera-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-redonecamera-960.webp" alt="Licensed stock context photo related to Test Protocol Library: Ten Reproducible On-Set Tests (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-redonecamera-400.webp 640w, /assets/media/derived/photo-tools-redonecamera-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-redonecamera-800.webp" alt="Licensed stock context photo related to Test Protocol Library: Ten Reproducible On-Set Tests (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Test Protocol Library: Ten Reproducible On-Set Tests. <span class="media-credit">Photo: Non-dropframe (talk) / Non-dropframe at en.wikipedia · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-blackmagic-pocket-cinema-camera-4k-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-2-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-pocket-cinema-camera-4k-2-800.webp" alt="Licensed stock context photo related to Test Protocol Library: Ten Reproducible On-Set Tests (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Test Protocol Library: Ten Reproducible On-Set Tests. <span class="media-credit">Photo: Wikimedia Commons contributor · CC-BY-SA-4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

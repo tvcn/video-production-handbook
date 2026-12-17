@@ -26,6 +26,8 @@ diagram_caption: 'Read from the answer: confirm conditions, reproduce with the s
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [shoot.camera.shot-size, shoot.camera.shutter-angle, post.color.color]
 sources:
 - S31
@@ -33,6 +35,7 @@ sources:
 - S53
 - S31
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -112,6 +115,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 The first shot list usually follows the script: scene one, scene two. Then you get to set and the lights have to move, the wardrobe has to change, and the sun is already gone.
 
+<figure data-media-id="shoot-shot-list-deep-check">
+  <img src="/images/diagrams/en/shoot-shot-list-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The list follows script pages and the camera and light crews cannot run it", with "Group by camera and light setup; for each group write shot, size and duration" as the first action and "A different gaffer can light in list order without asking the director" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "The list runs in script order and the crew cannot find the next shot after a camera move Shots were numbered by story order instead of grouped by camera and light Group rows by camera setup, shoot same-light shots togeth". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Write a Shot List Someone Else Can Run" and note the date, conditions and observed result while running "Write a Shot List Someone Else Can Run". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 - [ ] Write a Shot List Someone Else Can Run
@@ -128,8 +144,13 @@ Leave one blank page at the end for what you find on set. The unplanned shots ar
 
 
 <figure class="article-photo" data-media-id="photo-shoot-deadpool-vancouver-film-set-7" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-640.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-960.webp 960w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-960.webp" alt="Licensed stock context photo related to Write a Shot List Someone Else Can Run (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-400.webp 640w, /assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-deadpool-vancouver-film-set-7-800.webp" alt="Licensed stock context photo related to Write a Shot List Someone Else Can Run (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Write a Shot List Someone Else Can Run. <span class="media-credit">Photo: Roland Tanglao · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-400.webp 640w, /assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-film-location-of-the-movie-gunjo-at-tonaki-islan-2-800.webp" alt="Licensed stock context photo related to Write a Shot List Someone Else Can Run (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Write a Shot List Someone Else Can Run. <span class="media-credit">Photo: Kugel~commonswiki · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

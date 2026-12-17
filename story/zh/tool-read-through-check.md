@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：剧本围读要在 90 分钟内读完 30 页并记下问题，按节奏、动机、台词 3 类分类，会后 24 小时内分派到人和截止日。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 - 症状：讨论变成争论；原因：没有主持人；修复：指定主持人每轮只收 3 条。
 - 症状：负责人写“编剧”；原因：没有具体姓名；修复：改成 1 个真实姓名和 1 个截止日。
 
+<figure data-media-id="story-tool-read-through-check-deep-check">
+  <img src="/images/diagrams/zh/story-tool-read-through-check-check-zh.svg" width="1280" height="720" alt="剧本围读检查工具：90 分钟读完并记 3 类问题 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“剧本围读检查工具第 2 段讨论超过 15 分钟”，优先动作是“现场开始改台词”，验证时看“计时员叫停，只记问题会后改”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“30 页分 3 段、每段读 20 分钟加讨论 10 分钟”作为第一项，配合“会前把 30 页剧本按 10 页分 3 段，指定 1 名计时员和 1 名记录员，说明只记 3 类问题。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 30 页分 3 段、每段读 20 分钟加讨论 10 分钟
 - [ ] 总时长 90 分钟并设 1 名计时员
@@ -90,7 +106,7 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
 
 
 <figure class="article-photo" data-media-id="photo-story-sony-video-camera-hvc-3000p-51881163519" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-640.webp 640w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp 960w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp" alt="剧本围读检查工具：90 分钟读完并记 3 类问题 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-400.webp 640w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-800.webp" alt="剧本围读检查工具：90 分钟读完并记 3 类问题 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：剧本围读检查工具：90 分钟读完并记 3 类问题。 <span class="media-credit">摄影：Joost J. Bakker IJmuiden · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

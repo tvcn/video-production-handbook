@@ -177,8 +177,13 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 
 
 <figure class="article-photo" data-media-id="photo-formats-studio-wien-schautv-schau-aktuell" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-640.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-960.webp 960w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-960.webp" alt="Licensed stock context photo related to Brand Film: Make Them Believe One Sentence (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-400.webp 640w, /assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-wien-schautv-schau-aktuell-800.webp" alt="Licensed stock context photo related to Brand Film: Make Them Believe One Sentence (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Brand Film: Make Them Believe One Sentence. <span class="media-credit">Photo: Gizemyazgan · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7159-43440-800.webp" alt="Licensed stock context photo related to Brand Film: Make Them Believe One Sentence (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Brand Film: Make Them Believe One Sentence. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

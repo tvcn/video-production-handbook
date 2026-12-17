@@ -122,6 +122,11 @@ sources:
 ### 可复用模型
 <p><strong>母版 → 规格表 → 派生 → 清单 → 回执。</strong> 母版只一个；规格表按对象分行；派生从母版出发；清单让文件可验证；回执让确认有范围。五段任何一段缺失，交付都只是“发出”，不是“完成”。</p><p>项目结束后把清单、回执和母版 tag 放进归档包；下一次交付先打开归档包，不先打开聊天记录。归档包里最值钱的不是视频，是那张能复用的规格表和回执模板。</p>
 <!-- DEEP_DIVE_END -->
+<figure class="article-photo" data-media-id="photo-main-pixelmusica-video-production-team" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-pixelmusica-video-production-team-400.webp 640w, /assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-pixelmusica-video-production-team-800.webp" alt="交付风险：从母版到客户回执 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：交付风险：从母版到客户回执。 <span class="media-credit">摄影：Le Martel · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)。
 

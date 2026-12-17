@@ -130,8 +130,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-tools-barrandov-studios-2019" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-640.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-960.webp 960w, /assets/media/derived/photo-tools-barrandov-studios-2019-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-960.webp" alt="Licensed stock context photo related to Treatment: Make the Film Visible on Paper (not a test of this page)" width="960" height="756" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-barrandov-studios-2019-400.webp 640w, /assets/media/derived/photo-tools-barrandov-studios-2019-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-barrandov-studios-2019-800.webp" alt="Licensed stock context photo related to Treatment: Make the Film Visible on Paper (not a test of this page)" width="1280" height="1008" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Treatment: Make the Film Visible on Paper. <span class="media-credit">Photo: 1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-editathon-at-bmcc-03" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-editathon-at-bmcc-03-400.webp 640w, /assets/media/derived/photo-tools-editathon-at-bmcc-03-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-editathon-at-bmcc-03-800.webp" alt="Licensed stock context photo related to Treatment: Make the Film Visible on Paper (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Treatment: Make the Film Visible on Paper. <span class="media-credit">Photo: Heathart · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

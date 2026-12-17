@@ -132,8 +132,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-formats-fox-tv-camera-9015998464" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-640.webp 640w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-960.webp 960w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-960.webp" alt="纪录模板：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="960" height="741" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-400.webp 640w, /assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-fox-tv-camera-9015998464-800.webp" alt="纪录模板：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="988" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：纪录模板：一个人、一件事、一个变化。 <span class="media-credit">摄影：Michael Coghlan from Adelaide, Australia · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-the-theatre-stage-and-auditorium-of-the-peacock" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-400.webp 640w, /assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-800.webp" alt="纪录模板：一个人、一件事、一个变化 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：纪录模板：一个人、一件事、一个变化。 <span class="media-credit">摄影：Harrison Keely · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

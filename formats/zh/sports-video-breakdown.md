@@ -30,9 +30,12 @@ sources:
 test_context: 复核环境：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 known_failures: 已知失败：合成样片不能当客户案例；平台时长/规格变化会使模板过期。
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.sports.sports-video-structure, formats.sports.sports-video-template, story.directing.actor-adjustment]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="sports-video-breakdown-core">
@@ -134,6 +137,19 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 <li><strong>3. 呼吸和步频被音乐盖住</strong>：临界点只剩慢动作。保留独立声轨，再决定配乐。</li>
 </ul>
 
+<figure data-media-id="formats-sports-video-breakdown-deep-check">
+  <img src="/images/diagrams/zh/formats-sports-video-breakdown-check-zh.svg" width="1280" height="720" alt="运动短片拉片：六个段落怎么落地 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“把运动片当慢动作集锦，先放口号”，优先动作是“已标注“综合样例”，不冒充真实客户”，验证时看“已标注“综合样例”，不冒充真实客户。”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“1. 只拍冲线：半马样片丢了第一次失败，身体叙事断掉。补一条真实跑崩或退赛的素材。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“已标注“综合样例”，不冒充真实客户。”作为第一项，配合“起跑前——看到「一个具体目标动作，不是训练场空镜」才算通过。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 <p>半马样片里最容易漏掉的是「第一次失败」：只拍冲线，身体叙事就断了。验收时问三句：目标是不是在动作里而不是旁白里？跑崩那一段是不是实拍？去掉音乐后呼吸和步频还能不能成立？两句答不上就重拍或重剪。</p>
@@ -149,8 +165,13 @@ AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/15s/)——判断�
 
 
 <figure class="article-photo" data-media-id="photo-formats-ksps-tv-studio-spokane-cropped" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-640.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp 960w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-960.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="960" height="480" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-400.webp 640w, /assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-ksps-tv-studio-spokane-cropped-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-broadcast-studio-in-gaylord-college-of-journalis" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-400.webp 640w, /assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-broadcast-studio-in-gaylord-college-of-journalis-800.webp" alt="运动短片拉片：六个段落怎么落地 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="955" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：运动短片拉片：六个段落怎么落地。 <span class="media-credit">摄影：Kiddo27 · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

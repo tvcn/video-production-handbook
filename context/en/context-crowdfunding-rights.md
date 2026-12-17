@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Crowdfunding film rewards and rights: whether backers get a copy or a credit, Three reward types: digital viewing, screen credit and merchandise, with copyright not transferred and no default revenue share or commercial licence to backers. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [context.rights.copyright, context.law.location-release, context.histor
   <figcaption>See crowdfunding rewards: three tiers at 30, 100 and 300, 300 backers and 43,000 yuan, copyright retained.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="context-context-crowdfunding-rights-deep-check">
+  <img src="/images/diagrams/en/context-context-crowdfunding-rights-check-en.svg" width="1280" height="720" alt="Crowdfunding film rewards and rights: whether backers get a  three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set reward tiers; State rights terms. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three reward types: digital viewing, screen credit and merchandise, with copyright not transferred and no default revenue share or commercial licence to backers.
@@ -67,6 +74,14 @@ Conditions: three tiers at 30, 100 and 300 yuan, 100 backers each, 90-day delive
 - Symptom: State rights terms: producers retain copyright, backers get  leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: State refunds and changes: say whether delays or failure tri leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Crowdfunding film rewards and rights: whether backers get a copy or a credit step 1: Set reward tiers: 30 yuan for a digital link, 100 for an end-credit th drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set reward tiers: 30 yuan for a digital link, 100 for an end-credit thank-you and 300 for merchandise plus credit, each with a delivery date." and note the date, conditions and observed result while running "Set reward tiers: 30 yuan for a digital link, 100 for an end-credit thank-you and 300 for merchandise plus credit, each with a delivery date". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set reward tiers: 30 yuan for a digital link, 100 for an end-credit thank-you and 300 for merchandise plus credit, each with a delivery date.
 - [ ] Step 2 done: State rights terms: producers retain copyright, backers get a personal viewing licence and may not resell, screen publicly or use commercially.
@@ -77,6 +92,11 @@ Conditions: three tiers at 30, 100 and 300 yuan, 100 backers each, 90-day delive
 ## Same-site next reads
 <a href="../context-ai-label-workflow/">AI-generated shots in ads: a three-check label and rights trail</a> · <a href="../context-music-sync-buyout/">Music buyouts and sync rights: telling three licence scopes apart</a>
 <p>Further reading: <a href="https://context.tvcn.org/en/article/copyright/">Copyright boundaries</a> · <a href="https://context.tvcn.org/en/article/location-release/">Location release</a></p>
+<figure class="article-photo" data-media-id="photo-context-the-museum-of-moving-image-49400608937" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-the-museum-of-moving-image-49400608937-400.webp 640w, /assets/media/derived/photo-context-the-museum-of-moving-image-49400608937-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-the-museum-of-moving-image-49400608937-800.webp" alt="Licensed stock context photo related to Crowdfunding film rewards and rights: whether backers get a copy or a credit (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Crowdfunding film rewards and rights: whether backers get a copy or a credit. <span class="media-credit">Photo: Mig Gilbert from Brighton · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

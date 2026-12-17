@@ -226,7 +226,7 @@ This page covers provenance and specific factual checks for public material. It 
 
 
 <figure class="article-photo" data-media-id="photo-context-old-style-161867745" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-style-161867745-640.webp 640w, /assets/media/derived/photo-context-old-style-161867745-960.webp 960w, /assets/media/derived/photo-context-old-style-161867745-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-style-161867745-960.webp" alt="Licensed stock context photo related to Source Check: Who Posted It First? (not a test of this page)" width="960" height="635" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-style-161867745-400.webp 640w, /assets/media/derived/photo-context-old-style-161867745-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-style-161867745-800.webp" alt="Licensed stock context photo related to Source Check: Who Posted It First? (not a test of this page)" width="1280" height="847" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Source Check: Who Posted It First?. <span class="media-credit">Photo: Fangel · CC BY 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

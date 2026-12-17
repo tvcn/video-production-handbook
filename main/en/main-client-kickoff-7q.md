@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Client kickoff in seven questions: pinning the brief in 30 minutes, Seven kickoff questions cover audience, goal, runtime, platform, deadline, budget and decision maker, asked within 30 minutes and confirmed in a one-page memo that day. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
   <figcaption>See the seven kickoff questions, audience, goal, runtime, platform, deadline, budget and approver, producing a one-page memo in 30 minutes.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-main-client-kickoff-7q-deep-check">
+  <img src="/images/diagrams/en/main-main-client-kickoff-7q-check-en.svg" width="1280" height="720" alt="Client kickoff in seven questions: pinning the brief in 30 m three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Ask the first three; Ask four delivery questions. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Seven kickoff questions cover audience, goal, runtime, platform, deadline, budget and decision maker, asked within 30 minutes and confirmed in a one-page memo that day.
@@ -67,6 +74,14 @@ Conditions: 30-minute meeting, seven questions, one-page memo. Recalc: 30 / 7 is
 - Symptom: Ask four delivery questions: runtime and version count, plat leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Confirm the approver: identify who signs off and how many pe leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Client kickoff in seven questions: pinning the brief in 30 minutes step 1: Ask the first three: who is the audience, what should they do after wa drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Ask the first three: who is the audience, what should they do after watching and what is the biggest current problem; write the answers as one goal sentence." and note the date, conditions and observed result while running "Ask the first three: who is the audience, what should they do after watching and what is the biggest current problem; write the answers as o". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Ask the first three: who is the audience, what should they do after watching and what is the biggest current problem; write the answers as one goal sentence.
 - [ ] Step 2 done: Ask four delivery questions: runtime and version count, platforms and aspect ratios, draft and final dates, budget ceiling and payment milestones, each with a number.
@@ -77,6 +92,11 @@ Conditions: 30-minute meeting, seven questions, one-page memo. Recalc: 30 / 7 is
 ## Same-site next reads
 <a href="../main-deliver-handover-pack/">Delivery pack checklist: the six files a client needs beyond the cut</a> · <a href="../main-shoot-day-contingency/">Shoot-day contingencies: hours reserved for rain, gear failure and late talent</a>
 <p>Further reading: <a href="https://tvcn.org/en/article/delivery-gate/">Delivery gate</a> · <a href="https://tvcn.org/en/article/role-handoff/">Role handoff</a></p>
+<figure class="article-photo" data-media-id="photo-main-2-tokyo-shaking-filmmaking-2020" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-2-tokyo-shaking-filmmaking-2020-400.webp 640w, /assets/media/derived/photo-main-2-tokyo-shaking-filmmaking-2020-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-2-tokyo-shaking-filmmaking-2020-800.webp" alt="Licensed stock context photo related to Client kickoff in seven questions: pinning the brief in 30 minutes (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Client kickoff in seven questions: pinning the brief in 30 minutes. <span class="media-credit">Photo: Roussels · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：刷到用动画演示证明效率或效果的内容时，需要在 60 秒内用 3 个问题判断画面是否被挑选、时间是否被剪短、失败样例是否被藏起来。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 - 症状：误把风格当能力；原因：只看了 1 个样片；修复：找 3 条不同输入做对照。
 - 症状：忽略边界条件；原因：输入全是简单场景；修复：补 1 个复杂背景案例再判断。
 
+<figure data-media-id="animation-literacy-animation-claim-deep-check">
+  <img src="/images/diagrams/zh/animation-literacy-animation-claim-check-zh.svg" width="1280" height="720" alt="动画演示里的夸大识别：3 个问题拆穿效果示意 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“动画演示宣称 3 秒生成 30 秒成片”，优先动作是“先问时间范围是否包含渲染和重试”，验证时看“要求展示 1 次完整计时录屏”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“3 个问题都写下答案和证据”作为第一项，配合“问画面来源：演示是原始输出、后期加工还是剪接多个片段？记录 1 个能核对的来源说明。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 3 个问题都写下答案和证据
 - [ ] 至少核对 1 条原始输出而非只看剪接成片
@@ -90,7 +106,7 @@ related: [animation.principles.animation-principles, animation.2d.2d-animation, 
 
 
 <figure class="article-photo" data-media-id="photo-animation-khq-tvbroadcaststudio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-640.webp 640w, /assets/media/derived/photo-animation-khq-tvbroadcaststudio-960.webp 960w, /assets/media/derived/photo-animation-khq-tvbroadcaststudio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-960.webp" alt="动画演示里的夸大识别：3 个问题拆穿效果示意 相关场景与器材的图库示意照片（非本页实测）" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-400.webp 640w, /assets/media/derived/photo-animation-khq-tvbroadcaststudio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-khq-tvbroadcaststudio-800.webp" alt="动画演示里的夸大识别：3 个问题拆穿效果示意 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：动画演示里的夸大识别：3 个问题拆穿效果示意。 <span class="media-credit">摄影：T85cr1ft19m1n · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

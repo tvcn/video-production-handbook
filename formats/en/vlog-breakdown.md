@@ -24,6 +24,8 @@ authors:
 - TVCN Formats Desk
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
+depth: deep
+deep_minutes: 9
 related: [formats.vlog.vlog-structure, formats.vlog.vlog-template, story.directing.actor-adjustment]
 source_kind: sourced
 sources:
@@ -32,6 +34,7 @@ sources:
 - S29
 - S29
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="vlog-breakdown-core">
@@ -137,6 +140,19 @@ Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 
 This page only covers "Vlog Breakdown: One Discovery in Ninety Seconds"
 
+<figure data-media-id="formats-vlog-breakdown-deep-check">
+  <img src="/images/diagrams/en/formats-vlog-breakdown-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "An aerial of scenery opens with no action in three seconds", with "0:00–0:03" as the first action and "Action in the first three seconds, not a drone." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Action in the first three seconds, not a drone." and note the date, conditions and observed result while running "Action in the first three seconds, not a drone.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Action in the first three seconds, not a drone.</li><li>Within ten seconds: where, with whom, what for.</li><li>One thing per location.</li><li>One real obstacle.</li><li>One failure kept (at least five seconds).</li><li>One concrete discovery.</li><li>End on exit/quiet, not summary narration.</li></ul>
@@ -150,8 +166,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-640.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-960.webp 960w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-960.webp" alt="Licensed stock context photo related to Vlog Breakdown: One Discovery in Ninety Seconds (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-400.webp 640w, /assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6-800.webp" alt="Licensed stock context photo related to Vlog Breakdown: One Discovery in Ninety Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Vlog Breakdown: One Discovery in Ninety Seconds. <span class="media-credit">Photo: Rachmat04 · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-studio-a-broadcast-area-4039602492" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-studio-a-broadcast-area-4039602492-400.webp 640w, /assets/media/derived/photo-formats-studio-a-broadcast-area-4039602492-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-studio-a-broadcast-area-4039602492-800.webp" alt="Licensed stock context photo related to Vlog Breakdown: One Discovery in Ninety Seconds (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Vlog Breakdown: One Discovery in Ninety Seconds. <span class="media-credit">Photo: Atomic Taco from Seattle, WA, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

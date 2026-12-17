@@ -169,8 +169,13 @@ If every transition leads by one second, viewers soon expect "hear first, see se
 
 
 <figure class="article-photo" data-media-id="photo-post-blue-yeti-nano-microphone-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-640.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-960.webp 960w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-960.webp" alt="Licensed stock context photo related to Let Sound Cross the Cut: J-cuts and L-cuts (not a test of this page)" width="960" height="539" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-400.webp 640w, /assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-blue-yeti-nano-microphone-2-800.webp" alt="Licensed stock context photo related to Let Sound Cross the Cut: J-cuts and L-cuts (not a test of this page)" width="1280" height="718" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Let Sound Cross the Cut: J-cuts and L-cuts. <span class="media-credit">Photo: Kent Madsen · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-uwe-karpa" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-uwe-karpa-400.webp 640w, /assets/media/derived/photo-post-uwe-karpa-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-uwe-karpa-800.webp" alt="Licensed stock context photo related to Let Sound Cross the Cut: J-cuts and L-cuts (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Let Sound Cross the Cut: J-cuts and L-cuts. <span class="media-credit">Photo: Eric Hordes · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

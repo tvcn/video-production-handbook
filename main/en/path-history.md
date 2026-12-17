@@ -25,9 +25,12 @@ authors:
 - TVCN Editorial
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
+depth: deep
+deep_minutes: 9
 related: [main.path.path-literacy, main.path.path-live-film, context.history.16mm]
 source_kind: experience
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -36,6 +39,10 @@ source_kind: experience
   <figcaption>Follow the three middle columns: write pending when there is no work-based evidence, and never turn chronological order into automatic progress. The final column must lead to one present-day shooting or viewing decision. Original TVCN explanatory diagram, not a historical photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-history-deep-check">
+  <img src="/images/diagrams/en/main-path-history-check-en.svg" width="1280" height="720" alt="Image History three-step field check diagram">
+  <figcaption>Compare these three checks before starting: **Select four works; **Watch each for five minutes without notes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -101,6 +108,14 @@ The conclusion is that synchronized sound changed how performance and editing we
 | A generation artifact is treated as event evidence | Visual judgement exceeded source checking | Change the fact field to pending and seek independent sources |
 | Different works produce identical conclusions | A generic progress narrative was applied | Find one contradiction or case where the claim does not apply |
 | The present-day column says only "be more careful" | No observable action was chosen | Specify recording room tone, checking a date or saving a source capture |
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The complete work cannot be found", with "Use an archive excerpt and label its range" as the first action and "The source explains the excerpt's relation to the whole" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Four comparisons collapse into four years Dates replaced explanation Add one sentence each for old method, capability and limit". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "All four works have a title, version, viewing range and source." and note the date, conditions and observed result while running "**Select four works, not four date labels.** Choose an early photograph, a sound-film excerpt, a television segment and a contemporary gener". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

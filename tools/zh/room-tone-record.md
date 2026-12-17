@@ -144,8 +144,13 @@ source_kind: experience
 
 
 <figure class="article-photo" data-media-id="photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-640.webp 640w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-960.webp 960w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-960.webp" alt="环境音录制：三十秒规则 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-400.webp 640w, /assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode-800.webp" alt="环境音录制：三十秒规则 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：环境音录制：三十秒规则。 <span class="media-credit">摄影：Stephan Ridgway from Sydney, Australia · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-1671-dell-ultrascan-p1110-crt-monitor-1800x1440" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-1671-dell-ultrascan-p1110-crt-monitor-1800x1440-400.webp 640w, /assets/media/derived/photo-tools-1671-dell-ultrascan-p1110-crt-monitor-1800x1440-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-1671-dell-ultrascan-p1110-crt-monitor-1800x1440-800.webp" alt="环境音录制：三十秒规则 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：环境音录制：三十秒规则。 <span class="media-credit">摄影：This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below. I would appr... · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

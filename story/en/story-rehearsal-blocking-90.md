@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Ninety-minute rehearsal: splitting read, block and lock, Three rehearsal blocks: 20 minutes reading for meaning, 40 minutes blocking movement and 30 minutes running through; solve one kind of problem per block instead of pre-directing emotion. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [story.storyboard.storyboard, story.screenplay.logline, story.story.wan
   <figcaption>See the 90-minute rehearsal: 20 minutes reading, 40 minutes blocking in three passes and 30 minutes running through with three fixes logged.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="story-story-rehearsal-blocking-90-deep-check">
+  <img src="/images/diagrams/en/story-story-rehearsal-blocking-90-check-en.svg" width="1280" height="720" alt="Ninety-minute rehearsal: splitting read, block and lock three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Read for 20 minutes; Block for 40 minutes. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Three rehearsal blocks: 20 minutes reading for meaning, 40 minutes blocking movement and 30 minutes running through; solve one kind of problem per block instead of pre-directing emotion.
@@ -67,6 +74,14 @@ Conditions: 90 minutes equals 20 plus 40 plus 30. Recalc: reading is 20 / 90, ab
 - Symptom: Block for 40 minutes: tape furniture and doors, have actors  leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Run through for 30 minutes: walk the full scene in order wit leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Ninety-minute rehearsal: splitting read, block and lock step 1: Read for 20 minutes: actors read once seated; the director asks only t drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Read for 20 minutes: actors read once seated; the director asks only three questions, what the character wants, fears and when they change their mind." and note the date, conditions and observed result while running "Read for 20 minutes: actors read once seated; the director asks only three questions, what the character wants, fears and when they change t". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Read for 20 minutes: actors read once seated; the director asks only three questions, what the character wants, fears and when they change their mind.
 - [ ] Step 2 done: Block for 40 minutes: tape furniture and doors, have actors walk their objectives three times and record the most natural path and prop handoffs.
@@ -77,6 +92,11 @@ Conditions: 90 minutes equals 20 plus 40 plus 30. Recalc: reading is 20 / 90, ab
 ## Same-site next reads
 <a href="../story-opening-5pages/">The first five pages of a short: making the audience know whom to follow in 90 seconds</a> · <a href="../story-child-actor-direction/">Directing child actors: three rules instead of repeating action endlessly</a>
 <p>Further reading: <a href="https://story.tvcn.org/en/article/storyboard/">Storyboard</a> · <a href="https://story.tvcn.org/en/article/logline/">Logline</a></p>
+<figure class="article-photo" data-media-id="photo-story-kolyada-theatre-rehearsal-march-2014-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-01-400.webp 640w, /assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-kolyada-theatre-rehearsal-march-2014-01-800.webp" alt="Licensed stock context photo related to Ninety-minute rehearsal: splitting read, block and lock (not a test of this page)" width="1280" height="850" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Ninety-minute rehearsal: splitting read, block and lock. <span class="media-credit">Photo: Gerarus · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

@@ -142,12 +142,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-context-archives-and-the-port" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-and-the-port-640.webp 640w, /assets/media/derived/photo-context-archives-and-the-port-960.webp 960w, /assets/media/derived/photo-context-archives-and-the-port-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-and-the-port-960.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="960" height="743" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-archives-and-the-port-400.webp 640w, /assets/media/derived/photo-context-archives-and-the-port-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-archives-and-the-port-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="990" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Jalal Volker · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-context-film-reel" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-640.webp 640w, /assets/media/derived/photo-context-film-reel-960.webp 960w, /assets/media/derived/photo-context-film-reel-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-960.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="960" height="815" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-film-reel-400.webp 640w, /assets/media/derived/photo-context-film-reel-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-film-reel-800.webp" alt="新闻视频：现场、二手信源与核实 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1086" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：新闻视频：现场、二手信源与核实。 <span class="media-credit">摄影：Runner1616 · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

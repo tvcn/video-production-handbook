@@ -121,6 +121,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>条件：一张有三条线的信息图。动作：先做静态版，让同事在 5 秒内说出结论。通过信号：同事说出的结论与图要讲的一致。失败现象：5 秒说不出来，加动效也只会让人更记不住。下一步：减到一条线，重做静态版再请人复述。</p>
 
+<figure class="article-photo" data-media-id="photo-animation-smart-2017-conference-8" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-smart-2017-conference-8-400.webp 640w, /assets/media/derived/photo-animation-smart-2017-conference-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-smart-2017-conference-8-800.webp" alt="信息动画：一条线只讲一件事 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：信息动画：一条线只讲一件事。 <span class="media-credit">摄影：Elekes Andor · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [标题没信息](https://tvcn.org/article/method-title-boring/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)。
 

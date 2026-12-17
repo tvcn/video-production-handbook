@@ -23,8 +23,11 @@ authors: ["TVCN 编辑部"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [context.rights.copyright, context.law.location-release, context.history.sound-era]
 ---
+<!-- DEEP_DIVE_START -->
 <p>任务：第一次做档案短片的创作者要在 10 天内完成 3 分钟成片，按选题、授权、解说、粗剪、交付 5 个阶段各交 1 件文件，并逐条登记素材许可。</p>
 <!-- DIAGRAM_START -->
 ## 图解
@@ -66,6 +69,19 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 - 症状：字幕遮挡档案日期；原因：日期在画面角落；修复：把字幕移到画面下方安全区。
 - 症状：许可到期；原因：台账复核日过期；修复：换素材或延后发布并更新台账。
 
+<figure data-media-id="context-path-archive-doc-deep-check">
+  <img src="/images/diagrams/zh/context-path-archive-doc-check-zh.svg" width="1280" height="720" alt="10 天档案纪录片学习路径 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“10 天档案纪录片路径第 4 天素材台账缺许可”，优先动作是“1 条新闻照片找不到授权”，验证时看“台账每条素材 3 项齐全”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“跳过第一步的输入与口径确认，直接进入执行”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“10 天按 5 阶段各 2 天推进并留每日记录”作为第一项，配合“第 1–2 天定 1 句主题和 3 个时间节点，列出能用公开档案说明的变化，产出选题纸。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 - [ ] 10 天按 5 阶段各 2 天推进并留每日记录
 - [ ] 成片 3 分钟、24fps、4320 帧
@@ -90,7 +106,7 @@ related: [context.rights.copyright, context.law.location-release, context.histor
 
 
 <figure class="article-photo" data-media-id="photo-context-old-cameras-from-berlin-museum-6082060868" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-640.webp 640w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-960.webp 960w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-960.webp" alt="10 天档案纪录片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="960" height="625" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-400.webp 640w, /assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-old-cameras-from-berlin-museum-6082060868-800.webp" alt="10 天档案纪录片学习路径 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="834" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：10 天档案纪录片学习路径。 <span class="media-credit">摄影：Berit from Redhill/Surrey, UK · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

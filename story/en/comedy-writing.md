@@ -134,8 +134,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-640.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp 960w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-960.webp" alt="Licensed stock context photo related to Comedy: Build the Expectation, Then Break It (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-400.webp 640w, /assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921-800.webp" alt="Licensed stock context photo related to Comedy: Build the Expectation, Then Break It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Comedy: Build the Expectation, Then Break It. <span class="media-credit">Photo: Ajay Suresh from New York, NY, USA · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-blind-wins-the-world-cinema-dramatic-screenwriti" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-400.webp 640w, /assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-blind-wins-the-world-cinema-dramatic-screenwriti-800.webp" alt="Licensed stock context photo related to Comedy: Build the Expectation, Then Break It (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Comedy: Build the Expectation, Then Break It. <span class="media-credit">Photo: PunkToad from oakland, us · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

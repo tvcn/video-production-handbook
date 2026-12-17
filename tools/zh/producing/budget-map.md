@@ -25,12 +25,15 @@ diagram_caption: '从结论向右看：先确认条件，再按步骤复现，�
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 source_kind: sourced
+depth: deep
+deep_minutes: 9
 related: [tools.guide.budget-quote, tools.guide.buy-audio-field, shoot.camera.composition]
 sources:
 - S41
 - S22
 - S35
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## 图解
 
@@ -123,6 +126,19 @@ sources:
 
 预算不是一列数字，是四块怎么分。先保片子能拍完，再谈好看。
 
+<figure data-media-id="tools-budget-map-deep-check">
+  <img src="/images/diagrams/zh/tools-budget-map-check-zh.svg" width="1280" height="720" alt="预算表：把钱分成四块 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“只列了一串花费，不知道先保哪块”，优先动作是“把钱分成四块：必须花的、会上镜的、能替换的、会爆的”，验证时看“四块比例写出来了，没有混成一列数字”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“预算表：把钱分成四块”作为第一项，配合“把预算先分成前期、拍摄、后期、应急四块，写清每块的上限与负责人。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 ## 验收
 
 - [ ] 预算表：把钱分成四块
@@ -137,12 +153,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-640.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-960.webp 960w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-960.webp" alt="预算表：把钱分成四块 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-400.webp 640w, /assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008-800.webp" alt="预算表：把钱分成四块 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：预算表：把钱分成四块。 <span class="media-credit">摄影：Chris Hoare · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-640.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-960.webp 960w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-960.webp" alt="预算表：把钱分成四块 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-400.webp 640w, /assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326-800.webp" alt="预算表：把钱分成四块 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：预算表：把钱分成四块。 <span class="media-credit">摄影：Dennis Dudda · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

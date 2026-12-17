@@ -146,7 +146,7 @@ Experience page. An AI-assisted desk review of the page Timecode: Sync Without G
 
 
 <figure class="article-photo" data-media-id="photo-tools-drum-microphone-setting-studio-d-bu-cdia" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-640.webp 640w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-960.webp 960w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-960.webp" alt="Licensed stock context photo related to Timecode: Sync Without Guessing (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-400.webp 640w, /assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-drum-microphone-setting-studio-d-bu-cdia-800.webp" alt="Licensed stock context photo related to Timecode: Sync Without Guessing (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Timecode: Sync Without Guessing. <span class="media-credit">Photo: dan paluska · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

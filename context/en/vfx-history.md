@@ -141,7 +141,7 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-context-graetz-dg-5-microphone-case-opened-0030" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-640.webp 640w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-960.webp 960w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-960.webp" alt="Licensed stock context photo related to VFX History: From Glass Paintings to CG (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-400.webp 640w, /assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-context-graetz-dg-5-microphone-case-opened-0030-800.webp" alt="Licensed stock context photo related to VFX History: From Glass Paintings to CG (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: VFX History: From Glass Paintings to CG. <span class="media-credit">Photo: Raimond Spekking · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

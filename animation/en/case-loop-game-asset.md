@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [animation.principles.animation-principles, animation.2d.2d-animation, animation.motion-graphics.mg-rhythm]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: one animator has 1 day to deliver an 8-frame looping game prop on a 128x128 canvas with a 3-second loop, exporting a sprite sheet and two sizes plus a loop-check record.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3f
 - Symptom: Prop rotates the wrong way; Cause: Keyframe order is reversed; Fix: Reverse the 8 frames and recheck the center.
 - Symptom: Sprite sheet is missing 1 frame; Cause: Frame 1 merged with transparent padding; Fix: Re-export and confirm all 8 columns are non-empty.
 
+<figure data-media-id="animation-case-loop-game-asset-deep-check">
+  <img src="/images/diagrams/en/animation-case-loop-game-asset-check-en.svg" width="1280" height="720" alt="Case breakdown: delivering an 8-frame looping game prop at 24fps — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The 8-frame game prop jumps on loop", with "Frame 8 center is 3 pixels from frame 1" as the first action and "Use onion-skin and adjust frame 8 within 1 pixel" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Eight-frame loop finishes under 3 seconds, measured near 2.67" and note the date, conditions and observed result while running "Draw eight key poses on a 128x128 canvas and mark the prop center and rotation axis.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Eight-frame loop finishes under 3 seconds, measured near 2.67
 - [ ] First and last frame centers differ by 1 pixel or less
@@ -91,8 +107,13 @@ Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds. Recalc: 8 frames / 3f
 
 
 <figure class="article-photo" data-media-id="photo-animation-3d-medical-animation-staphylococcus-aureus" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-640.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp 960w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-960.webp" alt="Licensed stock context photo related to Case breakdown: delivering an 8-frame looping game prop at 24fps (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-400.webp 640w, /assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-3d-medical-animation-staphylococcus-aureus-800.webp" alt="Licensed stock context photo related to Case breakdown: delivering an 8-frame looping game prop at 24fps (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: delivering an 8-frame looping game prop at 24fps. <span class="media-credit">Photo: https://www.scientificanimations.com · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-animation-storyboard-in-belau-national-museum" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-400.webp 640w, /assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-storyboard-in-belau-national-museum-800.webp" alt="Licensed stock context photo related to Case breakdown: delivering an 8-frame looping game prop at 24fps (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Case breakdown: delivering an 8-frame looping game prop at 24fps. <span class="media-credit">Photo: Zykasaa · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

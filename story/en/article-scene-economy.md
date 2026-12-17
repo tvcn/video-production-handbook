@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a short-film team with one interior location has 2 days for six scenes, needing three zones, two lighting setups and one schedule to order the shoot.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: six scenes, three zones, two days, two lighting setups. Recalc: 6 sc
 - Symptom: Props jump between scenes; Cause: Prop positions differ; Fix: Shoot a reference still and compare before each scene.
 - Symptom: Continuity sheets missing; Cause: No six-scene numbering; Fix: Number by scene and shot to fill gaps.
 
+<figure data-media-id="story-article-scene-economy-deep-check">
+  <img src="/images/diagrams/en/story-article-scene-economy-check-en.svg" width="1280" height="720" alt="Low-budget scene economy: 3 conditions for shooting 6 scenes in one space — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In one-space scene economy day 2 misses 1 of 6 scenes", with "Call sheet followed script order" as the first action and "Order by zone and tick all 6 scenes" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Six scenes assigned across 3 zones, 2 each" and note the date, conditions and observed result while running "Draw three zones on the floor plan, window, table and door, each with one fixed main camera.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Six scenes assigned across 3 zones, 2 each
 - [ ] Only 2 lighting setups, one locked per zone
@@ -91,8 +107,13 @@ Conditions: six scenes, three zones, two days, two lighting setups. Recalc: 6 sc
 
 
 <figure class="article-photo" data-media-id="photo-story-continuing-tradition-of-script-writing-among-the-han" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-640.webp 640w, /assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-960.webp 960w, /assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-960.webp" alt="Licensed stock context photo related to Low-budget scene economy: 3 conditions for shooting 6 scenes in one space (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-400.webp 640w, /assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-continuing-tradition-of-script-writing-among-the-han-800.webp" alt="Licensed stock context photo related to Low-budget scene economy: 3 conditions for shooting 6 scenes in one space (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Low-budget scene economy: 3 conditions for shooting 6 scenes in one space. <span class="media-credit">Photo: Gary Todd from Xinzheng, China · CC0 1.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-400.webp 640w, /assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-de-2-800.webp" alt="Licensed stock context photo related to Low-budget scene economy: 3 conditions for shooting 6 scenes in one space (not a test of this page)" width="1280" height="778" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Low-budget scene economy: 3 conditions for shooting 6 scenes in one space. <span class="media-credit">Photo: Onafowokan Michael Olutusen · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

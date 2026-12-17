@@ -124,6 +124,11 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 <p><strong>10-minute exercise:</strong>Condition: an infographic with three lines. Action: make a static version and ask a colleague to state the takeaway within five seconds. Pass signal: the stated takeaway matches the intended one. Failure: if five seconds is not enough, motion only makes it harder to remember. Next: cut to one line and redo the static test.</p>
 
+<figure class="article-photo" data-media-id="photo-animation-smart-2017-conference-8" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-smart-2017-conference-8-400.webp 640w, /assets/media/derived/photo-animation-smart-2017-conference-8-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-smart-2017-conference-8-800.webp" alt="Licensed stock context photo related to Infographic Animation: One Line, One Claim (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Infographic Animation: One Line, One Claim. <span class="media-credit">Photo: Elekes Andor · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) sideways.
 

@@ -123,8 +123,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-story-film-production-in-paris-place-concorde" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-640.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp 960w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-960.webp" alt="Licensed stock context photo related to Adjusting Actors: Give Verbs, Not Adjectives (not a test of this page)" width="960" height="636" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-400.webp 640w, /assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-film-production-in-paris-place-concorde-800.webp" alt="Licensed stock context photo related to Adjusting Actors: Give Verbs, Not Adjectives (not a test of this page)" width="1280" height="848" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Adjusting Actors: Give Verbs, Not Adjectives. <span class="media-credit">Photo: Marimarina · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-400.webp 640w, /assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus-800.webp" alt="Licensed stock context photo related to Adjusting Actors: Give Verbs, Not Adjectives (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Adjusting Actors: Give Verbs, Not Adjectives. <span class="media-credit">Photo: Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -30,9 +30,12 @@ sources:
 test_context: 'Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.'
 known_failures: 'Known failures: composite samples are not client proof; platform length/spec changes expire templates.'
 verified: 2026-11-22
+depth: deep
+deep_minutes: 9
 related: [formats.real-estate.real-estate-video-template, formats.short-drama.short-drama-breakdown, story.screenplay.logline]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="real-estate-video-structure-core">
@@ -102,6 +105,19 @@ Worked example: a 90 second listing film with 7 rooms gives 12.8 seconds per roo
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+<figure data-media-id="formats-real-estate-video-structure-deep-check">
+  <img src="/images/diagrams/en/formats-real-estate-video-structure-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Real-estate video is not a wide-angle building tour.", with "Doorway problem" as the first action and "Each of six beats is one clear sentence." as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "1. Wide drone shot first: the viewer sees a building, not a resident. Replace beat one with a life problem at the door.". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Each of six beats is one clear sentence." and note the date, conditions and observed result while running "Each of six beats is one clear sentence.". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <p>Plan one shoot day plus one to two post days: capture light/time and circulation first, because both depend on the hour and an empty set; cut the six living questions before music. Check three things: each shot answers a living question, the circulation really walks through, and the functional detail matches who lives there. Do not accept "it looks premium."</p>
@@ -111,8 +127,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-formats-uefa-euro-2020-television-studio-02" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-640.webp 640w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-960.webp 960w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-960.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Structure: Six Beats (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-400.webp 640w, /assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Structure: Six Beats (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Real Estate &amp; Space Structure: Six Beats. <span class="media-credit">Photo: Leif Jørgensen · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-400.webp 640w, /assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-be-5-800.webp" alt="Licensed stock context photo related to Real Estate &amp; Space Structure: Six Beats (not a test of this page)" width="1280" height="665" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Real Estate &amp; Space Structure: Six Beats. <span class="media-credit">Photo: Kinglevel · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

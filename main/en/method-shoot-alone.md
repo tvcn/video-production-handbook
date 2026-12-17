@@ -148,6 +148,11 @@ Download the [solo-shoot and backup record (Markdown)](../../../assets/templates
 - Autofocus, recording limits, heat and microphone behaviour vary by camera, lens, recorder and firmware. Confirm them against the actual device documentation and a recorded test.
 - Final acceptance uses the intended purpose, target player, complete action, intelligible sound and delivery specification. Site safety personnel and applicable rules override this workflow where safety is involved.
 
+<figure class="article-photo" data-media-id="photo-main-sony-d1-vtr" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-sony-d1-vtr-400.webp 640w, /assets/media/derived/photo-main-sony-d1-vtr-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-sony-d1-vtr-800.webp" alt="Licensed stock context photo related to You Are Shooting Alone (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: You Are Shooting Alone. <span class="media-credit">Photo: Keoni Tyler · CC BY SA 3.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Solo shooting still needs a blocking pass: read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) first.
 

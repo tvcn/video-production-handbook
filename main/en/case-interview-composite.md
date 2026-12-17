@@ -168,8 +168,13 @@ Experience page. An AI-assisted desk review of the page Interview case: question
 
 
 <figure class="article-photo" data-media-id="photo-main-prawo-agaty-filmmaking-in-gda-sk-2" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-640.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-960.webp 960w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-960.webp" alt="Licensed stock context photo related to Interview case: question chain, privacy and two cameras (not a test of this page)" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-400.webp 640w, /assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-800.webp" alt="Licensed stock context photo related to Interview case: question chain, privacy and two cameras (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Interview case: question chain, privacy and two cameras. <span class="media-credit">Photo: Artur Andrzej · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-summer-film-school-2025-25-lukas-moodyson" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-400.webp 640w, /assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-summer-film-school-2025-25-lukas-moodyson-800.webp" alt="Licensed stock context photo related to Interview case: question chain, privacy and two cameras (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Interview case: question chain, privacy and two cameras. <span class="media-credit">Photo: Pavel Bednařík (WMCZ) · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -157,8 +157,13 @@ Experience page. An AI-assisted desk review of the page Directing Non-Actors: Gi
 
 
 <figure class="article-photo" data-media-id="photo-story-femp-31-6235-30885657272" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-640.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp 960w, /assets/media/derived/photo-story-femp-31-6235-30885657272-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-960.webp" alt="Licensed stock context photo related to Directing Non-Actors: Give Them a Task, Not a Performance (not a test of this page)" width="960" height="659" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-femp-31-6235-30885657272-400.webp 640w, /assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-femp-31-6235-30885657272-800.webp" alt="Licensed stock context photo related to Directing Non-Actors: Give Them a Task, Not a Performance (not a test of this page)" width="1280" height="879" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Directing Non-Actors: Give Them a Task, Not a Performance. <span class="media-credit">Photo: U.S. Department of Energy from United States · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-400.webp 640w, /assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise-800.webp" alt="Licensed stock context photo related to Directing Non-Actors: Give Them a Task, Not a Performance (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Directing Non-Actors: Give Them a Task, Not a Performance. <span class="media-credit">Photo: Isabeau Blanche · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

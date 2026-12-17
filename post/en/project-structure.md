@@ -137,8 +137,13 @@ Final decision: 4 root folders, 5 sortable filenames, 3 same-day backups and 2 t
 
 
 <figure class="article-photo" data-media-id="photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-640.webp 640w, /assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-960.webp 960w, /assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-960.webp" alt="Licensed stock context photo related to Project Structure: Folders Beat Software (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-400.webp 640w, /assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb-800.webp" alt="Licensed stock context photo related to Project Structure: Folders Beat Software (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Project Structure: Folders Beat Software. <span class="media-credit">Photo: Daniel Aragay from Vacarisses, Catalunya · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-a-cinematic-rose-in-two-strip-technicolor" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-400.webp 640w, /assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-a-cinematic-rose-in-two-strip-technicolor-800.webp" alt="Licensed stock context photo related to Project Structure: Folders Beat Software (not a test of this page)" width="1280" height="545" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Project Structure: Folders Beat Software. <span class="media-credit">Photo: SavidgeMichael · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

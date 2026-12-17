@@ -25,9 +25,12 @@ authors:
 last_verified: '2026-12-16'
 review_due: '2027-06-16'
 sources: [S18, S152]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-story, context.path.path-archive-doc, formats.article.format-mini-doc-5min]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 
 <p>Prepare a subject you can reasonably access over time, research notes, an informed-consent sheet, a camera with an external microphone input and at least two cards. Settle ethics and personal safety before discussing story.</p>
 <!-- DIAGRAM_START -->
@@ -118,7 +121,7 @@ Conditions: a twelve-minute film, three weeks of shooting, two days per week, 2.
 | Situation | First action | Alternative | Verification |
 |---|---|---|---|
 | The subject only speaks in platitudes on camera | Stop interviewing and film what they are doing, then ask again after an action | Do not pressure them into a quotable line | Check whether footage contains a specific time, place and action |
-| The subject asks to remove a sentence | Respect the withdrawal, cut it and log the consent change | Never pressure with “it is already filmed” | Confirm the sentence and identifying details are absent from the final |
+| The subject asks to remove a sentence | Respect the withdrawal, cut it and log the consent change | Never pressure with "it is already filmed" | Confirm the sentence and identifying details are absent from the final |
 | A conflict or danger arises on location | Stop and confirm safety before deciding whether to continue | Never ask anyone to risk themselves for a shot | Obtain written consent again once risk is cleared |
 | At eight minutes the rough cut shows no change | Return to observation notes and find the difference between first and last | Do not explain the theme with narration | Cut repeated-opinion scenes and keep one before/after action |
 
@@ -129,8 +132,21 @@ Conditions: a twelve-minute film, three weeks of shooting, two days per week, 2.
 | Symptom | Root cause | Repair action |
 |---|---|---|
 | A conclusion came first and only supporting clips were cut | The film plays like a one-sided campaign video | Each scene card names evidence that could overturn the judgement |
-| Questions are too broad, so answers stay at “fine” or “busy” | Interviews are long but unusable | Keep at least one concrete time and action from every interview |
+| Questions are too broad, so answers stay at "fine" or "busy" | Interviews are long but unusable | Keep at least one concrete time and action from every interview |
 | The consent process never explained withdrawal or public screening scope | A subject asks for the film to be withdrawn | Write purpose, scope and withdrawal method before shooting |
+
+<figure data-media-id="main-path-documentary-deep-check">
+  <img src="/images/diagrams/en/main-path-documentary-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "The subject only speaks in platitudes on camera", with "Stop interviewing and film what they are doing, then ask again after an action" as the first action and "Check whether footage contains a specific time, place and action" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "A conclusion came first and only supporting clips were cut The film plays like a one-sided campaign video Each scene card names evidence that could overturn the judgement". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "The open question can be supported or overturned by on-site evidence" and note the date, conditions and observed result while running "**Open question and research**: Rewrite the theme as an open question answerable with yes, no or it depends, for example how delivery riders". If any of the three items does not match, return to step one and write down why.
 
 ## Acceptance
 

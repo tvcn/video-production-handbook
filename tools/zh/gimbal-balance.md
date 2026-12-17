@@ -150,8 +150,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-tools-lens-camera-industar-26-m" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-camera-industar-26-m-640.webp 640w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-960.webp 960w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-camera-industar-26-m-960.webp" alt="稳定器调平：开机前五分钟 相关场景与器材的图库示意照片（非本页实测）" width="960" height="785" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-lens-camera-industar-26-m-400.webp 640w, /assets/media/derived/photo-tools-lens-camera-industar-26-m-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-lens-camera-industar-26-m-800.webp" alt="稳定器调平：开机前五分钟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="1047" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：稳定器调平：开机前五分钟。 <span class="media-credit">摄影：Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-rode-wireless-go-ii-microphone" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-400.webp 640w, /assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-rode-wireless-go-ii-microphone-800.webp" alt="稳定器调平：开机前五分钟 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：稳定器调平：开机前五分钟。 <span class="media-credit">摄影：-stk · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

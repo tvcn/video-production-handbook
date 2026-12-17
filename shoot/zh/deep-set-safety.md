@@ -135,12 +135,12 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-640.webp 640w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-960.webp 960w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-960.webp" alt="现场安全：风险评估、许可、收工 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-400.webp 640w, /assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey-800.webp" alt="现场安全：风险评估、许可、收工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：现场安全：风险评估、许可、收工。 <span class="media-credit">摄影：Tzim78 · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-bts-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-bts-studio-640.webp 640w, /assets/media/derived/photo-shoot-bts-studio-960.webp 960w, /assets/media/derived/photo-shoot-bts-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-bts-studio-960.webp" alt="现场安全：风险评估、许可、收工 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-bts-studio-400.webp 640w, /assets/media/derived/photo-shoot-bts-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-bts-studio-800.webp" alt="现场安全：风险评估、许可、收工 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：现场安全：风险评估、许可、收工。 <span class="media-credit">摄影：HeatherSignal · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

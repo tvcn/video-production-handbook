@@ -148,8 +148,13 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 
 
 <figure class="article-photo" data-media-id="photo-tools-sony-camera-long-life-battery-52276161454" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-640.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp 960w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-960.webp" alt="Licensed stock context photo related to Location scouting: turn six conditions into evidence (not a test of this page)" width="960" height="823" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-400.webp 640w, /assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sony-camera-long-life-battery-52276161454-800.webp" alt="Licensed stock context photo related to Location scouting: turn six conditions into evidence (not a test of this page)" width="1280" height="1098" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Location scouting: turn six conditions into evidence. <span class="media-credit">Photo: Chi Ho Chan from Hong Kong · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-industar-i-96-u-ussr-lens-img-01" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-400.webp 640w, /assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-industar-i-96-u-ussr-lens-img-01-800.webp" alt="Licensed stock context photo related to Location scouting: turn six conditions into evidence (not a test of this page)" width="1280" height="658" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Location scouting: turn six conditions into evidence. <span class="media-credit">Photo: Dmitry Makeev · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

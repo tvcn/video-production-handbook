@@ -31,9 +31,12 @@ sources:
 test_context: 复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
 known_failures: 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。
 verified: 2026-11-23
+depth: deep
+deep_minutes: 9
 related: [tools.guide.buy-camera-cine, tools.guide.buy-gimbal-first, shoot.camera.axis-line]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure class="article-diagram" data-media-id="buy-camera-budget-core">
@@ -99,6 +102,19 @@ source_kind: sourced
 | 高强度、多人或长时间项目 | 选「进阶」档（20,000–50,000）：10-bit/RAW、双卡、监看、音频模块 | 按本页检查项实测；注意：配件可能超过机身 |
 | 参数漂亮但拿不准 | 不凭标称或低价下单，先按本页「完整例子」逐项实测 | 任一项不过就停，不因为价格或单项参数妥协 |
 
+<figure data-media-id="tools-buy-camera-budget-deep-check">
+  <img src="/images/diagrams/zh/tools-buy-camera-budget-check-zh.svg" width="1280" height="720" alt="购买相机：先定预算，再定机身 开工前三步现场核对示意图">
+  <figcaption>开工前对照这三步现场核对：先核对输入、再按步骤执行并记录结果。任一项对不上就先返工，不靠印象放行。</figcaption>
+</figure>
+
+## 深读：边界条件与复核
+
+把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。
+
+决策表第一行给的情形是“预算有限、先完成当前项目”，优先动作是“选「入门」档（4,000–8,000）：APS-C + 套机镜头 + 1 卡 1 电”，验证时看“按本页检查项实测；注意：暗光与对焦有限”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。
+
+本页列出的典型失败是“现象 真正原因 修复动作”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“机身不超过总预算一半。”作为第一项，配合“机身不超过总预算一半。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。
+
 <h2>验收</h2><ul><li>机身不超过总预算一半。</li><li>五项测试有实拍记录。</li><li>总价含卡、电、监看、转接。</li><li>至少一支镜头能覆盖主要场景。</li><li>确认过热与果冻在可接受范围。</li><li>保修与维修周期可查。</li></ul>
 <h2>决策树：先定项目，再定机身</h2>
 <p>不要先问“哪台最好”，先问“这条片子最不能缺什么”。访谈缺的是连续录制、自动对焦和收音；产品缺的是分辨率、色彩和微距；剧情缺的是动态范围、Log 和散热。项目定错，机身再贵也补不回来。</p><ol><li>写清项目类型、交付平台、最长单条录制时间。</li><li>按项目选三项通过线：自动对焦、10-bit、散热、收音、低照度。</li><li>再定卡口；已有镜头决定机身，不要反过来。</li><li>最后算卡、电池、监看、转接、维修的总价。</li></ol>
@@ -119,8 +135,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-tools-microphone-in-spnn-podcast-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-640.webp 640w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-960.webp 960w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-960.webp" alt="购买相机：先定预算，再定机身 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-400.webp 640w, /assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-microphone-in-spnn-podcast-studio-800.webp" alt="购买相机：先定预算，再定机身 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：购买相机：先定预算，再定机身。 <span class="media-credit">摄影：Myotus · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-modern-mixing-console-39871848713" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-modern-mixing-console-39871848713-400.webp 640w, /assets/media/derived/photo-tools-modern-mixing-console-39871848713-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-modern-mixing-console-39871848713-800.webp" alt="购买相机：先定预算，再定机身 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：购买相机：先定预算，再定机身。 <span class="media-credit">摄影：Dejan Krsmanovic · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

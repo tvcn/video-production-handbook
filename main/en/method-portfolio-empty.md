@@ -162,7 +162,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 
 <figure class="article-photo" data-media-id="photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-640.webp 640w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-960.webp 960w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-960.webp" alt="Licensed stock context photo related to You Have No Portfolio (not a test of this page)" width="960" height="723" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-400.webp 640w, /assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874-800.webp" alt="Licensed stock context photo related to You Have No Portfolio (not a test of this page)" width="1280" height="964" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: You Have No Portfolio. <span class="media-credit">Photo: Tom Page · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

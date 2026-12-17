@@ -158,12 +158,12 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandovstudio-medieval-town4" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-640.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp 960w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-960.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-400.webp 640w, /assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：BarrandovStudio · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <figure class="article-photo" data-media-id="photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-640.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp 960w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-960.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="960" height="661" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-400.webp 640w, /assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-800.webp" alt="机位高度记录：先量眼高，再决定偏移 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="882" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：机位高度记录：先量眼高，再决定偏移。 <span class="media-credit">摄影：ŠJů · CC BY 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 

@@ -28,9 +28,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S102, S96]
+depth: deep
+deep_minutes: 9
 related: [main.path.path-history, main.path.path-literacy, context.history.16mm]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>Confirm a locked master, one primary and two distribution platforms, the platform specs for frame, runtime, captions, and cover, and time to check data forty-eight hours after launch.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -39,6 +42,10 @@ source_kind: sourced
   <figcaption>Watch "Step 1: Master : The master never changes;" and "Step 2: Platform specs : Do not rely"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-path-distribution-deep-check">
+  <img src="/images/diagrams/en/main-path-distribution-check-en.svg" width="1280" height="720" alt="Release &amp; Distribution three-step field check diagram">
+  <figcaption>Compare these three checks before starting: One master; One master was pushed everywhere and the…. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 
@@ -102,6 +109,14 @@ Conditions: Release is a pipeline
 | One cut for all platforms, a cover rushed on upload day, or a title the film cannot keep | The master was revised repeatedly and platform cuts cannot trace back | Lock the master and derive every platform cut from it with logged settings |
 | Platforms treated as one pipe, the same title and cover copied everywhere | Platforms treated as one pipe and the same title and cover copied everywhere | Write a separate spec per platform: frame, runtime, captions, loudness |
 | A title the film cannot keep, with the cover rushed on upload day | Titles and covers made on upload day, promising what the film lacks | Promise only what is in the film; lock master, then derive, then write copy |
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "One master was pushed everywhere and the vertical crop cut the subject in half", with "Lock one master and derive each platform cut from that file" as the first action and "Every platform cut traces to the named master" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "One cut for all platforms, a cover rushed on upload day, or a title the film cannot keep The master was revised repeatedly and platform cuts cannot trace back Lock the master and derive every platform cut from it with lo". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "One master; platform cuts trace back." and note the date, conditions and observed result while running "One master; platform cuts trace back.". If any of the three items does not match, return to step one and write down why.
 
 ## Check
 

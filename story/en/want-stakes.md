@@ -138,6 +138,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The want is filmable</li><li>The goal has a deadline</li><li>The cost appears in the first scene</li><li>The stake is money, a relationship, or status</li><li>The opposition wants the opposite</li><li>Every escalation changes the choice</li><li>The hero cannot win by luck</li><li>Each failure costs more</li><li>The ending stops after a choice</li><li>The audience can name what he fears losing</li></ul><p>The audience is not tense about a premise; it is tense about what a person is about to lose.</p>
 <!-- DEEP_DIVE_END -->
 
+<figure class="article-photo" data-media-id="photo-story-sharni-vinson-gets-hollywood-treatment-587648772" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-400.webp 640w, /assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sharni-vinson-gets-hollywood-treatment-587648772-800.webp" alt="Licensed stock context photo related to Want and Stakes: What Does Losing Cost? (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Want and Stakes: What Does Losing Cost?. <span class="media-credit">Photo: Eva Rinaldi · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
 

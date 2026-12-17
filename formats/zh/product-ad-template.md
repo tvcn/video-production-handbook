@@ -135,8 +135,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-formats-the-museum-of-moving-image-49399929613" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-640.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp 960w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-960.webp" alt="产品广告模板：三秒问题、十秒证明 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-400.webp 640w, /assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-the-museum-of-moving-image-49399929613-800.webp" alt="产品广告模板：三秒问题、十秒证明 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：产品广告模板：三秒问题、十秒证明。 <span class="media-credit">摄影：Mig Gilbert from Brighton · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-korea-documentary-film-studio-building-in-pyongy" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-400.webp 640w, /assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-korea-documentary-film-studio-building-in-pyongy-800.webp" alt="产品广告模板：三秒问题、十秒证明 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：产品广告模板：三秒问题、十秒证明。 <span class="media-credit">摄影：Jan Engelhardt · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

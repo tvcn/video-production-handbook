@@ -146,8 +146,13 @@ source_kind: sourced
 
 
 <figure class="article-photo" data-media-id="photo-post-vsdc-video-cropping" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-vsdc-video-cropping-640.webp 640w, /assets/media/derived/photo-post-vsdc-video-cropping-960.webp 960w, /assets/media/derived/photo-post-vsdc-video-cropping-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-vsdc-video-cropping-960.webp" alt="一级校正：曝光与白平衡 相关场景与器材的图库示意照片（非本页实测）" width="960" height="519" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-vsdc-video-cropping-400.webp 640w, /assets/media/derived/photo-post-vsdc-video-cropping-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-vsdc-video-cropping-800.webp" alt="一级校正：曝光与白平衡 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="692" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：一级校正：曝光与白平衡。 <span class="media-credit">摄影：Fever Dream · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-production-studio-rack-4039601190" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-production-studio-rack-4039601190-400.webp 640w, /assets/media/derived/photo-post-production-studio-rack-4039601190-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-production-studio-rack-4039601190-800.webp" alt="一级校正：曝光与白平衡 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：一级校正：曝光与白平衡。 <span class="media-credit">摄影：Atomic Taco from Seattle, WA, USA · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

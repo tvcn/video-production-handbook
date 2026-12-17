@@ -156,8 +156,13 @@ known_failures: "页数与镜头耗时不是固定比例；天气、演员状态
 
 
 <figure class="article-photo" data-media-id="photo-tools-royal-court-theatre-grandmaster" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-640.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-960.webp 960w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-960.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-400.webp 640w, /assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-royal-court-theatre-grandmaster-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：AndyP543 · Public Domain · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-sirius-genlock-amiga-video-editing-peripheral-26" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-400.webp 640w, /assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sirius-genlock-amiga-video-editing-peripheral-26-800.webp" alt="拍摄顺序：拆条、分组与每日完成信号 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="792" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：拍摄顺序：拆条、分组与每日完成信号。 <span class="media-credit">摄影：Wolfgang Stief from Tittmoning, Germany · CC0 1.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

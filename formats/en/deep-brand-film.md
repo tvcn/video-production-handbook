@@ -130,8 +130,13 @@ Failure contrast: if the ending relies on a slogan in step 4, return to "the end
 
 
 <figure class="article-photo" data-media-id="photo-formats-wikinews-broadcast-studio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-640.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-960.webp 960w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-960.webp" alt="Licensed stock context photo related to Brand film: template, breakdown, corporate structure (not a test of this page)" width="960" height="725" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-wikinews-broadcast-studio-400.webp 640w, /assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-wikinews-broadcast-studio-800.webp" alt="Licensed stock context photo related to Brand film: template, breakdown, corporate structure (not a test of this page)" width="1280" height="966" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Brand film: template, breakdown, corporate structure. <span class="media-credit">Photo: Wikimedia Commons contributor · Public Domain · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-400.webp 640w, /assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-sports-broadcasting-camp-aug-2018-482a7112-29387-800.webp" alt="Licensed stock context photo related to Brand film: template, breakdown, corporate structure (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Brand film: template, breakdown, corporate structure. <span class="media-credit">Photo: Moody College of Communication from Austin, USA · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -122,6 +122,11 @@ sources:
 
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“支线第一次出现就写它欠主线什么：一个人情、一条消息、一个把柄”和“每出现一次，主线就多一个不能忽略的压力”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
+<figure class="article-photo" data-media-id="photo-story-behind-the-scenes-of-keira-wright-in-plan-intern" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-400.webp 640w, /assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-behind-the-scenes-of-keira-wright-in-plan-intern-800.webp" alt="支线：只留能压主线的一条 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：支线：只留能压主线的一条。 <span class="media-credit">摄影：Wrighkei · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 上游读 [7 天第一条片](https://tvcn.org/article/first-film/)，下游读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)，横向读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)。
 

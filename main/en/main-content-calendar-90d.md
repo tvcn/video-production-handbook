@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spine-phone-75s]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: for Ninety-day content calendar: keeping a small team publishing without gaps, Ninety days is 13 weeks at two videos, about 26; inventory runs four plus two plus two, with at least two weeks of stock remaining after each publish. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -34,6 +37,10 @@ related: [main.method.role-handoff, main.method.delivery-gate, main.playbook.spi
   <figcaption>See the 90-day calendar: two a week for 26, four at month start, two mid-month and two in reserve, adding a shoot below three.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="main-main-content-calendar-90d-deep-check">
+  <img src="/images/diagrams/en/main-main-content-calendar-90d-check-en.svg" width="1280" height="720" alt="Ninety-day content calendar: keeping a small team publishing three-step field check diagram">
+  <figcaption>Compare these three checks before starting: Set cadence; Batch shoot. If any item is off, redo it before moving on.</figcaption>
+</figure>
 
 ## Start with the answer
 Answer: Ninety days is 13 weeks at two videos, about 26; inventory runs four plus two plus two, with at least two weeks of stock remaining after each publish.
@@ -67,6 +74,14 @@ Conditions: 90 days, 13 weeks, two a week, four at month start, two mid-month, t
 - Symptom: Batch shoot: shoot four videos in one day at month start and leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.
 - Symptom: Schedule production: give each video one day of rough cut an leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.
 
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "Ninety-day content calendar: keeping a small team publishing without gaps step 1: Set cadence: publish two videos a week on Tuesday and Friday, schedule drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Set cadence: publish two videos a week on Tuesday and Friday, schedule 26 topics over 90 days and keep two evergreen backups ready to post." and note the date, conditions and observed result while running "Set cadence: publish two videos a week on Tuesday and Friday, schedule 26 topics over 90 days and keep two evergreen backups ready to post.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] Step 1 done: Set cadence: publish two videos a week on Tuesday and Friday, schedule 26 topics over 90 days and keep two evergreen backups ready to post.
 - [ ] Step 2 done: Batch shoot: shoot four videos in one day at month start and two in a half day mid-month, lighting one set for several videos to cut setup time.
@@ -77,6 +92,11 @@ Conditions: 90 days, 13 weeks, two a week, four at month start, two mid-month, t
 ## Same-site next reads
 <a href="../main-subcontract-crew-pay/">Subcontractor payment milestones: writing staged payments that avoid disputes</a> · <a href="../main-kpi-video-brief/">Video briefs: turning make it premium into four testable criteria</a>
 <p>Further reading: <a href="https://tvcn.org/en/article/delivery-gate/">Delivery gate</a> · <a href="https://tvcn.org/en/article/role-handoff/">Role handoff</a></p>
+<figure class="article-photo" data-media-id="photo-main-3-tokyo-shaking-filmmaking-2020" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-3-tokyo-shaking-filmmaking-2020-400.webp 640w, /assets/media/derived/photo-main-3-tokyo-shaking-filmmaking-2020-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-3-tokyo-shaking-filmmaking-2020-800.webp" alt="Licensed stock context photo related to Ninety-day content calendar: keeping a small team publishing without gaps (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Ninety-day content calendar: keeping a small team publishing without gaps. <span class="media-credit">Photo: Roussels · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
 <!-- SOURCES_START -->
 Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.
 <!-- SOURCES_END -->

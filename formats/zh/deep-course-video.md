@@ -128,8 +128,13 @@ sources:
 
 
 <figure class="article-photo" data-media-id="photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-640.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp 960w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-960.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-400.webp 640w, /assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Sigma Software Labs · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-formats-aphrodisias-theatre-stage-edge-inscription-062" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-400.webp 640w, /assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-formats-aphrodisias-theatre-stage-edge-inscription-062-800.webp" alt="课程视频：让观众学会，而不是看完 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="826" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：课程视频：让观众学会，而不是看完。 <span class="media-credit">摄影：Dosseman · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

@@ -24,8 +24,11 @@ authors: ["TVCN editors"]
 last_verified: "2026-12-16"
 review_due: "2027-06-16"
 source_kind: experience
+depth: deep
+deep_minutes: 9
 related: [story.storyboard.storyboard, story.screenplay.logline, story.story.want-stakes]
 ---
+<!-- DEEP_DIVE_START -->
 <p>Task: a table read must cover 30 pages in 90 minutes, log issues in three categories, pacing, motivation and dialogue, and assign owner and due date within 24 hours.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -67,6 +70,19 @@ Conditions: 30 pages, 90 minutes, three blocks, three note categories. Recalc: e
 - Symptom: Discussion turns into debate; Cause: No moderator; Fix: Name a moderator to cap each round at 3 notes.
 - Symptom: Owner says writer; Cause: No specific name; Fix: Replace with one real name and one due date.
 
+<figure data-media-id="story-tool-read-through-check-deep-check">
+  <img src="/images/diagrams/en/story-tool-read-through-check-check-en.svg" width="1280" height="720" alt="Table-read check tool: 90 minutes and 3 categories of notes — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "In the table-read tool block 2 discussion runs past 15 minutes", with "The room starts rewriting live" as the first action and "Timer calls time; log notes for later" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "30 pages in 3 blocks with 20 minutes reading and 10 discussion each" and note the date, conditions and observed result while running "Before the read, split 30 pages into three 10-page blocks, name a timer and a note-taker, and state that only three note categories count.". If any of the three items does not match, return to step one and write down why.
+
 ## Acceptance
 - [ ] 30 pages in 3 blocks with 20 minutes reading and 10 discussion each
 - [ ] Total 90 minutes with one timer
@@ -91,7 +107,7 @@ Conditions: 30 pages, 90 minutes, three blocks, three note categories. Recalc: e
 
 
 <figure class="article-photo" data-media-id="photo-story-sony-video-camera-hvc-3000p-51881163519" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-640.webp 640w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp 960w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-960.webp" alt="Licensed stock context photo related to Table-read check tool: 90 minutes and 3 categories of notes (not a test of this page)" width="960" height="639" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-400.webp 640w, /assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-story-sony-video-camera-hvc-3000p-51881163519-800.webp" alt="Licensed stock context photo related to Table-read check tool: 90 minutes and 3 categories of notes (not a test of this page)" width="1280" height="852" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Table-read check tool: 90 minutes and 3 categories of notes. <span class="media-credit">Photo: Joost J. Bakker IJmuiden · CC BY 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 

@@ -166,8 +166,13 @@ verified: 2026-11-28
 
 
 <figure class="article-photo" data-media-id="photo-post-film-editing-workstation" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-640.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-960.webp 960w, /assets/media/derived/photo-post-film-editing-workstation-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-960.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-film-editing-workstation-400.webp 640w, /assets/media/derived/photo-post-film-editing-workstation-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-film-editing-workstation-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Marcel Oosterwijk · CC BY SA 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-mehdi-soltani-studio-padan-audiobook-record-2023" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-400.webp 640w, /assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-mehdi-soltani-studio-padan-audiobook-record-2023-800.webp" alt="节奏不是快，是观众什么时候想听下一句 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：节奏不是快，是观众什么时候想听下一句。 <span class="media-credit">摄影：Padan Art Group · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

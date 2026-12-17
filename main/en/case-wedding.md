@@ -27,9 +27,12 @@ authors:
 last_verified: '2026-11-29'
 review_due: '2027-05-29'
 sources: [S100, S101, S105]
+depth: deep
+deep_minutes: 9
 related: [main.deep.deep-client-career, main.deep.deep-first-film, context.literacy.media-literacy]
 source_kind: sourced
 ---
+<!-- DEEP_DIVE_START -->
 <p>This is an anonymized composite review. It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client&#x27;s ledger, and no client is named. Use it to test your own project, not as a single job&#x27;s diary.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
@@ -108,6 +111,19 @@ Conditions: A six-minute wedding film with two cameras
 
 <p>We forgot a dedicated mic for the officiant and relied on the room mic; a few opening lines were buried by guests. Next time put the officiant's mic on the ritual checklist beside rings and vows.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
+<figure data-media-id="main-case-wedding-deep-check">
+  <img src="/images/diagrams/en/main-case-wedding-check-en.svg" width="1280" height="720" alt="TVCN explanatory diagram — three-step field check diagram">
+  <figcaption>Compare these three checks before starting: check the inputs, run the steps and record the result. If any item is off, redo it before moving on.</figcaption>
+</figure>
+
+## Deep read: limits and re-check
+
+Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.
+
+The first decision-table row describes "This is an anonymized composite review.", with "Thirty seconds before the vows, the lav was knocked off by the dress strap and the signal dropped" as the first action and "Do entrance, rings, and vows each have a safe camera?" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.
+
+The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Do entrance, rings, and vows each have a safe camera?" and note the date, conditions and observed result while running "Do entrance, rings, and vows each have a safe camera?". If any of the three items does not match, return to step one and write down why.
+
 ## Check
 
 <ul><li>Do entrance, rings, and vows each have a safe camera?</li><li>Are vows on an independent recorder?</li><li>Is the officiant mic'd?</li><li>Did a big light flatten the room?</li><li>Do table shots run over two minutes?</li><li>Are shadows lifted hard?</li><li>Can the couple name one specific person?</li></ul>
@@ -127,8 +143,13 @@ Experience page. An AI-assisted desk review of the page Wedding Case: Vows Canno
 
 
 <figure class="article-photo" data-media-id="photo-main-francetv-stade-de-france-xl-sport" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-640.webp 640w, /assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-960.webp 960w, /assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-960.webp" alt="Licensed stock context photo related to Wedding Case: Vows Cannot Be Reshot (not a test of this page)" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-400.webp 640w, /assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-francetv-stade-de-france-xl-sport-800.webp" alt="Licensed stock context photo related to Wedding Case: Vows Cannot Be Reshot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: Wedding Case: Vows Cannot Be Reshot. <span class="media-credit">Photo: peb6910 · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-main-blackmagic-pocket-cinema-camera-4k-1" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-main-blackmagic-pocket-cinema-camera-4k-1-400.webp 640w, /assets/media/derived/photo-main-blackmagic-pocket-cinema-camera-4k-1-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-main-blackmagic-pocket-cinema-camera-4k-1-800.webp" alt="Licensed stock context photo related to Wedding Case: Vows Cannot Be Reshot (not a test of this page)" width="1280" height="960" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Wedding Case: Vows Cannot Be Reshot. <span class="media-credit">Photo: Wikimedia Commons contributor · CC-BY-SA-4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->

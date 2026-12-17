@@ -124,8 +124,13 @@ The typical failure on this page is "". Treat it as a pre-start check rather tha
 
 
 <figure class="article-photo" data-media-id="photo-post-david-de-mata-en-el-estudio" data-image-nature="licensed-photo">
-<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-david-de-mata-en-el-estudio-640.webp 640w, /assets/media/derived/photo-post-david-de-mata-en-el-estudio-960.webp 960w, /assets/media/derived/photo-post-david-de-mata-en-el-estudio-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-david-de-mata-en-el-estudio-960.webp" alt="Licensed stock context photo related to SDH: More Than Dialogue (not a test of this page)" width="960" height="540" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-david-de-mata-en-el-estudio-400.webp 640w, /assets/media/derived/photo-post-david-de-mata-en-el-estudio-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-david-de-mata-en-el-estudio-800.webp" alt="Licensed stock context photo related to SDH: More Than Dialogue (not a test of this page)" width="1280" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
 <figcaption>Stock/documentary context photo, not a test of this page: SDH: More Than Dialogue. <span class="media-credit">Photo: EditorNeutral2026 · CC BY 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-flickr-sasoriza-vengeance-q-a-2" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-flickr-sasoriza-vengeance-q-a-2-400.webp 640w, /assets/media/derived/photo-post-flickr-sasoriza-vengeance-q-a-2-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-flickr-sasoriza-vengeance-q-a-2-800.webp" alt="Licensed stock context photo related to SDH: More Than Dialogue (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: SDH: More Than Dialogue. <span class="media-credit">Photo: Bryan Chan from Toronto, Canada · CC BY SA 2.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span></figcaption>
 </figure>
 
 <!-- SOURCES_START -->
